@@ -1,68 +1,125 @@
 {
- "date": "2026-11-28",
- "scraped_at": "2026-11-28T02:00+06:00",
+ "date": "2026-11-29",
+ "scraped_at": "2026-11-29T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32307,
+   "items": 32321,
    "errors": [],
-   "seconds": 1826,
+   "seconds": 1966,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1429,
+   "seconds": 1435,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 294,
+   "seconds": 300,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
    "items": 4033,
-   "errors": [],
-   "seconds": 1247,
-   "failed_cats": []
+   "errors": [
+    "portable-hdd: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/portable-hard-disk?page=3); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
+   ],
+   "seconds": 399,
+   "failed_cats": [
+    "portable-hdd",
+    "hdd",
+    "power-supply",
+    "casing",
+    "cpu-cooler",
+    "casing-fan",
+    "laptop-accessories",
+    "monitor-arm",
+    "gaming-monitor",
+    "monitor-all",
+    "keyboard",
+    "mouse",
+    "mouse-pad",
+    "headphone",
+    "webcam",
+    "microphone",
+    "speaker",
+    "bluetooth-speaker",
+    "soundbar",
+    "pen-drive",
+    "memory-card",
+    "card-reader",
+    "enclosure",
+    "capture-card",
+    "power-strip",
+    "thermal-paste",
+    "smart-watch",
+    "earbuds",
+    "earphone",
+    "power-bank",
+    "drone",
+    "gimbal",
+    "gamepad",
+    "gaming-chair",
+    "router",
+    "network-switch",
+    "lan-card",
+    "ip-camera",
+    "cc-camera",
+    "dvr-nvr",
+    "printer",
+    "scanner",
+    "photocopier",
+    "projector",
+    "telephone",
+    "calculator",
+    "ups",
+    "voltage-stabilizer",
+    "server",
+    "os-office",
+    "antivirus",
+    "tv",
+    "ac"
+   ],
+   "partial_fail": "আজ 1345টি, আগের রানে 4033টি — আগের দাম রাখা হয়েছে"
   },
   "smartbd": {
    "enabled": true,
    "items": 1533,
    "errors": [],
-   "seconds": 666,
+   "seconds": 648,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 488,
+   "seconds": 481,
    "failed_cats": []
   },
   "walton": {
    "enabled": true,
    "items": 251,
    "errors": [],
-   "seconds": 28,
+   "seconds": 20,
    "failed_cats": []
   },
   "minister": {
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 690,
+   "seconds": 705,
    "failed_cats": []
   },
   "ryans": {
    "enabled": true,
-   "items": 27449,
+   "items": 27613,
    "errors": [],
-   "seconds": 8499,
+   "seconds": 8736,
    "failed_cats": []
   },
   "techland": {
@@ -207,62 +264,61 @@
    "enabled": true,
    "items": 1889,
    "errors": [],
-   "seconds": 532,
+   "seconds": 595,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 140,
+   "seconds": 138,
    "failed_cats": []
   },
   "computervision": {
    "enabled": true,
    "items": 10349,
-   "errors": [
-    "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
-   ],
-   "seconds": 3078,
+   "errors": [],
+   "seconds": 197,
    "failed_cats": [],
-   "matched": 6944,
-   "scraped": 9735
+   "partial_fail": "আজ 60টি, আগের রানে 10349টি — আগের দাম রাখা হয়েছে",
+   "matched": 36,
+   "scraped": 60
   },
   "eerna": {
    "enabled": true,
-   "items": 4578,
+   "items": 4143,
    "errors": [],
-   "seconds": 2293,
+   "seconds": 1947,
    "failed_cats": [],
-   "matched": 3000,
-   "scraped": 4536
+   "matched": 2676,
+   "scraped": 4082
   },
   "pqs": {
    "enabled": true,
-   "items": 11526,
+   "items": 11536,
    "errors": [],
-   "seconds": 1400,
+   "seconds": 1424,
    "failed_cats": [],
-   "matched": 7437,
-   "scraped": 11456
+   "matched": 7443,
+   "scraped": 11466
   },
   "bme": {
    "enabled": true,
-   "items": 9289,
+   "items": 9294,
    "errors": [],
-   "seconds": 2339,
+   "seconds": 2296,
    "failed_cats": [],
-   "matched": 4019,
-   "scraped": 9289
+   "matched": 4016,
+   "scraped": 9294
   },
   "selltech": {
    "enabled": true,
-   "items": 1197,
+   "items": 1202,
    "errors": [],
-   "seconds": 403,
+   "seconds": 421,
    "failed_cats": [],
-   "matched": 797,
-   "scraped": 1195
+   "matched": 804,
+   "scraped": 1200
   }
  }
 }
