@@ -1134,6 +1134,13 @@
   "b_name": "Fantech Alpha GC-182 Gaming Chair"
  },
  {
+  "a": "fantech-gc-182-alpha-gaming-chair-white",
+  "b": "fantech-alpha-gc-182-gaming-chair",
+  "score": 1.0,
+  "a_name": "Fantech GC-182 Alpha Gaming Chair (white)",
+  "b_name": "Fantech Alpha GC-182 Gaming Chair"
+ },
+ {
   "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
   "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
   "score": 1.0,
@@ -1153,13 +1160,6 @@
   "score": 1.0,
   "a_name": "Fantech Alpha GC-182 Gaming Chair",
   "b_name": "Fantech GC-182 Alpha Gaming Chair (Blue)"
- },
- {
-  "a": "fantech-alpha-gc-182-gaming-chair",
-  "b": "fantech-gc-182-alpha-gaming-chair-white",
-  "score": 1.0,
-  "a_name": "Fantech Alpha GC-182 Gaming Chair",
-  "b_name": "Fantech GC-182 Alpha Gaming Chair (white)"
  },
  {
   "a": "tenda-nova-mx3-ax1500-dual-band-wifi-6-mesh-router-1-pack",
@@ -1380,13 +1380,6 @@
  },
  {
   "a": "power-pac-1200va-offline-ups-plastic-body",
-  "b": "power-pac-1200va-offline-ups",
-  "score": 1.0,
-  "a_name": "Power Pac 1200VA Offline UPS (Plastic Body)",
-  "b_name": "Power Pac 1200VA Offline UPS"
- },
- {
-  "a": "power-pac-1200va-offline-ups-plastic-body",
   "b": "power-pac-1200va-offline-ups-metal-body",
   "score": 1.0,
   "a_name": "Power Pac 1200VA Offline UPS (Plastic Body)",
@@ -1398,5 +1391,12 @@
   "score": 1.0,
   "a_name": "ESET Internet Security 3 User for 1 Year",
   "b_name": "ESET Internet Security 1 User 3 Year"
+ },
+ {
+  "a": "eset-internet-security-3-user-for-1-year",
+  "b": "eset-internet-security-3-user-1-year",
+  "score": 1.0,
+  "a_name": "ESET Internet Security 3 User for 1 Year",
+  "b_name": "ESET Internet Security 3 User 1 Year"
  }
 ]

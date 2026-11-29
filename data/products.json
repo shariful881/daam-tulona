@@ -7395,9 +7395,12 @@
   "category": "headphone",
   "created": "2026-11-10",
   "features": [
-   "Dazzling Red Ligh",
-   "Bloody Virtual 7.1 Surround Sound",
-   "Auto-Adjusting Headband"
+   "Type: Gaming",
+   "Connection Type: Wired",
+   "Microphone: Yes",
+   "Plug Type: 1xUSB-A",
+   "Cable Length: 5.9 ft.",
+   "Color: Black"
   ],
   "key": "headphone|7.1 a4tech bloody g530 headset sound surround virtual",
   "name": "A4TECH Bloody G530 Virtual 7.1 Surround Sound Gaming Headset",
@@ -41200,6 +41203,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/cable/amalink/al-cc1301/al-cc1301-01-228x228.webp"
  },
+ "amalink-al-cc1302-60w-charging-1m-type-c-cable": {
+  "brand": "Amalink",
+  "category": "cable",
+  "created": "2026-11-30",
+  "features": [
+   "Interface: USB Type-C to Type-C",
+   "All Oxygen-Free Pure Copper",
+   "Support Up to 60W PD Charging",
+   "Compact Magnetic Cable"
+  ],
+  "key": "cable|1m 60w al amalink c cable cc1302 charging type",
+  "name": "Amalink AL-CC1302 60W Charging 1m Type-C Cable",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/cable/amalink/al-cc1302/al-cc1302-01-228x228.webp"
+ },
  "amalink-al-cc1302-65w-charging-1m-type-c-cable": {
   "brand": "Amalink",
   "category": "cable",
@@ -42087,6 +42105,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/hub/amalink/al-uhd16s/al-uhd16s-01-228x228.webp"
  },
+ "amalink-al-vc323-type-c-to-4k-hdmi-capture-card": {
+  "brand": "Amalink",
+  "category": "capture-card",
+  "created": "2026-11-30",
+  "features": [
+   "Interface: Type-C to HDMI",
+   "Display Resolution: 4K (1920 x 1080)",
+   "Compatibility: Laptops, Smartphones, Tablets",
+   "Cable Length: 0.12M"
+  ],
+  "key": "capture-card|4k al amalink c capture card hdmi to type vc323",
+  "name": "Amalink AL-VC323 Type-C to 4K HDMI Capture Card",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/converter/amalink/al-vc323/al-vc323-01-228x228.webp"
+ },
  "amalink-al-vc323-type-c-to-4k-hdmi-converter": {
   "brand": "Amalink",
   "category": "converter",
@@ -42308,12 +42341,10 @@
   "category": "smart-watch",
   "created": "2026-11-11",
   "features": [
-   "Screen/Display Size.: 1.32 Inch",
-   "Always On Display: Yes",
-   "Waterproof: Yes",
-   "Heart Rate: Yes",
-   "Band Color: Atlas Blue",
-   "Color: Atlas Blue"
+   "Display: 1.32\" (466 x 466) AMOLED Display",
+   "Battery Capacity: 365 mAh (rated value)",
+   "Sports Modes: 170+, App: Zepp App",
+   "5 ATM Water-Resistance, Bluetooth 5.3"
   ],
   "key": "smart-watch|3 active amazfit amoled atlas blue bluetooth calling gps premium smart watch",
   "name": "Amazfit Active 3 Premium Atlas Blue AMOLED GPS Bluetooth Calling Smart Watch",
@@ -47235,7 +47266,7 @@
    "AMD Ryzen 5 5500 Processor",
    "MSI A520M-A Pro AM4 AMD Micro-ATX Motherboard",
    "Corsair Vengeance LPX 8GB 3200MHz DDR4 Desktop RAM",
-   "GIGABYTE Intel Arc A380 GAMING OC 6G GDDR6 Graphics Card"
+   "ARKTEK GTX 1660 Super 6GB GDDR6 Graphics Card"
   ],
   "key": "gaming-pc|5 5500 amd ryzen",
   "name": "AMD Ryzen 5 5500 Gaming PC",
@@ -49083,8 +49114,8 @@
   "created": "2026-11-10",
   "features": [
    "AMD Ryzen 5 7600 Gaming Processor",
-   "MSI PRO A620M-E AMD AM5 mATX Motherboard",
-   "Kingston FURY Beast RGB 16GB 6000Mhz DDR5 EXPO Desktop RAM",
+   "Asus PRIME A620M-K AM5 mATX Motherboard",
+   "Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL38 Desktop RAM",
    "Colorful CN600 512GB M.2 NVMe SSD"
   ],
   "key": "gaming-pc|5 7600 amd ryzen",
@@ -49861,7 +49892,7 @@
   "created": "2026-11-10",
   "features": [
    "AMD Ryzen 5 8600G Processor with Radeon Graphics",
-   "MSI PRO A620M-E AMD AM5 mATX Motherboard",
+   "Asus PRIME A620M-K AM5 mATX Motherboard",
    "Kingston FURY Beast RGB 16GB 6000Mhz DDR5 EXPO Desktop RAM",
    "Colorful CN600 PRO 256GB M.2 NVMe SSD"
   ],
@@ -51362,9 +51393,9 @@
   "created": "2026-11-10",
   "features": [
    "AMD Ryzen 7 7700 Gaming Processor",
-   "MSI PRO B850M-A WIFI PZ AM5 mATX Motherboard",
+   "GIGABYTE B850M GAMING X WIFI6E AMD AM5 DDR5 Micro ATX Motherboard",
    "Corsair VENGEANCE RGB 16GB DDR5 6000MHz RAM",
-   "PNY GeForce RTX 5060 8GB OC Dual Fan GDDR7 Graphics Card"
+   "MSI GeForce RTX 5060 8G VENTUS 2X OC V1 GDDR7 Graphics Card"
   ],
   "key": "gaming-pc|7 7700 amd ryzen",
   "name": "AMD Ryzen 7 7700 Gaming PC",
@@ -55077,11 +55108,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-11",
   "features": [
-   "Type: Wall Charger",
-   "Transmitted Power: 30W",
-   "Fast Charging: Yes",
-   "Cable Included: No",
-   "Color: White"
+   "Fast Charging",
+   "Travel Ready",
+   "USB Type-C Power Delivery",
+   "Power Supply: 100-240V, 50-60Hz"
   ],
   "key": "mobile-accessories|30w 711 a2146121 adapter anker c charger charging ii nano usb white",
   "name": "Anker 711 Nano II 30W USB-C White Charger / Charging Adapter #A2146121",
@@ -55093,11 +55123,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-10",
   "features": [
-   "Type: Wall Charger",
-   "Transmitted Power: 30W",
-   "Fast Charging: Yes",
-   "Cable Included: No",
-   "Color: Black"
+   "High-Speed Charging",
+   "Powered by GaN II Technology",
+   "Ultra Compact",
+   "Superior Safety"
   ],
   "key": "mobile-accessories|30w 711 anker c charger ii nano type usb",
   "name": "Anker 711 Nano II 30W USB Type-C Charger",
@@ -55125,11 +55154,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-10",
   "features": [
-   "Type: Wall Charger",
-   "Transmitted Power: 65W",
-   "Fast Charging: Yes",
-   "Cable Included: No",
-   "Color: Black"
+   "High-Speed Charging",
+   "Powered by GaN II Technology",
+   "Downsized Design",
+   "Superior Safety"
   ],
   "key": "mobile-accessories|65w 715 anker c charger ii nano type usb",
   "name": "Anker 715 Nano II 65W USB Type-C Charger",
@@ -56512,11 +56540,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-11",
   "features": [
-   "Type: Car Charger",
-   "Transmitted Power: 30W",
-   "Fast Charging: Yes",
-   "Cable Included: No",
-   "Color: Black"
+   "Total Output: Max. 30W",
+   "Interface: 1 x Type-C, 1x USB-A",
+   "Universal Compatibility, Ultra-Compact",
+   "MultiProtect Safety System"
   ],
   "key": "mobile-accessories|30w a2741h11 anker black c car charger powerdrive usb",
   "name": "Anker PowerDrive 30W USB & USB-C Black Car Charger #A2741H11",
@@ -56658,11 +56685,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-11",
   "features": [
-   "Type: Wall Charger",
-   "Transmitted Power: 20W",
-   "Fast Charging: Yes",
-   "Cable Included: No",
-   "Color: White"
+   "Supports 20W PD fast charging",
+   "Input: AC 100-240V-0.7A 50-60Hz",
+   "Output: 5V ⎓ 3A / 9V ⎓ 2.22A",
+   "Compact and Foldable"
   ],
   "key": "mobile-accessories|20w a2631y21 adapter anker c charger charging iii pd powerport usb white",
   "name": "Anker PowerPort III 20W PD USB-C White Charger / Charging Adapter #A2631Y21",
@@ -57791,6 +57817,24 @@
   "name": "Anker Soundcore Liberty 5 Pro Max",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/anker/soundcore-liberty-5-pro-max/soundcore-liberty-5-pro-max-midnight-black-228x228.webp"
+ },
+ "anker-soundcore-liberty-5-pro-max-noise-cancelling-earbuds": {
+  "brand": "Anker",
+  "category": "earbuds",
+  "created": "2026-11-30",
+  "key": "earbuds|5 anker cancelling earbuds liberty max noise pro soundcore",
+  "name": "Anker Soundcore Liberty 5 Pro Max Noise Cancelling Earbuds",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/11/Anker-Liberty-5-Pro-Max-Earbuds-with-AI-Note-Taker-Smart-Case-300x300.jpg"
+ },
+ "anker-soundcore-liberty-5-pro-noise-cancelling-earbuds": {
+  "brand": "Anker",
+  "category": "earbuds",
+  "created": "2026-11-30",
+  "key": "earbuds|5 anker cancelling earbuds liberty noise pro soundcore",
+  "name": "Anker Soundcore Liberty 5 Pro Noise Cancelling Earbuds",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/11/Anker-Soundcore-Liberty-5-Pro-Noise-Cancelling-Earbuds-300x300.jpg"
  },
  "anker-soundcore-liberty-buds": {
   "brand": "Anker",
@@ -59929,13 +59973,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Full Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: USB 3.0 x 2, Type-C 10Gbps x 1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 6",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: Yes"
+   "Back-Connect Supported: Yes",
+   "Color: Black"
   ],
   "key": "casing|900 antec atx black case e full tower",
   "name": "Antec 900 Full Tower Black (Tempered Glass Window) E-ATX Gaming Desktop Case",
@@ -60347,13 +60391,13 @@
   "created": "2026-11-10",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: USB 3.0 x 2, Type-C 3.2 Gen 2 (10Gbps) x 1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec argb atx ax1000 casing e lite mid tower",
   "name": "Antec AX1000 ARGB Lite Mid Tower E-ATX Gaming Casing",
@@ -60593,13 +60637,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 3.2 Gen 2 Type-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec argb atx c3 case constellation glass mid series3 tempered tower",
   "name": "Antec C3 CONSTELLATION SERIES3 Mid Tower ARGB Tempered Glass ATX Case",
@@ -60746,6 +60790,25 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0342607006/antec-computer-case-c6-curve-air-constellation-series-cover.webp"
  },
+ "antec-c6-curve-air-three-sided-tempered-glass-atx-mid-tower-gaming-black-desktop": {
+  "brand": "Antec",
+  "category": "casing",
+  "created": "2026-11-30",
+  "features": [
+   "Case Type: Mid Tower",
+   "Front/Top USB port: 2 x USB 3.0, 1 x USB 3.2 Gen 2 Type-C",
+   "Optical Drive Bay: No",
+   "Cooling Fan (Built-In): 3",
+   "Lighting Fan: No",
+   "Power Supply (Built-In): No",
+   "Back-Connect Supported: Yes",
+   "Color: Black"
+  ],
+  "key": "casing|air antec atx black c6 case curve glass mid sided tempered three tower",
+  "name": "Antec C6 Curve Air Three-Sided Tempered Glass ATX Mid Tower Gaming Black Desktop Case",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/antec-c6-curve-air-mid-tower-black-atx-gaming-11783838251.webp"
+ },
  "antec-c6-curve-air-white-constellation-series-atx-mid-tower-gaming-casing": {
   "brand": "Antec",
   "category": "casing",
@@ -60799,7 +60862,6 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: USB 3.0 x 2, Type-C 3.2 Gen 2 x 1(10Gbps)",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
@@ -60953,13 +61015,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Full Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: 2 x USB 3.0, 1 x USB 3.1 Type-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black & Grey"
   ],
   "key": "casing|antec black cannon casing frame grey open",
   "name": "Antec Cannon Open Frame Black-Grey Gaming Desktop Casing",
@@ -61247,13 +61309,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 2.0, 1 x USB 3.0, 1 x USB 3.2 Gen 1 Type-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec argb atx black case cx micro mini tower",
   "name": "Antec CX M2 ARGB Mini Tower Black (Tempered Glass Window) Micro-ATX Gaming Desktop Case",
@@ -61299,13 +61361,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: USB 2.0 x 1, USB 3.0 x 1, Type-C 3.2 Gen 1 (5Gbps) x 1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 6",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec argb casing cx m3 mini tower",
   "name": "Antec CX M3 ARGB Mini Tower Gaming Casing",
@@ -61363,13 +61425,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 2.0, 1 x USB 3.0, 1 x USB 3.2 Gen 1 Type-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|antec atx case cx glass mid mirror tempered tower white",
   "name": "Antec CX Mirror Tempered Glass ATX Mid Tower White Gaming Desktop Case",
@@ -61460,13 +61522,13 @@
   "created": "2026-11-12",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: USB 2.0 x 2, USB 3.0 x 1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec argb atx black case cx300 mid tower",
   "name": "Antec CX300 ARGB Mid Tower Black ATX Gaming Desktop Case",
@@ -61479,13 +61541,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: USB 2.0 x 2, USB 3.0 x 1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|antec argb atx case cx300 mid tower white",
   "name": "Antec CX300 ARGB Mid Tower White ATX Gaming Desktop Case",
@@ -61513,13 +61575,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0 , 1 x Type-C 3.2 Gen 2",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 6",
    "Lighting Fan: RGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black case cx700 elite mid rgb tower",
   "name": "Antec CX700 RGB Elite Mid Tower Black (Tempered Glass Window) ATX Gaming Desktop Case",
@@ -61532,13 +61594,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0 , 1 x Type-C 3.2 Gen 2",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 6",
    "Lighting Fan: RGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|antec atx case cx700 elite mid rgb tower white",
   "name": "Antec CX700 RGB Elite Mid Tower White (Tempered Glass Window) ATX Gaming Desktop Case",
@@ -61551,13 +61613,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing compact dapper dark dp301m micro mid phantom tower",
   "name": "Antec Dapper Dark Phantom DP301M Compact Mid Tower Micro-ATX Black Gaming Desktop Casing",
@@ -61570,13 +61632,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 2",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx avenger black casing da601 dark mid tower",
   "name": "Antec Dark Avenger DA601 Mid Tower ATX Black Gaming Desktop Casing",
@@ -61598,13 +61660,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black case dark dp31 micro mini phantom tower",
   "name": "Antec Dark Phantom DP31 Mini Tower Micro-ATX Black Gaming Desktop Case",
@@ -61617,13 +61679,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 2 x 3.0 USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing dark dp501 mid phantom tower",
   "name": "Antec Dark Phantom DP501 Mid Tower Black ATX Gaming Desktop Casing",
@@ -61636,13 +61698,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 2 x 3.0 USB",
    "Optical Drive Bay: Yes",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing dark dp502 flux mid tower",
   "name": "Antec Dark Series DP502 FLUX Mid Tower Black ATX Gaming Desktop Casing",
@@ -63376,13 +63438,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 2 x 3.0 USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing mid nx1000 tower",
   "name": "Antec NX1000 Mid Tower Black ATX Gaming Desktop Casing",
@@ -63395,13 +63457,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing mid nx200 rgb tower",
   "name": "Antec NX200 Mid Tower Black ATX RGB Gaming desktop casing (Without PSU)",
@@ -63414,13 +63476,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing mid nx201 rgb tower",
   "name": "Antec NX201 RGB Mid Tower Black ATX Gaming Desktop Casing",
@@ -63433,13 +63495,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx casing mid nx230 rgb tower",
   "name": "Antec NX230 RGB Mid Tower ATX Gaming Desktop Casing",
@@ -63452,13 +63514,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black case mid nx250 tower",
   "name": "Antec NX250 Mid Tower ATX Black Gaming Desktop Case",
@@ -63471,13 +63533,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 2 x USB 2.0, 1 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec argb atx black case mid nx280 tower",
   "name": "Antec NX280 ARGB Mid Tower ATX Black Gaming Desktop Case",
@@ -63490,13 +63552,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black case mid nx320 tower",
   "name": "Antec NX320 Mid Tower ATX Black Gaming Desktop Case",
@@ -63509,13 +63571,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 2 x 3.0 USB, 1 x 2.0 USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing mid nx400 tower",
   "name": "Antec NX400 Mid Tower Black ATX Gaming Desktop Casing",
@@ -63528,13 +63590,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: 1 x 3.0 USB, 2 x 2.0 USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing mid nx500 tower",
   "name": "Antec NX500 Mid Tower Black ATX Gaming Desktop Casing",
@@ -63547,13 +63609,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: USB 2.0 x 2, USB 3.0 x 1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing mid nx600 tower",
   "name": "Antec NX600 Mid Tower Black ATX Gaming Desktop Casing",
@@ -63566,13 +63628,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black case mid nx700 tower",
   "name": "Antec NX700 Mid Tower ATX Black Gaming Desktop Case",
@@ -63585,13 +63647,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: 2 x USB 2.0, 1 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|antec atx black casing mid nx800 tower",
   "name": "Antec NX800 Mid Tower Black ATX Gaming Desktop Casing",
@@ -64380,10 +64442,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "2x PWM ARGB LED Fan",
-   "Speed: 800-1600rpm Â± 100",
-   "Mirror ARGB Lighting Pump Head",
-   "Compatible with Intel and AMD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1600 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1366/ LGA2011-V3/ LGA2066/ LGA1150/ LGA1151/ LGA1155/ LGA1156, AMD - AM4/ AM3+/ AM2+/ AM2/ FM2/ FM1",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|240 all antec argb cooler liquid one symphony",
   "name": "Antec Symphony 240 ARGB All-in-One Liquid CPU Cooler",
@@ -64444,10 +64508,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "3x PWM ARGB LED Fan",
-   "Speed: 800-1600rpm ± 100",
-   "Mirror ARGB Lighting Pump Head",
-   "Compatible with Intel and AMD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1600 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1366/ LGA2011-V3/ LGA2066/ LGA1150/ LGA1151/ LGA1155/ LGA1156, AMD - AM4/ AM3+/ AM2+/ AM2/ FM2/ FM1",
+   "Body Color: White"
   ],
   "key": "liquid-cooler|360 advanced aio antec argb cooler liquid symphony white",
   "name": "Antec Symphony 360 White Advanced AIO ARGB Liquid CPU Cooler",
@@ -64982,10 +65048,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "2x Fusion 120 ARGB PWM fan",
-   "Fan Speed: 600±200 ~ 2000±10% RPM",
-   "Suspended Spiral Pump Head",
-   "Compatible with Intel and AMD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2000 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1150/ LGA1151/ LGA1155/ LGA1156/ LGA2011, AMD - AM5/ AM4/ AM3",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|240 all antec argb cooler liquid one vortex",
   "name": "Antec Vortex 240 ARGB All-in-One Liquid CPU Cooler",
@@ -82824,6 +82892,25 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/apple-ipad-air-13-inch-liquid-retina-display-12gb-11774606954.webp"
  },
+ "apple-ipad-air-13-inch-liquid-retina-display-m2-chip-8gb-ram-128gb-storage-space": {
+  "brand": "Apple",
+  "category": "tablet",
+  "created": "2026-11-30",
+  "features": [
+   "Processor: M2 Chip",
+   "Storage (MB/GB/TB): 128GB",
+   "Display Size (Inch): 13",
+   "Front Camera: 12MP",
+   "Back/Rear Camera: 12MP",
+   "Body Color: Space Gray"
+  ],
+  "key": "tablet|128gb 13 8gb a air apple chip display gray ipad liquid mv273xx retina space storage tablet",
+  "name": "Apple iPad Air 13 Inch Liquid Retina Display M2 Chip 8GB RAM 128GB Storage Space Gray Tablet #MV273xx/A",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.ryans.com/storage/products/small/apple-ipad-air-13-inch-liquid-retina-display-m2-11716896755.webp"
+ },
  "apple-ipad-air-13-inch-liquid-retina-display-m4-chip-12gb-ram-1tb-rom-wifi": {
   "brand": "Apple",
   "category": "tablet",
@@ -97226,10 +97313,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Fan Speed: 600–3000 rpm",
-   "Fan Size: 120 mm",
-   "Fan Bearing: Fluid Dynamic Bearing",
-   "Compatibility: LGA 1851,1700, AMD AM5, AM4 Socket"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2000 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1851/ LGA1700, AMD - AM5/ AM4",
+   "Body Color: White"
   ],
   "key": "cpu-cooler|360 aio arctic argb cooler freezer iii liquid pro white",
   "name": "Arctic Liquid Freezer III Pro 360 ARGB AIO CPU Cooler White",
@@ -120365,6 +120454,24 @@
   "specs": {},
   "store_image": "https://www.ultratech.com.bd/image/cache/2022/09/rog-cetra-true-wireless-01-500x500-1-250x250.jpg"
  },
+ "asus-rog-chakram-p704-rgb-black-wireless-gaming-mouse": {
+  "brand": "ASUS",
+  "category": "mouse",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Wireless Gaming Mouse",
+   "Connection Type: Both",
+   "Interface: Bluetooth, USB & USB Dongle",
+   "Style & Size: Regular Big",
+   "Lighting: RGB",
+   "Click Sound: Yes",
+   "Color: Black"
+  ],
+  "key": "mouse|asus black chakram mouse p704 rgb rog wireless",
+  "name": "ASUS ROG Chakram P704 RGB Black Wireless Gaming Mouse",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/asus-rog-chakram-p704-rgb-black-wireless-gaming-41611310751.webp"
+ },
  "asus-rog-chakram-x-origin-multi-mode-gaming-mouse": {
   "brand": "ASUS",
   "category": "mouse",
@@ -123794,6 +123901,21 @@
   "name": "Asus ROG STRIX B850-F GAMING WIFI AMD B850 Socket AM5 DDR5 ATX Motherboard",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0122506895/asus-motherboard-rog-strix-b850-f-gaming-wifi-cover.webp"
+ },
+ "asus-rog-strix-b850-f-gaming-wifi7-neo-am5-atx-motherboard": {
+  "brand": "Asus",
+  "category": "motherboard",
+  "created": "2026-11-30",
+  "features": [
+   "Supported CPU: AMD Socket AM5 for AMD Ryzen 9000, 8000 & 7000 Series",
+   "Supported RAM: 4 x DDR5 DIMM Slots, Max. 256GB",
+   "Graphics Output: 1x HDMI 2.1, Supports Up to 4K@60Hz",
+   "Features: Realtek 5Gb Ethernet, Wi-Fi 7, Bluetooth V5.4"
+  ],
+  "key": "motherboard|am5 asus atx b850 f motherboard neo rog strix wifi7",
+  "name": "Asus ROG STRIX B850-F GAMING WIFI7 NEO AM5 ATX Motherboard",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/motherboard/asus/rog-strix-b850-f-gaming-wifi7-neo/rog-strix-b850-f-gaming-wifi7-neo-06-228x228.webp"
  },
  "asus-rog-strix-b850-g-gaming-wi-fi-7-ddr5-white-amd-motherboard": {
   "brand": "ASUS",
@@ -143221,6 +143343,27 @@
    "capacity": "16GB"
   },
   "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/vivobook-go-15-e1504fa/vivobook-go-15-e1504fa-02-228x228.webp"
+ },
+ "asus-vivobook-pro-15-k3500pc-intel-core-i5-11300h-16gb-ram-512gb-ssd-15-6-inch": {
+  "brand": "ASUS",
+  "category": "laptop",
+  "created": "2026-11-30",
+  "features": [
+   "Processor Type.: Core i5",
+   "Generation: 11th (Intel)",
+   "RAM: 16GB",
+   "Storage: 512GB SSD",
+   "Graphics Memory: 4GB",
+   "Graphics Chipset: Nvidia RTX 3050 Graphics",
+   "Display Size (Inch): 15.6",
+   "Color: Quiet Blue"
+  ],
+  "key": "laptop|11300h 15 15.6 16gb 512gb asus blue core display fhd i5 intel k3500pc pro quiet vivobook",
+  "name": "ASUS VivoBook Pro 15 K3500PC Intel Core i5 11300H 16GB RAM 512GB SSD 15.6 Inch FHD Display Quiet Blue Laptop",
+  "specs": {
+   "capacity": "16GB"
+  },
+  "store_image": "https://www.ryans.com/storage/products/small/asus-vivobook-pro-15-k3500pc-intel-core-i5-11300h-21729338762.webp"
  },
  "asus-vivobook-pro-15-k3500ph-intel-core-i5-11300h-16gb-ram-512gb-ssd-15-6-inch": {
   "brand": "ASUS",
@@ -168560,6 +168703,21 @@
   "specs": {},
   "store_image": "https://www.pchouse.com.bd/image/cache/catalog/Baseus PPM10-01/Baseus PPM10-01 1-228x228.png"
  },
+ "baseus-ppmd10c-30w-10000mah-power-bank-with-built-in-cable": {
+  "brand": "Baseus",
+  "category": "power-bank",
+  "created": "2026-11-30",
+  "features": [
+   "Power Capacity: 10000 mAh",
+   "Input: 5V=3A; 9V=2A; 12V=1.5A Max.",
+   "Output: 5V=3A; 9V=3A; 12V=2.5A; 15V=2A Max.",
+   "Multi-Protocol Certified, Built In 2 Type-C Cable"
+  ],
+  "key": "power-bank|10000mah 30w bank baseus built cable power ppmd10c",
+  "name": "Baseus PPMD10C 30W 10000mah Power Bank With Built In Cable",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/power-bank/baseus/ppmd10c/ppmd10c-01-228x228.webp"
+ },
  "baseus-ppmd2-10-10000mah-22-5w-power-bank-with-3-built-in-cables": {
   "brand": "Baseus",
   "category": "power-bank",
@@ -170833,9 +170991,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-10",
   "features": [
-   "Type: Wireless Charger",
-   "Transmitted Power: 15W",
-   "Color: Black"
+   "Connector Type : Type C/CE/RoHS/FCC",
+   "Max. Output Power : 15W",
+   "Input : 5V=2A, 9V=2A, 12V=2A,Output : 15W Max",
+   "Digital LED Display Gen 2"
   ],
   "key": "mobile-accessories|15w 2 baseus charger digital display led wireless",
   "name": "Baseus Wireless Charger Digital LED Display Gen 2 15W",
@@ -176811,6 +176970,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2490c/gw2490c-01-228x228.webp"
  },
+ "benq-gw2490c-23-8-inch-1080p-fhd-benq-eye-care-home-office-monitor": {
+  "brand": "BenQ",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "key": "monitor-all|1080p 23.8 benq care eye fhd gw2490c home monitor office",
+  "name": "BenQ GW2490C 23.8 Inch 1080p FHD BenQ Eye-Care Home Office Monitor",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/BenQ-GW2490C-Eye-Care-Monitor.jpg"
+ },
  "benq-gw2490c-eye-care-23-8-inch-fhd-display-hdmi-dp-usb-c-professional-monitor": {
   "brand": "BenQ",
   "category": "monitor-all",
@@ -176843,6 +177011,15 @@
   "name": "BenQ GW2490P 23.8\" 120Hz FHD IPS Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2490p/gw2490p-01-228x228.webp"
+ },
+ "benq-gw2490p-23-8-inch-1080p-fhd-benq-eye-care-home-office-monitor": {
+  "brand": "BenQ",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "key": "monitor-all|1080p 23.8 benq care eye fhd gw2490p home monitor office",
+  "name": "BenQ GW2490P 23.8 Inch 1080p FHD BenQ Eye-Care Home Office Monitor",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/BenQ-GW2490P-Eye-Care-Monitor.jpg"
  },
  "benq-gw2490p-eye-care-23-8-inch-fhd-1920x1080-ips-120hz-hdmi-dp-professional": {
   "brand": "BenQ",
@@ -177194,6 +177371,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2790p/gw2790p-01-228x228.webp"
  },
+ "benq-gw2790p-27-inch-1080p-fhd-benq-eye-care-home-office-monitor": {
+  "brand": "BenQ",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "key": "monitor-all|1080p 27 benq care eye fhd gw2790p home monitor office",
+  "name": "BenQ GW2790P 27 Inch 1080p FHD BenQ Eye-Care Home Office Monitor",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/BenQ-GW2490P-Eye-Care-Monitor.jpg"
+ },
  "benq-gw2790p-eye-care-27-inch-fhd-1920x1080-ips-120hz-hdmi-dp-professional": {
   "brand": "BenQ",
   "category": "monitor-all",
@@ -177434,6 +177620,15 @@
   "name": "BenQ GW2791P 27\" 120Hz FHD IPS Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/gw2791p/gw2791p-01-228x228.webp"
+ },
+ "benq-gw2791p-27-inch-1080p-fhd-benq-eye-care-home-office-monitor": {
+  "brand": "BenQ",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "key": "monitor-all|1080p 27 benq care eye fhd gw2791p home monitor office",
+  "name": "BenQ GW2791P 27 Inch 1080p FHD BenQ Eye-Care Home Office Monitor",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/BenQ-GW2490P-Eye-Care-Monitor.jpg"
  },
  "benq-gw2791p-eye-care-27-inch-fhd-ips-120hz-hdmi-dp-professional-monitor": {
   "brand": "BenQ",
@@ -213293,6 +213488,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/canon-imageprograf-pro-521-24-in-single-function-11677413408.webp"
  },
+ "canon-imageprograf-pro-521-24-inch-large-format-printers": {
+  "brand": "Canon",
+  "category": "printer",
+  "created": "2026-11-30",
+  "key": "printer|24 521 canon format imageprograf large printers pro",
+  "name": "Canon imagePROGRAF PRO-521 24 Inch Large Format Printers",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/Canon-imagePROGRAF-PRO-521.jpg"
+ },
  "canon-imageprograf-pro-521-24-inch-single-function-large-format-printer": {
   "brand": "Canon",
   "category": "printer",
@@ -213774,6 +213978,15 @@
   "specs": {},
   "store_image": "https://smartbd.com/wp-content/uploads/2024/07/Canon-imagePROGRAF-TM-5250.jpg"
  },
+ "canon-imageprograf-tm-5250-24-inch-large-format-printer": {
+  "brand": "Canon",
+  "category": "printer",
+  "created": "2026-11-30",
+  "key": "printer|24 5250 canon format imageprograf large printer tm",
+  "name": "Canon imagePROGRAF TM-5250 24 Inch Large Format Printer",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/imagePROGRAF-TM-5250.jpg"
+ },
  "canon-imageprograf-tm-5250-24-inch-single-function-large-format-printer-without": {
   "brand": "Canon",
   "category": "printer",
@@ -213969,6 +214182,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/canon-imageprograf-tm-5350-36-in-single-function-11719748588.webp"
  },
+ "canon-imageprograf-tm-5350-36-inch-single-function-large-format-printer": {
+  "brand": "Canon",
+  "category": "printer",
+  "created": "2026-11-30",
+  "key": "printer|36 5350 canon format function imageprograf large printer tm",
+  "name": "Canon imagePROGRAF TM-5350 36 Inch Single Function Large Format Printer",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/imagePROGRAF-TM-5350.jpg"
+ },
  "canon-imageprograf-tm-5350-mfp-lm36-36-in-multifunctional-large-format-printer-w": {
   "brand": "Canon",
   "category": "printer",
@@ -214080,6 +214302,15 @@
   "specs": {},
   "store_image": "https://smartbd.com/wp-content/uploads/2023/05/imageprograf_tx-5410_mfp_z36-1.png"
  },
+ "canon-imageprograf-tx-5420-44-inch-large-format-printer": {
+  "brand": "Canon",
+  "category": "printer",
+  "created": "2026-11-30",
+  "key": "printer|44 5420 canon format imageprograf large printer tx",
+  "name": "Canon imagePROGRAF TX-5420 44 Inch Large Format Printer",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/imagePROGRAF-TX-5420.jpg"
+ },
  "canon-imageprograf-tz-5300-36-in-single-function-large-format-printer-with-stand": {
   "brand": "Canon",
   "category": "printer",
@@ -214107,6 +214338,15 @@
   "name": "Canon imagePROGRAF TZ-5300 36 Inch",
   "specs": {},
   "store_image": "https://smartbd.com/wp-content/uploads/2023/12/5300.png"
+ },
+ "canon-imageprograf-tz-5300-36-inch-large-format-printer": {
+  "brand": "Canon",
+  "category": "printer",
+  "created": "2026-11-30",
+  "key": "printer|36 5300 canon format imageprograf large printer tz",
+  "name": "Canon imagePROGRAF TZ-5300 36 Inch Large Format Printer",
+  "specs": {},
+  "store_image": "https://smartbd.com/wp-content/uploads/2026/11/Canon-imagePROGRAF-TZ-5300.jpg"
  },
  "canon-imageprograf-tz-5300-large-format-printer": {
   "brand": "Canon",
@@ -240880,7 +241120,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB3.0",
+   "Front/Top USB port: 2 x USB 3.0",
    "Optical Drive Bay: Yes",
    "Cooling Fan (Built-In): 2",
    "Lighting Fan: No",
@@ -240899,7 +241139,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: 2 x USB3.0",
+   "Front/Top USB port: 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
@@ -240933,7 +241173,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1, 1 x USB 3.2 Gen 2 Type C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -241461,7 +241701,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2x USB 3.2 Gen 1 Type-A 5G, 1x USB 4.0 Gen 2x2 Type-C 20G",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -241495,7 +241735,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 4.0 Gen2 x 2 Type-C (20Gbps)",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -241514,7 +241754,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type A / 1 x USB 3.2 Gen 2 x 2 Type C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: ARGB",
@@ -241563,7 +241803,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type A / 1 x USB 3.2 Gen 2 x 2 Type C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: ARGB",
@@ -241582,7 +241822,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type-A, 1 x USB 3.1 Gen 2x2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -241601,7 +241841,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type-A, 1 x USB 3.1 Gen 2x2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -241665,7 +241905,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2x USB 3.2 Gen 1 Type-A, 1x USB 3.2 Gen 2x2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -241699,7 +241939,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2x USB 3.2 Gen 1 Type-A, 1x USB 3.2 Gen 2x2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -241718,7 +241958,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Full Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type-A, 1 x USB 3.2 Gen 2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -242262,10 +242502,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Optimized Dual Chamber Pump",
-   "Expanded Dissipation Surface Area",
-   "MasterFan MF120 Halo",
-   "Compatible with Intel & AMD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1800 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1155/ LGA1150/ LGA1151/ LGA1156/ LGA2011/ LGA2011-V3/ LGA2066, AMD - AM5/ AM4/ AM3+/ AM3/ AM2+/ AM2/ FM2+/ FM2/ FM1",
+   "Body Color: White"
   ],
   "key": "cpu-cooler|cooler illusion liquid master masterliquid ml240 white",
   "name": "Cooler Master MasterLiquid ML240 Illusion White Edition CPU Liquid Cooler",
@@ -243349,7 +243591,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: USB 3.2 Gen1 Type A x 2, USB 3.2 Gen2 x 2 Type C x 1",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
@@ -243383,7 +243625,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: USB 3.2 Gen1 Type A x 2, USB 3.2 Gen2 x 2 Type C x 1",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
@@ -243564,7 +243806,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1, 1 x USB 3.2 Gen2 x 2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -243900,6 +244142,25 @@
   "name": "Cooler Master TD500 MESH ARGB Black Mid Tower Gaming Casing #MCB-D500D-KGNN-S01",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/cooler-master-td500-mesh-argb-black-mid-tower-11594892523.webp"
+ },
+ "cooler-master-td500-mesh-argb-white-mid-tower-gaming-casing-mcb-d500d-wgnn-s01": {
+  "brand": "Cooler",
+  "category": "casing",
+  "created": "2026-11-30",
+  "features": [
+   "Case Type: Mid Tower",
+   "Front/Top USB port: 2 x USB3.2 Gen 1",
+   "Optical Drive Bay: No",
+   "Cooling Fan (Built-In): 3",
+   "Lighting Fan: ARGB",
+   "Power Supply (Built-In): No",
+   "Back-Connect Supported: No",
+   "Color: White"
+  ],
+  "key": "casing|argb casing cooler d500d master mcb mesh mid s01 td500 tower wgnn white",
+  "name": "Cooler Master TD500 MESH ARGB White Mid Tower Gaming Casing #MCB-D500D-WGNN-S01",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/cooler-master-td500-mesh-argb-white-mid-tower-11624777238.webp"
  },
  "cooler-master-td500-mesh-v2-argb-gaming-case": {
   "brand": "Cooler",
@@ -244659,7 +244920,7 @@
   "created": "2026-11-10",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2 Type-C, 2 x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -244708,7 +244969,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2 Type-C, 2 x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -244742,7 +245003,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2 Type-C, 2 x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -244761,7 +245022,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2 Type-C, 2 x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -244780,7 +245041,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type-A, 1 x USB 3.2 Gen 2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -244799,7 +245060,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type-A, 1 x USB 3.2 Gen 2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -245126,7 +245387,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2x2 Type-C, 1 x USB 2.0 Type-A",
+   "Front/Top USB port: 1 x USB 2.0 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -245163,7 +245424,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2x2 Type-C, 1 x USB 2.0 Type-A",
+   "Front/Top USB port: 1 x USB 2.0 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -245257,7 +245518,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2 Type-C,  2x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -245276,7 +245537,7 @@
   "created": "2026-11-10",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2 Type-C, 2 x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -245449,7 +245710,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2 Type-C,  2x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -245543,13 +245804,13 @@
   "created": "2026-11-14",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 3.1 Type C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 2",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|4000d 9011199 atx case cc corsair mid tower white ww",
   "name": "CORSAIR 4000D White Mid-Tower ATX (Tempered Glass Side Window) Gaming Desktop Case #CC-9011199-WW",
@@ -245656,7 +245917,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type-A, 1 x USB 3.2 Gen 2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -251339,10 +251600,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Custom 2.1\" IPS LCD screen with 480x480 resolution",
-   "CORSAIR ML RGB ELITE magnetic levitation fans",
-   "Powerful, low-noise pump head",
-   "Compatible with Intel & AMD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2100 RPM",
+   "LED Color: RGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1150/ LGA1151/ LGA1156/ LGA2011/ LGA2066, AMD - AM5/ AM4/ sTR4",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|240mm 9060074 black cooler corsair cw display elite h100i icue lcd liquid rgb ww xt",
   "name": "CORSAIR iCUE H100i RGB ELITE LCD XT Display 240mm Black Liquid CPU Cooler #CW-9060074-WW",
@@ -262062,10 +262325,10 @@
   "category": "desktop-ram",
   "created": "2026-11-11",
   "features": [
-   "16GB (1x16GB) VENGEANCE RGB DDR5 UDIMM",
-   "DDR5-6000MHz, PC5-48000 Speed",
-   "CL38 Latency, 1.35V Tested Voltage",
-   "Supports AMD EXPO & Intel XMP"
+   "Memory Size: 16GB",
+   "Memory Speed: 6000MHz",
+   "Latency: 38-40",
+   "Performance Profile: AMD EXPO and Intel XMP"
   ],
   "key": "desktop-ram|16gb 6000 cl38 corsair ddr5 rgb vengeance",
   "name": "CORSAIR Vengeance RGB 16GB DDR5 6000mhz CL38 Desktop RAM",
@@ -274286,6 +274549,22 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/hub/cudy/uh605/uh605-228x228.webp"
  },
+ "cudy-uh605-type-c-male-to-tri-usb-3-2-type-c-lan-female-silver-gray-converter": {
+  "brand": "Cudy",
+  "category": "hub-dock",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Converter",
+   "Length.: 0.25 Meter",
+   "Interface(s): Type-C Male, Tri USB, Type-C & Lan Female",
+   "Resolution: Not Applicable",
+   "Color: Silver Gray"
+  ],
+  "key": "hub-dock|3.2 c converter cudy female gray lan male silver to tri type uh605 usb",
+  "name": "Cudy UH605 Type-C Male to Tri USB 3.2, Type-C & Lan Female Silver Gray Converter",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/cudy-uh605-type-c-male-to-tri-usb-32-type-c-11739278085.webp"
+ },
  "cudy-we1300-1-0-ac1300-wireless-dual-band-pci-e-adapter": {
   "brand": "Cudy",
   "category": "lan-card",
@@ -284315,6 +284594,25 @@
   "name": "Dahua DHI-LM22-A220 21.45 Inch FHD (1920x1080) VA 144Hz (OC) HDMI & VGA Professional Monitor",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/dahua-dhi-lm22-a220-2145-inch-fhd-1920x1080-va-11793425249.webp"
+ },
+ "dahua-dhi-lm22-b201-21-45-inch-fhd-ips-120hz-oc-hdmi-vga-professional-monitor": {
+  "brand": "Dahua",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "features": [
+   "Display Size (Inch): 21.45",
+   "Display Resolution: 1920x1080",
+   "Panel Type: IPS",
+   "Refresh Rate (Hz): 120Hz (Overclocking)",
+   "App Name: Unmentioned",
+   "Rotatable: No",
+   "HDMI Port: 1",
+   "Color: Black"
+  ],
+  "key": "monitor-all|120hz 21.45 b201 dahua dhi fhd hdmi ips lm22 monitor professional vga",
+  "name": "Dahua DHI-LM22-B201 21.45 Inch FHD IPS 120Hz (OC) HDMI & VGA Professional Monitor",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/dahua-dhi-lm22-b201-2145-inch-fhd-ips-120hz-oc-11795941357.webp"
  },
  "dahua-dhi-lm22-b201-21-5-ips-120hz-fhd-monitor": {
   "brand": "Dahua",
@@ -305047,10 +305345,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Fan Speed: 600~2400 RPM±10%",
-   "Display Type: LED Digital Display",
-   "Real-Time CPU Status Screen With ARGB HALOS",
-   "5th Generation Pump, Fine Tuned FD12 ARGB Fans"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2400 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1151/ LGA1150/ LGA1155, AMD - AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|1 aio argb bkmsn black cooler deepcool g ld240 liquid r",
   "name": "DeepCool LD240 ARGB AIO Black Liquid CPU Cooler #R-LD240-BKMSN-G-1",
@@ -305139,10 +305439,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Fan Speed: 600~2400 RPM±10%",
-   "Display Type: LED Digital Display",
-   "Real-Time CPU Status Screen With ARGB HALOS",
-   "5th Generation Pump, Fine Tuned FD12 ARGB Fans"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2400 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1151/ LGA1150/ LGA1155, AMD - AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|1 aio argb bkmsn black cooler deepcool g ld360 liquid r",
   "name": "DeepCool LD360 ARGB AIO Black Liquid CPU Cooler #R-LD360-BKMSN-G-1",
@@ -305169,10 +305471,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Fan Speed: 600~2400 RPM±10%",
-   "Display Type: LED Digital Display",
-   "Real-Time CPU Status Screen With ARGB HALOS",
-   "5 Pro Generation Pump, Fine-Tuned FD12 ARGB Fans"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2400 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1851/LGA1700/LGA1200/ LGA1155/ LGA1150/ LGA1151, AMD - AM5/AM4",
+   "Body Color: White"
   ],
   "key": "liquid-cooler|1 360mm aio argb cooler deepcool g ld360 liquid r wh whdmmn white",
   "name": "DeepCool LD360 WH ARGB 360mm AIO White Liquid CPU Cooler #R-LD360-WHDMMN-G-1",
@@ -305263,10 +305567,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Fan Speed: 500~1600 RPM±10%",
-   "Pump Speed: 2500~3400 RPM±10%",
-   "Hydro Bearing Fans, Anti-Leak Technology",
-   "Silent operation Design, Compatible with Intel and AMD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1600 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel: LGA1851/ LGA1700/ LGA1200/ LGA115X, AMD: AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|240mm all cooler dark deepcool le240 liquid one v2 zero",
   "name": "DeepCool LE240 V2 ZERO DARK 240mm All-in-One Liquid CPU Cooler",
@@ -305604,10 +305910,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Fan Speed: 500~2250RPM±10%",
-   "Fan Airflow: 85.85 CFM",
-   "Fan Connector: 4-pin PWM",
-   "Bearing Type: Hydro Bearing"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2250 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1155/ LGA1150/ LGA1151, AMD - AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|1 aio argb bkammn cooler deepcool g le520 liquid",
   "name": "DeepCool LE520 AIO ARGB Liquid CPU Cooler #LE520-BKAMMN-G-1",
@@ -305666,10 +305974,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Fan Speed: 500~2250RPM±10%",
-   "Fan Airflow: 85.85 CFM",
-   "Fan Connector: 4-pin PWM",
-   "Bearing Type: Hydro Bearing"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2250 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1155/ LGA1150/ LGA1151, AMD - AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|1 360mm argb bkammn black cooler deepcool g le720 liquid r",
   "name": "DeepCool LE720 ARGB 360mm Black Liquid CPU Cooler #R-LE720-BKAMMN-G-1",
@@ -306072,10 +306382,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Fan Speed: 500~2500 RPM ± 10%",
-   "Fan Size: 120×120×25 mm(L×W×H)",
-   "Bearing Type: Fluid Dynamic Bearing",
-   "Supported Sockets: Intel / AMD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2500RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel: LGA1851/ LGA1700/ LGA1200/ LGA1151/ LGA1150/ LGA1155, AMD: AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|360mm argb cooler deepcool display liquid lq360 ultra",
   "name": "DeepCool LQ360 ULTRA 360mm ARGB Liquid CPU Cooler With Display",
@@ -306119,10 +306431,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Fan Speed: 600~2400 RPM ± 10%",
-   "Real-Time CPU Status Screen With Halo ARGB",
-   "Anti-Leak Technology, 5 Pro Generation Pump",
-   "Magnetic Pump Cover with 360° Rotation"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2400 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1851/LGA1700/LGA1200/ LGA1155/ LGA1150/ LGA1151, AMD - AM5/AM4",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|360mm aio argb cooler deepcool display liquid lq360 wh",
   "name": "DeepCool LQ360 WH ARGB 360mm AIO Liquid CPU Cooler With Display",
@@ -306700,10 +307014,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Radiator Dimensions: 282×120×27 mm",
-   "Fan Dimensions: 120×120×25 mm",
-   "Fan Connector: 4-pin PWM",
-   "Bearing Type: Fluid Dynamic Bearing"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2250 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1155/ LGA1150/ LGA1151/ LGA2011-3/ LGA2011/ LGA2066, AMD - AM5/ AM4/ sTRX4/ sTR4",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|aio black cooler deepcool liquid lt520 rgb",
   "name": "DeepCool LT520 AIO RGB Black Liquid CPU Cooler",
@@ -306764,10 +307080,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Radiator Dimensions: 282×120×27 mm",
-   "Fan Dimensions: 120×120×25 mm",
-   "Fan Connector: 4-pin PWM",
-   "Bearing Type: Fluid Dynamic Bearing"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2250 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1155/ LGA1150/ LGA1151/ LGA2011-3/ LGA2011/ LGA2066, AMD - AM5/ AM4/ sTRX4/ sTR4",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|360mm cooler deepcool high liquid lt720 performance rgb",
   "name": "DeepCool LT720 360mm RGB High-Performance Liquid CPU Cooler",
@@ -327061,6 +327379,27 @@
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0032606012/dell-brand-pc-pro-tower-essential-qvt1260-cover.webp"
  },
+ "dell-pro-tower-essential-qvt1260-14th-gen-intel-core-i5-14400-8gb-ram-512gb-ssd": {
+  "brand": "Dell",
+  "category": "desktop-pc",
+  "created": "2026-11-30",
+  "features": [
+   "Form Factor: Tower",
+   "Processor Type: Core i5",
+   "Processor Max Turbo Frequency: 4.70GHz",
+   "RAM: 8GB",
+   "Hard Disk Drive (HDD): No",
+   "Solid-State Drive (SSD): 512GB",
+   "Graphics Memory: Shared",
+   "Body Color: Black"
+  ],
+  "key": "desktop-pc|14400 14th 512gb 8gb black brand core dell essential i5 intel pro qvt1260 tower",
+  "name": "Dell Pro Tower Essential QVT1260 14th Gen Intel Core i5 14400 8GB RAM, 512GB SSD Black Tower Brand PC (Regional Upgraded)",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.ryans.com/storage/products/small/dell-pro-tower-essential-qvt1260-14th-gen-intel-11795926634.webp"
+ },
  "dell-pro-tower-essential-qvt1260-14th-gen-intel-core-i5-14500-8gb-ram-512gb-ssd": {
   "brand": "Dell",
   "category": "desktop-pc",
@@ -338260,14 +338599,10 @@
   "category": "action-camera",
   "created": "2026-11-10",
   "features": [
-   "Mega Pixels (MP): 38.0",
-   "Screen/Display Size.: 2.5 Inch",
-   "Max. Video Resolution (Pixel): 7680 x 4320",
-   "Microphone: 3 Microphones",
-   "Speaker: No",
-   "Interface(s): USB Type-C",
-   "Battery.: 1950mAh",
-   "Color: Black"
+   "38MP 1/1.1\" CMOS Sensor, 155° FOV",
+   "Live Streaming, 50GB Built-In Storage",
+   "3 Stereo Mics, OsmoAudio, Voice Control",
+   "360° HorizonSteady Image Stabilization"
   ],
   "key": "action-camera|6 action combo dji osmo standard",
   "name": "DJI Osmo Action 6 Standard Combo",
@@ -340604,6 +340939,15 @@
   "name": "DT-LINK W131 300 MBPS WIRELESS MINI USB ADAPTER",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P4932506001/dt-link-network-adapter-w131-cover.webp"
+ },
+ "dt-no1-dt8-ultra-max-smart-watch": {
+  "brand": "DT",
+  "category": "smart-watch",
+  "created": "2026-11-30",
+  "key": "smart-watch|dt dt8 max no1 smart ultra watch",
+  "name": "DT NO1 DT8 Ultra Max Smart Watch",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2023/05/DT8-Ultra-Max-Smart-Watch-300x300.jpg"
  },
  "dt-no1-dt8-ultra-smart-watch": {
   "brand": "DT",
@@ -348832,9 +349176,12 @@
   "category": "headphone",
   "created": "2026-11-11",
   "features": [
-   "Frequency: 20Hz～20kHz",
-   "Impedance: 32Ω",
-   "Cable Length: 2M"
+   "Type: Gaming",
+   "Connection Type: Wired",
+   "Microphone: Yes",
+   "Plug Type: 2x3.5mm",
+   "Cable Length: 6.56 Ft",
+   "Color: Black"
   ],
   "key": "headphone|black edifier g2 headphone wired",
   "name": "Edifier G2 Wired Gaming Black Headphone",
@@ -407273,13 +407620,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x 3.0 USB, 2 x 2.0 USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|athena atx black case e1 elite gamdias mesh mid rgb tower",
   "name": "GAMDIAS Athena E1 Elite RGB Mesh Mid Tower ATX Black (Tempered Glass) Gaming Desktop Case",
@@ -407292,7 +407639,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 3.0 x 1, USB 2.0 x 2",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -407330,7 +407677,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 3.0 x 1, USB 2.0 x 2",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -407646,13 +407993,13 @@
   "created": "2026-11-26",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: Type-C x 1, USB 3.0 x2",
+   "Front/Top USB port: 1 x Type-C, 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atlas atx black case cg gamdias m5 mid tower",
   "name": "Gamdias ATLAS M5 CG Mid Tower Black (Tempered Glass Windows) ATX Gaming Desktop Case",
@@ -407665,13 +408012,13 @@
   "created": "2026-11-26",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: Type-C x 1, USB 3.0 x2",
+   "Front/Top USB port: 1 x Type-C, 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atlas atx black case gamdias m5 mid tower",
   "name": "Gamdias ATLAS M5 Mid Tower Black (Tempered Glass Windows) ATX Gaming Desktop Case",
@@ -407759,13 +408106,13 @@
   "created": "2026-11-26",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: Type-C x 1, USB 3.0 x2",
+   "Front/Top USB port: 1 x Type-C, 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: Yes"
+   "Back-Connect Supported: Yes",
+   "Color: Black"
   ],
   "key": "casing|atlas atx black case cg gamdias mid p6 tower",
   "name": "Gamdias ATLAS P6 CG Mid Tower Black (Tempered Glass Windows) ATX Gaming Desktop Case",
@@ -407857,13 +408204,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: USB3.0 x 1, USB2.0 x 1, Type C x 1",
+   "Front/Top USB port: 1 x USB3.0, 1 x USB2.0, 1 x Type C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atx aura black casing gamdias gc105 glass mid tempered tower",
   "name": "GAMDIAS AURA GC105 Tempered Glass Black ATX Mid Tower Gaming Desktop Casing",
@@ -407906,13 +408253,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: USB x 2, Type C x 1",
+   "Front/Top USB port: 2 x USB, 1 x Type C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: Yes"
+   "Back-Connect Supported: Yes",
+   "Color: Black"
   ],
   "key": "casing|atx aura black casing elite gamdias gc107 glass mid tempered tower",
   "name": "GAMDIAS AURA GC107 Elite Tempered Glass Black ATX Mid Tower Gaming Desktop Casing",
@@ -407940,7 +408287,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 3.0 x 1, USB 2.0 x 2",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: No",
@@ -408004,7 +408351,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 2.0 x 2, Type C x 1",
+   "Front/Top USB port: 2 x USB 2.0, 1 x Type C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 6",
    "Lighting Fan: ARGB",
@@ -408149,7 +408496,7 @@
   "created": "2026-11-26",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: Type-C x 1, USB x1",
+   "Front/Top USB port: 1 x Type-C, 1 x USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -408905,8 +409252,7 @@
    "Efficiency: 80% Efficiency",
    "Efficiency Rating: 80 Plus",
    "Protection: OVP / UVP / OPP / OCP / SCP",
-   "Color: Black",
-   "Warranty Info: 3 Year"
+   "Color: Black"
   ],
   "key": "power-supply|450w 80 aura black certified gamdias gp450 modular non plus power pro supply white",
   "name": "GAMDIAS AURA GP450 Pro 450W Non Modular 80 Plus White Certified Black Power Supply",
@@ -411085,7 +411431,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 3.0 x 1, USB 2.0 x 2",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
@@ -411717,7 +412063,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 3.0 x 1, USB 2.0 x 2",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -411736,7 +412082,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: USB 2.0 x 2, USB 3.0 x 2",
+   "Front/Top USB port: 2 x USB 2.0, 2 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -412508,6 +412854,25 @@
   "name": "GameMax Ice Chill 120 ARGB AIO Liquid CPU Cooler",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/gamemax-ice-chill-120-argb-liquid-cpu-11629534080.webp"
+ },
+ "gamemax-mg7-wired-rgb-gaming-mouse-with-mousepad": {
+  "brand": "GameMax",
+  "category": "mouse",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Wired Mouse",
+   "Connection Type: Wired",
+   "Interface: USB",
+   "Style & Size: Ergonomic",
+   "Resolution: 1200-1600-2400-3200 DPI",
+   "Lighting: RGB",
+   "Click Sound: Yes",
+   "Color: Black"
+  ],
+  "key": "mouse|gamemax mg7 mouse mousepad rgb wired",
+  "name": "GameMax MG7 Wired RGB Gaming Mouse with Mousepad",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/gamemax-mg7-wired-rgb-gaming-mouse-with-11606804380.webp"
  },
  "gamemax-mini-abyss-h608-mini-tower-black-m-atx-gaming-casing": {
   "brand": "GameMax",
@@ -425089,6 +425454,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/motherboard/gigabyte/b850m-aorus-elite-wifi6e-ice/b850m-aorus-elite-wifi6e-ice-01-228x228.webp"
  },
+ "gigabyte-b850m-aorus-elite-wifi7-ice-p-am5-matx-motherboard": {
+  "brand": "GIGABYTE",
+  "category": "motherboard",
+  "created": "2026-11-30",
+  "features": [
+   "Supported CPU: AMD Ryzen 9000/ 8000/ 7000 Series, AM5 Socket",
+   "Supported RAM: 4x DDR5, up to 256GB, 8200(OC)",
+   "Graphics Output: 1x Display Port, 1 x HDMI",
+   "Features: Realtek 2.5GbE LAN, Realtek Wi-Fi 7"
+  ],
+  "key": "motherboard|am5 aorus b850m elite gigabyte ice matx motherboard p wifi7",
+  "name": "GIGABYTE B850M AORUS ELITE WIFI7 ICE-P AM5 mATX Motherboard",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/motherboard/gigabyte/b850m-aorus-elite-wifi7-ice-p/b850m-aorus-elite-wifi7-ice-p-05-228x228.webp"
+ },
  "gigabyte-b850m-d3hp-am5-micro-atx-motherboard": {
   "brand": "GIGABYTE",
   "category": "motherboard",
@@ -427670,10 +428050,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Pump Speed: 4500 RPM +/-10%",
-   "Fan Speed: 500~2200 RPM +/-10%",
-   "Air Flow: Max 61.61 CFM",
-   "Support Socket: AMD AM5, AM4 ,Intel LGA1851, 1700, 1200"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2200 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1851/ LGA1700/ LGA1200/ LGA115X, AMD - AM5/ AM4",
+   "Body Color: White"
   ],
   "key": "cpu-cooler|360 all cooler gigabyte liquid one",
   "name": "GIGABYTE GAMING 360 All-in-one Liquid CPU Cooler",
@@ -433249,6 +433631,21 @@
   "name": "Gigabyte H610M D3H WIFI DDR4 12th/13th/14th Gen Intel LGA1700 Socket Motherboard",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/gigabyte-h610m-d3h-wifi-ddr4-12th13th14th-gen-11795839369.webp"
+ },
+ "gigabyte-h610m-d3h-wifi-ddr4-matx-motherboard": {
+  "brand": "GIGABYTE",
+  "category": "motherboard",
+  "created": "2026-11-30",
+  "features": [
+   "Supported CPU: 14th/13th/12th Gen Intel Processors (LGA1700)",
+   "Supported RAM: 2 x DDR4 up to 64 GB 3200MHz",
+   "Graphics Output: 1 x HDMI 2.1",
+   "Features: Realtek GbE LAN (1 Gbps/100 Mbps/10 Mbps)"
+  ],
+  "key": "motherboard|d3h ddr4 gigabyte h610m matx motherboard wifi",
+  "name": "GIGABYTE H610M D3H WIFI DDR4 mATX Motherboard",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/motherboard/gigabyte/h610m-d3h-wifi-ddr4/h610m-d3h-wifi-ddr4-01-228x228.webp"
  },
  "gigabyte-h610m-h-14th-13th-gen-ddr5-micro-atx-motherboard": {
   "brand": "Gigabyte",
@@ -439021,6 +439418,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/motherboard/gigabyte/z790-gaming-x-ax/z790-gaming-x-ax-01-228x228.webp"
  },
+ "gigabyte-z790-ud-ac-ddr5-am5-atx-motherboard": {
+  "brand": "GIGABYTE",
+  "category": "motherboard",
+  "created": "2026-11-30",
+  "features": [
+   "Supported CPU: Core 14th/ 13th /12th Processors (LGA1700)",
+   "Supported RAM: 4 x DDR5 DIMMs, up to 7600(O.C.)",
+   "Graphics Output: 1 x HDMI 2.1, 1 x DisplayPort 1.2",
+   "Features: Realtek 2.5GbE LAN chip"
+  ],
+  "key": "motherboard|ac am5 atx ddr5 gigabyte motherboard ud z790",
+  "name": "GIGABYTE Z790 UD AC DDR5 AM5 ATX Motherboard",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/motherboard/gigabyte/z790-ud-ac/z790-ud-ac-01-228x228.webp"
+ },
  "gigabyte-z790-ud-ac-ddr5-intel-motherboard": {
   "brand": "Gigabyte",
   "category": "motherboard",
@@ -441383,13 +441795,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 2",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Gray"
   ],
   "key": "casing|1701g atx casing field golden grey mid tower",
   "name": "Golden Field 1701G Mid Tower Grey ATX Gaming Desktop Casing",
@@ -441474,13 +441886,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: Unmentioned",
    "Power Supply (Built-In): Yes",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|2506b atx black case field golden micro mini psu standard tower",
   "name": "Golden Field 2506B Mini Tower Black Micro-ATX Desktop Case with Standard PSU",
@@ -441584,13 +441996,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|7689b black case field golden mid tower",
   "name": "Golden Field 7689B Mid Tower Black Gaming Desktop Case",
@@ -441676,13 +442088,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB3.0, 1 x USB2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 2",
    "Lighting Fan: LED",
    "Power Supply (Built-In): Yes",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atx casing field full g7b golden panel psu side standard window",
   "name": "Golden Field G7B Full Window side panel ATX Gaming Desktop Casing with Standard PSU",
@@ -472245,6 +472657,23 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P1292605004/havit-smart-watch-m9031-pro-cover.webp"
  },
+ "havit-m9031-pro-1-43-inch-amoled-bluetooth-calling-black-smartwatch": {
+  "brand": "Havit",
+  "category": "smart-watch",
+  "created": "2026-11-30",
+  "features": [
+   "Screen/Display Size.: 1.43 Inch",
+   "Always On Display: Yes",
+   "Waterproof: Yes",
+   "Heart Rate: Yes",
+   "Band Color: Black",
+   "Color: Black"
+  ],
+  "key": "smart-watch|1.43 amoled black bluetooth calling havit m9031 pro smartwatch",
+  "name": "Havit M9031 Pro 1.43 Inch AMOLED Bluetooth Calling Black Smartwatch",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/havit-m9031-pro-amoled-bluetooth-calling-black-11779714200.webp"
+ },
  "havit-m9031-pro-1-43-inch-amoled-bluetooth-calling-brown-smartwatch": {
   "brand": "Havit",
   "category": "smart-watch",
@@ -472613,6 +473042,23 @@
   "name": "Havit M9048 Pink Bluetooth Calling Smart Watch",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/havit-m9048-pink-bluetooth-calling-smart-11756792611.webp"
+ },
+ "havit-m9060-gold-smart-watch": {
+  "brand": "Havit",
+  "category": "smart-watch",
+  "created": "2026-11-30",
+  "features": [
+   "Screen/Display Size.: 1.70 Inch",
+   "Always On Display: Unmentioned",
+   "Waterproof: Yes",
+   "Heart Rate: Yes",
+   "Band Color: Gold",
+   "Color: Gold"
+  ],
+  "key": "smart-watch|gold havit m9060 smart watch",
+  "name": "Havit M9060 Gold Smart Watch",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/havit-m9060-gold-smart-11763442369.webp"
  },
  "havit-m9060-ip68-1-7-inch-amoled-waterproof-smart-watch": {
   "brand": "Havit",
@@ -475248,6 +475694,21 @@
   "name": "Havit PB31 10000mAh 22.5W Power Bank",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/power-bank/havit/pb31/pb31-01-228x228.webp"
+ },
+ "havit-pb31-10000mah-black-gray-22-5w-power-bank-with-led-indicator": {
+  "brand": "Havit",
+  "category": "mobile-accessories",
+  "created": "2026-11-30",
+  "features": [
+   "Capacity: 10000mAh",
+   "Indicators: Yes",
+   "Body Material: ABS + PC",
+   "Color: Black & Gray"
+  ],
+  "key": "mobile-accessories|10000mah 22.5w bank black gray havit indicator led pb31 power",
+  "name": "Havit PB31 10000mAh Black+Gray 22.5W Power Bank with LED Indicator",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/havit-pb31-10000mah-blackgray-225w-power-bank-11756731588.webp"
  },
  "havit-pb32-10000-mah-22-5w-power-bank": {
   "brand": "Havit",
@@ -505079,6 +505540,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/access-control/hikvision/ds-k1t8005efwx-b/ds-k1t8005efwx-b-01-228x228.webp"
  },
+ "hikvision-ds-k1t807ebfwx-e1-fingerprint-access-control": {
+  "brand": "Hikvision",
+  "category": "access-control",
+  "created": "2026-11-30",
+  "features": [
+   "Display: 2.4-inch LCD screen",
+   "Max. 5000 Cards, 5000 Fingerprints and 150000 Events",
+   "Supports ISAPI and ISUP 5.0 Protocols",
+   "Multiple Methods, Fingerprint, Card, and PIN"
+  ],
+  "key": "access-control|access control ds e1 fingerprint hikvision k1t807ebfwx",
+  "name": "Hikvision DS-K1T807EBFWX-E1 Fingerprint Access Control",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/access-control/hikvision/ds-k1t807ebfwx-e1/ds-k1t807ebfwx-e1-01-228x228.webp"
+ },
  "hikvision-ds-k3b220x-dp65-2-swinging-barrier-gate": {
   "brand": "Hikvision",
   "category": "access-control",
@@ -519219,6 +519695,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/power-bank/hoco/q54/q54-03-228x228.webp"
  },
+ "hoco-q55-20000mah-22-5w-power-bank-with-built-in-cable": {
+  "brand": "Hoco",
+  "category": "power-bank",
+  "created": "2026-11-30",
+  "features": [
+   "Battery Capacity: 20000mAh",
+   "Max. Output Power: 22.5W",
+   "Built-in USB-C and Lightning Cables",
+   "PD Fast Charging Protocols"
+  ],
+  "key": "power-bank|20000mah 22.5w bank built cable hoco power q55",
+  "name": "Hoco Q55 20000mah 22.5W Power Bank With Built-in Cable",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/power-bank/hoco/q55/q55-01-228x228.webp"
+ },
  "hoco-q59-chispeante-pd65w-20000mah-power-bank": {
   "brand": "Hoco",
   "category": "power-bank",
@@ -530388,10 +530879,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Item Category: Printer Toner",
+   "Print Technology: Laser",
    "Printing Color: Black",
-   "Printing Technology: Laser",
-   "Duty Cycle up to (Yield): 3050 Pages"
+   "Duty Cycle: 3,050 Pages",
+   "Compatible: HP LaserJet Pro 4003, 4103"
   ],
   "key": "printer-supplies|151a black hp laserjet original toner",
   "name": "HP 151A Black Original LaserJet Toner (W1510A)",
@@ -573140,14 +573631,10 @@
   "category": "action-camera",
   "created": "2026-11-10",
   "features": [
-   "Mega Pixels (MP): 50.0",
-   "Screen/Display Size.: Touchscreen LCD",
-   "Max. Video Resolution (Pixel): 7680 x 4320",
-   "Microphone: Stereo",
-   "Speaker: No",
-   "Interface(s): USB Type-C",
-   "Battery.: 1800mAh",
-   "Color: Black"
+   "Image Sensor: 1/1.3\"-Type CMOS, Active HDR",
+   "Lens: 151° Wide-Angle Leica f/2.6 Lens",
+   "Video Resolution: 8K 7680×4320@30/25/24fps",
+   "4K60fps PureVideo Mode, 60m Waterproof"
   ],
   "key": "action-camera|2 8k ace action ai camera insta360 powered pro",
   "name": "Insta360 Ace Pro 2 8K AI-Powered Action Camera",
@@ -582339,7 +582826,7 @@
   "features": [
    "Intel Core i9 14900K 14th Gen Raptor Lake Processor",
    "MSI Z790 GAMING PLUS WIFI DDR5 ATX Motherboard",
-   "Kingston NV3 1TB M.2 PCIe Gen 4.0 NVMe SSD",
+   "Colorful CN700 PLUS 1TB PCIe Gen 4 NVMe M.2 SSD",
    "MSI GeForce RTX 5080 16G VENTUS 3X OC 16GB GDDR7 Graphics Card"
   ],
   "key": "gaming-pc|14900k 14th core i9 intel",
@@ -594441,6 +594928,15 @@
   "name": "JBL Tune T290 3.5mm In-Ear Earphone",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/earphone/jbl/t290/t290-01-228x228.webp"
+ },
+ "jbl-under-armour-project-rock-headphones": {
+  "brand": "JBL",
+  "category": "earbuds",
+  "created": "2026-11-30",
+  "key": "earbuds|armour headphones jbl project rock under",
+  "name": "JBL Under Armour Project Rock Headphones",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2023/06/1-47-300x300.jpg"
  },
  "jbl-under-armour-true-wireless-bluetooth-earbuds": {
   "brand": "JBL",
@@ -627178,6 +627674,15 @@
   "specs": {},
   "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/KOORUI-34E6UC-WQHD-34-Inch-VA-165Hz-Curved-Gaming-Monitor-9724.png"
  },
+ "koorui-34e6uc-wqhd-34-inch-va-200hz-curved-gaming-monitor": {
+  "brand": "KOORUI",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "key": "monitor-all|200hz 34 34e6uc curved koorui monitor va wqhd",
+  "name": "KOORUI 34E6UC WQHD 34 Inch VA 200Hz Curved Gaming Monitor",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/koorui-34e6uc-wqhd-34-inch-va-200hz-curved-gaming-monitor-7550.png"
+ },
  "koorui-e1511a-15-6-inch-fhd-ips-portable-monitor": {
   "brand": "KOORUI",
   "category": "portable-monitor",
@@ -628925,6 +629430,15 @@
   "name": "KOSPET TANK T2 AMOLED DISPLAY SMARTWATCH",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P3082506017/kospet-smart-watch-tank-t2-cover.webp"
+ },
+ "kospet-tank-t2-smartwatch": {
+  "brand": "Kospet",
+  "category": "smart-watch",
+  "created": "2026-11-30",
+  "key": "smart-watch|kospet smartwatch t2 tank",
+  "name": "Kospet Tank T2 Smartwatch",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2023/04/Kospet-Tank-T2-Smartwatch-300x300.jpg"
  },
  "kospet-tank-t2-special-edition": {
   "brand": "KOSPET",
@@ -641990,6 +642504,22 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/ldnio-65w-pd-qc-usb-usb-c-white-charger-11789205095.webp"
  },
+ "ldnio-70w-4-port-usb-multiport-desktop-charging-station-a4808q": {
+  "brand": "LDNIO",
+  "category": "mobile-accessories",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Charging Station",
+   "Transmitted Power: 70W",
+   "Fast Charging: Yes",
+   "Cable Included: Yes",
+   "Color: Black"
+  ],
+  "key": "mobile-accessories|4 70w a4808q charging ldnio multiport port station usb",
+  "name": "LDNIO 70W 4 Port USB Multiport Desktop Charging Station #A4808Q",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ldnio-70w-4-port-usb-multiport-desktop-charging-11747659616.webp"
+ },
  "ldnio-a2318m-20w-dual-port-charger-adapter": {
   "brand": "LDNIO",
   "category": "mobile-accessories",
@@ -651020,6 +651550,25 @@
   "name": "Lenovo L22i-40 21.5\" 75Hz IPS WLED Borderless Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/lenovo/l22i-40/l22i-40-01-228x228.webp"
+ },
+ "lenovo-l24-4c-23-8-inch-fhd-144hz-ips-professional-monitor": {
+  "brand": "Lenovo",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "features": [
+   "Display Size (Inch): 23.8",
+   "Display Resolution: 1920x1080",
+   "Panel Type: IPS",
+   "Refresh Rate (Hz): 144Hz",
+   "App Name: Not Applicable",
+   "Rotatable: No",
+   "HDMI Port: 1",
+   "Color: White"
+  ],
+  "key": "monitor-all|144hz 23.8 4c fhd ips l24 lenovo monitor professional",
+  "name": "Lenovo L24-4C 23.8 Inch FHD 144Hz IPS Professional Monitor",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/lenovo-l24-4c-238-inch-fhd-display-hdmi-vga-11783339018.webp"
  },
  "lenovo-l24-4c-24-144hz-fhd-1ms-ips-monitor": {
   "brand": "Lenovo",
@@ -660763,6 +661312,25 @@
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0142506189/lenovo-tablet-pc-yoga-book-cover.webp"
  },
+ "lenovo-yoga-pro-27ud-10-26-5-inch-4k-uhd-qd-oled-120hz-hdmi-dual-dp-usb-usb-c": {
+  "brand": "Lenovo",
+  "category": "monitor-all",
+  "created": "2026-11-30",
+  "features": [
+   "Display Size (Inch): 26.5",
+   "Display Resolution: 3840x2160",
+   "Panel Type: OLED",
+   "Refresh Rate (Hz): 120Hz",
+   "App Name: Unmentioned",
+   "Rotatable: No",
+   "HDMI Port: 1",
+   "Color: Black"
+  ],
+  "key": "monitor-all|10 120hz 26.5 27ud 4k c dp dual hdmi lenovo monitor oled pro professional qd uhd usb yoga",
+  "name": "Lenovo Yoga Pro 27UD-10 26.5 Inch 4K UHD QD-OLED 120Hz HDMI, Dual DP, USB, USB-C Professional Monitor",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/lenovo-yoga-pro-27ud-10-265-inch-4k-uhd-qd-oled-11795925276.webp"
+ },
  "lenovo-yoga-pro-7-14ahp9-ryzen-7-8845hs-14-5-inch-2-5k-qhd-laptop": {
   "brand": "Lenovo",
   "category": "gaming-laptop",
@@ -667854,13 +668422,10 @@
   "category": "desktop-ram",
   "created": "2026-11-10",
   "features": [
-   "Capacity (GB/TB): 16GB",
-   "RAM Type: DDR4",
-   "Bus Speed(MHz): 3200MHz",
-   "Number of Pin: 288 Pin",
-   "CAS Latency: CL16-18-18-38 / CL18-22-22-42",
-   "LED Lighting: No",
-   "Color: Dark Gray"
+   "Capacity: 16GB, Memory Type: DDR4",
+   "Tested Latency:  CL16",
+   "Tested Speed: 3200Mhz",
+   "Tested Voltage: 1.3V"
   ],
   "key": "desktop-ram|16gb 3200 ddr4 lexar thor",
   "name": "Lexar THOR 16GB DDR4 3200Mhz Desktop RAM",
@@ -693601,6 +694166,15 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P2582506017/maono-microphone-au-pm461tr-cover.webp"
  },
+ "maono-au-pm500t-studio-condenser-microphone": {
+  "brand": "Maono",
+  "category": "microphone",
+  "created": "2026-11-30",
+  "key": "microphone|au condenser maono microphone pm500t studio",
+  "name": "Maono AU-PM500T Studio Condenser Microphone",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/maono-au-pm500t-studio-condenser-microphone-6050.png"
+ },
  "maono-au-wm800-2-4g-wireless-lavalier-microphone": {
   "brand": "Maono",
   "category": "microphone",
@@ -699423,7 +699997,6 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 1.0",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -700895,13 +701468,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 1.1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: Yes"
+   "Back-Connect Supported: Yes",
+   "Color: Black"
   ],
   "key": "casing|312 5 acrylic argb atx black casing curve fans maxgreen micro mid side tower window",
   "name": "MaxGreen Curve Acrylic 312 Acrylic Side Window Black Micro-ATX Mid Tower Gaming Desktop Casing with 5 ARGB Fans",
@@ -700974,13 +701547,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 1.1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: Yes"
+   "Back-Connect Supported: Yes",
+   "Color: Black"
   ],
   "key": "casing|311 atx black casing curve glass maxgreen mesh micro mid side tempered tower window",
   "name": "MaxGreen Curve Mesh 311 Tempered Glass Side Window Black Micro-ATX Mid Tower Gaming Desktop Casing",
@@ -701008,13 +701581,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 1.1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|5 argb atx black casing dark f5 fan maxgreen micro mid tower wave x",
   "name": "MaxGreen Dark Wave F5 Mid Tower Black Micro-ATX Gaming Desktop Casing with 5 x ARGB Fan",
@@ -701216,7 +701789,6 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 1.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
@@ -701250,7 +701822,6 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 1.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
@@ -701345,7 +701916,6 @@
   "created": "2026-11-10",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 1.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
@@ -701453,7 +702023,6 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 1 x USB 1.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
@@ -701532,13 +702101,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 2 x USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
    "Power Supply (Built-In): Yes",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atx black casing h6 maxgreen micro mid psu standard tower",
   "name": "MaxGreen H6 Mid Tower Black Micro-ATX Desktop Casing with Standard PSU",
@@ -702722,8 +703291,8 @@
   "features": [
    "Nominal Voltage: 12 V",
    "Capacity: 9 Ah",
-   "Absorbent glass mat technology",
-   "ABS container"
+   "Type: Sealed Lead Acid",
+   "Absorbent Glass Mat Technology"
   ],
   "key": "battery|12v 9 9a battery maxgreen mg12 ups",
   "name": "MaxGreen MG12-9 12V 9A UPS Battery",
@@ -704587,13 +705156,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 1.1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|3 33 argb atx black case fan m59 maxgreen micro mid s275 tower x",
   "name": "MaxGreen S275-33 Mid Tower Black Micro-ATX Gaming Desktop Case with 3 x MaxGreen M59 ARGB Fan",
@@ -704606,13 +705175,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 1.1",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|3 33 argb atx black case fan m57 maxgreen micro mid s275 tower x",
   "name": "MaxGreen S275-33 Mid Tower Black Micro-ATX Gaming Desktop Case with 3 x MaxGreen M57 ARGB Fan",
@@ -729330,7 +729899,7 @@
   "created": "2026-11-10",
   "features": [
    "Capacity: 30 Litres",
-   "Rated power:1500W",
+   "Rated power: 1500W - 2000W",
    "Energy Saving: 60%",
    "Heating Element: Copper"
   ],
@@ -738120,8 +738689,7 @@
    "Efficiency: 86% Efficiency",
    "Efficiency Rating: 80 Plus",
    "Protection: OVP / OPP / SCP / UVP",
-   "Color: Black",
-   "Warranty Info: 3 Year"
+   "Color: Black"
   ],
   "key": "power-supply|550 550w 80 ap atx certified modular montech non plus power supply white",
   "name": "MONTECH AP 550 550W ATX Non Modular 80 Plus White Certified Power Supply",
@@ -740868,14 +741436,10 @@
   "category": "motherboard",
   "created": "2026-11-10",
   "features": [
-   "Form Factor: Micro-ATX",
-   "Chipset: AMD B850",
-   "Sockets Supported: AM5",
-   "Supported CPU: Supports AMD Ryzen 9000/ 8000/ 7000 Series Desktop Processors",
-   "Generation: Not Applicable",
-   "Memory Slot: 4",
-   "Memory Max.: 256GB",
-   "Back-Connect Design: No"
+   "Supported CPU: Ryzen 9000/ 8000/ 7000 Series Processors for Socket AM5",
+   "Supported RAM: 4x DDR5, up to 8200 (OC) MT/s",
+   "Graphics Output: 1x HDMI, 1x DisplayPort",
+   "Features: Realtek 8125D 2.5G LAN, Wi-Fi 6E, Bluetooth 5.3"
   ],
   "key": "motherboard|am5 b850m matx motherboard msi plus wifi6e",
   "name": "MSI B850M GAMING PLUS WIFI6E AM5 mATX Motherboard",
@@ -751073,7 +751637,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 3.2 Gen 2x2 Type-C, 2 x USB 3.2 Gen 1 Type-A",
+   "Front/Top USB port: 1 x USB 3.2 , 2 x USB 3.2",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
@@ -751265,7 +751829,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 5Gbps (Type-A), 1 x USB 20Gbps (Type-C)",
+   "Front/Top USB port: 2 x USB 2.0 , 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
@@ -751446,7 +752010,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB3.2 Gen 2, 2 x USB2.0",
+   "Front/Top USB port: 1 x USB 3.2, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: RGB",
@@ -752147,7 +752711,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Full Tower",
-   "Front/Top USB port: 4 x USB 5Gbps (Type-A), 4 x USB 10Gbps (Type-C), 1 x USB 20Gbps (Type-C)",
+   "Front/Top USB port: 4 x USB 2.0, 4 x USB-C, 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -752181,7 +752745,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.2 Gen 1 Type-A, 1 x USB 3.2 Gen 2x2 Type-C",
+   "Front/Top USB port: 2 x USB 3.2, 1 x USB 3.2 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
@@ -754500,10 +755064,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Fan Speed: 500~2050 ± 150 RPM",
-   "Pump Speed: 3400 RPM ± 340 RPM",
-   "2.1-inch IPS Display, New Generation Full-Plane Copper Base",
-   "Compatibility: LGA 1700 / 1851 and AM4 / AM5 sockets"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2050 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1851, AMD - AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|360 argb black cooler coreliquid liquid mpg msi p13",
   "name": "MSI MPG CORELIQUID P13 360 ARGB Black Liquid CPU Cooler",
@@ -754791,7 +755357,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 20Gbs (Type-C), 2 x USB 5Gbs (Type-A)",
+   "Front/Top USB port: 2 x USB 2.0 , 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -754810,7 +755376,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB 20Gbs (Type-C), 2 x USB 5Gbs (Type-A)",
+   "Front/Top USB port: 2 x USB 2.0,  1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
@@ -755977,7 +756543,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 3 x USB Type-A",
+   "Front/Top USB port: 1 x USB 2.0, 1 x USB 2.0 & 1 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: RGB",
@@ -759429,7 +759995,7 @@
   "category": "gaming-monitor",
   "created": "2026-11-10",
   "features": [
-   "Resolution: FHD (1920 x 1080)",
+   "Resolution: WQHD (2560 x 1440)",
    "Display: IPS, 75Hz, 1ms (MPRT) / 4ms (GtG)",
    "Ports: 2x HDMI, 1x DisplayPort, 1 x Headphone",
    "Features: EyeErgo, Anti-glare, Accessories Slot"
@@ -767552,8 +768118,8 @@
   "features": [
    "Capacity: 512GB, Form Factor: 2.5-inch",
    "Interface: SATAIII 6Gb/s",
-   "Read Speed: Up to 560MB/s",
-   "Write Speed: Up to 490MB/s"
+   "Read Speed: Up to 520MB/s",
+   "Write Speed: Up to 500MB/s"
   ],
   "key": "ssd|2.5 512gb n600s netac sataiii",
   "name": "Netac N600S 512GB 2.5-inch SATAIII SSD",
@@ -768349,6 +768915,44 @@
    "interface": "NVMe PCIe"
   },
   "store_image": "https://www.ryans.com/storage/products/small/netac-nv3000-500gb-m2-2280-pcie-30-x4-nvme-ssd-11763985826.webp"
+ },
+ "netac-nv3000-q-1tb-m-2-2280-pcie-gen-3x4-ssd": {
+  "brand": "Netac",
+  "category": "ssd",
+  "created": "2026-11-30",
+  "features": [
+   "Capacity: 1TB",
+   "Interface: PCIe Gen3x4, NVMe1.3",
+   "Hard drive description: 3D NAND",
+   "Sequential Read/Write: 3300MB/s, 2300MB/s"
+  ],
+  "key": "ssd|1tb 3x4 m.2 netac nv3000 pcie q",
+  "name": "Netac NV3000-Q 1TB M.2 2280 PCIe Gen 3x4 SSD",
+  "specs": {
+   "capacity": "1TB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/nv3000-q/nv3000-q-01-228x228.webp"
+ },
+ "netac-nv3000-q-512gb-m-2-2280-pcie-gen-3x4-ssd": {
+  "brand": "Netac",
+  "category": "ssd",
+  "created": "2026-11-30",
+  "features": [
+   "Capacity: 512GB",
+   "Interface: PCIe Gen3x4, NVMe1.3",
+   "Hard drive description: 3D NAND",
+   "Sequential Read/Write: 3000MB/s, 1200MB/s"
+  ],
+  "key": "ssd|3x4 512gb m.2 netac nv3000 pcie q",
+  "name": "Netac NV3000-Q 512GB M.2 2280 PCIe Gen 3x4 SSD",
+  "specs": {
+   "capacity": "512GB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/nv3000-q/nv3000-q-01-228x228.webp"
  },
  "netac-nv5000-1tb-m-2-2280-pcie-gen4x4-nvme-ssd-nt01nv5000-1t0-e4x": {
   "brand": "Netac",
@@ -781998,7 +782602,7 @@
   "created": "2026-11-29",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB Type-C, 1 x USB 3.0, 1 x USB 2.0",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
@@ -782036,7 +782640,7 @@
   "created": "2026-11-29",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB Type-C, 1 x USB 3.0, 1 x USB 2.0",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
@@ -782055,7 +782659,7 @@
   "created": "2026-11-29",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: 1 x USB Type-C, 1 x USB 3.0, 1 x USB 2.0",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
@@ -782074,7 +782678,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Front/Top USB port: 1 x USB Type-C, 1 x USB 3.0, 1 x USB 2.0",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 1",
    "Lighting Fan: No",
@@ -782223,7 +782827,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 1 x USB Gen 2 Type-C, 1 x USB 3.2 Gen 1, 1 x USB 2.0",
+   "Front/Top USB port: 1 x USB 3.2, 1 x USB 2.0 & 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
@@ -786945,10 +787549,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Speed: 500-1,800 ± 180 RPM",
-   "Bearing: Fluid Dynamic Bearing",
-   "Connector: 4-pin PWM",
-   "Display: 2.36\" Transmissive TFT, 262K color"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1800 RPM",
+   "LED Color: RGB",
+   "Supported Socket: Intel - LGA1851/ LGA1700/ LGA1200/ LGA1150/ LGA1151/ LGA1155/ LGA1156, AMD - AM5/ AM4/ sTRX4/ TR4 (Threadripper bracket not included)",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|360 360mm aio cooler display elite kraken lcd liquid nzxt rgb",
   "name": "NZXT Kraken Elite 360 RGB 360mm AIO Liquid CPU Cooler with LCD Display",
@@ -787148,10 +787754,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Speed: 500-1,800 ± 180 RPM",
-   "Bearing: Fluid Dynamic Bearing",
-   "Display Panel Type: Transmissive TFT, 262K color",
-   "Connector: 4-pin PWM"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1500 RPM",
+   "LED Color: RGB",
+   "Supported Socket: Intel - LGA1700 (Bracket Needed)/ LGA1200/ LGA1366/ LGA2011/ LGA2011-3/ LGA2066/ LGA1150/ LGA1151/ LGA1155/ LGA1156, AMD - AM5/ AM4/ sTRX4/ TR4 (Threadripper bracket not included)",
+   "Body Color: White"
   ],
   "key": "liquid-cooler|240mm aio cooler kraken liquid nzxt rgb white x53",
   "name": "NZXT Kraken X53 RGB White 240mm AIO Liquid CPU Cooler",
@@ -787231,10 +787839,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "Speed: 500-1,800 ± 180 RPM",
-   "Bearing: Fluid Dynamic Bearing",
-   "Connector: 4-pin PWM",
-   "Display: 1.54\" Transmissive TFT, 262K color"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1500 RPM",
+   "LED Color: RGB",
+   "Supported Socket: Intel - LGA1700 (Bracket Needed)/ LGA1200/ LGA1366/ LGA2011/ LGA2011-3/ LGA2066/ LGA1150/ LGA1151/ LGA1155/ LGA1156, AMD - AM5/ AM4/ sTRX4/ TR4 (Threadripper bracket not included)",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|360mm aio cooler kraken liquid nzxt rgb x73",
   "name": "NZXT Kraken X73 RGB 360mm AIO Liquid CPU Cooler",
@@ -793890,6 +794500,15 @@
   "specs": {},
   "store_image": "https://diamu.com.bd/wp-content/uploads/2023/10/OLAX-AX9-Pro-Wireless-4G-LTE-WiFi-Router-with-Sim-Card-Slot-300x300.jpg"
  },
+ "olax-f95-dual-band-wifi-4g-lte-pocket-router": {
+  "brand": "OLAX",
+  "category": "router",
+  "created": "2026-11-30",
+  "key": "router|4g band dual f95 lte olax pocket router wifi",
+  "name": "OLAX F95 Dual Band WiFi 4G LTE Pocket Router",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/olax-f95-pocket-router-9482.png"
+ },
  "olax-m100-10000mah-multifunctional-wireless-power-bank-mobile-router": {
   "brand": "OLAX",
   "category": "router",
@@ -794189,6 +794808,15 @@
   "name": "OLAX MT85 SIM-Supported Portable Router",
   "specs": {},
   "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/OLAX-MT85-SIM-Supported-Portable-Routera-6315.png"
+ },
+ "olax-u90-150mbps-4g-usb-portable-modem-router": {
+  "brand": "OLAX",
+  "category": "router",
+  "created": "2026-11-30",
+  "key": "router|150mbps 4g modem olax portable router u90 usb",
+  "name": "OLAX U90 150Mbps 4G USB Portable Modem Router",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/olax-u90-modem-router-8585.png"
  },
  "oloy-16gb-8-2-3200mhz-rgb-desktop-ram": {
   "brand": "OLOY",
@@ -801336,6 +801964,22 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/onten/otn-be301/otn-be301-228x228.webp"
  },
+ "onten-onplus-mini-otn-be301-white-bluetooth-earbuds": {
+  "brand": "Onten",
+  "category": "earbuds",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Earbuds",
+   "Connection Type: Wireless",
+   "Microphone: Yes",
+   "Plug Type: No",
+   "Color: White"
+  ],
+  "key": "earbuds|be301 bluetooth earbuds mini onplus onten otn white",
+  "name": "Onten OnPlus Mini OTN-BE301 White Bluetooth Earbuds",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/onten-onplus-mini-otn-be301-white-bluetooth-11766984215.webp"
+ },
  "onten-onplus-otn-be603": {
   "brand": "Onten",
   "category": "earbuds",
@@ -802497,6 +803141,21 @@
   "name": "Onten OTN-7593B 3 in 1 out HDMI Switch",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/converter/onten/otn-7593b/otn-7593b-01-228x228.webp"
+ },
+ "onten-otn-7593b-hdmi-female-to-female-black-switcher-with-remote-control": {
+  "brand": "Onten",
+  "category": "hub-dock",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Video",
+   "Length.: 0 Meter",
+   "Resolution: 4K (3840 x 2160)",
+   "Color: Black"
+  ],
+  "key": "hub-dock|7593b black control female hdmi onten otn remote switcher to",
+  "name": "Onten OTN-7593B HDMI Female to Female Black Switcher with Remote Control",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/onten-otn-7593b-hdmi-female-to-female-black-11779881495.webp"
  },
  "onten-otn-8108-7-in-1-usb-hub": {
   "brand": "Onten",
@@ -822445,11 +823104,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-10",
   "features": [
-   "Type: Charging Station",
-   "Transmitted Power: 40W",
-   "Fast Charging: Yes",
-   "Cable Included: No",
-   "Color: Black"
+   "Port: 5 USB Charging Ports",
+   "Rated Power: 5V8A, 40W",
+   "Output Per Port: Intelligent Identification 5V2.4A",
+   "Input Voltage: AC 100-240V"
   ],
   "key": "mobile-accessories|40w 5 5u charger cse orico port smart",
   "name": "ORICO CSE-5U 40W 5 Port Smart Desktop Charger",
@@ -830184,7 +830842,6 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Power Supply (Built-In): No",
    "Color: Black"
   ],
@@ -830218,13 +830875,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: Unmentioned"
+   "Back-Connect Supported: Unmentioned",
+   "Color: White"
   ],
   "key": "casing|atx case cool ice mini ovo psu t2w tower white without",
   "name": "OVO Ice Cool T2W Mini Tower White ATX Gaming Desktop Case without PSU",
@@ -831343,6 +832000,51 @@
   "name": "Panasonic Corded PABX System 8 Port Extension Card #KX-TE82483SN",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/panasonic-pabx-system-8-port-extension-11548243728.webp"
+ },
+ "panasonic-eh-hv21-hair-straightener-and-curler": {
+  "brand": "Panasonic",
+  "category": "grooming",
+  "created": "2026-11-30",
+  "features": [
+   "Heat-up time: 15 sec",
+   "Plate size: 105 x 27 mm",
+   "Temp Range: 3 Settings (180/200/230)",
+   "Cable Length: 2m"
+  ],
+  "key": "grooming|curler eh hair hv21 panasonic straightener",
+  "name": "Panasonic EH-HV21 Hair Straightener and Curler",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/panasonic/ehhv21/ehhv21-01-228x228.webp"
+ },
+ "panasonic-eh-hv31-2-in-1-hair-straightener": {
+  "brand": "Panasonic",
+  "category": "grooming",
+  "created": "2026-11-30",
+  "features": [
+   "Heat-up time: 15 sec (240V)",
+   "Temp Range: 6 Settings, Up to 210°C",
+   "Water-Based Beramic Coating Plate",
+   "Cable Length: 2m, Auto Switch Off: 30 min"
+  ],
+  "key": "grooming|1 2 eh hair hv31 panasonic straightener",
+  "name": "Panasonic EH-HV31 2-in-1 Hair Straightener",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/panasonic/eh-hv31/eh-hv31-01-228x228.webp"
+ },
+ "panasonic-eh-hv52-multi-styling-hair-straightener": {
+  "brand": "Panasonic",
+  "category": "grooming",
+  "created": "2026-11-30",
+  "features": [
+   "Heat-up time: 15 sec (Reach to 100 ⁰c)",
+   "Temp Range: 5 Settings, Up to 230°C",
+   "Keratin Botanical Oil-Infused Ceramic Plate",
+   "Cable Length: 2m, Auto Switch Off: 60 min"
+  ],
+  "key": "grooming|eh hair hv52 multi panasonic straightener styling",
+  "name": "Panasonic EH-HV52 Multi-Styling Hair Straightener",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/panasonic/eh-hv52/eh-hv52-01-228x228.webp"
  },
  "panasonic-eh-nd11-1000w-hair-dryer": {
   "brand": "Panasonic",
@@ -842321,6 +843023,23 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/casing/pc-power/dx-mesh/dx-mesh-01-228x228.webp"
  },
+ "pc-power-earth-desing-mouse-pad-400x450x6mm-15-8x17-7-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 400 x 450 x 6mm / 15.8 x 17.7Inch",
+   "Color: Black"
+  ],
+  "key": "mouse-pad|desing earth mouse pad power",
+  "name": "PC Power Earth Desing Mouse Pad (400x450x6mm/15.8x17.7 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-earth-desing-mouse-pad-11795927079.webp"
+ },
  "pc-power-echo-35-rgb-gaming-headphone": {
   "brand": "PC",
   "category": "headphone",
@@ -842335,6 +843054,23 @@
   "name": "PC Power ECHO 35 RGB Gaming Headphone",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/headphone/pc-power/echo-35/echo-35-1-228x228.webp"
+ },
+ "pc-power-f2-black-mouse-pad-blue-border": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 200 x 240 x 1.6mm",
+   "Color: Black"
+  ],
+  "key": "mouse-pad|black f2 mouse pad power",
+  "name": "PC Power F2 Black Mouse Pad (Blue Border)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-f2-black-mouse-pad-blue-11795928263.webp"
  },
  "pc-power-flare-combo-mechanical-keyboard-mouse-combo": {
   "brand": "PC",
@@ -843440,6 +844176,40 @@
   "name": "Pc Power Irish Spectrum F20 WH 120mm ARGB (4xFAN) White Casing Cooling Fan",
   "specs": {},
   "store_image": "https://www.pchouse.com.bd/image/cache/catalog/PC-Power--/download-(85)-228x228.png"
+ },
+ "pc-power-jamanese-cherry-blossom-mouse-pad-400x900x4mm-15-8x35-4-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 500 x 1000 x 4mm / 19.7 x 39.37Inch",
+   "Color: White"
+  ],
+  "key": "mouse-pad|blossom cherry jamanese mouse pad power",
+  "name": "PC Power Jamanese Cherry Blossom Mouse Pad (400x900x4mm/15.8x35.4 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-jamanese-cherry-blossom-mouse-pad-11795927346.webp"
+ },
+ "pc-power-jamanese-pagoda-mountain-mouse-pad-400x1000x4mm-15-7x39-37-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 400 x 900 x 4mm / 15.7x35.4Inch",
+   "Color: White"
+  ],
+  "key": "mouse-pad|jamanese mountain mouse pad pagoda power",
+  "name": "PC Power Jamanese Pagoda & Mountain Mouse Pad (400x1000x4mm/15.7x39.37 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-jamanese-pagoda-mountain-mouse-pad-11795928013.webp"
  },
  "pc-power-k63-he-hall-effect-rgb-wired-gaming-keyboard": {
   "brand": "PC",
@@ -847942,6 +848712,22 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P3322509015/pc-power-keyboard-punk-mini-pm68-cover.webp"
  },
+ "pc-power-red-blue-border-mouse-pad-300x600x2mm-11-8x23-6-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 300 x 600 x 2mm / 11.8x23.6 Inch"
+  ],
+  "key": "mouse-pad|blue border mouse pad power red",
+  "name": "PC Power Red+Blue Border Mouse Pad (300x600x2mm/11.8x23.6 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-redblue-border-mouse-pad-11795928738.webp"
+ },
  "pc-power-river-view-m-atx-gaming-case": {
   "brand": "PC",
   "category": "casing",
@@ -848005,6 +848791,23 @@
   "name": "PC Power Sea View V2 PG-H35 WH ATX Desktop Gaming Case",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P3512506110/pc-power-computer-case-sea-view-v2-pg-h35-wh-cover.webp"
+ },
+ "pc-power-sea-waves-design-mouse-pad-400x1000x4mm-15-7x39-37-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 1000 x 500 x 4mm",
+   "Color: Black"
+  ],
+  "key": "mouse-pad|design mouse pad power sea waves",
+  "name": "PC Power Sea Waves Design Mouse Pad (400x1000x4mm/15.7x39.37 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-sea-waves-design-mouse-pad-11795929659.webp"
  },
  "pc-power-sg-d10-2-0-wired-stereo-multimedia-speaker-grey": {
   "brand": "Pc",
@@ -848257,6 +849060,23 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/pc-power-st-650va-650va-offline-ups-with-metal-11610440070.webp"
  },
+ "pc-power-sunset-desk-mat-mouse-pad-300x800x3mm-31x11-8-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 1000 x 500 x 5mm",
+   "Color: Sunset"
+  ],
+  "key": "mouse-pad|desk mat mouse pad power sunset",
+  "name": "PC Power Sunset Desk Mat Mouse Pad (300x800x3mm/31x11.8 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-sunset-desk-mat-mouse-pad-11795931486.webp"
+ },
  "pc-power-thock-81-tri-mode-hot-swap-green-apple-axis-switch-black-blue-white-bla": {
   "brand": "Pc",
   "category": "keyboard",
@@ -848457,6 +849277,40 @@
    "interface": "NVMe PCIe"
   },
   "store_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6AQMAAACyIsh+AAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB5JREFUaN7twQEBAAAAgiD/r25IQAEAAAAAAAAAvwYgOgAB6msFXwAAAABJRU5ErkJggg=="
+ },
+ "pc-power-topographic-map-black-mouse-pad-300x800x3mm-31x11-8-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 300 x 800 x 3mm / 31 x 11.8Inch",
+   "Color: Black"
+  ],
+  "key": "mouse-pad|black map mouse pad power topographic",
+  "name": "PC Power Topographic Map Black Mouse Pad (300x800x3mm/31x11.8 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-topographic-map-black-mouse-pad-11795934203.webp"
+ },
+ "pc-power-topographic-map-white-mouse-pad-300x800x3mm-31x11-8-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 300 x 800 x 3mm / 31 x 11.8Inch",
+   "Color: White"
+  ],
+  "key": "mouse-pad|map mouse pad power topographic white",
+  "name": "PC Power Topographic Map White Mouse Pad (300x800x3mm/31x11.8 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-topographic-map-white-mouse-pad-11795940615.webp"
  },
  "pc-power-trinity-mesh-mid-tower-atx-gaming-casing": {
   "brand": "PC",
@@ -849002,6 +849856,23 @@
   "name": "PC Power Z777 Mesh Mid Tower ATX Gaming Casing",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/casing/pc-power/power-z777/power-z777-01-228x228.webp"
+ },
+ "pc-power-zowie-logo-red-black-mouse-pad-400x450x6mm-15-8x17-7-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 400 x 450 x 6mm / 15.8x17.7Inch",
+   "Color: Red & Black"
+  ],
+  "key": "mouse-pad|black logo mouse pad power red zowie",
+  "name": "PC Power Zowie Logo Red & Black Mouse Pad (400x450x6mm/15.8x17.7 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-zowie-logo-red-black-mouse-pad-11795940889.webp"
  },
  "pccooler-e126m-pro-argb-cpu-air-cooler": {
   "brand": "PCCOOLER",
@@ -857345,7 +858216,7 @@
   "created": "2026-11-10",
   "features": [
    "Scanning Speed (B & W): 8 sec.",
-   "Scanning Speed (Color): 8 sec",
+   "Scanning Speed (Color): 8 sec.",
    "Scan Size Max.: A3",
    "ADF: No",
    "Sheet Capacity (ADF): No",
@@ -865363,10 +866234,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Laser Printing Technology",
-   "Duty Cycle: Up to 1600 Pages",
+   "Item Category: Printer Toner",
    "Printing Color: Black",
-   "Compatibility: PANTUM P2506/ PANTUM P2506W/ PANTUM M6506N/ Pantum M6556NW"
+   "Printing Technology: Laser",
+   "Duty Cycle up to (Yield): 1600 Pages"
   ],
   "key": "printer-supplies|216 black chip power print tn toner",
   "name": "Power Print TN-216 Black Toner With Chip",
@@ -871854,6 +872725,15 @@
   "name": "QCY H3 Wireless Noise Cancelling Headset",
   "specs": {},
   "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/QCY-H3-Wireless-Noise-Cancelling-Headset-2090.png"
+ },
+ "qcy-h3s-dual-driver-anc-overhead-headphone": {
+  "brand": "QCY",
+  "category": "headphone",
+  "created": "2026-11-30",
+  "key": "headphone|anc driver dual h3s headphone overhead qcy",
+  "name": "QCY H3S Dual Driver ANC Overhead Headphone",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/01/QCY-H3S-Dual-Driver-ANC-Overhead-Headphone-300x300.jpg"
  },
  "qcy-heroad-v200-h4gm-gaming-headphone": {
   "brand": "QCY",
@@ -899101,13 +899981,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to E-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atx ax6 black case e mesh mid revenger rgb tower",
   "name": "Revenger AX6 RGB Mesh Mid Tower Black (Tempered Glass Window) E-ATX Gaming Desktop Case",
@@ -899521,13 +900401,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 3 x USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|5 argb atx black casing cool fan ice mid revenger tower",
   "name": "Revenger Ice Cool Mid Tower Black (Tempered Glass Window) ATX Gaming Desktop Casing with 5 ARGB Fan",
@@ -899626,13 +900506,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 3 x USB",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|atx casing cool ice micro mini revenger tower white",
   "name": "Revenger Ice Cool Mini Tower White Micro-ATX Gaming Desktop Casing",
@@ -944395,13 +945275,10 @@
   "category": "ssd",
   "created": "2026-11-10",
   "features": [
-   "Type: Internal SSD",
-   "Storage: 512GB",
-   "Form Factor (Inch): M.2 2280",
-   "Interface(s): PCIe Gen4x4",
-   "Read Speed (Max.): 7200MB/s",
-   "Write Speed (Max.): 4300MB/s",
-   "Color: Black"
+   "Capacity: 512GB",
+   "Interface: PCIe Gen4 ×4 NVMe 1.4",
+   "Form Factor: M.2 2280-S2",
+   "Read: 7200MB/s, Write: 4300MB/s"
   ],
   "key": "ssd|512gb 530 barracuda gen4 m.2 pcie seagate",
   "name": "Seagate BarraCuda 530 512GB Gen4 M.2 2280 PCIe NVMe SSD",
@@ -946956,10 +947833,10 @@
   "category": "hdd",
   "created": "2026-11-10",
   "features": [
-   "Actively protect NAS with IronWolf Health Management",
-   "High performance means no lag time",
-   "Optimized for NAS with AgileArray",
-   "Rotational Vibration (RV) sensors"
+   "Storage: 8TB, 7200rpm",
+   "Buffer Memory: 256MB",
+   "Data Transfer Rates: 210MB/s",
+   "Built for Video DVR & NVR Security Camera System"
   ],
   "key": "hdd|3.5 7200rpm 8tb disk hard ironwolf nas seagate",
   "name": "Seagate IronWolf 8TB NAS 3.5\" 7200RPM Desktop Hard disk",
@@ -969918,6 +970795,21 @@
   "name": "SOLITINE S3028X-DP 29 Port Smart Managed Switch",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/solitine-s3028x-dp-29-port-smart-managed-11683016183.webp"
+ },
+ "solitine-sfp-to-sfp-10g-3-meter-dac-cable-sol-10g-dac-3m-patch-cord": {
+  "brand": "Solitine",
+  "category": "network-cable",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Network Cable",
+   "Length: 3 Meter",
+   "Jacket Material: Unmentioned",
+   "Cable Shielding: Unmentioned"
+  ],
+  "key": "network-cable|10g 3 3m cable cord dac meter patch sfp sol solitine to",
+  "name": "Solitine SFP+ to SFP+ 10G 3 Meter DAC Cable #SOL-10G-DAC-3M, Patch Cord",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/solitine-sfp-to-sfp-10g-3-meter-dac-cable-11795949082.webp"
  },
  "solitine-sol-1sfp-lc-1-25g-sm-lc-20km-fiber-sfp-module-pair": {
   "brand": "SOLITINE",
@@ -993113,13 +994005,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: 1 xType C, 1 x USB 3.0, 2 x USB 2.0",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0 & 1 xUSB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|argb atx black case city mid ranger t tower wolf",
   "name": "T-WOLF City Ranger ARGB Mid Tower Black ATX Gaming Desktop Case",
@@ -993165,13 +994057,13 @@
   "created": "2026-11-10",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: 1 xType C, 1 x USB 3.0, 2 x USB 2.0",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0 & 1 xUSB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|argb atx casing city mid ranger t tower white wolf x7",
   "name": "T-Wolf City Ranger X7 ARGB Mid-Tower ATX Gaming Casing White",
@@ -993861,13 +994753,13 @@
   "created": "2026-11-20",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
-   "Front/Top USB port: USB 3.0 x 1, USB 2.0 x 2",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|argb atx black case cooler ice micro mid t tower wolf",
   "name": "T-WOLF Ice Cooler ARGB Mid Tower Black Micro-ATX Gaming Desktop Case",
@@ -993913,13 +994805,13 @@
   "created": "2026-11-10",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
-   "Front/Top USB port: USB 3.0 x 1, USB 2.0 x 2",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|argb atx casing cooler ice mid t tower white wolf x5",
   "name": "T-Wolf Ice Cooler X5 ARGB M-ATX Mid Tower Gaming Casing White",
@@ -993977,7 +994869,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Front/Top USB port: 3.0 x 1+2.0 x 1",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): No",
    "Lighting Fan: No",
@@ -994308,13 +995200,13 @@
   "created": "2026-11-20",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 2 x USB 1.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 3",
    "Lighting Fan: RGB",
    "Power Supply (Built-In): Yes",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atx black case micro mid neopulse psu rgb standard t tower wolf x3",
   "name": "T-WOLF NEOPULSE X3 RGB Mid Tower Black Micro-ATX Gaming Desktop Case with Standard PSU",
@@ -994410,13 +995302,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 1.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: RGB",
    "Power Supply (Built-In): Yes",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|atx black case micro mini phantom psu standard t tower wolf x4",
   "name": "T-WOLF Phantom X4 Mini Tower Black (Tempered Glass Window) Micro-ATX Gaming Desktop Case with Standard PSU",
@@ -994477,13 +995369,13 @@
   "created": "2026-11-10",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: USB 1.0 x 2, USB 3.0 x 1",
+   "Front/Top USB port: 2 x USB 1.0, 1 x USB 3.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: No",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|argb atx casing mid platina t tower wolf x4",
   "name": "T-wolf Platina X4 ARGB Mid-Tower ATX Gaming Casing",
@@ -995024,13 +995916,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: 1 xType C, 1 x USB 3.0",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 6",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|argb atx black case display mid spector t tower wolf",
   "name": "T-WOLF Spector ARGB Mid Tower Black (Tempered Glass Window) ATX Gaming Desktop Case with Display",
@@ -995043,13 +995935,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: 1 xType C, 1 x USB 3.0",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 6",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|argb atx case display mid spector t tower white wolf",
   "name": "T-WOLF Spector ARGB Mid Tower White (Tempered Glass Window) ATX Gaming Desktop Case with Display",
@@ -996971,13 +997863,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
-   "Front/Top USB port: USB 3.0 x 1, USB x 1",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|argb atx bh black case micro mini t tower wolf xplender",
   "name": "T-WOLF XPLENDER BH ARGB Mini Tower Black Micro-ATX Gaming Desktop Case",
@@ -996990,13 +997882,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mini Tower",
-   "Supported Motherboard Type (Max.): Up to Micro-ATX",
-   "Front/Top USB port: USB 3.0 x 1, USB x 1",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 5",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|argb atx case micro mini t tower wh white wolf xplender",
   "name": "T-WOLF XPLENDER WH ARGB Mini Tower White Micro-ATX Gaming Desktop Case",
@@ -997084,13 +997976,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: 1 x USB 3.0, 1 x USB2.0, 1 x Type-C",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0, 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: Black"
   ],
   "key": "casing|argb atx black case mid t tower wolf yoru",
   "name": "T-wolf YORU ARGB Mid Tower Black (Tempered Glass Window) ATX Gaming Desktop Case",
@@ -997103,13 +997995,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Mid Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
-   "Front/Top USB port: 1 x USB 3.0, 1 x USB2.0, 1 x Type-C",
+   "Front/Top USB port: 1 x USB 3.0, 1 x USB 2.0, 1 x USB-C",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: No"
+   "Back-Connect Supported: No",
+   "Color: White"
   ],
   "key": "casing|argb atx case mid t tower white wolf yoru",
   "name": "T-wolf YORU ARGB Mid Tower White (Tempered Glass Window) ATX Gaming Desktop Case",
@@ -1007963,10 +1008855,13 @@
   "category": "desktop-ram",
   "created": "2026-11-10",
   "features": [
-   "Capacity: 8GB",
-   "Type: DDR5, Speed: 5600MHz",
-   "Operating Voltage: 1.2V",
-   "Latency: CL40"
+   "Capacity (GB/TB): 8GB",
+   "RAM Type: DDR5",
+   "Bus Speed(MHz): 5600MHz",
+   "Number of Pin: 288 Pin",
+   "CAS Latency: CL40-40-40-84",
+   "LED Lighting: RGB",
+   "Color: White"
   ],
   "key": "desktop-ram|5600 8gb ddr5 delta force rgb t team",
   "name": "Team T-FORCE DELTA RGB 8GB DDR5 5600MHz Desktop RAM",
@@ -1009649,6 +1010544,24 @@
    "interface": "SATA"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0612506192/team-ssd-t-force-vulcan-z-512gb-cover.webp"
+ },
+ "team-t-force-vulcan-z-512gb-sata-ssd": {
+  "brand": "TEAM",
+  "category": "ssd",
+  "created": "2026-11-30",
+  "features": [
+   "Capacity: 512GB",
+   "Interface: SATA Rev. 3.0 (6Gb/s)",
+   "Read: up to 540MB/s; Write: up to 470MB/s",
+   "Shock-Resistant, Vibration-Resistant"
+  ],
+  "key": "ssd|512gb force sata t team vulcan z",
+  "name": "TEAM T-FORCE VULCAN Z 512GB SATA SSD",
+  "specs": {
+   "capacity": "512GB",
+   "interface": "SATA"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/ssd/team/vulcan-z/vulcan-z-ssd-01-228x228.webp"
  },
  "team-t-force-vulcan-z-8gb-ddr4-3200mhz-cl16-gaming-ram": {
   "brand": "Team",
@@ -1093877,6 +1094790,22 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P1692511029/ugreen-network-range-extender-cm506-cover.webp"
  },
+ "ugreen-cm511-15597-type-c-male-to-hdmi-tri-usb-type-c-female-gray-multiport": {
+  "brand": "UGREEN",
+  "category": "hub-dock",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Converter",
+   "Length.: 0 Meter",
+   "Interface(s): Type-C Male, HDMI, Tri USB & Type-C Female",
+   "Resolution: 3840 x 2160",
+   "Color: Gray"
+  ],
+  "key": "hub-dock|15597 c cm511 converter female gray hdmi male multiport to tri type ugreen usb",
+  "name": "UGREEN CM511 (15597) Type-C Male to HDMI, Tri USB & Type-C Female Gray Multiport Converter #15597",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-cm511-15597-type-c-male-to-hdmi-tri-usb-71764134323.webp"
+ },
  "ugreen-cm511-35999-type-c-male-to-hdmi-dual-usb-tri-type-c-female-gray-converter": {
   "brand": "UGREEN",
   "category": "hub-dock",
@@ -1094547,6 +1095476,21 @@
   "name": "Ugreen CM611 HDMI to VGA Adapter #90813",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/converter/ugreen/cm611/cm611-01-228x228.webp"
+ },
+ "ugreen-cm629-15389-usb-c-usb-male-to-hdmi-female-gray-video-capture-card-15389": {
+  "brand": "Ugreen",
+  "category": "hub-dock",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Video",
+   "Length.: Unmentioned",
+   "Resolution: 3840 x 2160",
+   "Color: Gray"
+  ],
+  "key": "hub-dock|15389 c capture card cm629 female gray hdmi male to ugreen usb video",
+  "name": "Ugreen CM629 (15389) USB-C & USB Male to HDMI Female Gray Video Capture Card #15389",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-cm629-15389-usb-c-usb-male-to-hdmi-11789209700.webp"
  },
  "ugreen-cm639-10-in-1-multifunctional-type-c-docking-station-45380": {
   "brand": "UGREEN",
@@ -1095798,6 +1096742,20 @@
   "name": "Ugreen CM868 (55886) USB Type-C Male to SD/TF Gray Card Reader #55886",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/ugreen-cm868-55886-usb-type-c-male-to-sdtf-11767675191.webp"
+ },
+ "ugreen-cm872-45812-3-5mm-bluetooth-5-4-white-audio-receiver": {
+  "brand": "Ugreen",
+  "category": "hub-dock",
+  "created": "2026-11-30",
+  "features": [
+   "Type: Bluetooth Adapter",
+   "Interface(s): 3.5mm Male",
+   "Color: White"
+  ],
+  "key": "hub-dock|3.5mm 5.4 audio bluetooth cm872 receiver ugreen white",
+  "name": "Ugreen CM872 (45812) 3.5mm Bluetooth 5.4 White Audio Receiver",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-cm872-45812-35mm-bluetooth-54-white-11789202581.webp"
  },
  "ugreen-cm872-bluetooth-5-4-audio-receiver-transmitter-45812": {
   "brand": "UGREEN",
@@ -1109792,9 +1110750,10 @@
   "category": "mobile-accessories",
   "created": "2026-11-10",
   "features": [
-   "Type: Selfie Stick",
-   "Maximum Capacity: 0.99 Kg",
-   "Color: Black"
+   "360° Horizontal Rotation & Multi-Angle Tilt",
+   "Powerful N52 Magnets, 56mm–92mm Phone Clamp",
+   "Detachable Bluetooth Remote Shutter",
+   "Built-in Cold Shoe Mounts, 1.54-Meter Maximum Extension"
   ],
   "key": "mobile-accessories|portable selfie sk27 stick ulanzi",
   "name": "Ulanzi SK27 Portable Selfie Stick",
@@ -1164299,6 +1165258,23 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/western-digital-purple-6tb-35-inch-sata-5640rpm-11763984833.webp"
  },
+ "western-digital-purple-6tb-3-5-surveillance-hdd": {
+  "brand": "Western",
+  "category": "hdd",
+  "created": "2026-11-30",
+  "features": [
+   "Capacity: 6TB, 5400 RPM",
+   "Interface: SATA up to 175MB/s",
+   "Form Factor: 3.5-Inch, Cache: 128MB",
+   "Compatibility: Up to 64 HD Cameras, Up to 16 Drive Bays"
+  ],
+  "key": "hdd|3.5 6tb hdd purple surveillance wd",
+  "name": "Western Digital Purple 6TB 3.5\" Surveillance HDD",
+  "specs": {
+   "capacity": "6TB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/hdd/western-digital/wd60ejrx-89mp9y1/wd60ejrx-89mp9y1-01-228x228.webp"
+ },
  "western-digital-purple-7200rpm-10tb-surveillance-hard-disk-wd102purz-3y": {
   "brand": "Western",
   "category": "hdd",
@@ -1164611,6 +1165587,23 @@
    "capacity": "8TB"
   },
   "store_image": "https://www.pchouse.com.bd/image/cache/catalog/product-upload/1795260145121-1-wd-red-plus-sata-3-5-hdd-8tb.png.wdthumb.1280.1280-228x228.png"
+ },
+ "western-digital-red-plus-8tb-sata-3-5-inch-nas-hdd": {
+  "brand": "Western",
+  "category": "hdd",
+  "created": "2026-11-30",
+  "features": [
+   "Capacity: 8TB, 5640 RPM",
+   "Interface: SATA Up to 215MB/s",
+   "Form Factor: 3.5-Inch, Cache: 256MB",
+   "Compatibility: RAID-Optimized NAS, Up to 8 Bays"
+  ],
+  "key": "hdd|3.5 8tb hdd nas plus red sata wd",
+  "name": "Western Digital Red Plus 8TB SATA 3.5 Inch NAS HDD",
+  "specs": {
+   "capacity": "8TB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/hdd/western-digital/wd80efpx-68c4zn0/wd80efpx-68c4zn0-01-228x228.webp"
  },
  "western-digital-red-pro-7200rpm-4tb-nas-desktop-hard-disk-wd4002ffwx": {
   "brand": "Western",
@@ -1189610,10 +1190603,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Fan Speed: 600~2000RPM ±10%, Fan Noise: 29.8dBA",
-   "Air Flow: 82.8CFM, Air Pressure: 2.78mm-H2O",
-   "Fan Bearing: Hydro Bearing, Pump Bearing: Metallurgical",
-   "Display: 7″ Multi-Display LCD Panel"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2000 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel: LGA1851/ LGA1700/ LGA1200 & LGA115X/ LGA2011, AMD: AM5/ AM4",
+   "Body Color: White"
   ],
   "key": "cpu-cooler|360 7 arctic argb connect cooler display liquid multi pro xigmatek",
   "name": "Xigmatek Connect Pro 360 Arctic ARGB Liquid CPU Cooler with 7″ Multi Display",
@@ -1190171,10 +1191166,12 @@
   "category": "liquid-cooler",
   "created": "2026-11-11",
   "features": [
-   "2.4\" Deigital LCD Pump Head",
-   "Fan Speed: 800-1800RPM ±10%",
-   "Low Noise PWM Fan",
-   "Efficient Heat Dissipation"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 1800 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel - LGA1700/ LGA1200/ LGA1150/ LGA1151/ LGA1155/ LGA1156/ LGA1366/ LGA2011/ LGA2066, AMD - AM5/ AM4/ AM3",
+   "Body Color: Black"
   ],
   "key": "liquid-cooler|240 aio argb cooler en40429 frozr ii liquid o xigmatek",
   "name": "Xigmatek FROZR-O II 240 ARGB AIO Liquid CPU Cooler #EN40429",
@@ -1190860,10 +1191857,12 @@
   "category": "cpu-cooler",
   "created": "2026-11-10",
   "features": [
-   "Fan Speed: 600~2000 RPM ±10%, Fan Noise: 29.8 dBA",
-   "Air Flow: 85.82 CFM, Air Pressure: 2.23mm-H2O",
-   "Fan Bearing: Hydro Bearing, Pump Bearing: Metallurgical Bearing",
-   "Display: 2.7” Smart Digital LCD"
+   "Cooler Type: Liquid CPU Cooler",
+   "Fan Size (Height): 120mm",
+   "Fan Speed: 2000 RPM",
+   "LED Color: ARGB",
+   "Supported Socket: Intel: LGA1851/ LGA1700/ LGA1200/ LGA115X/ LGA2011, AMD: AM5/ AM4",
+   "Body Color: Black"
   ],
   "key": "cpu-cooler|360 360mm argb cooler digital display lcd liquid lk pro xigmatek",
   "name": "Xigmatek LK Pro 360 Digital 360mm ARGB Liquid CPU Cooler with Digital LCD Display",
