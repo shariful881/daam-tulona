@@ -224,18 +224,18 @@
   "b_name": "Fantech Go Pop WK895 Wireless Keyboard & Mouse Combo (Black)"
  },
  {
-  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-red-switch-saturn-stellar-edition",
-  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-switch-saturn-stellar-editio",
   "score": 1.0,
-  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Red Switch) Saturn Stellar Edition Mechanical Gaming Keyboard",
-  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition"
+  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition",
+  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue Switch) Saturn Stellar Edition Mechanical Gaming Keyboard"
  },
  {
-  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-switch-saturn-stellar-editio",
-  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-red-switch-saturn-stellar-edition",
   "score": 1.0,
-  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue Switch) Saturn Stellar Edition Mechanical Gaming Keyboard",
-  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition"
+  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition",
+  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Red Switch) Saturn Stellar Edition Mechanical Gaming Keyboard"
  },
  {
   "a": "pc-power-k82-rgb-wired-blue-switch-dark-blue-mechanical-gaming-keyboard",
@@ -341,6 +341,13 @@
   "score": 1.0,
   "a_name": "Pc Power OBSIDIAN PGM-P7 Bluetooth Mouse",
   "b_name": "PC Power OBSIDIAN PGM-P7 Bluetooth Mouse (White)"
+ },
+ {
+  "a": "a4tech-g3-200n-v-track-wireless-mouse",
+  "b": "a4tech-g3-200n-v-track-wireless-mouse-black-blue",
+  "score": 1.0,
+  "a_name": "A4TECH G3-200N V-TRACK Wireless Mouse",
+  "b_name": "A4TECH G3-200N V-TRACK Wireless Mouse (Black Blue)"
  },
  {
   "a": "logitech-signature-m650-wireless-mouse",
@@ -1352,17 +1359,17 @@
  },
  {
   "a": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier",
-  "b": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier-25ppm-la",
-  "score": 1.0,
-  "a_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier",
-  "b_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier (25ppm, LAN, Wi-Fi, USB, DADF)"
- },
- {
-  "a": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier",
   "b": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier-25ppm",
   "score": 1.0,
   "a_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier",
   "b_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier (25ppm, LAN, Wi-Fi, USB)"
+ },
+ {
+  "a": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier",
+  "b": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier-25ppm-la",
+  "score": 1.0,
+  "a_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier",
+  "b_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier (25ppm, LAN, Wi-Fi, USB, DADF)"
  },
  {
   "a": "lg-75tr3dk-bm-75-inch-4k-uhd-touch-interactive-flat-panel-display",
@@ -1380,23 +1387,16 @@
  },
  {
   "a": "power-pac-1200va-offline-ups-plastic-body",
+  "b": "power-pac-1200va-offline-ups",
+  "score": 1.0,
+  "a_name": "Power Pac 1200VA Offline UPS (Plastic Body)",
+  "b_name": "Power Pac 1200VA Offline UPS"
+ },
+ {
+  "a": "power-pac-1200va-offline-ups-plastic-body",
   "b": "power-pac-1200va-offline-ups-metal-body",
   "score": 1.0,
   "a_name": "Power Pac 1200VA Offline UPS (Plastic Body)",
   "b_name": "Power Pac 1200VA Offline UPS (Metal Body)"
- },
- {
-  "a": "eset-internet-security-3-user-for-1-year",
-  "b": "eset-internet-security-1-user-3-year",
-  "score": 1.0,
-  "a_name": "ESET Internet Security 3 User for 1 Year",
-  "b_name": "ESET Internet Security 1 User 3 Year"
- },
- {
-  "a": "eset-internet-security-3-user-for-1-year",
-  "b": "eset-internet-security-3-user-1-year",
-  "score": 1.0,
-  "a_name": "ESET Internet Security 3 User for 1 Year",
-  "b_name": "ESET Internet Security 3 User 1 Year"
  }
 ]
