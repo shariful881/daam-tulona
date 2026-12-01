@@ -1,0 +1,1015 @@
+{
+ "id": "day-2026-12-02",
+ "kind": "day",
+ "path": "bazar/2026-12-02",
+ "title": "২ ডিসেম্বর ২০২৬-এর বাজার: ৪২টি প্রোডাক্টের দাম কমেছে, ১০৪টির বেড়েছে",
+ "h1": "২ ডিসেম্বর ২০২৬-এর বাজার: ৪২টি প্রোডাক্টের দাম কমেছে, ১০৪টির বেড়েছে; সবচেয়ে বেশি নড়াচড়া গ্রাফিক্স কার্ড-এ",
+ "date": "2026-12-02",
+ "desc": "আগের দামের তুলনায় ২ ডিসেম্বর ৪২টি প্রোডাক্টের দাম কমেছে আর ১০৪টির বেড়েছে। সবচেয়ে বেশি কমেছে TCL 75C6KS 75-Inch Mini LED 4K Google TV: ৳৪৬,৫৬২ (২২%)।",
+ "key": [
+  "আগের দামের তুলনায় ২ ডিসেম্বর ৪২টি প্রোডাক্টের দাম কমেছে আর ১০৪টির বেড়েছে।",
+  "সবচেয়ে বেশি কমেছে TCL 75C6KS 75-Inch Mini LED 4K Google TV: ৳৪৬,৫৬২ (২২%)।",
+  "সবচেয়ে বেশি বেড়েছে GIGABYTE GeForce RTX­­ 5070 GAMING OC 12G GDDR7 Graphics Ca…: ৳২০,০০০ (১৬%)।",
+  "দোকানগুলোতে ২ ডিসেম্বর ২৫টি নতুন প্রোডাক্ট এসেছে।",
+  "ক্যাটাগরির মধ্যে সবচেয়ে বেশি দাম বদলেছে গ্রাফিক্স কার্ড-এ: ২টি কমেছে, ৭টি বেড়েছে।"
+ ],
+ "n_chg": 146,
+ "tabs": [
+  {
+   "key": "all",
+   "name": "সব",
+   "dn": [
+    {
+     "id": "tcl-75c6ks-75-inch-mini-led-4k-google-tv",
+     "name": "TCL 75C6KS 75-Inch Mini LED 4K Google TV",
+     "category": "tv",
+     "cat_name": "টিভি",
+     "store": "applegadgets",
+     "old": 215990,
+     "new": 169428,
+     "diff": -46562,
+     "pct": -21.557479512940414
+    },
+    {
+     "id": "sony-alpha-7c-compact-mirrorless-full-frame-camera-only-body",
+     "name": "Sony Alpha 7C Compact Mirrorless Full-frame Camera (Only Body)",
+     "category": "dslr-mirrorless",
+     "cat_name": "ডিএসএলআর ও মিররলেস",
+     "store": "startech",
+     "old": 135000,
+     "new": 129000,
+     "diff": -6000,
+     "pct": -4.444444444444445
+    },
+    {
+     "id": "smart-flairesuite-aio-core-i5-12th-gen-23-8-all-in-one-pc",
+     "name": "Smart FlaireSuite AIO Core i5 12th Gen 23.8\" All in One PC",
+     "category": "all-in-one-pc",
+     "cat_name": "অল-ইন-ওয়ান পিসি",
+     "store": "startech",
+     "old": 75000,
+     "new": 70000,
+     "diff": -5000,
+     "pct": -6.666666666666667
+    },
+    {
+     "id": "huadisk-8gb-ddr5-5600mhz-desktop-ram",
+     "name": "Huadisk 8GB DDR5 5600MHz Desktop RAM",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "startech",
+     "old": 20000,
+     "new": 15999,
+     "diff": -4001,
+     "pct": -20.005
+    },
+    {
+     "id": "gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16g-gddr7-graphics-card",
+     "name": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 188000,
+     "new": 184000,
+     "diff": -4000,
+     "pct": -2.127659574468085
+    },
+    {
+     "id": "logitech-z906-5-1-speaker",
+     "name": "Logitech Z906 5.1 Speaker",
+     "category": "speaker",
+     "cat_name": "স্পিকার ও হোম থিয়েটার",
+     "store": "pqs",
+     "old": 36200,
+     "new": 32999,
+     "diff": -3201,
+     "pct": -8.842541436464089
+    },
+    {
+     "id": "sandisk-ultra-256gb-microsdxc-uhs-i-memory-card-sdsquac-256g-gn6mn",
+     "name": "SanDisk Ultra 256GB MicroSDXC UHS-I Memory Card (SDSQUAC-256G-GN6MN)",
+     "category": "memory-card",
+     "cat_name": "মেমরি কার্ড",
+     "store": "startech",
+     "old": 6000,
+     "new": 3900,
+     "diff": -2100,
+     "pct": -35.0
+    },
+    {
+     "id": "jbl-partybox-stage-320-portable-wireless-bluetooth-party-speaker",
+     "name": "JBL PartyBox Stage 320 Portable Wireless Bluetooth Party Speaker",
+     "category": "speaker",
+     "cat_name": "স্পিকার ও হোম থিয়েটার",
+     "store": "startech",
+     "old": 56500,
+     "new": 54500,
+     "diff": -2000,
+     "pct": -3.5398230088495577
+    },
+    {
+     "id": "jbl-partybox-stage-520-wireless-bluetooth-speaker",
+     "name": "JBL PartyBox Stage 520 Wireless Bluetooth Speaker",
+     "category": "bluetooth-speaker",
+     "cat_name": "ব্লুটুথ স্পিকার",
+     "store": "startech",
+     "old": 73000,
+     "new": 71000,
+     "diff": -2000,
+     "pct": -2.73972602739726
+    },
+    {
+     "id": "zhiyun-smooth-x2-smartphone-gimbal",
+     "name": "Zhiyun SMOOTH-X2 Smartphone Gimbal",
+     "category": "gimbal",
+     "cat_name": "গিম্বাল",
+     "store": "eerna",
+     "old": 10800,
+     "new": 8800,
+     "diff": -2000,
+     "pct": -18.51851851851852
+    }
+   ],
+   "up": [
+    {
+     "id": "gigabyte-geforce-rtx-5070-gaming-oc-12g-gddr7-graphics-card",
+     "name": "GIGABYTE GeForce RTX­­ 5070 GAMING OC 12G GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 128000,
+     "new": 148000,
+     "diff": 20000,
+     "pct": 15.625
+    },
+    {
+     "id": "gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-graphics-card",
+     "name": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 129000,
+     "new": 147000,
+     "diff": 18000,
+     "pct": 13.953488372093023
+    },
+    {
+     "id": "seagate-skyhawk-ai-8tb-3-5-inch-sata-7200rpm-surveillance-hdd",
+     "name": "Seagate SkyHawk AI 8TB 3.5 Inch SATA 7200RPM Surveillance HDD",
+     "category": "hdd",
+     "cat_name": "হার্ডডিস্ক",
+     "store": "creatus",
+     "old": 49999,
+     "new": 65999,
+     "diff": 16000,
+     "pct": 32.00064001280026
+    },
+    {
+     "id": "sony-playstation-5-digital-edition-gaming-console",
+     "name": "Sony PlayStation 5 Digital Edition Gaming Console",
+     "category": "gaming-console",
+     "cat_name": "গেমিং কনসোল",
+     "store": "startech",
+     "old": 104900,
+     "new": 118900,
+     "diff": 14000,
+     "pct": 13.34604385128694
+    },
+    {
+     "id": "toshiba-e-studio-2021ac-multifunctional-a3-color-photocopier-20ppm-auto-duplex-l",
+     "name": "Toshiba e-Studio 2021AC Multifunctional A3 Color Photocopier (20ppm, Auto Duplex, Lan, C Series)",
+     "category": "photocopier",
+     "cat_name": "ফটোকপিয়ার",
+     "store": "bme",
+     "old": 141500,
+     "new": 153500,
+     "diff": 12000,
+     "pct": 8.480565371024735
+    },
+    {
+     "id": "hp-mfp-m479fdw-color-laserjet-pro-printer",
+     "name": "HP MFP M479fdw COLOR LASERJET PRO PRINTER",
+     "category": "printer",
+     "cat_name": "প্রিন্টার",
+     "store": "startech",
+     "old": 125000,
+     "new": 135000,
+     "diff": 10000,
+     "pct": 8.0
+    },
+    {
+     "id": "chihua-ch-600a-money-counting-machine",
+     "name": "Chihua CH-600A Money Counting Machine",
+     "category": "money-counter",
+     "cat_name": "টাকা গণনার মেশিন",
+     "store": "startech",
+     "old": 217000,
+     "new": 225000,
+     "diff": 8000,
+     "pct": 3.686635944700461
+    },
+    {
+     "id": "msi-spatium-m580-pro-2tb-pcie-5-0-m-2-nvme-ssd-frozr",
+     "name": "MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe SSD FROZR",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "applegadgets",
+     "old": 51500,
+     "new": 58000,
+     "diff": 6500,
+     "pct": 12.62135922330097
+    },
+    {
+     "id": "gigabyte-geforce-rtx-3050-windforce-oc-8gb-gddr6-graphics-card",
+     "name": "GIGABYTE GeForce RTX 3050 WINDFORCE OC 8GB GDDR6 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 42499,
+     "new": 48900,
+     "diff": 6401,
+     "pct": 15.061530859549638
+    },
+    {
+     "id": "seagate-one-touch-hub-10tb-external-hard-disk-drive",
+     "name": "Seagate One Touch Hub 10TB External Hard Disk Drive",
+     "category": "hdd",
+     "cat_name": "হার্ডডিস্ক",
+     "store": "creatus",
+     "old": 40300,
+     "new": 45300,
+     "diff": 5000,
+     "pct": 12.40694789081886
+    }
+   ],
+   "n_dn": 42,
+   "n_up": 104,
+   "new": [
+    {
+     "id": "xiaomi-tv-s-pro-mini-led-75-inch-4k-smart-google-tv-2026",
+     "name": "Xiaomi TV S Pro Mini LED 75-Inch 4K Smart Google TV 2026",
+     "cat_name": "টিভি",
+     "price": 234999,
+     "store": "applegadgets",
+     "n": 1
+    },
+    {
+     "id": "microsoft-surface-laptop-7th-edition-snapdragon-x-elite-copilot-15-touchscreen",
+     "name": "Microsoft Surface Laptop 7th Edition Snapdragon X Elite Copilot+ 15\" Touchscreen Laptop",
+     "cat_name": "প্রিমিয়াম আল্ট্রাবুক",
+     "price": 195000,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "gigabyte-geforce-rtx-4070-ti-eagle-oc-12g",
+     "name": "Gigabyte GeForce RTX 4070 Ti EAGLE OC 12G",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "price": 130000,
+     "store": "smartbd",
+     "n": 1
+    },
+    {
+     "id": "sony-bravia-2-k-43s20m2-43-inch-4k-uhd-smart-google-tv",
+     "name": "Sony BRAVIA 2 K-43S20M2 43-Inch 4K UHD Smart Google TV",
+     "cat_name": "টিভি",
+     "price": 81008,
+     "store": "applegadgets",
+     "n": 1
+    },
+    {
+     "id": "jvco-j65gq26w-65-inch-4k-qled-google-tv",
+     "name": "JVCO J65GQ26W 65-inch 4K QLED Google TV",
+     "cat_name": "টিভি",
+     "price": 70000,
+     "store": "applegadgets",
+     "n": 1
+    },
+    {
+     "id": "gigabyte-geforce-rtx-3050-windforce-oc-6g-6gb-gddr6-graphics-card",
+     "name": "GIGABYTE GeForce RTX 3050 WINDFORCE OC 6G 6GB GDDR6 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "price": 44000,
+     "store": "creatus",
+     "n": 1
+    },
+    {
+     "id": "haier-hsu-12turbo-aqua-fix-pro-non-inverter-air-conditioner-1-0-ton",
+     "name": "Haier HSU-12Turbo Aqua (FIX)(Pro) Non Inverter Air Conditioner - 1.0 TON",
+     "cat_name": "এসি",
+     "price": 40769,
+     "store": "applegadgets",
+     "n": 1
+    },
+    {
+     "id": "toshiba-40v35rp-40-inch-smart-android-led-tv",
+     "name": "Toshiba 40V35RP 40-Inch Smart Android LED TV",
+     "cat_name": "টিভি",
+     "price": 32827,
+     "store": "applegadgets",
+     "n": 1
+    }
+   ],
+   "n_new": 25,
+   "gaps": [
+    {
+     "id": "sony-bravia-5-k-98xr50-98-4k-mini-led-smart-google-tv",
+     "name": "Sony Bravia 5 K-98XR50 98\" 4K Mini LED Smart Google TV",
+     "cat_name": "টিভি",
+     "lo": 1068818,
+     "los": "startech",
+     "hi": 1275900,
+     "his": "eerna",
+     "diff": 207082,
+     "n": 5
+    },
+    {
+     "id": "sony-bravia-9-k-85xr90-85-4k-mini-led-qled-hdr-google-tv",
+     "name": "Sony Bravia 9 K-85XR90 85\" 4K Mini LED QLED HDR Google TV",
+     "cat_name": "টিভি",
+     "lo": 770000,
+     "los": "diamu",
+     "hi": 898500,
+     "his": "bme",
+     "diff": 128500,
+     "n": 2
+    },
+    {
+     "id": "asus-rog-zephyrus-g16-gu605cr-core-ultra-9-285h-rtx-5070-ti-graphics-16-2-5k-wqx",
+     "name": "Asus ROG Zephyrus G16 GU605CR Core Ultra 9 285H RTX 5070 Ti Graphics 16\" 2.5K WQXGA Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 385000,
+     "los": "computervision",
+     "hi": 499000,
+     "his": "startech",
+     "diff": 114000,
+     "n": 2
+    },
+    {
+     "id": "msi-edgexpert-ms-c931-personal-ai-supercomputer-on-nvidia-dgx-spark-platform",
+     "name": "MSI EdgeXpert MS-C931 Personal AI Supercomputer On NVIDIA DGX Spark Platform",
+     "cat_name": "এআই পিসি",
+     "lo": 850000,
+     "los": "pqs",
+     "hi": 959000,
+     "his": "startech",
+     "diff": 109000,
+     "n": 2
+    },
+    {
+     "id": "samsung-100qn80f-100-neo-qled-4k-uhd-ai-smart-tv-unofficial",
+     "name": "Samsung 100QN80F 100\" Neo QLED 4K UHD AI Smart TV (Unofficial)",
+     "cat_name": "টিভি",
+     "lo": 632000,
+     "los": "startech",
+     "hi": 734500,
+     "his": "bme",
+     "diff": 102500,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "key": "ssd",
+   "name": "এসএসডি",
+   "dn": [],
+   "up": [
+    {
+     "id": "msi-spatium-m580-pro-2tb-pcie-5-0-m-2-nvme-ssd-frozr",
+     "name": "MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe SSD FROZR",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "applegadgets",
+     "old": 51500,
+     "new": 58000,
+     "diff": 6500,
+     "pct": 12.62135922330097
+    }
+   ],
+   "n_dn": 0,
+   "n_up": 1,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "corsair-ex100u-4tb-type-c-portable-ssd",
+     "name": "Corsair EX100U 4TB Type-C Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 96000,
+     "los": "pqs",
+     "hi": 115000,
+     "his": "eerna",
+     "diff": 19000,
+     "n": 4
+    },
+    {
+     "id": "msi-spatium-m580-pro-2tb-pcie-5-0-m-2-nvme-ssd-frozr",
+     "name": "MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe SSD FROZR",
+     "cat_name": "এসএসডি",
+     "lo": 44900,
+     "los": "creatus",
+     "hi": 58000,
+     "his": "applegadgets",
+     "diff": 13100,
+     "n": 3
+    },
+    {
+     "id": "apacer-as350x-2-5-sataiii-2tb-ssd",
+     "name": "Apacer AS350X 2.5″ SATAIII 2TB SSD",
+     "cat_name": "এসএসডি",
+     "lo": 28499,
+     "los": "applegadgets",
+     "hi": 37000,
+     "his": "smartbd",
+     "diff": 8501,
+     "n": 4
+    },
+    {
+     "id": "transcend-esd360c-2tb-usb-3-2-gen-2-type-c-portable-ssd",
+     "name": "Transcend ESD360C 2TB USB 3.2 Gen 2 Type-C Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 37000,
+     "los": "bme",
+     "hi": 45500,
+     "his": "startech",
+     "diff": 8500,
+     "n": 3
+    },
+    {
+     "id": "oscoo-on2000-pro-2tb-m-2-2280-nvme-pcie-gen-5-ssd",
+     "name": "OSCOO ON2000 PRO 2TB M.2 2280 NVME PCIe Gen 5 SSD",
+     "cat_name": "এসএসডি",
+     "lo": 49000,
+     "los": "applegadgets",
+     "hi": 55900,
+     "his": "startech",
+     "diff": 6900,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "key": "ram",
+   "name": "র‍্যাম",
+   "dn": [
+    {
+     "id": "huadisk-8gb-ddr5-5600mhz-desktop-ram",
+     "name": "Huadisk 8GB DDR5 5600MHz Desktop RAM",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "startech",
+     "old": 20000,
+     "new": 15999,
+     "diff": -4001,
+     "pct": -20.005
+    },
+    {
+     "id": "huadisk-8gb-ddr4-3200mhz-desktop-ram",
+     "name": "Huadisk 8GB DDR4 3200MHz Desktop RAM",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "startech",
+     "old": 7199,
+     "new": 6899,
+     "diff": -300,
+     "pct": -4.16724545075705
+    }
+   ],
+   "up": [
+    {
+     "id": "gigabyte-aorus-rgb-memory-ddr4-8gb-3733mhz-desktop-ram",
+     "name": "Gigabyte AORUS RGB Memory DDR4 8GB 3733MHz Desktop Ram",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "creatus",
+     "old": 7300,
+     "new": 8500,
+     "diff": 1200,
+     "pct": 16.43835616438356
+    },
+    {
+     "id": "kingston-fury-beast-8gb-3200mhz-ddr4-desktop-ram",
+     "name": "Kingston FURY Beast 8GB 3200MHz DDR4 Desktop RAM",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "creatus",
+     "old": 7600,
+     "new": 7890,
+     "diff": 290,
+     "pct": 3.8157894736842106
+    }
+   ],
+   "n_dn": 2,
+   "n_up": 2,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "v-color-manta-xsky-rgb-32gb-ddr5-6000mhz-cl30-desktop-ram",
+     "name": "V-Color Manta XSky RGB 32GB DDR5 6000MHz CL30 Desktop RAM",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 63000,
+     "los": "pqs",
+     "hi": 74900,
+     "his": "creatus",
+     "diff": 11900,
+     "n": 3
+    },
+    {
+     "id": "g-skill-trident-z5-rgb-32gb-ddr5-5600mhz-desktop-ram",
+     "name": "G.Skill Trident Z5 RGB 32GB DDR5 5600MHz Desktop RAM",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 67500,
+     "los": "creatus",
+     "hi": 78000,
+     "his": "startech",
+     "diff": 10500,
+     "n": 3
+    },
+    {
+     "id": "team-t-force-delta-rgb-16gb-ddr5-6000mhz-cl38-desktop-ram",
+     "name": "Team T-FORCE DELTA RGB 16GB DDR5 6000MHz CL38 Desktop RAM",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 34500,
+     "los": "creatus",
+     "hi": 42000,
+     "his": "startech",
+     "diff": 7500,
+     "n": 3
+    },
+    {
+     "id": "apacer-panther-16gb-ddr5-6000mhz-gray-black-desktop-ram-ah5u16g60c6227baa-1",
+     "name": "Apacer Panther 16GB DDR5 6000MHz Gray & Black Desktop RAM #AH5U16G60C6227BAA-1",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 36500,
+     "los": "pqs",
+     "hi": 42000,
+     "his": "smartbd",
+     "diff": 5500,
+     "n": 4
+    },
+    {
+     "id": "g-skill-ripjaws-s5-16gb-ddr5-6000mhz-cl32-desktop-ram",
+     "name": "G-Skill Ripjaws S5 16GB DDR5 6000Mhz CL32 Desktop RAM",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 34000,
+     "los": "computervision",
+     "hi": 39500,
+     "his": "startech",
+     "diff": 5500,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "key": "monitor",
+   "name": "মনিটর",
+   "dn": [
+    {
+     "id": "asus-proart-display-pa32qcv-32-6k-professional-monitor",
+     "name": "ASUS ProArt Display PA32QCV 32\" 6K Professional Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 196499,
+     "new": 196000,
+     "diff": -499,
+     "pct": -0.2539453126987924
+    }
+   ],
+   "up": [
+    {
+     "id": "asus-rog-strix-xg27acmes-27-2k-qhd-255hz-fast-ips-gaming-monitor",
+     "name": "Asus ROG Strix XG27ACMES 27\" 2K QHD 255Hz Fast IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 36999,
+     "new": 39000,
+     "diff": 2001,
+     "pct": 5.408254277142626
+    },
+    {
+     "id": "gigabyte-g25f2-24-5-inch-fhd-gaming-monitor",
+     "name": "GIGABYTE G25F2 24.5 Inch FHD Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "creatus",
+     "old": 19500,
+     "new": 20700,
+     "diff": 1200,
+     "pct": 6.153846153846154
+    },
+    {
+     "id": "hp-series-3-pro-322pe-21-45-100hz-fhd-ips-monitor",
+     "name": "HP Series 3 Pro 322pe 21.45\" 100Hz FHD IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 10200,
+     "new": 11300,
+     "diff": 1100,
+     "pct": 10.784313725490197
+    },
+    {
+     "id": "dahua-dhi-lm27-e230c-27-inch-fhd-display-dual-hdmi-dp-curved-gaming-monitor",
+     "name": "Dahua DHI-LM27-E230C 27 Inch FHD Display Dual HDMI, DP Curved Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 13899,
+     "new": 14499,
+     "diff": 600,
+     "pct": 4.316857327865314
+    },
+    {
+     "id": "asus-proart-display-pa279cv-27-4k-uhd-ips-professional-monitor",
+     "name": "Asus ProArt Display PA279CV 27\" 4K UHD IPS Professional Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 62299,
+     "new": 62400,
+     "diff": 101,
+     "pct": 0.16212138236568807
+    }
+   ],
+   "n_dn": 1,
+   "n_up": 5,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "gigabyte-mo34wqc2-34-wqhd-240hz-oled-curved-gaming-monitor",
+     "name": "Gigabyte MO34WQC2 34\" WQHD 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 129800,
+     "los": "startech",
+     "hi": 160000,
+     "his": "smartbd",
+     "diff": 30200,
+     "n": 7
+    },
+    {
+     "id": "viewsonic-xg272-2k-oled-27-qhd-240hz-type-c-gaming-monitor",
+     "name": "ViewSonic XG272-2K-OLED 27\" QHD 240Hz Type-C Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 81000,
+     "los": "startech",
+     "hi": 104500,
+     "his": "computervision",
+     "diff": 23500,
+     "n": 5
+    },
+    {
+     "id": "benq-ma320u-32-4k-uhd-ips-monitor-for-macbook",
+     "name": "BenQ MA320U 32\" 4K UHD IPS Monitor for MacBook",
+     "cat_name": "মনিটর",
+     "lo": 85500,
+     "los": "pqs",
+     "hi": 102000,
+     "his": "smartbd",
+     "diff": 16500,
+     "n": 6
+    },
+    {
+     "id": "lg-ultragear-34gs95qe-b-34-240hz-oled-curved-gaming-monitor",
+     "name": "LG UltraGear 34GS95QE-B 34\" 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 251999,
+     "los": "startech",
+     "hi": 267000,
+     "his": "pqs",
+     "diff": 15001,
+     "n": 7
+    },
+    {
+     "id": "asus-rog-swift-pg42uq-41-5-uhd-4k-hdr-138hz-oled-gaming-monitor",
+     "name": "ASUS ROG Swift PG42UQ 41.5\" UHD 4K HDR 138Hz OLED Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 271000,
+     "los": "pqs",
+     "hi": 285000,
+     "his": "eerna",
+     "diff": 14000,
+     "n": 6
+    }
+   ]
+  },
+  {
+   "key": "laptop",
+   "name": "ল্যাপটপ",
+   "dn": [],
+   "up": [
+    {
+     "id": "hp-15-fd0176tu-intel-core-i3-13th-gen-15-6-fhd-laptop",
+     "name": "HP 15-fd0176TU Intel Core i3 13th Gen 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 82000,
+     "new": 86000,
+     "diff": 4000,
+     "pct": 4.878048780487805
+    },
+    {
+     "id": "hp-15-fd0808tu-intel-core-i3-1315u-15-6-inch-fhd-laptop",
+     "name": "HP 15-fd0808TU Intel Core i3 1315U 15.6 Inch FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 80500,
+     "new": 83000,
+     "diff": 2500,
+     "pct": 3.1055900621118013
+    },
+    {
+     "id": "lenovo-yoga-7-2-in-1-14iml9-core-ultra-7-14-oled-touch-laptop",
+     "name": "Lenovo Yoga 7 2-in-1 14IML9 Core Ultra 7 14\" OLED Touch Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "eerna",
+     "old": 159000,
+     "new": 160000,
+     "diff": 1000,
+     "pct": 0.628930817610063
+    }
+   ],
+   "n_dn": 0,
+   "n_up": 3,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "asus-rog-zephyrus-g16-gu605cr-core-ultra-9-285h-rtx-5070-ti-graphics-16-2-5k-wqx",
+     "name": "Asus ROG Zephyrus G16 GU605CR Core Ultra 9 285H RTX 5070 Ti Graphics 16\" 2.5K WQXGA Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 385000,
+     "los": "computervision",
+     "hi": 499000,
+     "his": "startech",
+     "diff": 114000,
+     "n": 2
+    },
+    {
+     "id": "acer-predator-helios-neo-16-ai-ph16-73-core-ultra-9-275hx-rtx-5090-24gb-graphics",
+     "name": "Acer Predator Helios Neo 16 AI-PH16-73 Core Ultra 9 275HX RTX 5090 24GB Graphics 32GB DDR5 RAM 16 Inch OLED Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 610000,
+     "los": "startech",
+     "hi": 660000,
+     "his": "bme",
+     "diff": 50000,
+     "n": 2
+    },
+    {
+     "id": "msi-prestige-13-ai-ukiyoe-edition-a2vmg-core-ultra-9-288v-32gb-ram-2tb-ssd-13-3-inch",
+     "name": "MSI Prestige 13 AI+ Ukiyoe Edition A2VMG Core Ultra 9 288V 32GB RAM 2TB SSD 13.3 Inch 2.8K OLED Laptop with Copilot+ PC",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 310000,
+     "los": "startech",
+     "hi": 360000,
+     "his": "pqs",
+     "diff": 50000,
+     "n": 3
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-7-255hx-rtx-5050-8gb-gddr7",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 7 255HX RTX 5050 8GB GDDR7 Graphics 16 Inch Gaming Laptop",
+     "cat_name": "ল্যাপটপ",
+     "lo": 278000,
+     "los": "smartbd",
+     "hi": 320000,
+     "his": "pqs",
+     "diff": 42000,
+     "n": 4
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-9-275hx-rtx-5070-8gb-graphi",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 9 275HX RTX 5070 8GB Graphics 16 Inch OLED Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 305000,
+     "los": "startech",
+     "hi": 340000,
+     "his": "bme",
+     "diff": 35000,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "key": "graphics-card",
+   "name": "গ্রাফিক্স কার্ড",
+   "dn": [
+    {
+     "id": "gigabyte-geforce-rtx-5070-ti-windforce-oc-sff-16g-gddr7-graphics-card",
+     "name": "Gigabyte GeForce RTX 5070 Ti WINDFORCE OC SFF 16G GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 188000,
+     "new": 184000,
+     "diff": -4000,
+     "pct": -2.127659574468085
+    },
+    {
+     "id": "unika-radeon-rx-580-blizzards-8gd5-v2-graphics-card",
+     "name": "Unika Radeon RX 580 BLIZZARDS 8GD5 V2 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 16999,
+     "new": 16499,
+     "diff": -500,
+     "pct": -2.941349491146538
+    }
+   ],
+   "up": [
+    {
+     "id": "gigabyte-geforce-rtx-5070-gaming-oc-12g-gddr7-graphics-card",
+     "name": "GIGABYTE GeForce RTX­­ 5070 GAMING OC 12G GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 128000,
+     "new": 148000,
+     "diff": 20000,
+     "pct": 15.625
+    },
+    {
+     "id": "gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-graphics-card",
+     "name": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 129000,
+     "new": 147000,
+     "diff": 18000,
+     "pct": 13.953488372093023
+    },
+    {
+     "id": "gigabyte-geforce-rtx-3050-windforce-oc-8gb-gddr6-graphics-card",
+     "name": "GIGABYTE GeForce RTX 3050 WINDFORCE OC 8GB GDDR6 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 42499,
+     "new": 48900,
+     "diff": 6401,
+     "pct": 15.061530859549638
+    },
+    {
+     "id": "gigabyte-geforce-rtx-5070-ti-gaming-oc-16g-graphics-card",
+     "name": "Gigabyte GeForce RTX 5070 Ti GAMING OC 16G Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 185000,
+     "new": 189000,
+     "diff": 4000,
+     "pct": 2.1621621621621623
+    },
+    {
+     "id": "gigabyte-geforce-rtx-5060-oc-low-profile-8gb-gddr7-graphics-card",
+     "name": "GIGABYTE GeForce RTX 5060 OC Low Profile 8GB GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 65000,
+     "new": 68000,
+     "diff": 3000,
+     "pct": 4.615384615384616
+    },
+    {
+     "id": "msi-geforce-rtx-5060-ventus-2x-oc-8gb-gddr7-graphics-card",
+     "name": "MSI GeForce RTX 5060 VENTUS 2X OC 8GB GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 66000,
+     "new": 69000,
+     "diff": 3000,
+     "pct": 4.545454545454546
+    },
+    {
+     "id": "gigabyte-geforce-rtx-3050-windforce-v2-8g-gddr6-graphics-card",
+     "name": "GIGABYTE GeForce RTX 3050 WINDFORCE V2 8G GDDR6 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 47500,
+     "new": 49500,
+     "diff": 2000,
+     "pct": 4.2105263157894735
+    }
+   ],
+   "n_dn": 2,
+   "n_up": 7,
+   "new": [
+    {
+     "id": "gigabyte-geforce-rtx-4070-ti-eagle-oc-12g",
+     "name": "Gigabyte GeForce RTX 4070 Ti EAGLE OC 12G",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "price": 130000,
+     "store": "smartbd",
+     "n": 1
+    },
+    {
+     "id": "gigabyte-geforce-rtx-3050-windforce-oc-6g-6gb-gddr6-graphics-card",
+     "name": "GIGABYTE GeForce RTX 3050 WINDFORCE OC 6G 6GB GDDR6 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "price": 44000,
+     "store": "creatus",
+     "n": 1
+    }
+   ],
+   "n_new": 2,
+   "gaps": [
+    {
+     "id": "zotac-gaming-geforce-rtx-5080-amp-extreme-infinity-16gb-gddr7-graphics-card",
+     "name": "ZOTAC GAMING GeForce RTX 5080 AMP Extreme INFINITY 16GB GDDR7 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 254500,
+     "los": "creatus",
+     "hi": 289900,
+     "his": "startech",
+     "diff": 35400,
+     "n": 3
+    },
+    {
+     "id": "zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-graphics-card",
+     "name": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 250900,
+     "los": "creatus",
+     "hi": 285900,
+     "his": "startech",
+     "diff": 35000,
+     "n": 3
+    },
+    {
+     "id": "pny-geforce-rtx-5070-ti-epic-x-argb-oc-triple-fan-16gb-gddr7-graphic-card",
+     "name": "PNY GeForce RTX 5070 Ti Epic-X ARGB OC Triple Fan 16GB GDDR7 Graphic Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 165000,
+     "los": "creatus",
+     "hi": 199900,
+     "his": "startech",
+     "diff": 34900,
+     "n": 3
+    },
+    {
+     "id": "gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-graphics-card",
+     "name": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G GDDR7 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 120000,
+     "los": "smartbd",
+     "hi": 147000,
+     "his": "creatus",
+     "diff": 27000,
+     "n": 3
+    },
+    {
+     "id": "asus-prime-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-graphics-card",
+     "name": "ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 169000,
+     "los": "bme",
+     "hi": 191000,
+     "his": "pqs",
+     "diff": 22000,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "key": "mobile",
+   "name": "মোবাইল",
+   "dn": [],
+   "up": [],
+   "n_dn": 0,
+   "n_up": 0,
+   "new": [
+    {
+     "id": "xtra-x1",
+     "name": "XTRA X1",
+     "cat_name": "ফিচার ফোন",
+     "price": 2099,
+     "store": "startech",
+     "n": 1
+    }
+   ],
+   "n_new": 1,
+   "gaps": []
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"দিনের বাজার · ২ ডিসেম্বর ২০২৬\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">দিনের বাজার · ২ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">১৭ দোকান</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"42\">৪২</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের দামের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"104\">১০৪</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের দামের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#c97a12\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#c97a12\" data-n=\"25\">২৫</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">নতুন প্রোডাক্ট</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">২ ডিসেম্বর দোকানে এসেছে</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">TCL 75C6KS 75-Inch Mini LED 4K Google TV</text><text x=\"70\" y=\"536\" class=\"sm\">টিভি · Apple Gadgets · ৳২১৫,৯৯০ → ৳১৬৯,৪২৮</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳৪৬,৫৬২ (২২%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">Sony Alpha 7C Compact Mirrorless Full-frame…</text><text x=\"70\" y=\"624\" class=\"sm\">ডিএসএলআর ও মিররলেস · Star Tech · ৳১৩৫,০০০ → ৳১২৯,০০০</text><rect x=\"70\" y=\"636\" width=\"72\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"156\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳৬,০০০ (৪.৪%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">Smart FlaireSuite AIO Core i5 12th Gen 23.8…</text><text x=\"70\" y=\"712\" class=\"sm\">অল-ইন-ওয়ান পিসি · Star Tech · ৳৭৫,০০০ → ৳৭০,০০০</text><rect x=\"70\" y=\"724\" width=\"60\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"144\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳৫,০০০ (৬.৭%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">GIGABYTE GeForce RTX­­ 5070 GAMING OC 12G G…</text><text x=\"70\" y=\"880\" class=\"sm\">গ্রাফিক্স কার্ড · Creatus · ৳১২৮,০০০ → ৳১৪৮,০০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳২০,০০০ (১৬%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">Gigabyte GeForce RTX 5070 WINDFORCE OC SFF…</text><text x=\"70\" y=\"968\" class=\"sm\">গ্রাফিক্স কার্ড · Creatus · ৳১২৯,০০০ → ৳১৪৭,০০০</text><rect x=\"70\" y=\"980\" width=\"504\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"588\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳১৮,০০০ (১৪%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">Seagate SkyHawk AI 8TB 3.5 Inch SATA 7200RP…</text><text x=\"70\" y=\"1056\" class=\"sm\">হার্ডডিস্ক · Creatus · ৳৪৯,৯৯৯ → ৳৬৫,৯৯৯</text><rect x=\"70\" y=\"1068\" width=\"448\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"532\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳১৬,০০০ (৩২%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">দিনের ধারা: সবচেয়ে বেশি নড়াচড়া গ্রাফিক্স কার্ড-এ</text><text x=\"110\" y=\"1220\" class=\"sm\">গ্রাফিক্স কার্ড: ২টির দাম কমেছে, ৭টির বেড়েছে</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ২ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">দিনের বাজার · ২ ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">৪২টির দাম কমেছে, ১০৪টির বেড়েছে</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">সবচেয়ে বেশি নড়াচড়া গ্রাফিক্স কার্ড-এ</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৪২</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">১০৪</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#c97a12\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">২৫</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">নতুন প্রোডাক্ট</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "গ্রাফিক্স কার্ড কিনতে চাইলে: ২ ডিসেম্বর এখানে দাম সবচেয়ে বেশি বদলেছে। তালিকা দেখে নিন, আর কেনার আগে প্রোডাক্ট পাতায় সব দোকানের দাম মিলিয়ে নিন।",
+  "দাম কমার অপেক্ষায় থাকলে: প্রোডাক্ট পাতায় \"দাম কমলে জানান\" চালু রাখুন।",
+  "একই প্রোডাক্ট দোকানভেদে আলাদা দামে বিক্রি হয়। কেনার আগে প্রোডাক্ট পাতায় আজকের দাম মিলিয়ে নিন।"
+ ],
+ "label": "দিনের বাজার",
+ "created": "2026-12-02"
+}
