@@ -1,131 +1,61 @@
 {
- "date": "2026-12-01",
- "scraped_at": "2026-12-01T02:00+06:00",
+ "date": "2026-12-02",
+ "scraped_at": "2026-12-02T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32351,
+   "items": 32336,
    "errors": [],
-   "seconds": 1886,
+   "seconds": 1872,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
-   "items": 1118,
+   "items": 1119,
    "errors": [],
-   "seconds": 1452,
+   "seconds": 1464,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 298,
+   "seconds": 290,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
-   "items": 80,
-   "errors": [
-    "tablet: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/tablet-pc?page=5); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
-   ],
-   "seconds": 28,
-   "failed_cats": [
-    "tablet",
-    "gaming-laptop",
-    "laptop",
-    "laptop-bag",
-    "gaming-pc",
-    "all-in-one-pc",
-    "desktop-pc",
-    "processor",
-    "motherboard",
-    "graphics-card",
-    "desktop-ram",
-    "laptop-ram",
-    "portable-ssd",
-    "ssd",
-    "portable-hdd",
-    "hdd",
-    "power-supply",
-    "casing",
-    "cpu-cooler",
-    "casing-fan",
-    "laptop-accessories",
-    "monitor-arm",
-    "gaming-monitor",
-    "monitor-all",
-    "keyboard",
-    "mouse",
-    "mouse-pad",
-    "headphone",
-    "webcam",
-    "microphone",
-    "speaker",
-    "bluetooth-speaker",
-    "soundbar",
-    "pen-drive",
-    "memory-card",
-    "card-reader",
-    "enclosure",
-    "capture-card",
-    "power-strip",
-    "thermal-paste",
-    "smart-watch",
-    "earbuds",
-    "earphone",
-    "power-bank",
-    "drone",
-    "gimbal",
-    "gamepad",
-    "gaming-chair",
-    "router",
-    "network-switch",
-    "lan-card",
-    "ip-camera",
-    "cc-camera",
-    "dvr-nvr",
-    "printer",
-    "scanner",
-    "photocopier",
-    "projector",
-    "telephone",
-    "calculator",
-    "ups",
-    "voltage-stabilizer",
-    "server",
-    "os-office",
-    "antivirus",
-    "tv",
-    "ac"
-   ]
+   "items": 4033,
+   "errors": [],
+   "seconds": 1265,
+   "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 635,
+   "seconds": 652,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 488,
+   "seconds": 495,
    "failed_cats": []
   },
   "walton": {
    "enabled": true,
    "items": 251,
    "errors": [],
-   "seconds": 21,
+   "seconds": 19,
    "failed_cats": []
   },
   "minister": {
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 736,
+   "seconds": 685,
    "failed_cats": []
   },
   "ryans": {
@@ -400,16 +330,16 @@
   },
   "diamu": {
    "enabled": true,
-   "items": 1886,
+   "items": 1887,
    "errors": [],
-   "seconds": 670,
+   "seconds": 607,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 139,
+   "seconds": 142,
    "failed_cats": []
   },
   "computervision": {
@@ -418,34 +348,34 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3043,
+   "seconds": 3163,
    "failed_cats": [],
-   "matched": 6936,
+   "matched": 6937,
    "scraped": 9736
   },
   "eerna": {
    "enabled": true,
-   "items": 4583,
+   "items": 5179,
    "errors": [],
-   "seconds": 2326,
+   "seconds": 2470,
    "failed_cats": [],
-   "matched": 2984,
-   "scraped": 4494
+   "matched": 3259,
+   "scraped": 5133
   },
   "pqs": {
    "enabled": true,
    "items": 11550,
    "errors": [],
-   "seconds": 1431,
+   "seconds": 1423,
    "failed_cats": [],
-   "matched": 7459,
+   "matched": 7461,
    "scraped": 11480
   },
   "bme": {
    "enabled": true,
    "items": 9322,
    "errors": [],
-   "seconds": 2355,
+   "seconds": 2290,
    "failed_cats": [],
    "matched": 4021,
    "scraped": 9322
@@ -454,7 +384,7 @@
    "enabled": true,
    "items": 1202,
    "errors": [],
-   "seconds": 405,
+   "seconds": 431,
    "failed_cats": [],
    "matched": 802,
    "scraped": 1200
