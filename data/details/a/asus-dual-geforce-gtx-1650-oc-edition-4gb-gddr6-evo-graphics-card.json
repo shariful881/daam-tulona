@@ -1,0 +1,54 @@
+{
+ "specs": {
+  "General Information": {
+   "BUS Type": "PCI Express 3.0",
+   "CUDA Cores (Nvidia)": "896",
+   "HDCP": "Yes (2.2)",
+   "Memory Clock": "12 Gbps",
+   "MEMORY INTERFACE": "128-bit"
+  },
+  "Core Clock": {
+   "OC mode": "1650 MHz(Boost Clock)",
+   "Default mode": "1620 MHz(Boost Clock)"
+  },
+  "Main Features": {
+   "Type": "GDDR6",
+   "Size": "4GB",
+   "Resolution": "Digital Max Resolution 7680 x 4320"
+  },
+  "Power Specifications": {
+   "Connectors": "1 x 6-pin",
+   "Recommended PSU": "300W"
+  },
+  "Display Option": {
+   "Multi Display": "3"
+  },
+  "Application Programming Interfaces": {
+   "OpenGL": "4.6"
+  },
+  "Connectivity": {
+   "HDMI": "Yes x 1 (Native) (HDMI 2.0b)",
+   "Display Port": "Yes x 1 (DisplayPort 1.4)"
+  },
+  "Physical Specification": {
+   "Dimensions": "21.2 x 12.1 x 4 cm\n8.3 x 4.8 x 1.6 inches"
+  },
+  "Warranty Information": {
+   "Warranty": "03 years"
+  },
+  "Image": {
+   "Model": "GeForce GTX 1650 OC Edition 4GB GDDR6 EVO"
+  }
+ },
+ "key_features": [
+  "OC mode: 1650 MHz(Boost Clock)",
+  "Default mode: 1620 MHz(Boost Clock)",
+  "Memory: 4GB GDDR6",
+  "Output: 1x HDMI 2.0b, 1x DisplayPort 1.4a"
+ ],
+ "model": "GeForce GTX 1650 OC Edition 4GB GDDR6 EVO",
+ "warranty": "03 years",
+ "fetched": "2026-12-03T09:08+06:00",
+ "source": "https://www.creatus.com.bd/asus-dual-gtx-1650-oc-edition-4gb-gddr6-evo-graphics-card",
+ "store": "creatus"
+}
