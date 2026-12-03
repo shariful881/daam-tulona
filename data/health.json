@@ -1,47 +1,47 @@
 {
- "date": "2026-12-03",
- "scraped_at": "2026-12-03T02:00+06:00",
+ "date": "2026-12-04",
+ "scraped_at": "2026-12-04T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32360,
+   "items": 32209,
    "errors": [],
-   "seconds": 1827,
+   "seconds": 1845,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
-   "items": 1119,
+   "items": 1118,
    "errors": [],
-   "seconds": 1431,
+   "seconds": 1442,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 289,
+   "seconds": 300,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
    "items": 4033,
    "errors": [],
-   "seconds": 1398,
+   "seconds": 1257,
    "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 664,
+   "seconds": 644,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 495,
+   "seconds": 502,
    "failed_cats": []
   },
   "walton": {
@@ -55,7 +55,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 719,
+   "seconds": 710,
    "failed_cats": []
   },
   "ryans": {
@@ -332,14 +332,14 @@
    "enabled": true,
    "items": 1865,
    "errors": [],
-   "seconds": 660,
+   "seconds": 595,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 136,
+   "seconds": 147,
    "failed_cats": []
   },
   "computervision": {
@@ -348,48 +348,46 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3181,
+   "seconds": 3198,
    "failed_cats": [],
    "matched": 6914,
    "scraped": 9736
   },
   "eerna": {
    "enabled": true,
-   "items": 4090,
+   "items": 3991,
    "errors": [],
-   "seconds": 1946,
+   "seconds": 1908,
    "failed_cats": [],
-   "matched": 2740,
-   "scraped": 4053
+   "matched": 2504,
+   "scraped": 3909
   },
   "pqs": {
    "enabled": true,
-   "items": 9066,
-   "errors": [
-    "https://www.pqs.com.bd/accessories: HTTPError: 525 Server Error: <none> for url: https://www.pqs.com.bd/accessories?page=9"
-   ],
-   "seconds": 1105,
+   "items": 11564,
+   "errors": [],
+   "seconds": 1410,
    "failed_cats": [],
-   "matched": 5766,
-   "scraped": 9064
+   "matched": 7469,
+   "scraped": 11497
   },
   "bme": {
    "enabled": true,
-   "items": 9322,
+   "items": 9334,
    "errors": [],
-   "seconds": 2326,
+   "seconds": 2391,
    "failed_cats": [],
-   "matched": 4021,
-   "scraped": 9322
+   "matched": 4026,
+   "scraped": 9334
   },
   "selltech": {
    "enabled": true,
-   "items": 1202,
+   "items": 1204,
    "errors": [],
-   "seconds": 413,
+   "seconds": 415,
    "failed_cats": [],
    "matched": 801,
-   "scraped": 1200
+   "scraped": 1202
   }
  }
 }
