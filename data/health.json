@@ -1,19 +1,19 @@
 {
  "date": "2026-12-04",
- "scraped_at": "2026-12-04T02:00+06:00",
+ "scraped_at": "2026-12-04T03:20+06:00",
  "stores": {
   "startech": {
    "enabled": true,
    "items": 32209,
    "errors": [],
-   "seconds": 1845,
+   "seconds": 1839,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1442,
+   "seconds": 1427,
    "failed_cats": []
   },
   "pchouse": {
@@ -27,21 +27,21 @@
    "enabled": true,
    "items": 4033,
    "errors": [],
-   "seconds": 1257,
+   "seconds": 1252,
    "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 644,
+   "seconds": 645,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 502,
+   "seconds": 489,
    "failed_cats": []
   },
   "walton": {
@@ -55,7 +55,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 710,
+   "seconds": 686,
    "failed_cats": []
   },
   "ryans": {
@@ -332,14 +332,14 @@
    "enabled": true,
    "items": 1865,
    "errors": [],
-   "seconds": 595,
+   "seconds": 599,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 147,
+   "seconds": 145,
    "failed_cats": []
   },
   "computervision": {
@@ -348,25 +348,25 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3198,
+   "seconds": 3161,
    "failed_cats": [],
-   "matched": 6914,
+   "matched": 6898,
    "scraped": 9736
   },
   "eerna": {
    "enabled": true,
-   "items": 3991,
+   "items": 4592,
    "errors": [],
-   "seconds": 1908,
+   "seconds": 2155,
    "failed_cats": [],
-   "matched": 2504,
-   "scraped": 3909
+   "matched": 3294,
+   "scraped": 4502
   },
   "pqs": {
    "enabled": true,
    "items": 11564,
    "errors": [],
-   "seconds": 1410,
+   "seconds": 1411,
    "failed_cats": [],
    "matched": 7469,
    "scraped": 11497
@@ -375,18 +375,18 @@
    "enabled": true,
    "items": 9334,
    "errors": [],
-   "seconds": 2391,
+   "seconds": 2439,
    "failed_cats": [],
-   "matched": 4026,
+   "matched": 4025,
    "scraped": 9334
   },
   "selltech": {
    "enabled": true,
    "items": 1204,
    "errors": [],
-   "seconds": 415,
+   "seconds": 431,
    "failed_cats": [],
-   "matched": 801,
+   "matched": 786,
    "scraped": 1202
   }
  }
