@@ -1,47 +1,118 @@
 {
- "date": "2026-12-04",
- "scraped_at": "2026-12-04T03:20+06:00",
+ "date": "2026-12-05",
+ "scraped_at": "2026-12-05T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32209,
+   "items": 32215,
    "errors": [],
-   "seconds": 1839,
+   "seconds": 1851,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1427,
+   "seconds": 1440,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 300,
+   "seconds": 285,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
    "items": 4033,
-   "errors": [],
-   "seconds": 1252,
-   "failed_cats": []
+   "errors": [
+    "tablet: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/tablet-pc?page=2); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
+   ],
+   "seconds": 7,
+   "failed_cats": [
+    "tablet",
+    "gaming-laptop",
+    "laptop",
+    "laptop-bag",
+    "gaming-pc",
+    "all-in-one-pc",
+    "desktop-pc",
+    "processor",
+    "motherboard",
+    "graphics-card",
+    "desktop-ram",
+    "laptop-ram",
+    "portable-ssd",
+    "ssd",
+    "portable-hdd",
+    "hdd",
+    "power-supply",
+    "casing",
+    "cpu-cooler",
+    "casing-fan",
+    "laptop-accessories",
+    "monitor-arm",
+    "gaming-monitor",
+    "monitor-all",
+    "keyboard",
+    "mouse",
+    "mouse-pad",
+    "headphone",
+    "webcam",
+    "microphone",
+    "speaker",
+    "bluetooth-speaker",
+    "soundbar",
+    "pen-drive",
+    "memory-card",
+    "card-reader",
+    "enclosure",
+    "capture-card",
+    "power-strip",
+    "thermal-paste",
+    "smart-watch",
+    "earbuds",
+    "earphone",
+    "power-bank",
+    "drone",
+    "gimbal",
+    "gamepad",
+    "gaming-chair",
+    "router",
+    "network-switch",
+    "lan-card",
+    "ip-camera",
+    "cc-camera",
+    "dvr-nvr",
+    "printer",
+    "scanner",
+    "photocopier",
+    "projector",
+    "telephone",
+    "calculator",
+    "ups",
+    "voltage-stabilizer",
+    "server",
+    "os-office",
+    "antivirus",
+    "tv",
+    "ac"
+   ],
+   "partial_fail": "আজ 20টি, আগের রানে 4033টি — আগের দাম রাখা হয়েছে"
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 645,
+   "seconds": 640,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 489,
+   "seconds": 506,
    "failed_cats": []
   },
   "walton": {
@@ -332,14 +403,14 @@
    "enabled": true,
    "items": 1865,
    "errors": [],
-   "seconds": 599,
+   "seconds": 648,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 145,
+   "seconds": 136,
    "failed_cats": []
   },
   "computervision": {
@@ -348,34 +419,34 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3161,
+   "seconds": 3158,
    "failed_cats": [],
    "matched": 6898,
    "scraped": 9736
   },
   "eerna": {
    "enabled": true,
-   "items": 4592,
+   "items": 3352,
    "errors": [],
-   "seconds": 2155,
+   "seconds": 1437,
    "failed_cats": [],
-   "matched": 3294,
-   "scraped": 4502
+   "matched": 2009,
+   "scraped": 3303
   },
   "pqs": {
    "enabled": true,
-   "items": 11564,
+   "items": 11573,
    "errors": [],
-   "seconds": 1411,
+   "seconds": 1397,
    "failed_cats": [],
-   "matched": 7469,
-   "scraped": 11497
+   "matched": 7461,
+   "scraped": 11483
   },
   "bme": {
    "enabled": true,
    "items": 9334,
    "errors": [],
-   "seconds": 2439,
+   "seconds": 2385,
    "failed_cats": [],
    "matched": 4025,
    "scraped": 9334
@@ -384,7 +455,7 @@
    "enabled": true,
    "items": 1204,
    "errors": [],
-   "seconds": 431,
+   "seconds": 411,
    "failed_cats": [],
    "matched": 786,
    "scraped": 1202
