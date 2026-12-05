@@ -56,13 +56,6 @@
   "b_name": "TEAM T-FORCE DELTA RGB 32GB 6000MHz DDR5 Gaming Desktop RAM White"
  },
  {
-  "a": "netac-sa500-128gb-2-5-inch-sataiii-ssd",
-  "b": "netac-sa500-128gb-2-5-sataiii-ssd",
-  "score": 1.0,
-  "a_name": "Netac SA500 128GB 2.5-inch SATAIII SSD",
-  "b_name": "Netac SA500 128GB 2.5\" SATAIII SSD"
- },
- {
   "a": "netac-n535s-120gb-2-5-inch-sataiii-ssd",
   "b": "netac-n535s-120gb-2-5-sataiii-ssd",
   "score": 1.0,
@@ -75,6 +68,20 @@
   "score": 1.0,
   "a_name": "Netac SA500 120GB 2.5-inch SATAIII SSD",
   "b_name": "Netac SA500 120GB 2.5\" SATAIII SSD"
+ },
+ {
+  "a": "netac-sa500-128gb-2-5-inch-sataiii-ssd",
+  "b": "netac-sa500-128gb-2-5-sataiii-ssd",
+  "score": 1.0,
+  "a_name": "Netac SA500 128GB 2.5-inch SATAIII SSD",
+  "b_name": "Netac SA500 128GB 2.5\" SATAIII SSD"
+ },
+ {
+  "a": "miphi-mp100-256gb-2-5-sata-iii-ssd",
+  "b": "miphi-mp100-256gb-2-5-inch-sata-iii-ssd",
+  "score": 1.0,
+  "a_name": "MiPhi MP100 256GB 2.5'' SATA III SSD",
+  "b_name": "MiPhi MP100 256GB 2.5 Inch SATA III SSD"
  },
  {
   "a": "netac-sa500-240gb-2-5-inch-sataiii-ssd",
@@ -105,11 +112,11 @@
   "b_name": "OSCOO OS002 256GB 2.5 Inch SATA III SSD"
  },
  {
-  "a": "miphi-mp100-256gb-2-5-sata-iii-ssd",
-  "b": "miphi-mp100-256gb-2-5-inch-sata-iii-ssd",
+  "a": "miphi-mp100-512gb-2-5-sata-iii-ssd",
+  "b": "miphi-mp100-512gb-2-5-inch-sata-iii-ssd",
   "score": 1.0,
-  "a_name": "MiPhi MP100 256GB 2.5'' SATA III SSD",
-  "b_name": "MiPhi MP100 256GB 2.5 Inch SATA III SSD"
+  "a_name": "MiPhi MP100 512GB 2.5'' SATA III SSD",
+  "b_name": "MiPhi MP100 512GB 2.5 Inch SATA III SSD"
  },
  {
   "a": "oscoo-os002-512gb-2-5-sata-iii-ssd",
@@ -117,13 +124,6 @@
   "score": 1.0,
   "a_name": "OSCOO OS002 512GB 2.5'' SATA III SSD",
   "b_name": "OSCOO OS002 512GB 2.5 Inch SATA III SSD"
- },
- {
-  "a": "miphi-mp100-512gb-2-5-sata-iii-ssd",
-  "b": "miphi-mp100-512gb-2-5-inch-sata-iii-ssd",
-  "score": 1.0,
-  "a_name": "MiPhi MP100 512GB 2.5'' SATA III SSD",
-  "b_name": "MiPhi MP100 512GB 2.5 Inch SATA III SSD"
  },
  {
   "a": "oscoo-os002-1tb-2-5-sata-iii-ssd",
@@ -238,27 +238,6 @@
   "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Red Switch) Saturn Stellar Edition Mechanical Gaming Keyboard"
  },
  {
-  "a": "pc-power-k82-rgb-wired-blue-switch-dark-blue-mechanical-gaming-keyboard",
-  "b": "pc-power-k82-rgb-wired-mechanical-keyboard-dark-blue-blue-switch",
-  "score": 1.0,
-  "a_name": "Pc Power K82 RGB Wired (Blue Switch) Dark Blue Mechanical Gaming Keyboard",
-  "b_name": "PC Power K82 RGB Wired Mechanical Keyboard - Dark Blue (Blue Switch)"
- },
- {
-  "a": "pc-power-k82-rgb-wired-blue-switch-dark-blue-mechanical-gaming-keyboard",
-  "b": "pc-power-k82-rgb-wired-mechanical-keyboard-dark-blue-red-switch",
-  "score": 1.0,
-  "a_name": "Pc Power K82 RGB Wired (Blue Switch) Dark Blue Mechanical Gaming Keyboard",
-  "b_name": "PC Power K82 RGB Wired Mechanical Keyboard - Dark Blue (Red Switch)"
- },
- {
-  "a": "t-wolf-t60-60-wired-rgb-mechanical-gaming-keyboard",
-  "b": "t-wolf-t60-60-wired-rgb-gaming-mechanical-keyboard",
-  "score": 1.0,
-  "a_name": "T-Wolf T60 60% Wired RGB Mechanical Gaming Keyboard",
-  "b_name": "T-Wolf T60 60% Wired RGB Gaming Mechanical Keyboard"
- },
- {
   "a": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo",
   "b": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo-black",
   "score": 1.0,
@@ -271,6 +250,13 @@
   "score": 1.0,
   "a_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo",
   "b_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo (White)"
+ },
+ {
+  "a": "t-wolf-t60-60-wired-rgb-mechanical-gaming-keyboard",
+  "b": "t-wolf-t60-60-wired-rgb-gaming-mechanical-keyboard",
+  "score": 1.0,
+  "a_name": "T-Wolf T60 60% Wired RGB Mechanical Gaming Keyboard",
+  "b_name": "T-Wolf T60 60% Wired RGB Gaming Mechanical Keyboard"
  },
  {
   "a": "mofii-geezer-g7-mixed-tri-mode-mechanical-gaming-keyboard",
@@ -292,6 +278,20 @@
   "score": 1.0,
   "a_name": "Mofii Geezer G7 Mixed Tri Mode Mechanical Gaming Keyboard",
   "b_name": "Mofii Geezer G7 Mixed Tri-Mode Mechanical Gaming Keyboard - (Orange)"
+ },
+ {
+  "a": "pc-power-k82-rgb-wired-blue-switch-dark-blue-mechanical-gaming-keyboard",
+  "b": "pc-power-k82-rgb-wired-mechanical-keyboard-dark-blue-blue-switch",
+  "score": 1.0,
+  "a_name": "Pc Power K82 RGB Wired (Blue Switch) Dark Blue Mechanical Gaming Keyboard",
+  "b_name": "PC Power K82 RGB Wired Mechanical Keyboard - Dark Blue (Blue Switch)"
+ },
+ {
+  "a": "pc-power-k82-rgb-wired-blue-switch-dark-blue-mechanical-gaming-keyboard",
+  "b": "pc-power-k82-rgb-wired-mechanical-keyboard-dark-blue-red-switch",
+  "score": 1.0,
+  "a_name": "Pc Power K82 RGB Wired (Blue Switch) Dark Blue Mechanical Gaming Keyboard",
+  "b_name": "PC Power K82 RGB Wired Mechanical Keyboard - Dark Blue (Red Switch)"
  },
  {
   "a": "xo-kb12-dual-mode-wireless-keyboard",
@@ -327,62 +327,6 @@
   "score": 1.0,
   "a_name": "XO KB12 Dual Mode Wireless Keyboard",
   "b_name": "XO KB12 Dual Mode Wireless Keyboard (Yellow)"
- },
- {
-  "a": "pc-power-obsidian-pgm-p7-bluetooth-mouse",
-  "b": "pc-power-obsidian-pgm-p7-bluetooth-mouse-black",
-  "score": 1.0,
-  "a_name": "Pc Power OBSIDIAN PGM-P7 Bluetooth Mouse",
-  "b_name": "PC Power OBSIDIAN PGM-P7 Bluetooth Mouse (Black)"
- },
- {
-  "a": "pc-power-obsidian-pgm-p7-bluetooth-mouse",
-  "b": "pc-power-obsidian-pgm-p7-bluetooth-mouse-white",
-  "score": 1.0,
-  "a_name": "Pc Power OBSIDIAN PGM-P7 Bluetooth Mouse",
-  "b_name": "PC Power OBSIDIAN PGM-P7 Bluetooth Mouse (White)"
- },
- {
-  "a": "a4tech-g3-200n-v-track-wireless-mouse",
-  "b": "a4tech-g3-200n-v-track-wireless-mouse-black-blue",
-  "score": 1.0,
-  "a_name": "A4TECH G3-200N V-TRACK Wireless Mouse",
-  "b_name": "A4TECH G3-200N V-TRACK Wireless Mouse (Black Blue)"
- },
- {
-  "a": "logitech-signature-m650-wireless-mouse",
-  "b": "logitech-signature-m650-wireless-mouse-off-white",
-  "score": 1.0,
-  "a_name": "Logitech Signature M650 Wireless Mouse",
-  "b_name": "Logitech Signature M650 Wireless Mouse (Off White)"
- },
- {
-  "a": "logitech-signature-m650-wireless-mouse",
-  "b": "logitech-m650-signature-wireless-mouse",
-  "score": 1.0,
-  "a_name": "Logitech Signature M650 Wireless Mouse",
-  "b_name": "Logitech M650 Signature wireless Mouse"
- },
- {
-  "a": "logitech-signature-m650-wireless-mouse",
-  "b": "logitech-m650-signature-wireless-mouse-pink",
-  "score": 1.0,
-  "a_name": "Logitech Signature M650 Wireless Mouse",
-  "b_name": "Logitech M650 Signature wireless Mouse (PINK)"
- },
- {
-  "a": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse",
-  "b": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse-black",
-  "score": 1.0,
-  "a_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse",
-  "b_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse (Black)"
- },
- {
-  "a": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse",
-  "b": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse-white",
-  "score": 1.0,
-  "a_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse",
-  "b_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse (White)"
  },
  {
   "a": "ajazz-aj039-v2-wired-gaming-mouse",
@@ -432,6 +376,55 @@
   "score": 1.0,
   "a_name": "Fantech GO W193D Dual Mode Wireless Mouse",
   "b_name": "Fantech GO W193D Dual Mode Wireless Mouse (Red)"
+ },
+ {
+  "a": "pc-power-obsidian-pgm-p7-bluetooth-mouse",
+  "b": "pc-power-obsidian-pgm-p7-bluetooth-mouse-black",
+  "score": 1.0,
+  "a_name": "Pc Power OBSIDIAN PGM-P7 Bluetooth Mouse",
+  "b_name": "PC Power OBSIDIAN PGM-P7 Bluetooth Mouse (Black)"
+ },
+ {
+  "a": "pc-power-obsidian-pgm-p7-bluetooth-mouse",
+  "b": "pc-power-obsidian-pgm-p7-bluetooth-mouse-white",
+  "score": 1.0,
+  "a_name": "Pc Power OBSIDIAN PGM-P7 Bluetooth Mouse",
+  "b_name": "PC Power OBSIDIAN PGM-P7 Bluetooth Mouse (White)"
+ },
+ {
+  "a": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse",
+  "b": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse-black",
+  "score": 1.0,
+  "a_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse",
+  "b_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse (Black)"
+ },
+ {
+  "a": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse",
+  "b": "logitech-g304-x-superlight-lightspeed-wireless-gaming-mouse-white",
+  "score": 1.0,
+  "a_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse",
+  "b_name": "Logitech G304 X SUPERLIGHT LIGHTSPEED Wireless Gaming Mouse (White)"
+ },
+ {
+  "a": "logitech-signature-m650-wireless-mouse",
+  "b": "logitech-signature-m650-wireless-mouse-off-white",
+  "score": 1.0,
+  "a_name": "Logitech Signature M650 Wireless Mouse",
+  "b_name": "Logitech Signature M650 Wireless Mouse (Off White)"
+ },
+ {
+  "a": "logitech-signature-m650-wireless-mouse",
+  "b": "logitech-m650-signature-wireless-mouse",
+  "score": 1.0,
+  "a_name": "Logitech Signature M650 Wireless Mouse",
+  "b_name": "Logitech M650 Signature wireless Mouse"
+ },
+ {
+  "a": "logitech-signature-m650-wireless-mouse",
+  "b": "logitech-m650-signature-wireless-mouse-pink",
+  "score": 1.0,
+  "a_name": "Logitech Signature M650 Wireless Mouse",
+  "b_name": "Logitech M650 Signature wireless Mouse (PINK)"
  },
  {
   "a": "dareu-a950gm-tri-mode-wireless-gaming-mouse",
@@ -1134,25 +1127,18 @@
   "b_name": "CORSAIR TC60 FABRIC GAMING CHAIR (WHITE)"
  },
  {
-  "a": "fantech-gc-182-alpha-gaming-chair-sakura",
-  "b": "fantech-alpha-gc-182-gaming-chair",
+  "a": "fantech-alpha-gc-182-gaming-chair",
+  "b": "fantech-gc-182-alpha-gaming-chair-sakura",
   "score": 1.0,
-  "a_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)",
-  "b_name": "Fantech Alpha GC-182 Gaming Chair"
+  "a_name": "Fantech Alpha GC-182 Gaming Chair",
+  "b_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)"
  },
  {
-  "a": "fantech-gc-182-alpha-gaming-chair-white",
-  "b": "fantech-alpha-gc-182-gaming-chair",
+  "a": "fantech-alpha-gc-182-gaming-chair",
+  "b": "fantech-gc-182-alpha-gaming-chair-white",
   "score": 1.0,
-  "a_name": "Fantech GC-182 Alpha Gaming Chair (white)",
-  "b_name": "Fantech Alpha GC-182 Gaming Chair"
- },
- {
-  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
-  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
-  "score": 1.0,
-  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
-  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
+  "a_name": "Fantech Alpha GC-182 Gaming Chair",
+  "b_name": "Fantech GC-182 Alpha Gaming Chair (white)"
  },
  {
   "a": "fantech-alpha-gc-182-gaming-chair",
@@ -1169,6 +1155,13 @@
   "b_name": "Fantech GC-182 Alpha Gaming Chair (Blue)"
  },
  {
+  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
+  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
+  "score": 1.0,
+  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
+  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
+ },
+ {
   "a": "tenda-nova-mx3-ax1500-dual-band-wifi-6-mesh-router-1-pack",
   "b": "tenda-nova-mx3-ax1500-dual-band-mesh-wifi-6-router-1-pack",
   "score": 1.0,
@@ -1295,11 +1288,11 @@
   "b_name": "Tenda Nova MX12 AX3000 Dual Band Mesh WiFi 6 Router (3 Pack)"
  },
  {
-  "a": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-1-pack",
-  "b": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-2-pack",
+  "a": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-2-pack",
+  "b": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-1-pack",
   "score": 1.0,
-  "a_name": "Cudy M1200 AC1200 Whole Home Mesh WiFi Router (1 Pack)",
-  "b_name": "CUDY M1200 AC1200 WHOLE HOME MESH WIFI ROUTER (2 PACK)"
+  "a_name": "CUDY M1200 AC1200 WHOLE HOME MESH WIFI ROUTER (2 PACK)",
+  "b_name": "Cudy M1200 AC1200 Whole Home Mesh WiFi Router (1 Pack)"
  },
  {
   "a": "mikrotik-rb450gx4-gigabit-ethernet-router-without-case",
@@ -1398,5 +1391,12 @@
   "score": 1.0,
   "a_name": "Power Pac 1200VA Offline UPS (Plastic Body)",
   "b_name": "Power Pac 1200VA Offline UPS (Metal Body)"
+ },
+ {
+  "a": "eset-internet-security-3-user-for-1-year",
+  "b": "eset-internet-security-1-user-3-year",
+  "score": 1.0,
+  "a_name": "ESET Internet Security 3 User for 1 Year",
+  "b_name": "ESET Internet Security 1 User 3 Year"
  }
 ]
