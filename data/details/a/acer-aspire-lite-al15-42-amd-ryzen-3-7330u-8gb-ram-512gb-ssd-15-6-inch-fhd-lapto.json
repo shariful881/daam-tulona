@@ -1,0 +1,96 @@
+{
+ "specs": {
+  "Processor": {
+   "Processor Brand": "AMD",
+   "Processor Model": "Ryzen 3 7330U",
+   "Generation": "Zen 3 (Barcelo-R refresh)",
+   "Processor Frequency": "2.3 GHz base, up to 4.3 GHz boost",
+   "Processor Core": "4C",
+   "Processor Thread": "8T"
+  },
+  "CPU Cache": {
+   "L1 Cache": "256 KB",
+   "L2 Cache": "2 MB",
+   "L3 Cache": "8 MB"
+  },
+  "Memory": {
+   "Ram": "8 GB",
+   "Ram Type": "DDR4 3200 MHz",
+   "Total RAM Slot": "2",
+   "Max RAM Capacity": "up to 32GB"
+  },
+  "Storage": {
+   "Storage Type": "NVMe PCIe",
+   "Storage Capacity": "512GB PCIe",
+   "Storage Upgrade": "up to 1TB"
+  },
+  "Graphics": {
+   "Graphics Type": "Integrated"
+  },
+  "Keyboard & TouchPad": {
+   "Keyboard Features": "100-/101-/104-key keyboard with independent numeric keypad",
+   "Keyboard Type": "Backlit Standard Keyboard",
+   "TouchPad": "Multi-gesture touchpad"
+  },
+  "Camera & Audio": {
+   "Webcam": "720p HD camera",
+   "Speaker": "Two built-in stereo speakers",
+   "Microphone": "Yes"
+  },
+  "Ports & Slots": {
+   "Card Reader": "Yes",
+   "HDMI Port": "1x HDMI",
+   "USB 2 Port": "2 x USB 2.0 Type-A",
+   "USB 3 Port": "1 x USB 3.2 Gen1 Type-A",
+   "USB Type-C / Thunderbolt Port": "1 x USB 3.2 Gen2 Type-C",
+   "Headphone & Microphone Port": "mic and headphone combo jack"
+  },
+  "Network & Connectivity": {
+   "WiFi": "WIFI 5"
+  },
+  "Security": {
+   "Security Chip": "Firmware Trusted Platform Module (TPM)"
+  },
+  "Software": {
+   "Operating System": "Free-Dos"
+  },
+  "Display": {
+   "Refresh Rate": "60 Hz",
+   "Display Size": "15.6 Inch",
+   "Display Type": "IPS",
+   "Display Resolution": "FHD (1920x1080)",
+   "Display Features": "High-brightness (400nits) Acer ComfyView LED-backlit TFT LCD 16:10 aspect ratio,\ncolor gamut sRGB 100%\nWide viewing angle up to 170 degrees"
+  },
+  "Network & Connectivity1": {
+   "Bluetooth": "Bluetooth 5.0"
+  },
+  "Power": {
+   "Battery Type": "3-cell Lithium Ion (Li-Ion)",
+   "Battery Capacity": "60Wh",
+   "Adapter Type": "3-pin 65 W AC adapter"
+  },
+  "Physical Specification": {
+   "Color": "Steel Gray",
+   "Weight": "1.65 kg",
+   "Dimensions": "357.4 (W) x 228.0 (D) x 17.8 (H) mm",
+   "Body Material": "Metal"
+  },
+  "Warranty Information": {
+   "Warranty": "02 Years Warranty (01 year for Battery and Adapter)"
+  },
+  "Image": {
+   "Model": "Acer Aspire Lite Laptop"
+  }
+ },
+ "key_features": [
+  "Processor: AMD Ryzen 3 7330U (up to 4.3 GHz)",
+  "RAM: 8GB DDR4, Storage: 512GB PCIe NVMe SSD",
+  "Display: 15.6\" FHD (1920x1080)",
+  "Features: Stereo speakers, USB 3.2, WiFi 5"
+ ],
+ "model": "Acer Aspire Lite Laptop",
+ "warranty": "02 Years Warranty (01 year for Battery and Adapter)",
+ "fetched": "2026-12-06T18:38+06:00",
+ "source": "https://www.creatus.com.bd/acer-aspire-lite-al15-42-amd-ryzen-3-7330u-156-inch-fhd-laptop",
+ "store": "creatus"
+}
