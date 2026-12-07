@@ -1,0 +1,7 @@
+{
+  "_help": "ফেসবুক পেজে বাজার আপডেটের অটো-পোস্ট (tools/fb_post.py)। টোকেন এখানে নয়: GitHub Secrets-এ FB_PAGE_TOKEN, Variables-এ FB_PAGE_ID। times = বাংলাদেশ সময়ে প্রতিটা পোস্টের সময়, ক্রমানুসারে ক্যাটাগরিগুলো এক এক করে যায়।",
+  "enabled": true,
+  "categories": ["ssd", "ram", "monitor", "laptop", "graphics-card", "processor", "mobile"],
+  "times": ["09:30", "11:30", "13:30", "16:00", "18:30", "20:30", "22:00"],
+  "api_version": "v26.0"
+}

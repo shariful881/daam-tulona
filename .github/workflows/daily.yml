@@ -136,6 +136,20 @@ jobs:
           TG_CHAT: ${{ vars.TELEGRAM_CHANNEL }}
         run: python tools/telegram_post.py dist/drops.json || echo "Telegram পোস্ট হয়নি (সাইটে প্রভাব নেই)"
 
+      - name: ফেসবুক পেজে আজকের বাজার (টোকেন সেট থাকলে, config/facebook.json-এর সময়ে শিডিউল)
+        if: env.SCRAPE == '1'
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_ALERT_CHAT: ${{ secrets.TELEGRAM_ALERT_CHAT }}
+        run: |
+          python -m tools.fb_post || python tools/tg_alert.py "ফেসবুক পোস্ট পুরোপুরি হয়নি, Actions-এর লগ দেখুন (টোকেনের মেয়াদ/অনুমতি?)" || true
+          if [ -f data/fb_posted.json ]; then
+            git add data/fb_posted.json
+            git diff --cached --quiet || (git commit -m "ফেসবুক পোস্টের হিসাব $(TZ=Asia/Dhaka date +%F)" && git pull --rebase -q && git push) || echo "হিসাব সেভ হয়নি"
+          fi
+
       - name: রান ব্যর্থ হলে Telegram-এ জানানো
         if: failure() || cancelled()
         env:
