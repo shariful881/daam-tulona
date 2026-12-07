@@ -17,6 +17,9 @@
       document.querySelectorAll("[data-bpanel]").forEach(function (p) { p.hidden = p.getAttribute("data-bpanel") !== b.getAttribute("data-btab"); });
     });
   });
+  // লিংকের #ক্যাটাগরি থাকলে সেই ট্যাব খোলা (ফেসবুক পোস্টের লিংক)
+  var hb = location.hash && document.querySelector('[data-btab="' + location.hash.slice(1).replace(/[^a-z-]/g, "") + '"]');
+  if (hb) hb.click();
   // শেয়ার
   var box = document.querySelector("[data-share]"); if (!box) return;
   var url = box.getAttribute("data-url"), title = box.getAttribute("data-title"), img = box.getAttribute("data-img");

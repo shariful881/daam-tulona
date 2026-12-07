@@ -568,6 +568,9 @@ def build(*, items, history, enabled, stores, today, write, crumbs_ld, SITE_URL,
           canonical=f"{SITE_URL}/bazar/niti/" if SITE_URL else None,
           crumbs=crumbs_ld(("হোম", ""), ("বাজার আপডেট", "bazar/"), ("আমাদের নীতি", "bazar/niti/")))
     (DIST / "_ig_jobs.json").write_text(json.dumps(jobs))
+    # ফেসবুক পোস্টের ছবি (প্রতিটা ক্যাটাগরির জন্য একটা; ছবি বানায় tools/render_fb.py)
+    from web import fbpost
+    fbpost.build(daily, stores, today, DIST, SITE_URL)
 
     # RSS
     def rss_item(r):
