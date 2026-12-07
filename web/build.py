@@ -1979,7 +1979,7 @@ def main():
         (DIST / f"{_ik}.txt").write_text(_ik)
         _chg = [u for u in urls if lastmod.get(u) == today or "/p/" not in u][:10000]
         (ROOT / ".indexnow.json").write_text(json.dumps({"key": _ik, "keyLocation": f"{SITE_URL}/{_ik}.txt", "site": SITE_URL, "urls": _chg}, ensure_ascii=False))
-    (DIST / "robots.txt").write_text(f"User-agent: *\nDisallow: {BASE}/admin/\nDisallow: {BASE}/search/\nSitemap: {SITE_URL}/sitemap.xml\n")
+    (DIST / "robots.txt").write_text(f"User-agent: *\nDisallow: {BASE}/admin/\nDisallow: {BASE}/search/\nDisallow: {BASE}/fb/\nSitemap: {SITE_URL}/sitemap.xml\n")
     (DIST / ".nojekyll").write_text("")
     print(f"{len(urls)}টি পেজ তৈরি হয়েছে ({len(items)} প্রোডাক্ট, বিস্তারিত তথ্যসহ {stats['details']}), {time.time() - t0:.1f} সেকেন্ডে")
 
