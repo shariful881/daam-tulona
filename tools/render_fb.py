@@ -3,7 +3,9 @@
 প্রতিটা পোস্ট: Chromium-এ ১০৮০×১৩৫০ স্ক্রিনশট (PNG) → Pillow দিয়ে নতুন করে JPG।
 নতুন ছবিতে আগের কোনো মেটাডাটা থাকে না (EXIF, ICC, XMP, সময়, সফটওয়্যারের নাম, লোকেশন কিছুই না);
 শুধু দামতুলনার ব্র্যান্ড-তথ্য বসানো হয় (Artist, Copyright, বর্ণনা)।
-ফলাফল: dist/fb/<তারিখ>/<ফাইল>.jpg, dist/fb/<তারিখ>/posts.json আর dist/fb/latest.json। HTML সোর্স শেষে মুছে ফেলা হয়।
+প্রোডাক্টের আসল ছবি স্টোরের ঠিকানা থেকে নামানো হয় (সাইটের মতোই, নিজের সার্ভারে রাখা হয় না); না পেলে ক্যাটাগরির চিহ্ন বসে।
+প্রতিটা ছবির পাশে একই নামের .txt-এ পোস্টের ক্যাপশন (ইমোজিসহ)।
+ফলাফল: dist/fb/<তারিখ>/<ফাইল>.jpg + .txt, dist/fb/<তারিখ>/posts.json আর dist/fb/latest.json। HTML সোর্স শেষে মুছে ফেলা হয়।
 চালানো: python -m tools.render_fb
 """
 import functools
@@ -33,6 +35,34 @@ def clean_jpeg(png_bytes, out, title):
     clean.save(out, "JPEG", quality=92, optimize=True, progressive=True, subsampling=0, exif=exif.tobytes())
 
 
+UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0 Safari/537.36"
+
+
+def fetch_img(cands, out):
+    """প্রথম যে ছবিটা খোলে সেটা PNG করে রাখা (webp/jpg যা-ই হোক); না পেলে False।"""
+    import urllib.request
+    from PIL import Image
+    for url, home in cands:
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Referer": home or url, "Accept": "image/*"})
+            with urllib.request.urlopen(req, timeout=15) as r:
+                data = r.read(5_000_000)
+            im = Image.open(io.BytesIO(data))
+            im.load()
+            if min(im.size) < 80:
+                continue
+            if im.mode in ("RGBA", "LA", "P"):
+                im = im.convert("RGBA")
+                bg = Image.new("RGBA", im.size, "white")
+                bg.alpha_composite(im)
+                im = bg
+            im.convert("RGB").save(out, "PNG")
+            return True
+        except Exception:
+            continue
+    return False
+
+
 def main():
     jf = DIST / "_fb_jobs.json"
     jobs = json.loads(jf.read_text()) if jf.exists() else []
@@ -55,11 +85,17 @@ def main():
             try:
                 out_dir = DIST / "fb" / j["date"]
                 out_dir.mkdir(parents=True, exist_ok=True)
+                stem = j["file"][:-4]
+                (DIST / "fb" / "_src" / "img").mkdir(exist_ok=True)
+                got = sum(fetch_img(c, DIST / "fb" / "_src" / "img" / f"{stem}-{i}.png") for i, c in enumerate(j.get("imgs", [])))
                 pg.goto(f"http://127.0.0.1:{port}/{j['src']}")
+                pg.wait_for_load_state("networkidle")
                 pg.evaluate("document.fonts.ready")
                 png = pg.screenshot(type="png", clip={"x": 0, "y": 0, "width": 1080, "height": 1350})
                 clean_jpeg(png, out_dir / j["file"], f"Damtulona market update: {j['key']} {j['date']}")
-                done.append({k: v for k, v in j.items() if k != "src"})
+                (out_dir / f"{stem}.txt").write_text(j["caption"] + "\n", encoding="utf-8")
+                done.append({k: v for k, v in j.items() if k not in ("src", "imgs")})
+                print(f"{j['file']}: প্রোডাক্টের ছবি {got}/{len(j.get('imgs', []))}")
             except Exception as e:  # একটা ব্যর্থ হলে বাকিগুলো চলবে
                 print("ছবি হয়নি:", j["file"], e, file=sys.stderr)
         b.close()

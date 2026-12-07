@@ -570,7 +570,7 @@ def build(*, items, history, enabled, stores, today, write, crumbs_ld, SITE_URL,
     (DIST / "_ig_jobs.json").write_text(json.dumps(jobs))
     # ফেসবুক পোস্টের ছবি (প্রতিটা ক্যাটাগরির জন্য একটা; ছবি বানায় tools/render_fb.py)
     from web import fbpost
-    fbpost.build(daily, stores, today, DIST, SITE_URL)
+    fbpost.build(daily, stores, today, DIST, SITE_URL, items)
 
     # RSS
     def rss_item(r):
