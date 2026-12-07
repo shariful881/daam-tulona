@@ -54,6 +54,29 @@ def upload(api, page, token, img, message, when):
     return None, f'{err.get("code", r.status_code)}: {err.get("message", r.text[:200])}'
 
 
+def upload_reel(api, page, token, video, desc, title, when):
+    """Reels API: শুরু → rupload-এ ফাইল → শেষ (SCHEDULED)।"""
+    import requests
+    g = f"https://graph.facebook.com/{api}/{page}/video_reels"
+    r = requests.post(g, data={"upload_phase": "start", "access_token": token}, timeout=60).json()
+    vid = r.get("video_id")
+    if not vid:
+        return None, str((r.get("error") or {}).get("code", "?")) + ": " + str((r.get("error") or {}).get("message", r))
+    size = video.stat().st_size
+    with open(video, "rb") as f:
+        u = requests.post(r.get("upload_url") or f"https://rupload.facebook.com/video-upload/{api}/{vid}", data=f,
+                          headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)}, timeout=600).json()
+    if not u.get("success"):
+        return None, f"upload: {u}"
+    fin = requests.post(g, data={"upload_phase": "finish", "video_id": vid, "video_state": "SCHEDULED",
+                                 "scheduled_publish_time": str(int(when.timestamp())), "description": desc, "title": title,
+                                 "access_token": token}, timeout=120).json()
+    if fin.get("success"):
+        return vid, None
+    err = fin.get("error") or {}
+    return None, f'{err.get("code", "?")}: {err.get("message", fin)}'
+
+
 def main(dry=False):
     cfg = json.loads((ROOT / "config/facebook.json").read_text())
     token, page = os.environ.get("FB_PAGE_TOKEN", "").strip(), os.environ.get("FB_PAGE_ID", "").strip()
@@ -73,10 +96,31 @@ def main(dry=False):
     state = json.loads(sf.read_text()) if sf.exists() else {}
     done = set(state.get(today, []))
     posts = [p for p in posts if p["key"] not in done]
-    if not posts:
-        print("আজ ফেসবুকে নতুন পোস্ট নেই")
+    ok = fail = 0
+    # রিলস (দিনে একটা)
+    rc, rf = cfg.get("reel") or {}, DIST / "fb" / "reel.json"
+    if rc.get("enabled") and rf.exists() and "reel" not in done:
+        rj = json.loads(rf.read_text())
+        if rj["date"] == today:
+            hh, mm = rc.get("time", "19:30").split(":")
+            when = max(now.replace(hour=int(hh), minute=int(mm), second=0, microsecond=0), now + MIN_AHEAD)
+            if dry:
+                print(f"[dry] {when:%H:%M} · রিলস · {rj['file']}")
+            else:
+                vid, err = upload_reel(cfg.get("api_version", "v26.0"), page, token, DIST / "fb" / today / rj["file"],
+                                       rj["caption"], rj["title"], when)
+                if vid:
+                    done.add("reel")
+                    print(f"রিলস শিডিউল হয়েছে {when:%H:%M}")
+                else:
+                    fail += 1
+                    print(f"রিলস হয়নি: {err}", file=sys.stderr)
+    if not posts and not fail:
+        if not dry:
+            state[today] = sorted(done)
+            sf.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n")
+        print("আজ ফেসবুকে আর নতুন ছবি-পোস্ট নেই")
         return
-    ok = 0
     for p, when in plan(posts, cfg.get("times") or ["10:00"], now):
         img = DIST / "fb" / p["date"] / p["file"]
         if dry:
@@ -97,7 +141,7 @@ def main(dry=False):
         state = {d: v for d, v in state.items() if d >= keep}
         sf.write_text(json.dumps(state, ensure_ascii=False, indent=1) + "\n")
         print(f"{ok}/{len(posts)}টি পোস্ট ফেসবুকে শিডিউল হয়েছে")
-        if ok < len(posts):
+        if ok < len(posts) or fail:
             sys.exit(1)
 
 

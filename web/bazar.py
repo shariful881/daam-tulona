@@ -571,6 +571,8 @@ def build(*, items, history, enabled, stores, today, write, crumbs_ld, SITE_URL,
     # ফেসবুক পোস্টের ছবি (প্রতিটা ক্যাটাগরির জন্য একটা; ছবি বানায় tools/render_fb.py)
     from web import fbpost
     fbpost.build(daily, stores, today, DIST, SITE_URL, items)
+    from web import fbreel  # ফেসবুক রিলস (ভিডিও বানায় tools/render_reel.py)
+    fbreel.build(daily, stores, today, DIST, SITE_URL, items)
 
     # RSS
     def rss_item(r):
