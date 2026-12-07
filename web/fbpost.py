@@ -93,7 +93,15 @@ DN, UP, NW = ("#16794d", "#e3f4ea"), ("#b4472f", "#fbe9e4"), ("#b06a0c", "#fdf0d
 def _rows(t, stores, items):
     """দাম কমা আগে (এটাই মূল খবর), তারপর বাড়া, তারপর নতুন; মোট MAX_ROWS। প্রতিটার সাথে ছবির ঠিকানা।"""
     sn = lambda s: stores.get(s, {}).get("name", s)
-    dn, up, nw = t["dn"], t["up"], t["new"]
+    def uniq(rows):  # একই মডেলের রং-ভেদ (একই দাম, একই বদল) একবারই
+        seen, out = set(), []
+        for c in rows:
+            k = (c["name"][:28].lower(), c.get("new", c.get("price")), c.get("diff"))
+            if k not in seen:
+                seen.add(k)
+                out.append(c)
+        return out
+    dn, up, nw = uniq(t["dn"]), uniq(t["up"]), uniq(t["new"])
     take_nw = 0 if (dn or up) else min(len(nw), MAX_ROWS)     # নতুনের সংখ্যা টাইলে থাকে
     take_up = min(len(up), 1 if len(dn) >= 2 else MAX_ROWS - len(dn[:MAX_ROWS]))
     take_dn = min(len(dn), MAX_ROWS - take_up)
