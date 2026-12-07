@@ -90,21 +90,29 @@ body{font-family:A,sans-serif;color:#12302c;background:#f4f1ea;word-spacing:.1em
 DN, UP, NW = ("#16794d", "#e3f4ea"), ("#b4472f", "#fbe9e4"), ("#b06a0c", "#fdf0dc")
 
 
+def uniq(rows):
+    """একই মডেলের রং-ভেদ (একই নামের শুরু, একই দাম, একই বদল) একবারই।"""
+    seen, out = set(), []
+    for c in rows:
+        k = (c["name"][:28].lower(), c.get("new", c.get("price")), c.get("diff"))
+        if k not in seen:
+            seen.add(k)
+            out.append(c)
+    return out
+
+
 def _rows(t, stores, items):
     """দাম কমা আগে (এটাই মূল খবর), তারপর বাড়া, তারপর নতুন; মোট MAX_ROWS। প্রতিটার সাথে ছবির ঠিকানা।"""
     sn = lambda s: stores.get(s, {}).get("name", s)
-    def uniq(rows):  # একই মডেলের রং-ভেদ (একই দাম, একই বদল) একবারই
-        seen, out = set(), []
-        for c in rows:
-            k = (c["name"][:28].lower(), c.get("new", c.get("price")), c.get("diff"))
-            if k not in seen:
-                seen.add(k)
-                out.append(c)
-        return out
     dn, up, nw = uniq(t["dn"]), uniq(t["up"]), uniq(t["new"])
+    up_lead = t["n_up"] > t["n_dn"]           # শিরোনাম "বেড়েছে" হলে বাড়াগুলোই আগে
     take_nw = 0 if (dn or up) else min(len(nw), MAX_ROWS)     # নতুনের সংখ্যা টাইলে থাকে
-    take_up = min(len(up), 1 if len(dn) >= 2 else MAX_ROWS - len(dn[:MAX_ROWS]))
-    take_dn = min(len(dn), MAX_ROWS - take_up)
+    if up_lead:
+        take_dn = min(len(dn), 1 if len(up) >= 2 else MAX_ROWS - len(up[:MAX_ROWS]))
+        take_up = min(len(up), MAX_ROWS - take_dn)
+    else:
+        take_up = min(len(up), 1 if len(dn) >= 2 else MAX_ROWS - len(dn[:MAX_ROWS]))
+        take_dn = min(len(dn), MAX_ROWS - take_up)
     out = []
 
     def imgs(pid):
@@ -119,6 +127,9 @@ def _rows(t, stores, items):
         out.append((DN, c, sn(c["store"]), tk(c["new"]), tk(c["old"]), f'▼ {tk(c["diff"])} ({pct_s(c["pct"])})', imgs(c["id"])))
     for c in up[:take_up]:
         out.append((UP, c, sn(c["store"]), tk(c["new"]), tk(c["old"]), f'▲ {tk(c["diff"])} ({pct_s(c["pct"])})', imgs(c["id"])))
+    if up_lead:
+        k = take_up
+        out = out[take_dn:take_dn + k] + out[:take_dn]
     for c in nw[:take_nw]:
         out.append((NW, c, sn(c["store"]), tk(c["price"]), "", "★ নতুন এসেছে", imgs(c["id"])))
     return out
@@ -135,6 +146,8 @@ def _headline(t, mark=False):
 
 
 def _sub(t):
+    if t["up"] and t["n_up"] > t["n_dn"]:
+        return f'সবচেয়ে বেশি বেড়েছে {tk(t["up"][0]["diff"])} পর্যন্ত'
     if t["dn"]:
         return f'সবচেয়ে বেশি কমেছে {tk(t["dn"][0]["diff"])} পর্যন্ত'
     if t["up"]:
@@ -193,14 +206,23 @@ def caption(t, stores, today, link):
     lines = [op.format(head=head, poss=poss, name=t["name"], emo=emo), "", f"🗓️ {dmy(today)}", ""]
     sn = lambda s: stores.get(s, {}).get("name", s)
     shown = 0
-    for c in t["dn"][:3]:
+    up_lead = t["n_up"] > t["n_dn"]
+    dn_all, up_all = uniq(t["dn"]), uniq(t["up"])
+    dn_rows = dn_all[:1] if up_lead else dn_all[:3]
+    up_rows = up_all[:3] if (up_lead or not dn_all) else up_all[:1]
+    if up_lead:
+        for c in up_rows:
+            lines.append(f'🔺 {short(c["name"], 60)}\n   💵 {tk(c["new"])} (আগে {tk(c["old"])}, {tk(c["diff"])} বেশি) · 🏬 {sn(c["store"])}')
+            shown += 1
+        up_rows = []
+    for c in dn_rows:
         lines.append(f'✅ {short(c["name"], 60)}\n   💵 {tk(c["new"])} (আগে {tk(c["old"])}, {tk(c["diff"])} কম) · 🏬 {sn(c["store"])}')
         shown += 1
-    for c in t["up"][:1 if t["dn"] else 3]:
+    for c in up_rows:
         lines.append(f'🔺 {short(c["name"], 60)}\n   💵 {tk(c["new"])} (আগে {tk(c["old"])}, {tk(c["diff"])} বেশি) · 🏬 {sn(c["store"])}')
         shown += 1
     if not t["dn"] and not t["up"]:
-        for c in t["new"][:3]:
+        for c in uniq(t["new"])[:3]:
             lines.append(f'🆕 {short(c["name"], 60)}\n   💵 {tk(c["price"])} · 🏬 {sn(c["store"])}')
             shown += 1
     rest = t["n_dn"] + t["n_up"] + t["n_new"] - shown
