@@ -20,6 +20,16 @@ from tools.render_fb import fetch_img
 
 ROOT = Path(__file__).resolve().parent.parent
 DIST = ROOT / "dist"
+def _ffmpeg():
+    """ffmpeg: সিস্টেমে থাকলে সেটা, নইলে pip-এর imageio-ffmpeg (GitHub-এর মেশিনে ffmpeg থাকে না)।"""
+    f = shutil.which("ffmpeg")
+    if f:
+        return f
+    import imageio_ffmpeg
+    return imageio_ffmpeg.get_ffmpeg_exe()
+
+
+FF = _ffmpeg()
 ENC = ["-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", "-r", "30"]
 
 
@@ -27,7 +37,7 @@ def music(seconds, out, date):
     own = sorted(p for p in (ROOT / "web/static/music").glob("*") if p.suffix.lower() in (".mp3", ".m4a", ".wav", ".aac"))
     if own:
         src = own[int(date.replace("-", "")) % len(own)]
-        subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(src), "-t", f"{seconds:.2f}",
+        subprocess.run([FF, "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", str(src), "-t", f"{seconds:.2f}",
                         "-af", f"volume=0.6,afade=t=in:d=0.6,afade=t=out:st={seconds - 1.8:.2f}:d=1.8", "-ac", "2", "-ar", "44100", out], check=True)
     else:
         from tools.reel_music import make
@@ -68,7 +78,7 @@ def main():
             pg.evaluate("document.fonts.ready")
             n = round(sc["dur"] * fps)
             tmp, part = work / f"part{i}.tmp.mp4", work / f"part{i}.mp4"
-            ff = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg",
+            ff = subprocess.Popen([FF, "-y", "-loglevel", "error", "-f", "image2pipe", "-framerate", str(fps), "-c:v", "mjpeg",
                                    "-i", "-", *ENC, str(tmp)], stdin=subprocess.PIPE)
             for f in range(n):
                 pg.evaluate(f"seek({f / fps:.4f})")
@@ -83,13 +93,13 @@ def main():
 
     total = sum(sc["dur"] for sc in job["scenes"])
     (work / "list.txt").write_text("".join(f"file '{x.name}'\n" for x in parts))
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt"), "-c", "copy",
+    subprocess.run([FF, "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(work / "list.txt"), "-c", "copy",
                     str(work / "video.mp4")], check=True)
     music(total, str(work / "music.wav"), job["date"])
     out_dir = DIST / "fb" / job["date"]
     out_dir.mkdir(parents=True, exist_ok=True)
     tmp = out_dir / (job["file"][:-4] + ".tmp.mp4")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-i", str(work / "video.mp4"), "-i", str(work / "music.wav"),
+    subprocess.run([FF, "-y", "-loglevel", "error", "-i", str(work / "video.mp4"), "-i", str(work / "music.wav"),
                     "-map", "0:v", "-map", "1:a", "-c:v", "copy", "-c:a", "aac", "-b:a", "160k", "-shortest",
                     "-map_metadata", "-1", "-metadata", "artist=Damtulona (damtulona.com)", "-metadata", "copyright=(c) Damtulona",
                     "-metadata", f"title=Damtulona market update {job['date']}", "-movflags", "+faststart", str(tmp)], check=True)
