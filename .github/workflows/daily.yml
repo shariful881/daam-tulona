@@ -139,7 +139,7 @@ jobs:
         run: python tools/telegram_post.py dist/drops.json || echo "Telegram পোস্ট হয়নি (সাইটে প্রভাব নেই)"
 
       - name: ফেসবুক পেজে আজকের বাজার (টোকেন সেট থাকলে, config/facebook.json-এর সময়ে শিডিউল)
-        if: env.SCRAPE == '1'
+        if: ${{ !cancelled() && env.SCRAPE == '1' }}   # আগের কোনো ধাপ (যেমন সাইট প্রকাশ) ব্যর্থ হলেও পোস্ট যাবে
         env:
           FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
           FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}

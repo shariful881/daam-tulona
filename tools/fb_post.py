@@ -77,6 +77,25 @@ def upload_reel(api, page, token, video, desc, title, when):
     return None, f'{err.get("code", "?")}: {err.get("message", fin)}'
 
 
+def retry(fn, *a, tries=3, wait=20):
+    """নেটওয়ার্ক বা ফেসবুকের সাময়িক সমস্যায় আবার চেষ্টা; টোকেন/অনুমতির সমস্যায় নয়।"""
+    import time
+    err = None
+    for i in range(tries):
+        try:
+            res, err = fn(*a)
+        except Exception as e:      # সংযোগ ছিন্ন, টাইমআউট ইত্যাদি
+            res, err = None, f"net: {e}"
+        if res:
+            return res, None
+        if str(err).split(":")[0] in ("190", "200", "10", "100"):
+            break
+        if i < tries - 1:
+            print(f"আবার চেষ্টা ({i + 2}/{tries}): {err}", file=sys.stderr)
+            time.sleep(wait * (i + 1))
+    return None, err
+
+
 def main(dry=False):
     cfg = json.loads((ROOT / "config/facebook.json").read_text())
     token, page = os.environ.get("FB_PAGE_TOKEN", "").strip(), os.environ.get("FB_PAGE_ID", "").strip()
@@ -107,8 +126,8 @@ def main(dry=False):
             if dry:
                 print(f"[dry] {when:%H:%M} · রিলস · {rj['file']}")
             else:
-                vid, err = upload_reel(cfg.get("api_version", "v26.0"), page, token, DIST / "fb" / today / rj["file"],
-                                       rj["caption"], rj["title"], when)
+                vid, err = retry(upload_reel, cfg.get("api_version", "v26.0"), page, token, DIST / "fb" / today / rj["file"],
+                                 rj["caption"], rj["title"], when)
                 if vid:
                     done.add("reel")
                     print(f"রিলস শিডিউল হয়েছে {when:%H:%M}")
@@ -126,7 +145,7 @@ def main(dry=False):
         if dry:
             print(f"[dry] {when:%H:%M} · {p['key']} · {p['title']}")
             continue
-        pid, err = upload(cfg.get("api_version", "v26.0"), page, token, img, p["caption"], when)
+        pid, err = retry(upload, cfg.get("api_version", "v26.0"), page, token, img, p["caption"], when)
         if pid:
             ok += 1
             done.add(p["key"])

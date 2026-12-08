@@ -168,7 +168,7 @@ def caption(t0, cats, today, link):
     for t in cats:
         up_lead = t["n_up"] > t["n_dn"]
         lines.append(f"{EMOJI.get(t['key'], '🛒')} {t['name']}: {bn(t['n_up'] if up_lead else t['n_dn'])}টির দাম {'বেড়েছে 🔺' if up_lead else 'কমেছে ✅'}")
-    lines += ["", "💰 কেনার আগে সব দোকানের দাম মিলিয়ে নিন, টাকা বাঁচান!", f"🔗 {link}", "",
+    lines += ["", "💰 কেনার আগে সব দোকানের দাম মিলিয়ে নিন, টাকা বাঁচান!", "🔎 সব দোকানের দাম দেখতে গুগলে লিখুন: দামতুলনা", "",
               "#দামতুলনা #বাজার_আপডেট #ইলেকট্রনিক্স_দাম #damtulona #reels"]
     return "\n".join(lines)
 
