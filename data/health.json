@@ -1,36 +1,48 @@
 {
- "date": "2026-12-07",
- "scraped_at": "2026-12-07T02:00+06:00",
+ "date": "2026-12-08",
+ "scraped_at": "2026-12-08T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32249,
+   "items": 32271,
    "errors": [],
-   "seconds": 1824,
+   "seconds": 1872,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1420,
+   "seconds": 1440,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 282,
+   "seconds": 308,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
    "items": 4029,
    "errors": [
-    "portable-ssd: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/portable-ssd?page=3); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
+    "tablet: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/tablet-pc?page=3); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
    ],
-   "seconds": 319,
+   "seconds": 13,
    "failed_cats": [
+    "tablet",
+    "gaming-laptop",
+    "laptop",
+    "laptop-bag",
+    "gaming-pc",
+    "all-in-one-pc",
+    "desktop-pc",
+    "processor",
+    "motherboard",
+    "graphics-card",
+    "desktop-ram",
+    "laptop-ram",
     "portable-ssd",
     "ssd",
     "portable-hdd",
@@ -87,41 +99,41 @@
     "tv",
     "ac"
    ],
-   "partial_fail": "আজ 1079টি, আগের রানে 4029টি — আগের দাম রাখা হয়েছে"
+   "partial_fail": "আজ 40টি, আগের রানে 4029টি — আগের দাম রাখা হয়েছে"
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 651,
+   "seconds": 641,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 497,
+   "seconds": 492,
    "failed_cats": []
   },
   "walton": {
    "enabled": true,
    "items": 251,
    "errors": [],
-   "seconds": 19,
+   "seconds": 20,
    "failed_cats": []
   },
   "minister": {
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 713,
+   "seconds": 681,
    "failed_cats": []
   },
   "ryans": {
    "enabled": true,
-   "items": 28209,
+   "items": 28225,
    "errors": [],
-   "seconds": 9022,
+   "seconds": 9256,
    "failed_cats": []
   },
   "techland": {
@@ -266,14 +278,14 @@
    "enabled": true,
    "items": 1866,
    "errors": [],
-   "seconds": 593,
+   "seconds": 670,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 132,
+   "seconds": 140,
    "failed_cats": []
   },
   "computervision": {
@@ -282,46 +294,46 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3191,
+   "seconds": 3174,
    "failed_cats": [],
-   "matched": 6899,
-   "scraped": 9737
+   "matched": 6905,
+   "scraped": 9738
   },
   "eerna": {
    "enabled": true,
-   "items": 4506,
+   "items": 5036,
    "errors": [],
-   "seconds": 1939,
+   "seconds": 2317,
    "failed_cats": [],
-   "matched": 2959,
-   "scraped": 4420
+   "matched": 3558,
+   "scraped": 4930
   },
   "pqs": {
    "enabled": true,
-   "items": 11579,
+   "items": 11584,
    "errors": [],
-   "seconds": 1394,
+   "seconds": 1454,
    "failed_cats": [],
-   "matched": 7466,
-   "scraped": 11489
+   "matched": 7479,
+   "scraped": 11494
   },
   "bme": {
    "enabled": true,
-   "items": 9363,
+   "items": 9375,
    "errors": [],
-   "seconds": 2421,
+   "seconds": 2449,
    "failed_cats": [],
-   "matched": 4036,
-   "scraped": 9363
+   "matched": 4029,
+   "scraped": 9375
   },
   "selltech": {
    "enabled": true,
-   "items": 1204,
+   "items": 1206,
    "errors": [],
-   "seconds": 410,
+   "seconds": 426,
    "failed_cats": [],
-   "matched": 787,
-   "scraped": 1202
+   "matched": 791,
+   "scraped": 1204
   }
  }
 }
