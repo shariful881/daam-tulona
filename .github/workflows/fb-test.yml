@@ -1,0 +1,33 @@
+name: fb-test-post
+# একবারের পরীক্ষা (fb-test শাখা): আজকের একটা ছবি-পোস্ট আর রিলস এখনই দামতুলনা পেজে প্রকাশ।
+on:
+  push:
+    branches: [fb-test]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: সাইট বানানো
+        env:
+          SITE_URL: https://damtulona.com
+        run: BASE_URL="" python -m web.build
+      - name: ছবি ও রিলস
+        run: |
+          pip install -q playwright==1.47.0 pillow numpy imageio-ffmpeg && python -m playwright install --with-deps chromium > /dev/null
+          python -m tools.render_fb
+          python -m tools.render_reel
+      - name: ফেসবুকে এখনই প্রকাশ
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+        run: python -m tools.fb_post --test-now

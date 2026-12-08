@@ -44,8 +44,9 @@ def upload(api, page, token, img, message, when):
     import requests
     with open(img, "rb") as f:
         r = requests.post(f"https://graph.facebook.com/{api}/{page}/photos",
-                          data={"message": message, "published": "false", "scheduled_publish_time": str(int(when.timestamp())),
-                                "access_token": token},
+                          data=({"message": message, "published": "true", "access_token": token} if when is None else
+                                {"message": message, "published": "false", "scheduled_publish_time": str(int(when.timestamp())),
+                                 "access_token": token}),
                           files={"source": (img.name, f, "image/jpeg")}, timeout=120)
     js = r.json() if r.headers.get("content-type", "").startswith(("application/json", "text/javascript")) else {}
     if r.ok and js.get("id"):
@@ -68,9 +69,10 @@ def upload_reel(api, page, token, video, desc, title, when):
                           headers={"Authorization": f"OAuth {token}", "offset": "0", "file_size": str(size)}, timeout=600).json()
     if not u.get("success"):
         return None, f"upload: {u}"
-    fin = requests.post(g, data={"upload_phase": "finish", "video_id": vid, "video_state": "SCHEDULED",
-                                 "scheduled_publish_time": str(int(when.timestamp())), "description": desc, "title": title,
-                                 "access_token": token}, timeout=120).json()
+    fd = {"upload_phase": "finish", "video_id": vid, "description": desc, "title": title, "access_token": token}
+    fd.update({"video_state": "PUBLISHED"} if when is None else
+              {"video_state": "SCHEDULED", "scheduled_publish_time": str(int(when.timestamp()))})
+    fin = requests.post(g, data=fd, timeout=120).json()
     if fin.get("success"):
         return vid, None
     err = fin.get("error") or {}
@@ -145,5 +147,25 @@ def main(dry=False):
             sys.exit(1)
 
 
+def test_now():
+    """পরীক্ষা: আজকের সবচেয়ে বেশি খবরের ক্যাটাগরির একটা ছবি আর রিলস এখনই প্রকাশ (হিসাবে লেখে না)।"""
+    cfg = json.loads((ROOT / "config/facebook.json").read_text())
+    api = cfg.get("api_version", "v26.0")
+    token, page = os.environ["FB_PAGE_TOKEN"].strip(), os.environ["FB_PAGE_ID"].strip()
+    posts = json.loads((DIST / "fb" / "latest.json").read_text())
+    num = lambda t: int("".join(str(int(c)) for c in t if c.isdigit()) or 0)   # শিরোনামের সংখ্যা (বাংলা অঙ্কও)
+    p = max(posts, key=lambda q: num(q["title"]))
+    pid, err = upload(api, page, token, DIST / "fb" / p["date"] / p["file"], p["caption"], None)
+    print("ছবি-পোস্ট:", "প্রকাশ হয়েছে " + p["key"] if pid else "হয়নি " + str(err))
+    rj = json.loads((DIST / "fb" / "reel.json").read_text())
+    vid, err2 = upload_reel(api, page, token, DIST / "fb" / rj["date"] / rj["file"], rj["caption"], rj["title"], None)
+    print("রিলস:", "প্রকাশ হয়েছে" if vid else "হয়নি " + str(err2))
+    if not pid or not vid:
+        sys.exit(1)
+
+
 if __name__ == "__main__":
-    main(dry="--dry" in sys.argv)
+    if "--test-now" in sys.argv:
+        test_now()
+    else:
+        main(dry="--dry" in sys.argv)
