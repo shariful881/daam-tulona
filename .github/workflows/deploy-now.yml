@@ -42,6 +42,7 @@ jobs:
         run: |
           pip install -q playwright==1.47.0 && python -m playwright install --with-deps chromium > /dev/null
           python -m tools.render_ig || echo "ছবি তৈরি হয়নি (পাতা ঠিক থাকবে)"
+          rm -rf dist/fb/_src dist/fb/_reel dist/_fb_jobs.json dist/_reel_job.json   # ফেসবুকের ছবি/রিলস শুধু রাতের রানে
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

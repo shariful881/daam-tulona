@@ -100,6 +100,7 @@ jobs:
           python -m tools.render_ig || echo "ছবি তৈরি হয়নি (পাতা ঠিক থাকবে)"
           python -m tools.render_fb || echo "ফেসবুক পোস্টের ছবি তৈরি হয়নি (সাইটে প্রভাব নেই)"
           python -m tools.render_reel || echo "রিলস তৈরি হয়নি (সাইটে প্রভাব নেই)"
+          rm -rf dist/fb/_src dist/fb/_reel dist/_fb_jobs.json dist/_reel_job.json   # ব্যর্থ হলে বাকি থাকা কাঁচা ফাইল
       - name: বাজার রিপোর্টের খসড়া সেভ
         if: env.SCRAPE == '1'
         run: |
