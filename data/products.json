@@ -19425,6 +19425,21 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0072610019/acer-cpu-cooler-c9c-white-280w-cover.webp"
  },
+ "acer-gadget-l6m-micro-atx-desktop-office-casing-with-300w-psu": {
+  "brand": "Acer",
+  "category": "casing",
+  "created": "2026-12-09",
+  "features": [
+   "Motherboard support: Micro-ATX / Mini-ITX",
+   "Front connections: 1 × USB 3.0 + 1 × USB 2.0 + HD audio",
+   "Drive support: 1 HDD + 2 SSD",
+   "Maximum GPU length: 260mm, CPU-cooler clearance: 160mm"
+  ],
+  "key": "casing|300w acer atx casing gadget l6m micro office psu",
+  "name": "Acer Gadget L6M Micro-ATX Desktop Office Casing with 300W PSU",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/casing/acer/l6m/l6m-01-228x228.webp"
+ },
  "acer-gadget-u510-ms-black-atx-business-case": {
   "brand": "Acer",
   "category": "casing",
@@ -49274,7 +49289,7 @@
    "Core: 6",
    "Threads: 12",
    "CPU Cache: 38MB",
-   "Cpu Cooler: Not Included"
+   "Cpu Cooler: Included (Wraith Stealth)"
   ],
   "key": "processor|3.8ghz 38mb 5 5.1ghz 6 7600 am5 amd cache core ryzen socket",
   "name": "AMD Ryzen 5 7600 3.8GHz-5.1GHz 6 Core 38MB Cache AM5 Socket Processor - (OEM/Tray) (Fan Not Included)",
@@ -56580,12 +56595,10 @@
   "category": "hub-dock",
   "created": "2026-11-11",
   "features": [
-   "Type: Video",
-   "Port Side-1: Type-C Male",
-   "Port Side-2: HDMI Male",
-   "Length.: 1.8 Meter",
-   "Display Resolution (Pixels): 3840 x 2160",
-   "Color: Black"
+   "Interface: HDMI to HDMI Cable",
+   "Support : 4K@60Hz",
+   "Cable Protection: Nylon-braided",
+   "HDR: Supported, Conductor: Tinned copper"
   ],
   "key": "hub-dock|1.8 a87e0h12 anker black braided c cable hdmi male meter nano to type usb",
   "name": "Anker Nano USB Type-C Male to HDMI Male 1.8 Meter Black Braided Cable #A87E0H12",
@@ -60635,14 +60648,10 @@
   "category": "casing",
   "created": "2026-11-10",
   "features": [
-   "Case Type: Mid Tower",
-   "Front/Top USB port: 2 x USB 3.0, 1 x USB-C",
-   "Optical Drive Bay: No",
-   "Cooling Fan (Built-In): 4",
-   "Lighting Fan: ARGB",
-   "Power Supply (Built-In): No",
-   "Back-Connect Supported: No",
-   "Color: Black"
+   "Motherboard Support: E-ATX, ATX, M-ATX, ITX",
+   "Pre-Install Fans: 4 x 120mm ARGB",
+   "Side Panel: Tempered glass",
+   "Materials: Steel+Plastic"
   ],
   "key": "casing|antec argb atx ax1000 casing e lite mid tower",
   "name": "Antec AX1000 ARGB Lite Mid Tower E-ATX Gaming Casing",
@@ -108294,6 +108303,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/a7406cma-u90081/a7406cma-u90081-01-228x228.webp"
  },
+ "asus-expertbook-a7-air-a7406cma-core-7-320-14-wqxga-oled-laptop": {
+  "brand": "ASUS",
+  "category": "laptop",
+  "created": "2026-12-09",
+  "features": [
+   "Processor: Intel Core 7 320 (6M Cache, Up to 4.80GHz)",
+   "RAM: 16GB LPDDR5X 7468MT/S, Storage: 512GB M.2 NVMe PCIe 4.0 SSD",
+   "Display: 14\" WQXGA+ (2880 x 1800), 3K OLED, Anti Glare, 500Nits",
+   "Features: Fingerprint, Type-C, WiFi-6E, Military Grade, Dolby Audio Premium"
+  ],
+  "key": "laptop|14 320 7 a7 a7406cma air asus core expertbook oled wqxga",
+  "name": "ASUS ExpertBook A7 AIR A7406CMA Core 7 320 14\" WQXGA+ OLED Laptop",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/a7406cma-u90081/a7406cma-u90081-001-228x228.webp"
+ },
  "asus-expertbook-b1-b1403cva-core-5-120u-14-fhd-laptop": {
   "brand": "Asus",
   "category": "laptop",
@@ -109041,6 +109065,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/expertbook-b9-ultra-b9406caa/expertbook-b9-ultra-b9406caa-jet-fog-01-228x228.webp"
  },
+ "asus-expertbook-b9-ultra-b9406caa-core-ultra-x7-14-oled-touch-laptop-jet-fog": {
+  "brand": "ASUS",
+  "category": "ultrabook",
+  "created": "2026-12-09",
+  "features": [
+   "Processor: Intel Core Ultra X7 358H (18MB Cache, up to 4.8 GHz)",
+   "RAM: 32GB LPDDR5X 8533 MT/s, Storage: 1TB M.2 2280 NVMe PCIe 5.0 SSD",
+   "Display: 14\" WQXGA+ (2880 x 1800), Tandem OLED, 120Hz, Touch Screen",
+   "Features: Backlit Keyboard, Privacy Shutter, Dolby Atmos, Fingerprint, Military Grade"
+  ],
+  "key": "ultrabook|14 asus b9 b9406caa core expertbook fog jet oled touch ultra x7",
+  "name": "ASUS ExpertBook B9 Ultra B9406CAA Core Ultra X7 14\" OLED Touch Laptop Jet Fog",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/b9406caa-th1733/b9406caa-th1733-01-228x228.webp"
+ },
  "asus-expertbook-b9-ultra-b9406caa-core-ultra-x7-358h-14-oled-touch-laptop-jet-fo": {
   "brand": "ASUS",
   "category": "ultrabook",
@@ -109055,6 +109094,36 @@
   "name": "ASUS ExpertBook B9 Ultra B9406CAA Core Ultra X7 358H 14\" OLED Touch Laptop Jet Fog",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/expertbook-b9-ultra-b9406caa/expertbook-b9-ultra-b9406caa-0001-228x228.webp"
+ },
+ "asus-expertbook-b9-ultra-b9406caa-core-ultra-x7-358h-14-oled-touch-laptop-morn": {
+  "brand": "ASUS",
+  "category": "ultrabook",
+  "created": "2026-12-09",
+  "features": [
+   "Processor: Intel Core Ultra X7 358H (18MB Cache, up to 4.8 GHz)",
+   "RAM: 32GB LPDDR5X 8533 MT/s, Storage: 1TB M.2 2280 NVMe PCIe 4.0 SSD",
+   "Display: 14\" WQXGA+ (2880 x 1800), Tandem OLED, 120Hz, Touch Screen",
+   "Features: Backlit Keyboard, Privacy Shutter, Dolby Atmos, Fingerprint, Military Grade"
+  ],
+  "key": "ultrabook|14 358h asus b9 b9406caa core expertbook grey morn oled touch ultra x7",
+  "name": "ASUS ExpertBook B9 Ultra B9406CAA Core Ultra X7 358H 14\" OLED Touch Laptop Morn Grey",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/b9406caa-th1732/b9406caa-th1732-01-228x228.webp"
+ },
+ "asus-expertbook-b9-ultra-b9406caa-core-ultra-x9-388h-14-touch-laptop-morn-grey": {
+  "brand": "ASUS",
+  "category": "ultrabook",
+  "created": "2026-12-09",
+  "features": [
+   "Processor: Intel Core Ultra X9 388H (18MB Cache, up to 5.1 GHz)",
+   "RAM: 32GB LPDDR5X 8533 MT/s, Storage: 1TB M.2 2280 NVMe PCIe 4.0 SSD",
+   "Display: 14\" WQXGA+ (2880 x 1800), Tandem OLED, 120Hz, Touch Screen",
+   "Features: Backlit Keyboard, Privacy Shutter, Dolby Atmos, Fingerprint, Military Grade"
+  ],
+  "key": "ultrabook|14 388h asus b9 b9406caa core expertbook grey morn touch ultra x9",
+  "name": "ASUS ExpertBook B9 Ultra B9406CAA Core Ultra X9 388H 14\" Touch Laptop Morn Grey",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/b9406caa-th1732/b9406caa-th1732-01-228x228.webp"
  },
  "asus-expertbook-b9-ultra-core-ultra-x7-358h-32gb-ram-1tb-ssd-14-inch-oled-laptop": {
   "brand": "ASUS",
@@ -126942,6 +127011,15 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0082604003/asus-monitor-xg27aqwmg-cover.webp"
  },
+ "asus-rog-strix-oled-xg27aqwmg-27-inch-280hz-2k-qhd-woled-gaming-monitor": {
+  "brand": "ASUS",
+  "category": "monitor-all",
+  "created": "2026-12-09",
+  "key": "monitor-all|27 280hz 2k asus monitor oled qhd rog strix woled xg27aqwmg",
+  "name": "ASUS ROG Strix OLED XG27AQWMG 27 Inch 280Hz 2K QHD WOLED Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/Asus/asus-rog-strix-oled-xg27aqwmg-27-inch-gaming-monitor-1-250x250.jpg"
+ },
  "asus-rog-strix-oled-xg27ucdmg-26-5-4k-qd-oled-240hz-gaming-monitor": {
   "brand": "Asus",
   "category": "gaming-monitor",
@@ -128171,6 +128249,25 @@
   "name": "Asus ROG Strix XG27ACS 27\" IPS 180Hz WQHD Gaming Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-strix-xg27acs/rog-strix-xg27acs-01-228x228.webp"
+ },
+ "asus-rog-strix-xg27acs-gen2-xg27acsr-27-inch-2k-wqhd-display-hdmi-dp-usb-c": {
+  "brand": "ASUS",
+  "category": "gaming-monitor",
+  "created": "2026-12-09",
+  "features": [
+   "Display Size (Inch): 27",
+   "Display Resolution: 2560x1440",
+   "Panel Type: IPS",
+   "Refresh Rate (Hz): 220Hz",
+   "App Name: Not Applicable",
+   "Rotatable: Yes",
+   "HDMI Port: 1",
+   "Color: Black"
+  ],
+  "key": "gaming-monitor|27 2k asus c display dp gen2 hdmi headphone monitor rog strix usb wqhd xg27acs",
+  "name": "ASUS ROG Strix XG27ACS Gen2 (XG27ACSR) 27 Inch 2K WQHD Display HDMI DP USB-C & Headphone Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/asus-rog-strix-xg27acs-gen2-xg27acsr-27-inch-2k-71793967729.webp"
  },
  "asus-rog-strix-xg27acs-w-27-180hz-fast-ips-wqhd-gaming-monitor": {
   "brand": "Asus",
@@ -154193,6 +154290,24 @@
   "name": "AULA SC800 Dual Mode Black Gaming Mouse",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/aula-sc800-dual-mode-black-gaming-51757829628.webp"
+ },
+ "aula-sc800-dual-mode-white-gaming-mouse": {
+  "brand": "AULA",
+  "category": "mouse",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Gaming Mouse",
+   "Connection Type: Both",
+   "Interface: USB & USB Dongle",
+   "Style & Size: Ergonomic",
+   "Lighting: No",
+   "Click Sound: Yes",
+   "Color: White"
+  ],
+  "key": "mouse|aula dual mode mouse sc800 white",
+  "name": "AULA SC800 Dual Mode White Gaming Mouse",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/aula-sc800-dual-mode-white-gaming-11757756113.webp"
  },
  "aula-sc800-paw3395-26000-dpi-8khz-tri-mode-gaming-mouse-black": {
   "brand": "AULA",
@@ -218859,10 +218974,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Type: Drum Unit",
-   "Compatible Printer: IR2525, IR2530i, IR2520i, IR2525i, IR2535i, IR2545i",
+   "Item Category: Drum Unit",
    "Printing Color: Black",
-   "Printing Technology: Laser"
+   "Printing Technology: Laser",
+   "Duty Cycle up to (Yield): Unmentioned"
   ],
   "key": "printer-supplies|50 51 canon drum npg unit",
   "name": "Canon NPG-50/51 Drum Unit",
@@ -219387,10 +219502,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Page yield 30000",
-   "Hi-Performance Ink",
-   "Guaranteed Print Quality",
-   "Supports a wide variety of devices"
+   "Toner Color: Black",
+   "Print Technology: Laser",
+   "Page Yield: Up to 30000pages",
+   "Compatible:iR-ADV C3320, C3325, C3330, C3520i, C3525i, C3530i, and iR-C3020"
   ],
   "key": "printer-supplies|84 black canon cartridge npg toner",
   "name": "Canon NPG-84 Black Toner Cartridge",
@@ -265328,10 +265443,13 @@
   "category": "desktop-ram",
   "created": "2026-11-10",
   "features": [
-   "Memory Size: 8GB",
-   "Memory Speed: 6000MHz",
+   "Capacity (GB/TB): 8GB",
+   "RAM Type: DDR5",
+   "Bus Speed(MHz): 6000MHz",
+   "Number of Pin: 288 Pin",
    "CAS Latency: 36-44-44-96",
-   "Compatible with Intel & AMD CPU's"
+   "LED Lighting: RGB",
+   "Color: Gray"
   ],
   "key": "desktop-ram|6000 8gb cl36 corsair ddr5 rgb vengeance",
   "name": "Corsair VENGEANCE RGB 8GB DDR5 6000MHz CL36 Desktop RAM",
@@ -286372,6 +286490,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm22-a201yw/dhi-lm22-a201yw-01-228x228.webp"
  },
+ "dahua-dhi-lm22-a201yw-21-5-inch-fhd-ips-100hz-monitor-white": {
+  "brand": "Dahua",
+  "category": "monitor-all",
+  "created": "2026-12-09",
+  "key": "monitor-all|100hz 21.5 a201yw dahua dhi fhd ips lm22 monitor white",
+  "name": "Dahua DHI-LM22-A201YW 21.5 inch FHD IPS 100Hz Monitor white",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/Dahua/dahua-dhi-lm22-a201yw-monitor-250x250.jpg"
+ },
  "dahua-dhi-lm22-a211y-21-45-inch-120-hz-fhd-ips-monitor": {
   "brand": "Dahua",
   "category": "monitor-all",
@@ -287951,6 +288078,25 @@
   "name": "Dahua DHI-LM27-EM331A 27\" 200Hz QHD-Mini LED Gaming Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/dhi-lm27-em331a/dhi-lm27-em331a-01-228x228.webp"
+ },
+ "dahua-dhi-lm27-em331a-27-inch-2k-qhd-200hz-qd-miniled-gaming-monitor": {
+  "brand": "Dahua",
+  "category": "gaming-monitor",
+  "created": "2026-12-09",
+  "features": [
+   "Display Size (Inch): 27",
+   "Display Resolution: 2560x1440",
+   "Panel Type: IPS",
+   "Refresh Rate (Hz): 200Hz",
+   "App Name: Not Applicable",
+   "Rotatable: Yes",
+   "HDMI Port: 2",
+   "Color: Black"
+  ],
+  "key": "gaming-monitor|200hz 27 2k dahua dhi em331a lm27 miniled monitor qd qhd",
+  "name": "Dahua DHI-LM27-EM331A 27 Inch 2K QHD 200Hz QD-MiniLED Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/dahua-dhi-lm27-em331a-27-inch-2k-qhd-200hz-61793966646.webp"
  },
  "dahua-dhi-lm27-em331a-27-inch-qhd-180-zones-qd-miniled-gaming-monitor": {
   "brand": "Dahua",
@@ -291865,6 +292011,21 @@
   "name": "Dahua LM27-C301B 27 Inch 100Hz QHD Monitor",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0232609010/dahua-monitor-lm27-c301b-cover.webp"
+ },
+ "dahua-lm27-c321b-27-2k-qhd-ips-144hz-monitor": {
+  "brand": "Dahua",
+  "category": "monitor-all",
+  "created": "2026-12-09",
+  "features": [
+   "Resolution: 2K QHD (2560x1440)",
+   "Display: IPS, 144Hz, OD 5 ms",
+   "Ports: 1 × HDMI 1.4, 1 × DP 1.2, Audio out",
+   "Features: Low Blue Light, VESA Mount"
+  ],
+  "key": "monitor-all|144hz 27 2k c321b dahua ips lm27 monitor qhd",
+  "name": "Dahua LM27-C321B 27\" 2K QHD IPS 144Hz Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dahua/lm27-c321b/lm27-c321b-04-228x228.webp"
  },
  "dahua-lm27-e230c-27-inch-va-180hz-fhd-curved-gaming-monitor": {
   "brand": "Dahua",
@@ -331376,6 +331537,21 @@
   "name": "Dell UltraSharp U2723QE 27\" 4K UHD IPS Type-C Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/ultrasharp-u2723qe/ultrasharp-u2723qe-01-228x228.webp"
+ },
+ "dell-ultrasharp-u3225qe-32-4k-uhd-ips-type-c-professional-monitor": {
+  "brand": "Dell",
+  "category": "monitor-all",
+  "created": "2026-12-09",
+  "features": [
+   "Resolution: 4K UHD (3840 x 2160)",
+   "Display: IPS, 120Hz, 5 ms GTG",
+   "Ports: 2 x DisplayPort, 1 x HDMI, Type-C, RJ45, Audio Out",
+   "Features: Low Blue Light, VESA DisplayHDR 600"
+  ],
+  "key": "monitor-all|32 4k c dell ips monitor professional type u3225qe uhd ultrasharp",
+  "name": "Dell UltraSharp U3225QE 32\" 4K UHD IPS Type-C Professional Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/ultrasharp-u3225qe/ultrasharp-u3225qe-02-228x228.webp"
  },
  "dell-ultrasharp-u3225qe-32-inch-31-5-inch-viewable-4k-uhd-hdmi-dual-dp-dual-thun": {
   "brand": "Dell",
@@ -396855,6 +397031,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/fire-boltt-360-pro-34mm-hd-display-bluetooth-11667731814.webp"
  },
+ "fire-boltt-360-pro-smart-watch": {
+  "brand": "Fire-Boltt",
+  "category": "smart-watch",
+  "created": "2026-12-09",
+  "features": [
+   "1.32\" Full Touch Retina Display with 360*360 Pixels Resolution",
+   "SpO2 Monitoring & Heart Rate Tracking",
+   "Inbuilt Mic & Speaker",
+   "IP68 water resistant"
+  ],
+  "key": "smart-watch|360 boltt fire pro smart watch",
+  "name": "Fire-Boltt 360 Pro Smart Watch",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/smart-watch/fireboltt/360-pro/360-pro-gold-01-228x228.jpg"
+ },
  "fire-boltt-almighty-35mm-amoled-display-bluetooth-calling-smart-watch": {
   "brand": "Fire-Boltt",
   "category": "smart-watch",
@@ -424421,6 +424612,15 @@
   "name": "Gigabyte B450M H AMD Motherboard",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/gigabyte-b450m-h-ddr4-amd-am4-socket-11598089005.webp"
+ },
+ "gigabyte-b450m-h-argb-amd-am4-micro-atx-motherboard": {
+  "brand": "GIGABYTE",
+  "category": "motherboard",
+  "created": "2026-12-09",
+  "key": "motherboard|am4 amd argb atx b450m gigabyte h micro motherboard",
+  "name": "GIGABYTE B450M H ARGB AMD AM4 Micro ATX Motherboard",
+  "specs": {},
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/products_2026/gigabyte-b450m-h-argb-250x250.webp"
  },
  "gigabyte-b450m-h-argb-ddr4-am4-socket-motherboard": {
   "brand": "Gigabyte",
@@ -477800,6 +478000,25 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/mouse/havit/ms59wb/ms59wb-01-228x228.webp"
  },
+ "havit-ms59wb-wireless-dual-mode-white-gray-mouse": {
+  "brand": "Havit",
+  "category": "mouse",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Wireless Mouse",
+   "Connection Type: Wireless",
+   "Interface: Bluetooth & USB Dongle",
+   "Style & Size: Regular Big",
+   "Resolution: 800, 1200, 1600 DPI",
+   "Lighting: No",
+   "Click Sound: Yes",
+   "Color: White & Gray"
+  ],
+  "key": "mouse|gray havit mouse ms59wb white wireless",
+  "name": "Havit MS59WB Wireless (Dual Mode) White & Gray Mouse",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/havit-ms59wb-wireless-dual-mode-white-gray-11770287849.webp"
+ },
  "havit-ms61wb-dual-mode-bluetooth-wireless-mouse": {
   "brand": "Havit",
   "category": "mouse",
@@ -493535,6 +493754,21 @@
    "capacity": "128GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/hiksemi-neo-lite-128gb-microsdxc-uhs-i-class-10-11795351995.webp"
+ },
+ "hiksemi-neo-lite-128gb-microsdxc-uhs-i-class-10-v30-memory-card-with-adapter-hs": {
+  "brand": "Hiksemi",
+  "category": "memory-card",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Micro SD",
+   "Capacity (GB/TB): 128GB"
+  ],
+  "key": "memory-card|10 128g 128gb adapter card class cs1 hiksemi hs i lite microsdxc neo tf uhs v30",
+  "name": "Hiksemi NEO Lite 128GB microSDXC UHS-I, CLASS 10, V30 Memory Card with Adapter #HS-TF-CS1-128G",
+  "specs": {
+   "capacity": "128GB"
+  },
+  "store_image": "https://www.ryans.com/storage/products/small/hiksemi-neo-lite-128gb-microsdxc-uhs-i-class-10-11796724444.webp"
  },
  "hiksemi-pully-128gb-usb-3-2-pen-drive": {
   "brand": "Hiksemi",
@@ -598249,6 +598483,23 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/headphone/jbl/tune-520bt/520bt-black-01-228x228.webp"
  },
+ "jbl-tune-520bt-purple-wireless-on-ear-headphone-jblt520btpureu-6-month-warranty": {
+  "brand": "JBL",
+  "category": "headphone",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Regular",
+   "Connection Type: Wireless",
+   "Microphone: Yes",
+   "Plug Type: No",
+   "Cable Length: Not Applicable",
+   "Color: Purple"
+  ],
+  "key": "headphone|520bt ear headphone jbl jblt520btpureu on purple tune wireless",
+  "name": "JBL TUNE 520BT Purple Wireless On-Ear Headphone #JBLT520BTPUREU (6 Month Warranty)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/jbl-tune-520bt-purple-wireless-on-ear-headphone-11705409544.webp"
+ },
  "jbl-tune-520bt-white-wireless-on-ear-headphone-jblt520btwhteu": {
   "brand": "JBL",
   "category": "headphone",
@@ -620271,6 +620522,22 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-026/km-026-red-02-228x228.webp"
  },
+ "kemei-km-039-cordless-black-gray-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Stainless Steel",
+   "Run Times: 2 Hours",
+   "Charging Plug Type: USB Type-C",
+   "Color: Black & Gray"
+  ],
+  "key": "grooming|039 black cordless gray kemei km professional trimmer",
+  "name": "Kemei KM-039 Cordless Black & Gray Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-039-cordless-black-gray-professional-11796707838.webp"
+ },
  "kemei-km-039-hair-trimmer": {
   "brand": "Kemei",
   "category": "grooming",
@@ -620360,6 +620627,51 @@
   "name": "Kemei KM-1360 Hair Trimmer",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-1360/km-1360-01-228x228.webp"
+ },
+ "kemei-km-1368-cordless-black-gold-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: 91–120 minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Black & Gold"
+  ],
+  "key": "grooming|1368 black cordless gold kemei km professional trimmer",
+  "name": "Kemei KM-1368 Cordless Black & Gold Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-1368-cordless-black-gold-professional-11796727366.webp"
+ },
+ "kemei-km-1550-cordless-black-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: 180 minutes",
+   "Charging Plug Type: USB Type-C",
+   "Color: Black"
+  ],
+  "key": "grooming|1550 black cordless kemei km professional trimmer",
+  "name": "Kemei KM-1550 Cordless Black Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-1550-cordless-black-professional-11796728916.webp"
+ },
+ "kemei-km-1550-cordless-gunmetal-grey-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: 180 minutes",
+   "Charging Plug Type: USB Type-C",
+   "Color: Gunmetal Grey"
+  ],
+  "key": "grooming|1550 cordless grey gunmetal kemei km professional trimmer",
+  "name": "Kemei KM-1550 Cordless Gunmetal Grey Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-1550-cordless-gunmetal-grey-professional-11796728546.webp"
  },
  "kemei-km-1550-hair-trimmer": {
   "brand": "Kemei",
@@ -620452,6 +620764,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-1804/km-1804-01-228x228.webp"
  },
+ "kemei-km-2137-cordless-white-gray-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: Up to 240 minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: White & Gray"
+  ],
+  "key": "grooming|2137 cordless gray kemei km trimmer white",
+  "name": "Kemei KM-2137 Cordless White & Gray Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-2137-cordless-white-gray-11796727945.webp"
+ },
  "kemei-km-2259-hair-trimmer": {
   "brand": "Kemei",
   "category": "grooming",
@@ -620467,6 +620794,22 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-2259/km-2259-01-228x228.webp"
  },
+ "kemei-km-2282-cordless-black-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Stainless Steel",
+   "Run Times: 2.5 hours",
+   "Charging Plug Type: USB Type-C",
+   "Color: Black"
+  ],
+  "key": "grooming|2282 black cordless kemei km professional trimmer",
+  "name": "Kemei KM-2282 Cordless Black Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-2282-cordless-black-professional-11796714570.webp"
+ },
  "kemei-km-2282-hair-trimmer": {
   "brand": "Kemei",
   "category": "grooming",
@@ -620481,6 +620824,35 @@
   "name": "Kemei KM-2282 Hair Trimmer",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-2282/km-2282-01-228x228.webp"
+ },
+ "kemei-km-2335-cordless-dark-purple-black-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: Up to 180 minutes",
+   "Charging Plug Type: Unmentioned"
+  ],
+  "key": "grooming|2335 black cordless dark kemei km professional purple trimmer",
+  "name": "Kemei KM-2335 Cordless Dark Purple & Black Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-2335-cordless-dark-purple-black-11796726515.webp"
+ },
+ "kemei-km-234-cordless-black-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: Up to 120 minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Black"
+  ],
+  "key": "grooming|234 black cordless kemei km trimmer",
+  "name": "Kemei KM-234 Cordless Black Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-234-cordless-black-11796721083.webp"
  },
  "kemei-km-234-hair-trimmer": {
   "brand": "Kemei",
@@ -620528,6 +620900,22 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-2628/km-2628-01-228x228.webp"
  },
+ "kemei-km-263-cordless-orange-black-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Stainless Steel",
+   "Run Times: 3.2 hours",
+   "Charging Plug Type: USB Type-C",
+   "Color: Orange & Black"
+  ],
+  "key": "grooming|263 black cordless kemei km orange trimmer",
+  "name": "Kemei KM-263 Cordless Orange & Black Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-263-cordless-orange-black-11796718908.webp"
+ },
  "kemei-km-263-hair-trimmer": {
   "brand": "Kemei",
   "category": "grooming",
@@ -620542,6 +620930,37 @@
   "name": "Kemei KM-263 Hair Trimmer",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-263/km-263-01-228x228.webp"
+ },
+ "kemei-km-3018-cordless-white-purple-electric-shaver-for-women": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Stainless Steel",
+   "Run Times: 30 Minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: White & Purple"
+  ],
+  "key": "grooming|3018 cordless electric kemei km purple shaver white women",
+  "name": "Kemei KM-3018 Cordless White & Purple Electric Shaver for Women",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-3018-cordless-white-purple-electric-11796714138.webp"
+ },
+ "kemei-km-3024-cordless-pink-white-shaver-trimmer-for-women": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: Up to 120 minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Pink & White"
+  ],
+  "key": "grooming|3024 cordless kemei km pink shaver trimmer white women",
+  "name": "Kemei KM-3024 Cordless Pink White Shaver & Trimmer for Women",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-3024-cordless-pink-white-shaver-11796722420.webp"
  },
  "kemei-km-3024-trimmer-shaver-for-women": {
   "brand": "Kemei",
@@ -620572,6 +620991,22 @@
   "name": "Kemei KM-329 Hair Straightener",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/kemei/km-329/km-329-01-228x228.webp"
+ },
+ "kemei-km-3580-cordless-black-gray-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Stainless Steel",
+   "Run Times: 45 Minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Black & Gray"
+  ],
+  "key": "grooming|3580 black cordless gray kemei km professional trimmer",
+  "name": "Kemei KM-3580 Cordless Black & Gray Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-3580-cordless-black-gray-professional-11796708644.webp"
  },
  "kemei-km-4011-hair-trimmer": {
   "brand": "Kemei",
@@ -620709,6 +621144,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/kemei-km-6330-cordless-blue-11796614424.webp"
  },
+ "kemei-km-642-cordless-metallic-gray-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: Up to 90–120 minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Metallic Gray"
+  ],
+  "key": "grooming|642 cordless gray kemei km metallic professional trimmer",
+  "name": "Kemei KM-642 Cordless Metallic Gray Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-642-cordless-metallic-gray-professional-11796721595.webp"
+ },
  "kemei-km-6688-hair-trimmer": {
   "brand": "Kemei",
   "category": "grooming",
@@ -620723,6 +621173,22 @@
   "name": "Kemei KM-6688 Hair Trimmer",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-6688/km-6688-01-228x228.webp"
+ },
+ "kemei-km-678-cordless-golden-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Stainless Steel",
+   "Run Times: 2 hours",
+   "Charging Plug Type: Unmentioned",
+   "Color: Golden"
+  ],
+  "key": "grooming|678 cordless golden kemei km trimmer",
+  "name": "Kemei KM-678 Cordless Golden Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-678-cordless-golden-11796712563.webp"
  },
  "kemei-km-678-hair-trimmer": {
   "brand": "Kemei",
@@ -620754,6 +621220,20 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/hair-dryer/kemei/km-6830/km-6830-01-228x228.webp"
  },
+ "kemei-km-709a-cordless-black-gold-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Charging Plug Type: Unmentioned",
+   "Color: Black & Gold"
+  ],
+  "key": "grooming|709a black cordless gold kemei km professional trimmer",
+  "name": "Kemei KM-709A Cordless Black & Gold Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-709a-cordless-black-gold-professional-11796725534.webp"
+ },
  "kemei-km-709a-hair-trimmer": {
   "brand": "Kemei",
   "category": "grooming",
@@ -620768,6 +621248,21 @@
   "name": "Kemei KM-709A Hair Trimmer",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-709a/km-709a-blue-001-228x228.webp"
+ },
+ "kemei-km-756-cordless-golden-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: 40 Minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Golden"
+  ],
+  "key": "grooming|756 cordless golden kemei km professional trimmer",
+  "name": "Kemei KM-756 Cordless Golden Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-756-cordless-golden-professional-11796706535.webp"
  },
  "kemei-km-779-hair-trimmer": {
   "brand": "Kemei",
@@ -620814,6 +621309,37 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/trimmer/kemei/km-809a/km-809a-01-228x228.webp"
  },
+ "kemei-km-9020-cordless-white-rose-gold-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Stainless Steel",
+   "Run Times: 40-50 Minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Rose Gold"
+  ],
+  "key": "grooming|9020 cordless gold kemei km rose trimmer white",
+  "name": "Kemei KM-9020 Cordless White & Rose Gold Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-9020-cordless-white-rose-gold-11796711582.webp"
+ },
+ "kemei-km-9050-cordless-black-gray-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: 40 Minutes",
+   "Charging Plug Type: Unmentioned",
+   "Color: Black & Gray"
+  ],
+  "key": "grooming|9050 black cordless gray kemei km trimmer",
+  "name": "Kemei KM-9050 Cordless Black & Gray Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-9050-cordless-black-gray-11796709686.webp"
+ },
  "kemei-km-9050-hair-trimmer": {
   "brand": "Kemei",
   "category": "grooming",
@@ -620843,6 +621369,53 @@
   "name": "Kemei KM-9827 Hair Straightener",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/kemei/km-9827/km-9827-01-228x228.webp"
+ },
+ "kemei-km-j03-cordless-black-dark-blue-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Professional T-shaped Stainless Steel",
+   "Run Times: 3.2 hours",
+   "Charging Plug Type: USB Type-C",
+   "Color: Dark Blue"
+  ],
+  "key": "grooming|black blue cordless dark j03 kemei km professional trimmer",
+  "name": "Kemei KM-J03 Cordless Black & Dark Blue Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-j03-cordless-black-dark-blue-11796719301.webp"
+ },
+ "kemei-km-j03-cordless-black-gold-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Blade Quality: Professional T-shaped Stainless Steel",
+   "Run Times: 3.2 hours",
+   "Charging Plug Type: USB Type-C",
+   "Color: Black & Gold"
+  ],
+  "key": "grooming|black cordless gold j03 kemei km professional trimmer",
+  "name": "Kemei KM-J03 Cordless Black & Gold Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-j03-cordless-black-gold-professional-11796720703.webp"
+ },
+ "kemei-km-pg802-cordless-gold-black-professional-trimmer": {
+  "brand": "Kemei",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Usage Type: Cordless",
+   "Run Times: 120 min",
+   "Charging Plug Type: Unmentioned",
+   "Color: Gold & Black"
+  ],
+  "key": "grooming|black cordless gold kemei km pg802 professional trimmer",
+  "name": "Kemei KM-PG802 Cordless Gold & Black Professional Trimmer",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/kemei-km-pg802-cordless-gold-black-professional-11796723719.webp"
  },
  "kemey-km-2376-hair-dryer": {
   "brand": "Kemey",
@@ -671316,6 +671889,17 @@
    "capacity": "32GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/lexar-jumpdrive-v100-32gb-usb-30-gray-pen-drive-21562578593.webp"
+ },
+ "lexar-jumpdrive-v100-64gb-usb-3-0-flash-drive": {
+  "brand": "Lexar",
+  "category": "pen-drive",
+  "created": "2026-12-09",
+  "key": "pen-drive|3.0 64gb flash jumpdrive lexar usb v100",
+  "name": "Lexar JumpDrive V100 64GB USB 3.0 Flash Drive",
+  "specs": {
+   "capacity": "64GB"
+  },
+  "store_image": "https://ik.imagekit.io/fourstarit/website/Accessories/Pen_Drive/Lexar/lexar-jumpdrive-v100-64gb-usb-30-gray-pen-drive-11562582518_3l2Cw1RPi.webp"
  },
  "lexar-jumpdrive-v100-64gb-usb-3-0-pen-drive": {
   "brand": "Lexar",
@@ -754452,10 +755036,14 @@
   "category": "laptop",
   "created": "2026-11-11",
   "features": [
-   "Core i9-14900HX Processor",
-   "16GB DDR5 RAM, 512GB Gen4 SSD",
-   "RTX 5050 8GB GDDR7 Graphics",
-   "4-Zone RGB Keyboard & Copilot Key"
+   "Processor Type.: Core i9",
+   "Generation: 14th (Intel)",
+   "RAM: 16GB",
+   "Storage: 512GB SSD",
+   "Graphics Memory: 8GB",
+   "Graphics Chipset: Nvidia RTX 5050 Graphics",
+   "Display Size (Inch): 15.6",
+   "Color: Black"
   ],
   "key": "laptop|14th 15 15.6 16gb 5050 512gb 8gb b14wek core hx i9 intel katana msi qhd rtx",
   "name": "MSI Katana 15 HX B14WEK Intel Core i9 14Th Gen 16GB RAM 512GB SSD RTX 5050 8GB Graphics 15.6 Inch QHD Gaming Laptop",
@@ -809217,6 +809805,22 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P7522511002/onten-hubs-docks-otn-5317s-cover.webp"
  },
+ "onten-otn-5317s-usb-male-to-tri-usb-quad-usb-c-female-usb-hub-otn-5317s": {
+  "brand": "Onten",
+  "category": "hub-dock",
+  "created": "2026-12-09",
+  "features": [
+   "Item Category: Converter",
+   "Type: USB HUB",
+   "Length.: 1 Meter",
+   "Interface(s): USB Male to Tri USB (5Gbps) & Quad USB-C (5Gbps)",
+   "Color: Green"
+  ],
+  "key": "hub-dock|5317s c female hub male onten otn quad to tri usb",
+  "name": "Onten OTN-5317S USB Male to Tri USB & Quad USB-C Female USB HUB #OTN-5317S",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/onten-otn-5317s-usb-male-to-tri-usb-quad-usb-c-21767422049.webp"
+ },
  "onten-otn-5701-4-in-1-usb-hub": {
   "brand": "Onten",
   "category": "hub-dock",
@@ -814393,6 +814997,23 @@
   "name": "Onten OTN-UC931 USB C - HDMI Female Converter",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P7522601007/onten-converter-otn-uc931-cover.webp"
+ },
+ "onten-otn-uc935-type-c-male-to-triple-displayport-and-usb-c-female-teal": {
+  "brand": "Onten",
+  "category": "hub-dock",
+  "created": "2026-12-09",
+  "features": [
+   "Item Category: Converter",
+   "Type: Video",
+   "Length.: 0.2 Meter",
+   "Interface(s): USB Type-C Male, Tri DisplayPort & Type-C Female",
+   "Resolution: 4K (3840 x 2160)",
+   "Color: Teal"
+  ],
+  "key": "hub-dock|c converter displayport female male onten otn teal to triple type uc935 usb",
+  "name": "Onten OTN-UC935 Type-C Male to Triple DisplayPort and USB-C Female Teal Converter",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/onten-otn-uc935-type-c-male-to-tri-displayport-11780478653.webp"
  },
  "onten-otn-uc951-usb-type-c-male-to-hdmi-female-crystal-teal-converter-otn-uc951": {
   "brand": "Onten",
@@ -844101,10 +844722,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Color: Cyan",
-   "Page Yield: 700pages",
-   "Reliable Materials, Clear Printing",
-   "Compatible with Pantum CP1100, CP1100DW, &  CM1100DW"
+   "Toner Color: Cyan",
+   "Print Technology: Laser",
+   "Page Yield: Up to 700pages",
+   "Compatible: Pantum CP1100, CP1100DW, &  CM1100DW"
   ],
   "key": "printer-supplies|1100c color ctl cyan pantum toner",
   "name": "Pantum CTL-1100C Cyan Color Toner (Bundle With Full Set)",
@@ -844116,10 +844737,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Color: Black",
-   "Page Yield: 1000 pages",
-   "Reliable Materials, Clear Printing",
-   "Compatible with Pantum CP1100, CP1100DW, &  CM1100DW"
+   "Toner Color: Black",
+   "Print Technology: Laser",
+   "Page Yield: Up to 1000 pages",
+   "Compatible: Pantum CP1100, CP1100DW, &  CM1100DW"
   ],
   "key": "printer-supplies|1100k black color ctl pantum toner",
   "name": "Pantum CTL-1100K Black Color Toner (Bundle With Full Set)",
@@ -844146,10 +844767,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Color: Magenta",
-   "Page Yield: 700pages",
-   "Reliable Materials, Clear Printing",
-   "Compatible with Pantum CP1100, CP1100DW, &  CM1100DW"
+   "Toner Color: Magenta",
+   "Print Technology: Laser",
+   "Page Yield: Up to 700pages",
+   "Compatible: Pantum CP1100, CP1100DW, &  CM1100DW"
   ],
   "key": "printer-supplies|1100m color ctl magenta pantum toner",
   "name": "Pantum CTL-1100M Magenta Color Toner (Bundle With Full Set)",
@@ -844176,10 +844797,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Color: Yellow",
-   "Page Yield: 700pages",
-   "Reliable Materials, Clear Printing",
-   "Compatible with Pantum CP1100, CP1100DW, &  CM1100DW"
+   "Toner Color: Yellow",
+   "Print Technology: Laser",
+   "Page Yield: Up to 700pages",
+   "Compatible: Pantum CP1100, CP1100DW, &  CM1100DW"
   ],
   "key": "printer-supplies|1100y color ctl pantum toner yellow",
   "name": "Pantum CTL-1100Y Yellow Color Toner (Bundle With Full Set)",
@@ -845183,10 +845804,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Color: Black",
+   "Toner Color: Black",
    "Print Technology: Laser",
    "Page Yield: Up to 1600 pages",
-   "Compatibility: P2509, P2509W, M6509, M6509NW, M6559N, M6559NW, M6609N"
+   "Compatible:P2509, P2509W, M6509, M6509NW, M6559N, M6559NW, M6609N"
   ],
   "key": "printer-supplies|219 black cartridge pantum pd toner",
   "name": "Pantum PD-219 Toner Cartridge Black",
@@ -845273,10 +845894,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Compatible with Pantum P3305DN, P3305DW, M7105DN, M7105DW",
+   "Toner Color: Black",
+   "Print Technology: Laser",
    "Page Yield: Up to 6000 pages",
-   "Color: Black",
-   "High-quality Assurance, Reliable Prints"
+   "Compatible:Pantum P3305DN, P3305DW, M7105DN, M7105DW"
   ],
   "key": "printer-supplies|425x black capacity cartridge high pantum tl toner",
   "name": "Pantum TL-425X High-capacity Toner Cartridge Black",
@@ -855303,6 +855924,23 @@
   ],
   "key": "mouse-pad|blue border mouse pad power red",
   "name": "PC Power Red+Blue Border Mouse Pad (300x600x2mm/11.8x23.6 Inch)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-redblue-border-mouse-pad-11795928738.webp"
+ },
+ "pc-power-red-border-mouse-pad-300x600x2mm-11-8x23-6-inch": {
+  "brand": "PC",
+  "category": "mouse-pad",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Regular",
+   "Connection Type: No",
+   "Mat Material: Unmentioned",
+   "LED Light: No",
+   "Dimensions: 300 x 600 x 2mm / 11.8x23.6 Inch",
+   "Color: Black"
+  ],
+  "key": "mouse-pad|border mouse pad power red",
+  "name": "PC Power Red Border Mouse Pad (300x600x2mm/11.8x23.6 Inch)",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/pc-power-redblue-border-mouse-pad-11795928738.webp"
  },
@@ -906834,13 +907472,13 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Full Tower",
-   "Supported Motherboard Type (Max.): Up to ATX",
    "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 4",
    "Lighting Fan: ARGB",
    "Power Supply (Built-In): No",
-   "Back-Connect Supported: Yes"
+   "Back-Connect Supported: Yes",
+   "Color: Black"
   ],
   "key": "casing|4 air argb atx black btf case fan full mesh revenger tank tower",
   "name": "Revenger Air Tank BTF Mesh Full Tower Black ATX Gaming Desktop Case with 4 ARGB Fan",
@@ -907546,6 +908184,7 @@
   "created": "2026-11-11",
   "features": [
    "Case Type: Full Tower",
+   "Front/Top USB port: 1 x USB 3.0, 2 x USB 2.0",
    "Optical Drive Bay: No",
    "Cooling Fan (Built-In): 7",
    "Lighting Fan: ARGB",
@@ -967362,6 +968001,19 @@
   },
   "store_image": "https://www.startech.com.bd/image/cache/catalog/ssd/silicon-power/us75/us75-01-228x228.webp"
  },
+ "silicon-power-us75-1tb-m-2-pcie-gen4-x4-nvme-ssd": {
+  "brand": "Silicon",
+  "category": "ssd",
+  "created": "2026-12-09",
+  "key": "ssd|1tb gen4 m.2 pcie power silicon us75 x4",
+  "name": "Silicon Power US75 1TB M.2 PCIe Gen4 x4 NVMe SSD",
+  "specs": {
+   "capacity": "1TB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/products_2026/silicon_SSD_500-x-500-Recovered-5-Recovered-250x250.jpg"
+ },
  "silicon-power-us75-2tb-m-2-2280-pcie-gen4x4-ssd": {
   "brand": "Silicon",
   "category": "ssd",
@@ -981813,6 +982465,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/sony-bravia-3-k-50s30-50-inch-4k-hdr-google-tv-11758971959.webp"
  },
+ "sony-bravia-3-k-50s30-50-inch-4k-hdr-led-google-tv": {
+  "brand": "Sony",
+  "category": "tv",
+  "created": "2026-12-09",
+  "key": "tv|3 4k 50 50s30 bravia google hdr k led sony tv",
+  "name": "Sony BRAVIA 3 K-50S30 50-Inch 4K HDR LED Google TV",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/Sony-BRAVIA-3-K-50S30-50-Inch-4K-HDR-LED-Google-TVA-8320.png"
+ },
  "sony-bravia-3-k-50s30-50-inch-4k-uhd-google-tv": {
   "brand": "Sony",
   "category": "tv",
@@ -985725,6 +986386,22 @@
   "name": "Sony ICD-PX470 Digital Voice Recorder with Built-in USB (No Warranty)",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/sony-icd-px470-digital-voice-recorder-with-11726917328.webp"
+ },
+ "sony-icd-tx660-digital-voice-recorder-no-warranty": {
+  "brand": "Sony",
+  "category": "voice-recorder",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Portable Digital Recorder",
+   "Memory: 16GB",
+   "Interface(s): USB",
+   "USB Port: Yes",
+   "Color: Black"
+  ],
+  "key": "voice-recorder|digital icd recorder sony tx660 voice",
+  "name": "Sony ICD-TX660 Digital Voice Recorder (No Warranty)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/sony-icd-tx660-digital-voice-11628940823.webp"
  },
  "sony-icd-ux560f-digital-voice-recorder-with-built-in-usb-1-year-warranty": {
   "brand": "Sony",
@@ -1096959,6 +1097636,19 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/ugreen-sata-male-to-male-05-meter-black-data-11636545468.webp"
  },
+ "ugreen-30798-air-vent-car-mount-black-phone-holder-30798": {
+  "brand": "UGREEN",
+  "category": "mobile-accessories",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Phone Holder",
+   "Color: Black"
+  ],
+  "key": "mobile-accessories|30798 air black car holder mount phone ugreen vent",
+  "name": "UGREEN 30798 Air Vent Car Mount Black Phone Holder # 30798",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-air-vent-car-mount-black-phone-holder-11633350872.webp"
+ },
  "ugreen-30818-1-5-meter-black-mask-cable-organizer-30818": {
   "brand": "UGREEN",
   "category": "mobile-accessories",
@@ -1102818,10 +1103508,10 @@
   "category": "converter",
   "created": "2026-11-10",
   "features": [
-   "Type: Audio",
-   "Length.: 0 Meter",
-   "Resolution: Not Applicable",
-   "Color: Gray"
+   "Material: Aluminum",
+   "Function: USB-C to 3.5mm jack adapter with DAC chipset",
+   "Design Highlights: 90 degree angle design",
+   "Dimension: 25 x 12 x 4 cm"
   ],
   "key": "converter|20194 3.5mm adapter c cm460 to type ugreen",
   "name": "UGREEN CM460 Type C to 3.5mm Adapter #20194",
@@ -1103300,6 +1103990,21 @@
   "name": "UGREEN CM511 (15597) Type-C Male to HDMI, Tri USB & Type-C Female Gray Multiport Converter #15597",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/ugreen-cm511-15597-type-c-male-to-hdmi-tri-usb-71764134323.webp"
+ },
+ "ugreen-cm511-20956a-type-c-male-to-hdmi-tri-usb-sd-tf-female-space-gray-multi": {
+  "brand": "UGREEN",
+  "category": "hub-dock",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Converter",
+   "Length.: 0 Meter",
+   "Resolution: 3840 x 2160",
+   "Color: Space Gray"
+  ],
+  "key": "hub-dock|20956a c cm511 female gray hdmi hub interface male multi sd space tf to tri type ugreen usb",
+  "name": "UGREEN CM511 (20956A) Type-C Male to HDMI, Tri USB, SD & TF Female Space Gray Multi-Interface HUB #20956A",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-cm511-type-c-male-to-hdmi-tri-usb-sd-11699792761.webp"
  },
  "ugreen-cm511-35999-type-c-male-to-hdmi-dual-usb-tri-type-c-female-gray-converter": {
   "brand": "UGREEN",
@@ -1108491,6 +1109196,19 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop-accessories/backpack/ugreen/lp187/lp187-01-228x228.webp"
  },
+ "ugreen-lp189-60796-car-mount-dashboard-phone-holder-60796": {
+  "brand": "UGREEN",
+  "category": "mobile-accessories",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Phone Holder",
+   "Color: Black"
+  ],
+  "key": "mobile-accessories|60796 car dashboard holder lp189 mount phone ugreen",
+  "name": "UGREEN LP189 (60796) Car Mount Dashboard Phone Holder # 60796",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-lp189-60796-car-mount-dashboard-phone-71720941109.webp"
+ },
  "ugreen-lp189-car-mount-snap-clip-dashboard-phone-holder-60796": {
   "brand": "Ugreen",
   "category": "mobile-accessories",
@@ -1108505,6 +1109223,19 @@
   "name": "Ugreen LP189 Car Mount Snap Clip Dashboard Phone Holder #60796",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/mobile-accessories/ugreen/lp189/lp189-01-228x228.webp"
+ },
+ "ugreen-lp200-60990-car-mount-gravity-phone-holder-with-suction-cup-black-60990": {
+  "brand": "UGREEN",
+  "category": "mobile-accessories",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Phone Holder",
+   "Color: Black"
+  ],
+  "key": "mobile-accessories|60990 black car cup gravity holder lp200 mount phone suction ugreen",
+  "name": "UGREEN LP200 (60990) Car Mount Gravity Phone Holder with Suction Cup Black # 60990",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-lp200-car-mount-gravity-phone-holder-with-11633435653.webp"
  },
  "ugreen-lp200-car-mount-gravity-phone-holder-with-suction-cup-black-60990b": {
   "brand": "Ugreen",
@@ -1118408,6 +1119139,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/microphone/ulanzi/a30/a30-01-228x228.webp"
  },
+ "ulanzi-ad02-storm-electric-air-duster-ii-blower": {
+  "brand": "Ulanzi",
+  "category": "power-tools",
+  "created": "2026-12-09",
+  "features": [
+   "Power: Up to 170W, 130,000 RPM Motor",
+   "Battery: 4000 mAh, 13-Minute Runtime at Max. Speed",
+   "200-Mesh Nylon Filter Blocks Dust",
+   "LED Light Illuminates, Power Adjustment Knob"
+  ],
+  "key": "power-tools|ad02 air blower duster electric ii storm ulanzi",
+  "name": "Ulanzi AD02 Storm Electric Air Duster II Blower",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/blower/ad02/ad02-01-228x228.webp"
+ },
  "ulanzi-am18-u-mic-lavalier-wireless-microphone": {
   "brand": "Ulanzi",
   "category": "microphone",
@@ -1119545,6 +1120291,21 @@
   "name": "Ulanzi VL119 RGB Handheld Light Wand",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/camera-flash/ulanzi/vl119/vl119-01-228x228.webp"
+ },
+ "ulanzi-vl120-rgb-led-studio-light": {
+  "brand": "Ulanzi",
+  "category": "camera-accessories",
+  "created": "2026-12-09",
+  "features": [
+   "20 Kinds Light Effects, 360° RGB color control",
+   "120 High-CRI Lamp Bead, 2500-9000k Color Temperature,",
+   "3100mAh Battery, Up to 1.5 - 3 Hours Runtime",
+   "1/4 Expansion Screw , LCD Screen Quick Settings"
+  ],
+  "key": "camera-accessories|led light rgb studio ulanzi vl120",
+  "name": "Ulanzi VL120 RGB LED Studio Light",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/camera-flash/ulanzi/vl120/vl120-01-228x228.webp"
  },
  "ulanzi-vl49-black-rechargeable-mini-rgb-video-light": {
   "brand": "Ulanzi",
@@ -1125741,6 +1126502,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/drones/toy-drone/v198-max/v198-max-01-228x228.webp"
  },
+ "valdus-neckband-pro": {
+  "brand": "Valdus",
+  "category": "neckband",
+  "created": "2026-12-09",
+  "key": "neckband|neckband pro valdus",
+  "name": "Valdus Neckband Pro",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/Valdus-Neckband-Prodfghr-6767.png"
+ },
  "valdus-va27-lightning-to-type-a-otg-converter": {
   "brand": "Valdus",
   "category": "converter",
@@ -1129332,6 +1130102,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/s27ifr100w/s27ifr100w-01-228x228.webp"
  },
+ "value-top-s27ifr144-27-144hz-fhd-ips-professional-monitor": {
+  "brand": "Value-Top",
+  "category": "monitor-all",
+  "created": "2026-12-09",
+  "features": [
+   "Resolution: FHD (1920×1080)",
+   "Display: IPS, 144Hz, 14ms GTG, 5ms (with OD)",
+   "Ports: HDMI, DP, Audio in, DC",
+   "Features: VESA Wall Mount, Low Blue Light"
+  ],
+  "key": "monitor-all|144hz 27 fhd ips monitor professional s27ifr144 top value",
+  "name": "Value-Top S27IFR144 27\" 144Hz FHD IPS Professional Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/s27ifr144/s27ifr144-0-01-228x228.webp"
+ },
  "value-top-s27ifr144-27-inch-fhd-ips-144hz-black-hdmi-dp-professional-monitor": {
   "brand": "Value",
   "category": "monitor-all",
@@ -1129350,6 +1130135,21 @@
   "name": "Value Top S27IFR144 27 Inch FHD IPS 144Hz Black HDMI, DP Professional Monitor",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/value-top-s27ifr144-27-inch-fhd-ips-144hz-black-11796186976.webp"
+ },
+ "value-top-s27ifr144w-27-144hz-fhd-ips-professional-monitor": {
+  "brand": "Value-Top",
+  "category": "monitor-all",
+  "created": "2026-12-09",
+  "features": [
+   "Resolution: FHD (1920×1080)",
+   "Display: IPS, 144Hz, 14ms GTG, 5ms (with OD)",
+   "Ports: HDMI, DP, Audio in, DC",
+   "Features: VESA Wall Mount, Low Blue Light"
+  ],
+  "key": "monitor-all|144hz 27 fhd ips monitor professional s27ifr144w top value",
+  "name": "Value-Top S27IFR144W 27\" 144Hz FHD IPS Professional Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/value-top/s27ifr144/s27ifr144-01-228x228.webp"
  },
  "value-top-s27ifr144w-27-inch-fhd-ips-144hz-white-hdmi-dp-professional-monitor": {
   "brand": "Value",
@@ -1133451,6 +1134251,23 @@
   "name": "Vention AACBN HDMI 2.0 15M HDMI Cable",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P2912506092/vention-cable-aacbn-cover.webp"
+ },
+ "vention-aacbn-hdmi-2-0-male-to-male-15-meter-black-cable-aacbn-4k": {
+  "brand": "Vention",
+  "category": "hub-dock",
+  "created": "2026-12-09",
+  "features": [
+   "Type: Video",
+   "Port Side-1: HDMI Male",
+   "Port Side-2: HDMI Male",
+   "Length.: 15 Meter",
+   "Display Resolution (Pixels): 3840 x 2160",
+   "Color: Black"
+  ],
+  "key": "hub-dock|15 2.0 aacbn black cable hdmi male meter to vention",
+  "name": "Vention AACBN HDMI 2.0 Male to Male 15 Meter Black Cable #AACBN (4K)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/vention-hdmi-male-to-male-15-meter-black-cable-11662182074.webp"
  },
  "vention-aacbq-hdmi-2-0-20m-hdmi-cable": {
   "brand": "Vention",
@@ -1187292,6 +1188109,60 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/xiaomi/trimmer/beard-2c/beard-2c-01-228x228.webp"
  },
+ "xiaomi-black-shark-buds-6": {
+  "brand": "Xiaomi",
+  "category": "earbuds",
+  "created": "2026-12-09",
+  "key": "earbuds|6 black buds shark xiaomi",
+  "name": "Xiaomi Black Shark Buds 6",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/12/Black-Shark-Buds-6-AI-Translation-Earbuds-Price-in-Bangladesh-300x300.jpg"
+ },
+ "xiaomi-black-shark-c3-clip-on-fit-earbuds": {
+  "brand": "Xiaomi",
+  "category": "earbuds",
+  "created": "2026-12-09",
+  "key": "earbuds|black c3 clip earbuds fit on shark xiaomi",
+  "name": "Xiaomi Black Shark C3 Clip-On Fit Earbuds",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/12/Black-Shark-C3-Clip-On-Open-Ear-Earbuds-300x300.jpg"
+ },
+ "xiaomi-black-shark-gt3-neo2-smartwatch": {
+  "brand": "Xiaomi",
+  "category": "smart-watch",
+  "created": "2026-12-09",
+  "key": "smart-watch|black gt3 neo2 shark smartwatch xiaomi",
+  "name": "Xiaomi Black Shark GT3 Neo2 Smartwatch",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/12/Xiaomi-Black-Shark-GT3-Neo2-Smartwatch-Price-in-Bangladesh-300x300.jpg"
+ },
+ "xiaomi-black-shark-run-smartwatch": {
+  "brand": "Xiaomi",
+  "category": "smart-watch",
+  "created": "2026-12-09",
+  "key": "smart-watch|black run shark smartwatch xiaomi",
+  "name": "Xiaomi Black Shark Run Smartwatch",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/12/Black-Shark-Run-Smartwatch-Price-in-Bangladesh-300x300.jpg"
+ },
+ "xiaomi-black-shark-s3-smartwatch": {
+  "brand": "Xiaomi",
+  "category": "smart-watch",
+  "created": "2026-12-09",
+  "key": "smart-watch|black s3 shark smartwatch xiaomi",
+  "name": "Xiaomi Black Shark S3 Smartwatch",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/12/Xiaomi-Black-Shark-S3-Smartwatch-Price-in-Bangladesh-300x300.jpg"
+ },
+ "xiaomi-black-shark-t11-gaming-earbuds": {
+  "brand": "Xiaomi",
+  "category": "earbuds",
+  "created": "2026-12-09",
+  "key": "earbuds|black earbuds shark t11 xiaomi",
+  "name": "Xiaomi Black Shark T11 Gaming Earbuds",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/12/Buy-Xiaomi-Black-Shark-T11-Gaming-Earbuds-300x300.jpg"
+ },
  "xiaomi-braided-usb-a-to-type-c-1m-data-cable": {
   "brand": "Xiaomi",
   "category": "cable",
@@ -1189943,6 +1190814,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/xiaomi/h101/h101-pink-01-228x228.webp"
  },
+ "xiaomi-mijia-h300-hair-dryer": {
+  "brand": "Xiaomi",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Max. power: 1600W",
+   "2 Heating Modes, 20 m/s Wind Speed",
+   "50 Million Negative Ions , Hot and Cold Function",
+   "Multiple Overheating Protection, 57°C Temperature"
+  ],
+  "key": "grooming|dryer h300 hair mijia xiaomi",
+  "name": "Xiaomi Mijia H300 Hair Dryer",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/hair-dryer/xiaomi/h300/h300-01-228x228.webp"
+ },
  "xiaomi-mijia-h500-water-ionic-hair-dryer": {
   "brand": "Xiaomi",
   "category": "grooming",
@@ -1189972,6 +1190858,21 @@
   "name": "Xiaomi Mijia H501 High Speed Hair Dryer",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/hair-dryer/xiaomi/mijia-h501/mijia-h501-05-228x228.webp"
+ },
+ "xiaomi-mijia-h701-hair-dryer": {
+  "brand": "Xiaomi",
+  "category": "grooming",
+  "created": "2026-12-09",
+  "features": [
+   "Motor Speed: 110,000 RPM",
+   "65 m/s Surging Wind Speed",
+   "13 Drying Modes, 57°C Temperature",
+   "200 Million Negative Ions"
+  ],
+  "key": "grooming|dryer h701 hair mijia xiaomi",
+  "name": "Xiaomi Mijia H701 Hair Dryer",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/daily-lifestyle/hair-dryer/xiaomi/h701/h701-02-228x228.webp"
  },
  "xiaomi-mijia-humidifier-2-lite": {
   "brand": "Xiaomi",
