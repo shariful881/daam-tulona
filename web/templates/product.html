@@ -1,5 +1,6 @@
 {% extends "base.html" %}
 {% from "_ad.html" import slot with context %}
+{% from "_follow.html" import follow with context %}
 {% block head %}
 {% if jsonld %}<script type="application/ld+json">{{ jsonld | safe }}</script>{% endif %}
 {% endblock %}
@@ -198,6 +199,7 @@
     <p class="nfnote">এই স্টোরগুলোর তালিকায় আজ এই প্রোডাক্টটা খুঁজে পাওয়া যায়নি। স্টক এলে বা মিল পাওয়া গেলে উপরে যোগ হবে।</p>
     {% endif %}
   </section>
+  <div class="o2">{{ follow("product", "📉 " ~ cat.name_bn ~ "-এর দাম কমলেই জানুন", "দামতুলনা প্রতিদিন দোকানগুলোর দাম মিলিয়ে কোনটা কমল, কোনটা বাড়ল জানায়। ফেসবুক পেজ ফলো করে রাখুন।") }}</div>
   {% if pguide %}
   <section class="card o2 pguide">
     <details>

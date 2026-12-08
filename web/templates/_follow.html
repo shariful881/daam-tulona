@@ -1,0 +1,8 @@
+{# ফেসবুক পেজ ফলো করার কার্ড (লিংক: config/ads.json → contact.facebook)। ভারী ফেসবুক প্লাগইন নয়, সাধারণ লিংক। #}
+{% macro follow(place, title, text, big=False) %}{% if contact.facebook %}
+<aside class="fbf{% if big %} big{% endif %}" aria-label="ফেসবুকে ফলো করুন">
+  <svg class="fbi" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M15.1 7.6h-1.6c-1.3 0-1.6.6-1.6 1.5v1.6h3.1l-.4 3.1h-2.7V22h-3.2v-8.2H6.5v-3.1h2.2V8.8c0-2.6 1.6-4 3.9-4 1.1 0 2 .1 2.3.1z" fill="#fff"/></svg>
+  <div class="fbt"><b>{{ title }}</b><span>{{ text }}</span></div>
+  <a class="fbb" href="{{ contact.facebook }}" target="_blank" rel="noopener" data-fb="{{ place }}">ফেসবুকে ফলো করুন</a>
+</aside>
+{% endif %}{% endmacro %}

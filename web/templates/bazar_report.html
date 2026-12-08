@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_follow.html" import follow with context %}
 {% macro chg_table(rows, sign) %}
 <div class="btw"><table class="btbl"><thead><tr><th>প্রোডাক্ট</th><th class="num">আগে</th><th class="num">এখন</th><th class="num">পরিবর্তন</th></tr></thead><tbody>
 {% for c in rows %}<tr><td><a href="{{ base }}/p/{{ c.id }}/">{{ c.name }}</a><small>{{ c.cat_name }} · {{ stores[c.store].name if c.store in stores else c.store }}</small></td>
@@ -55,6 +56,7 @@
     {% for t in r.tabs %}{{ panel(t, loop.first) }}{% endfor %}
   {% endif %}
 
+  {{ follow("bazar-report", "🔔 প্রতিদিনের বাজার আপডেট ফেসবুকে পান", "এই রিপোর্টের মতো রোজকার দাম কমা-বাড়ার খবর, ছবি আর ছোট ভিডিও প্রতিদিন আমাদের ফেসবুক পেজে যায়।", True) }}
   {% if r.deals %}<section class="card"><h2>সপ্তাহের ১০টি ডিল</h2>
     {% for g in r.deals %}<a class="bgap" href="{{ base }}/p/{{ g.id }}/"><b>{{ loop.index|bn }}. {{ g.name }}</b><span class="bgl"><span>সবচেয়ে কম <b class="bg">{{ g.lo | taka }}</b> {{ stores[g.los].name }}</span><span>সবচেয়ে বেশি {{ g.hi | taka }} {{ stores[g.his].name }}</span><span>{{ g.n|bn }}টি দোকানে আছে</span></span><span class="bgs">বাঁচবে {{ g.diff | taka }}</span></a>{% endfor %}
   </section>{% endif %}

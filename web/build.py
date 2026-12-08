@@ -377,18 +377,44 @@ def make_sponsor_for(ads):
     return sponsor_for
 
 
-def make_house_for(ads):
+FOLLOW_TEXTS = [  # ফেসবুক ফলো ব্যানারের লেখা; {c} = ক্যাটাগরির নাম (না থাকলে সাধারণ লেখা)
+    ("📉 {c}-এর দাম কমলেই জানুন", "প্রতিদিনের বাজার আপডেট পেতে দামতুলনার ফেসবুক পেজ ফলো করুন।"),
+    ("🔔 আজ কোন {c}-এর দাম কমল?", "রোজকার দাম কমা-বাড়ার খবর সবার আগে পান আমাদের ফেসবুক পেজে।"),
+    ("💰 {c} কেনার আগে টাকা বাঁচান", "কোন দোকানে কোনটা সস্তা, প্রতিদিন জানাই ফেসবুকে। ফলো করে রাখুন।"),
+]
+FOLLOW_TEXTS_GEN = [
+    ("📉 দাম কমলেই জানুন", "কম্পিউটার আর মোবাইলের প্রতিদিনের বাজার আপডেট পেতে দামতুলনার ফেসবুক পেজ ফলো করুন।"),
+    ("🔔 প্রতিদিনের বাজার আপডেট", "কোন প্রোডাক্টের দাম কমল, কোনটার বাড়ল: রোজ জানাই আমাদের ফেসবুক পেজে।"),
+]
+
+
+def make_house_for(ads, leaves=None):
     h = ads.get("house_ad") or {}
     c = ads.get("contact") or {}
+    fa = ads.get("follow_ad") or {}
+    fb = c.get("facebook") if fa.get("active") else None
+    leaves = leaves or {}
     texts = h.get("texts") or []
+
+    def follow(where, key, cat):
+        if not fb or where in fa.get("advertise_where", []) or any(key.startswith(k) for k in fa.get("advertise_keys", [])):
+            return None
+        name = (leaves.get(cat) or {}).get("name_bn") if cat else None
+        pool = FOLLOW_TEXTS if name else FOLLOW_TEXTS_GEN
+        t = pool[zlib.crc32(f"{where}:{key}".encode()) % len(pool)]
+        return {"fb": fb, "title": t[0].format(c=name), "text": t[1], "place": f"ad-{where}"}
+
     if not h.get("active") or not texts or not (c.get("phone") or c.get("whatsapp")):
-        return lambda where, key="": None
+        return lambda where, key="", cat=None: follow(where, key, cat)
     from urllib.parse import quote
     wa = f"https://wa.me/88{c['whatsapp']}?text={quote(h.get('whatsapp_message', ''))}" if c.get("whatsapp") else None
     tel = f"tel:+88{c['phone']}" if c.get("phone") else None
 
-    def house_for(where: str, key: str = ""):
-        """নিজের 'বিজ্ঞাপন দিন' ব্যানার; লেখা পাতা ও জায়গা ভেদে বদলায়।"""
+    def house_for(where: str, key: str = "", cat=None):
+        """খালি জায়গায় নিজের ব্যানার: বেশিরভাগ পাতায় ফেসবুক ফলো, বাকিগুলোতে 'বিজ্ঞাপন দিন' (লেখা পাতা ও জায়গা ভেদে বদলায়)।"""
+        f = follow(where, key, cat)
+        if f:
+            return f
         t = texts[zlib.crc32(f"{where}:{key}".encode()) % len(texts)]
         return {"title": t[0], "text": t[1], "wa": wa, "tel": tel, "phone": c.get("phone") or c.get("whatsapp")}
     return house_for
@@ -1007,7 +1033,7 @@ def main():
               "stores_json": json.dumps({k: v["name"] for k, v in stores.items()}, ensure_ascii=False),
               "adsense": ads["adsense"], "sponsor_for": make_sponsor_for(ads), "go_url": make_go_url(ads),
               "going_note": ads.get("going_note", True), "contact": ads.get("contact", {}),
-              "house_for": make_house_for(ads),
+              "house_for": make_house_for(ads, leaves),
               "size_links": {c["category"]: (k, c["title"], c["unit"]) for k, c in
                              (json.loads((ROOT / "config/size_compare.json").read_text())["pages"].items()
                               if (ROOT / "config/size_compare.json").exists() else [])}}

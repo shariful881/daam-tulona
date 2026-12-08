@@ -1,4 +1,5 @@
 {% extends "base.html" %}
+{% from "_follow.html" import follow with context %}
 {% block head %}<link rel="alternate" type="application/rss+xml" title="দামতুলনা বাজার আপডেট" href="{{ base }}/bazar/feed.xml">{% endblock %}
 {% block content %}
 <nav class="crumb"><a href="{{ base }}/">হোম</a> › {% if cat_name %}<a href="{{ base }}/bazar/">বাজার আপডেট</a> › {{ cat_name }}{% else %}বাজার আপডেট{% endif %}</nav>
@@ -15,6 +16,7 @@
   <span class="bgo">পুরো আপডেট দেখুন ›</span>
 </a>
 {% endif %}
+{{ follow("bazar-hub", "🔔 প্রতিদিনের বাজার আপডেট ফেসবুকে পান", "রোজকার দাম কমা-বাড়ার খবর, ছবি আর ছোট ভিডিও প্রতিদিন আমাদের ফেসবুক পেজে যায়। ফলো করে রাখুন।", True) }}
 {% if reports %}
 <section class="card"><h2>{% if cat_name %}সব রিপোর্ট{% else %}সাপ্তাহিক ও মাসিক রিপোর্ট{% endif %}</h2>
   <ul class="bmore">{% for o in reports %}<li><a href="{{ base }}/{{ o.path }}/">{{ o.title }}</a><small>{{ o.label }} · {{ o.published | bn_date }}</small></li>{% endfor %}</ul>

@@ -1233,3 +1233,18 @@ main.col>.foot,main.col>.footnav{order:99}
 .kvd>div{display:block;border-bottom:0;padding:2px 0 2px 12px;font-size:.94rem}
 .kvd dd{text-align:left}
 .hwait{margin:8px 0 0;font-size:.85rem;line-height:1.55;color:var(--muted)}
+/* ফেসবুক পেজ ফলো (হেডার আইকন, কার্ড, খালি বিজ্ঞাপনের জায়গা, ফুটার) */
+.hfb{flex:0 0 auto;display:inline-flex;align-items:center;justify-content:center;width:36px;height:36px;border-radius:50%}
+.hfb svg{width:28px;height:28px;display:block}
+.fbf{display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 12px;align-items:center;padding:14px 16px;border-radius:14px;background:linear-gradient(135deg,#e8f0fe,var(--surface) 75%);border:1px solid #c9dafb;margin:12px 0}
+.fbf .fbi{width:40px;height:40px}
+.fbf .fbt{display:grid;gap:2px;min-width:0}
+.fbf .fbt b{font-size:1rem;color:var(--ink);line-height:1.35}
+.fbf .fbt span{font-size:.84rem;color:var(--muted);line-height:1.45}
+.fbf .fbb{grid-column:1/-1;display:inline-flex;align-items:center;justify-content:center;min-height:44px;border-radius:10px;background:#1877f2;color:#fff;font-weight:700;font-size:.92rem;padding:0 18px}
+.fbf.big .fbt b{font-size:1.08rem}
+@media (min-width:640px){.fbf.big,.fbf.ad{grid-template-columns:auto minmax(0,1fr) auto}.fbf.big .fbb,.fbf.ad .fbb{grid-column:auto}}
+@media (prefers-color-scheme:dark){.fbf{background:linear-gradient(135deg,rgba(24,119,242,.18),var(--surface) 75%);border-color:rgba(24,119,242,.35)}}
+.ffb{text-align:center;margin:4px 0 10px;order:98}
+.ffb a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;color:var(--ink);min-height:40px}
+.ffb svg{width:22px;height:22px}

@@ -34,7 +34,7 @@
 {% if not is_admin %}
 {% if track.ga4 %}<script async src="https://www.googletagmanager.com/gtag/js?id={{ track.ga4 }}"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag("js",new Date());gtag("config","{{ track.ga4 }}");
-document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='http']");if(!a||a.host===location.host)return;var g=a.getAttribute("data-go");gtag("event",g?"store_click":"outbound_click",{store:g||a.host,link_url:a.href,page_path:location.pathname})},true);</script>{% endif %}
+document.addEventListener("click",function(e){var a=e.target.closest&&e.target.closest("a[href^='http']");if(!a||a.host===location.host)return;var g=a.getAttribute("data-go"),f=a.getAttribute("data-fb");if(f){gtag("event","fb_follow_click",{placement:f,page_path:location.pathname});return}gtag("event",g?"store_click":"outbound_click",{store:g||a.host,link_url:a.href,page_path:location.pathname})},true);</script>{% endif %}
 {% if track.clarity %}<script>(function(c,l,a,r,i,t,y){c[a]=c[a]||function(){(c[a].q=c[a].q||[]).push(arguments)};t=l.createElement(r);t.async=1;t.src="https://www.clarity.ms/tag/"+i;y=l.getElementsByTagName(r)[0];y.parentNode.insertBefore(t,y)})(window,document,"clarity","script","{{ track.clarity }}");</script>{% endif %}
 {% if track.fb_pixel %}<script>!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");fbq("init","{{ track.fb_pixel }}");fbq("track","PageView");</script>{% endif %}
 {% endif %}
@@ -47,6 +47,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
     <input class="search" type="search" name="q" placeholder="প্রোডাক্ট খুঁজুন…" aria-label="প্রোডাক্ট খুঁজুন" autocomplete="off" role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="sdrop">
     <div class="sdrop" id="sdrop" role="listbox" hidden></div>
   </form>
+  {% if contact.facebook %}<a class="hfb" href="{{ contact.facebook }}" target="_blank" rel="noopener" data-fb="header" aria-label="দামতুলনার ফেসবুক পেজ" title="ফেসবুকে ফলো করুন"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M15.1 7.6h-1.6c-1.3 0-1.6.6-1.6 1.5v1.6h3.1l-.4 3.1h-2.7V22h-3.2v-8.2H6.5v-3.1h2.2V8.8c0-2.6 1.6-4 3.9-4 1.1 0 2 .1 2.3.1z" fill="#fff"/></svg></a>{% endif %}
   <nav class="hlinks" aria-label="দ্রুত লিংক"><a href="{{ base }}/bazar/">বাজার আপডেট</a><a href="{{ base }}/pc-builder/">পিসি বিল্ডার</a><a href="{{ base }}/best/">বাজেট অনুযায়ী সেরা</a><a href="{{ base }}/brand/">সব ব্র্যান্ড</a><a href="{{ base }}/compare/">তুলনা</a></nav>
 </div>
 {% if nav_groups %}<nav class="gnav" aria-label="ক্যাটাগরি"><div class="col">{% for slug, name in nav_groups %}<a href="{{ base }}/g/{{ slug }}/"{% if group is defined and group and group.slug == slug %} aria-current="true"{% endif %}>{{ cicon(slug, True) }}{{ name }}</a>{% endfor %}</div></nav>{% endif %}
@@ -55,6 +56,7 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 <main class="col{% if buy %} has-buy{% endif %}">
 {% block content %}{% endblock %}
   <p class="foot">দাম সংশ্লিষ্ট স্টোরের, যেকোনো সময় বদলাতে পারে। কেনার আগে স্টোরে মিলিয়ে নিন।<br>শেষ আপডেট: {{ updated }}</p>
+  {% if contact.facebook %}<p class="ffb"><a href="{{ contact.facebook }}" target="_blank" rel="noopener" data-fb="footer"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="12" fill="#1877f2"/><path d="M15.1 7.6h-1.6c-1.3 0-1.6.6-1.6 1.5v1.6h3.1l-.4 3.1h-2.7V22h-3.2v-8.2H6.5v-3.1h2.2V8.8c0-2.6 1.6-4 3.9-4 1.1 0 2 .1 2.3.1z" fill="#fff"/></svg>প্রতিদিনের বাজার আপডেট পেতে ফেসবুকে ফলো করুন</a></p>{% endif %}
   <nav class="footnav"><a href="{{ base }}/kivabe/">কীভাবে ব্যবহার করবেন</a><a href="{{ base }}/bazar/">বাজার আপডেট</a><a href="{{ base }}/pc-builder/">পিসি বিল্ডার</a><a href="{{ base }}/best/">বাজেট অনুযায়ী সেরা</a><a href="{{ base }}/brand/">সব ব্র্যান্ড</a><a href="{{ base }}/store/">সব স্টোর</a><a href="{{ base }}/about/">আমাদের সম্পর্কে</a><a href="{{ base }}/advertise/">বিজ্ঞাপন দিন</a><a href="{{ base }}/privacy/">প্রাইভেসি নীতি</a></nav>
 </main>
 {% block after %}{% endblock %}
