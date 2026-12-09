@@ -32,6 +32,13 @@ jobs:
               pd = get(f"https://graph.facebook.com/v26.0/debug_token?input_token={pq}&access_token={pq}").get("data", {})
               pm = get(f"https://graph.facebook.com/v26.0/me?fields=id,name&access_token={pq}")
               print("RESULT derived page token:", pm.get("name"), "| type:", pd.get("type"), "| valid:", pd.get("is_valid"), "| expires_at:", pd.get("expires_at"))
+              posts = get(f"https://graph.facebook.com/v26.0/{p}/posts?fields=created_time,message&limit=6&access_token={pq}")
+              for x in posts.get("data", []):
+                  print("RESULT post:", x.get("created_time"), "|", (x.get("message") or "")[:60].replace("\n", " "))
+              sch = get(f"https://graph.facebook.com/v26.0/{p}/scheduled_posts?fields=scheduled_publish_time,message&access_token={pq}")
+              for x in sch.get("data", []):
+                  print("RESULT scheduled:", x.get("scheduled_publish_time"), "|", (x.get("message") or "")[:50].replace("\n", " "))
+              if sch.get("error"): print("RESULT scheduled error:", sch["error"].get("message"))
           else:
               print("RESULT derived page token: none")
           PY
