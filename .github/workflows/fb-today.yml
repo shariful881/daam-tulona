@@ -1,0 +1,51 @@
+name: fb-today
+# একবারের কাজ (fb-today শাখা): নতুন টোকেন যাচাই, তারপর আজকের ছবি আর রিলস বাকি দিনের জন্য পেজে শিডিউল।
+on:
+  push:
+    branches: [fb-today]
+
+permissions:
+  contents: read
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: টোকেন যাচাই (টোকেন ছাপে না)
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, sys, urllib.request, urllib.error, urllib.parse
+          t, p = os.environ["FB_PAGE_TOKEN"].strip(), os.environ["FB_PAGE_ID"].strip()
+          def get(u):
+              try:
+                  with urllib.request.urlopen(u, timeout=30) as r: return json.load(r)
+              except urllib.error.HTTPError as e: return json.load(e)
+          me = get("https://graph.facebook.com/v26.0/me?fields=id,name&access_token=" + urllib.parse.quote(t))
+          d = get("https://graph.facebook.com/v26.0/debug_token?input_token=" + urllib.parse.quote(t) + "&access_token=" + urllib.parse.quote(t)).get("data", {})
+          print("RESULT page:", me.get("name"), me.get("id"), "| id-match:", me.get("id") == p, "| error:", (me.get("error") or {}).get("message"))
+          print("RESULT type:", d.get("type"), "| valid:", d.get("is_valid"), "| expires_at:", d.get("expires_at"), "| data_access_expires_at:", d.get("data_access_expires_at"), "| scopes:", d.get("scopes"))
+          if me.get("id") != p or not d.get("is_valid"): sys.exit(1)
+          PY
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - name: সাইট বানানো
+        env:
+          SITE_URL: https://damtulona.com
+        run: BASE_URL="" python -m web.build
+      - name: ছবি ও রিলস
+        run: |
+          pip install -q playwright==1.47.0 pillow numpy imageio-ffmpeg && python -m playwright install --with-deps chromium > /dev/null
+          python -m tools.render_fb
+          python -m tools.render_reel
+      - name: আজকের বাকি সময়ে শিডিউল
+        env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+        run: python -m tools.fb_post
