@@ -96,6 +96,19 @@ def retry(fn, *a, tries=3, wait=20):
     return None, err
 
 
+def page_token(api, page, token):
+    """GitHub-এ ইউজার টোকেন থাকলে সেটা দিয়ে পেজ টোকেন বের করা (৬০ দিনের ইউজার টোকেন থেকে বের করা পেজ টোকেনের মেয়াদ শেষ হয় না)।
+    পেজ টোকেন থাকলে যেমন আছে তেমনই।"""
+    import requests
+    try:
+        r = requests.get(f"https://graph.facebook.com/{api}/{page}", params={"fields": "access_token", "access_token": token}, timeout=30).json()
+        if r.get("access_token"):
+            return r["access_token"]
+    except Exception:
+        pass
+    return token
+
+
 def main(dry=False):
     cfg = json.loads((ROOT / "config/facebook.json").read_text())
     token, page = os.environ.get("FB_PAGE_TOKEN", "").strip(), os.environ.get("FB_PAGE_ID", "").strip()
@@ -105,6 +118,8 @@ def main(dry=False):
     if not dry and (not token or not page):
         print("ফেসবুক টোকেন/পেজ আইডি সেট নেই, পোস্ট বাদ")
         return
+    if token and page and not dry:
+        token = page_token(cfg.get("api_version", "v26.0"), page, token)
     lf = DIST / "fb" / "latest.json"
     posts = json.loads(lf.read_text()) if lf.exists() else []
     now = datetime.now(BD)
