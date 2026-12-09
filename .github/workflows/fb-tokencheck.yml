@@ -1,0 +1,29 @@
+name: fb-tokencheck
+# শুধু যাচাই (fb-tokencheck শাখা): ফেসবুক টোকেন কার, বৈধ কিনা, মেয়াদ কবে। কিছু পোস্ট করে না, টোকেন ছাপে না।
+on:
+  push:
+    branches: [fb-tokencheck]
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          FB_PAGE_TOKEN: ${{ secrets.FB_PAGE_TOKEN }}
+          FB_PAGE_ID: ${{ vars.FB_PAGE_ID }}
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.request, urllib.error, urllib.parse
+          t, p = os.environ["FB_PAGE_TOKEN"].strip(), os.environ["FB_PAGE_ID"].strip()
+          def get(u):
+              try:
+                  with urllib.request.urlopen(u, timeout=30) as r: return json.load(r)
+              except urllib.error.HTTPError as e: return json.load(e)
+          q = urllib.parse.quote(t)
+          me = get(f"https://graph.facebook.com/v26.0/me?fields=id,name&access_token={q}")
+          d = get(f"https://graph.facebook.com/v26.0/debug_token?input_token={q}&access_token={q}")
+          print("RESULT page:", me.get("name"), me.get("id"), "| id-match:", me.get("id") == p, "| error:", (me.get("error") or {}).get("message"))
+          dd = d.get("data", {})
+          print("RESULT type:", dd.get("type"), "| valid:", dd.get("is_valid"), "| expires_at:", dd.get("expires_at"), "| error:", (d.get("error") or dd.get("error") or {}).get("message"))
+          PY
