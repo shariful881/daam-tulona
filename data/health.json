@@ -1,73 +1,202 @@
 {
- "date": "2026-12-09",
- "scraped_at": "2026-12-09T02:00+06:00",
+ "date": "2026-12-10",
+ "scraped_at": "2026-12-10T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32292,
+   "items": 32306,
    "errors": [],
-   "seconds": 1801,
+   "seconds": 1856,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
-   "items": 1118,
-   "errors": [],
-   "seconds": 1432,
-   "failed_cats": []
+   "items": 1094,
+   "errors": [
+    "desktop-ram: HTTPError: 520 Server Error: <none> for url: https://www.ultratech.com.bd/ram?page=5"
+   ],
+   "seconds": 1455,
+   "failed_cats": [
+    "desktop-ram"
+   ]
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 288,
+   "seconds": 290,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
-   "items": 3985,
-   "errors": [
-    "ac: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/ac); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
-   ],
-   "seconds": 1223,
-   "failed_cats": [
-    "ac"
-   ]
+   "items": 4029,
+   "errors": [],
+   "seconds": 1260,
+   "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 650,
+   "seconds": 640,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 497,
+   "seconds": 499,
    "failed_cats": []
   },
   "walton": {
    "enabled": true,
-   "items": 251,
-   "errors": [],
-   "seconds": 20,
-   "failed_cats": []
+   "items": 0,
+   "errors": [
+    "fridge: PermissionError: robots.txt অনুমতি দেয় না: https://waltonbd.com/refrigerator-freezer/no-frost-refrigerator?limit=100"
+   ],
+   "seconds": 1,
+   "failed_cats": [
+    "fridge"
+   ]
   },
   "minister": {
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 695,
+   "seconds": 671,
    "failed_cats": []
   },
   "ryans": {
    "enabled": true,
-   "items": 28213,
-   "errors": [],
-   "seconds": 8882,
-   "failed_cats": []
+   "items": 0,
+   "errors": [
+    "feature-phone: স্টোর ব্লক করেছে (403 https://www.ryans.com/category/mobile-phone-feature-phone); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
+   ],
+   "seconds": 0,
+   "failed_cats": [
+    "feature-phone",
+    "smartphone",
+    "mobile-accessories",
+    "graphics-tablet",
+    "tablet",
+    "gaming-laptop",
+    "ultrabook",
+    "laptop",
+    "laptop-bag",
+    "all-in-one-pc",
+    "mini-pc",
+    "desktop-pc",
+    "processor",
+    "motherboard",
+    "graphics-card",
+    "desktop-ram",
+    "laptop-ram",
+    "portable-ssd",
+    "ssd",
+    "portable-hdd",
+    "hdd",
+    "power-supply",
+    "casing",
+    "liquid-cooler",
+    "cpu-cooler",
+    "casing-fan",
+    "optical-drive",
+    "laptop-accessories",
+    "monitor-arm",
+    "gaming-monitor",
+    "portable-monitor",
+    "monitor-all",
+    "keyboard",
+    "mouse",
+    "mouse-pad",
+    "headphone",
+    "webcam",
+    "microphone",
+    "speaker",
+    "pen-drive",
+    "memory-card",
+    "card-reader",
+    "hub-dock",
+    "enclosure",
+    "capture-card",
+    "power-strip",
+    "thermal-paste",
+    "voice-recorder",
+    "smart-watch",
+    "earbuds",
+    "neckband",
+    "earphone",
+    "power-bank",
+    "drone",
+    "gimbal",
+    "studio-equipment",
+    "gaming-console",
+    "gamepad",
+    "gaming-chair",
+    "gaming-desk",
+    "racing-wheel",
+    "vr",
+    "gaming-router",
+    "router",
+    "range-extender",
+    "access-point",
+    "wifi-adapter",
+    "network-switch",
+    "lan-card",
+    "poe-injector",
+    "network-cable",
+    "network-parts",
+    "network-tools",
+    "wifi-camera",
+    "ip-camera",
+    "cc-camera",
+    "ptz-camera",
+    "camera-package",
+    "dvr-nvr",
+    "cctv-accessories",
+    "door-lock",
+    "door-bell",
+    "laser-printer",
+    "printer",
+    "special-printer",
+    "printer-supplies",
+    "scanner",
+    "photocopier",
+    "projector",
+    "display-solution",
+    "conference",
+    "telephone",
+    "money-counter",
+    "calculator",
+    "action-camera",
+    "dslr-mirrorless",
+    "digital-camera",
+    "camera-lens",
+    "camera-accessories",
+    "mini-ups",
+    "ups",
+    "battery",
+    "server",
+    "workstation",
+    "server-parts",
+    "server-rack",
+    "os-office",
+    "antivirus",
+    "other-software",
+    "tv",
+    "ac",
+    "fridge",
+    "washing-machine",
+    "oven",
+    "air-fryer",
+    "blender",
+    "fan-cooler",
+    "water-air-purifier",
+    "vacuum-cleaner",
+    "sewing-machine",
+    "light",
+    "grooming"
+   ]
   },
   "techland": {
    "enabled": true,
@@ -209,63 +338,63 @@
   },
   "diamu": {
    "enabled": true,
-   "items": 1860,
+   "items": 1858,
    "errors": [],
-   "seconds": 521,
+   "seconds": 606,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 131,
+   "seconds": 140,
    "failed_cats": []
   },
   "computervision": {
    "enabled": true,
-   "items": 10351,
+   "items": 10350,
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3180,
+   "seconds": 3191,
    "failed_cats": [],
-   "matched": 6906,
-   "scraped": 9738
+   "matched": 6911,
+   "scraped": 9736
   },
   "eerna": {
    "enabled": true,
-   "items": 4772,
+   "items": 4290,
    "errors": [],
-   "seconds": 2106,
+   "seconds": 2231,
    "failed_cats": [],
-   "matched": 3133,
-   "scraped": 4689
+   "matched": 2811,
+   "scraped": 4233
   },
   "pqs": {
    "enabled": true,
-   "items": 11584,
+   "items": 11583,
    "errors": [],
-   "seconds": 1393,
+   "seconds": 1398,
    "failed_cats": [],
-   "matched": 7481,
-   "scraped": 11494
+   "matched": 7486,
+   "scraped": 11493
   },
   "bme": {
    "enabled": true,
-   "items": 9388,
+   "items": 9394,
    "errors": [],
-   "seconds": 2319,
+   "seconds": 2459,
    "failed_cats": [],
-   "matched": 4046,
-   "scraped": 9388
+   "matched": 4047,
+   "scraped": 9394
   },
   "selltech": {
    "enabled": true,
    "items": 1206,
    "errors": [],
-   "seconds": 413,
+   "seconds": 429,
    "failed_cats": [],
-   "matched": 793,
+   "matched": 797,
    "scraped": 1204
   }
  }
