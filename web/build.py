@@ -1153,6 +1153,42 @@ def main():
             it["best"], it["saving"], it["worst"], it["fresh_count"] = pick_best(ok_)
             it["live_count"] = len(ok_)
 
+    # স্টোরেজ আর র‍্যামে প্রতি GB দাম দিয়ে অবাস্তব কম দাম ধরা (যেমন ২TB SSD ৳৪,৯০০ — এক দোকানের প্রোডাক্টে আগের নিয়মে ধরা পড়ত না):
+    # ক্যাটাগরির (র‍্যামে DDR প্রজন্মভেদে) মাঝামাঝি প্রতি-GB দামের ২৫%-এর কম, আর অন্য কোনো দোকানে কাছাকাছি দাম নেই = "যাচাই চলছে"
+    _GB_CATS = {"ssd", "portable-ssd", "hdd", "portable-hdd", "pen-drive", "memory-card", "desktop-ram", "laptop-ram"}
+
+    def _gb(name):
+        m_ = re.search(r"(\d+(?:\.\d+)?)\s*(TB|GB)\b", name, re.I)
+        v_ = float(m_.group(1)) * (1024 if m_.group(2).upper() == "TB" else 1) if m_ else 0
+        return v_ if v_ >= 1 else None
+
+    def _gb_group(it):
+        d_ = re.search(r"DDR(\d)", it["name"].upper()) if it["category"].endswith("-ram") else None
+        return (it["category"], d_.group(1) if d_ else "")
+    _per = defaultdict(list)
+    for pid, it in items.items():
+        if it["category"] in _GB_CATS and (g_ := _gb(it["name"])):
+            for o in offers[pid].values():
+                if o.get("in_stock") and o.get("price"):
+                    _per[_gb_group(it)].append(o["price"] / g_)
+    _gb_med = {k_: sorted(v_)[len(v_) // 2] for k_, v_ in _per.items() if len(v_) >= 20}
+    gb_flagged = 0
+    for pid, it in items.items():
+        if it["category"] not in _GB_CATS or not (g_ := _gb(it["name"])) or not (med := _gb_med.get(_gb_group(it))):
+            continue
+        live_ = [(s_, o) for s_, o in offers[pid].items() if o.get("in_stock") and o.get("price")]
+        low = {s_ for s_, o in live_ if o["price"] / g_ < med * 0.25 and f"{pid}|{s_}" not in price_ok
+               and not stores.get(s_, {}).get("trusted")
+               and not any(s2 != s_ and o2["price"] <= o["price"] * SUSPECT_RATIO for s2, o2 in live_)}
+        if low - set(it["sus"]):
+            gb_flagged += 1
+            it["sus"] = sorted(set(it["sus"]) | low)
+            ok_ = sorted(((s_, o) for s_, o in live_ if s_ not in it["sus"]), key=lambda x: x[1]["price"])
+            it["best"], it["saving"], it["worst"], it["fresh_count"] = pick_best(ok_)
+            it["live_count"] = len(ok_)
+    if gb_flagged:
+        print(f"প্রতি GB দামে অবাস্তব (যাচাই চলছে): {gb_flagged}টি প্রোডাক্ট")
+
     # ===== স্টকের অবস্থা: স্টকে / আংশিক / আসছে / সদ্য শেষ / স্টক শেষ / বন্ধ =====
     # নিয়ম (স্টক শেষ প্রোডাক্টের নীতি): শুধু কেনা যায় এমন প্রোডাক্ট তালিকা আর গুগলে যায়। কোথাও স্টকে নেই এমন
     # প্রোডাক্টের পাতা থাকে (লিংক ভাঙে না, "স্টকে এলে জানান" লিড), কিন্তু তালিকা-সাইটম্যাপের বাইরে আর noindex।
@@ -1191,8 +1227,11 @@ def main():
                     last_live, last_price = d_, v_
         sts = {o.get("status") for o in offers[pid].values()}
         days = _dn(data_day) - _dn(last_live) if last_live else None
+        sus_only = bool(it["sus"]) and not it["live_count"]  # স্টকে আছে, কিন্তু সব দামই অবাস্তব/যাচাই চলছে
         if it["live_count"]:
             state = "in" if it["live_count"] > 1 else "partial"
+        elif sus_only:
+            state = "out"  # যাচাই না হওয়া দাম দিয়ে তালিকা বা Google-এ নয়
         elif sts & {"upcoming", "pre"}:
             state = "coming"
         elif days is not None and days <= 1:
@@ -1202,7 +1241,7 @@ def main():
         else:
             state = "out"
         it.update(state=state, listed=(state in LISTED or pid in keep_listed) and pid not in force_noindex, last_live=last_live,
-                  last_price=last_price or it["any_price"], out_days=days, pre=bool(sts & {"pre"}))
+                  last_price=None if sus_only else (last_price or it["any_price"]), out_days=days, pre=bool(sts & {"pre"}))
     # Google-এ দেখানো (index + সাইটম্যাপ): তালিকায় আছে এবং কমপক্ষে index_min_stores দোকানে দাম আছে।
     # মালিকের সিদ্ধান্ত (২৫ নভেম্বর ২০২৬): ১টা দোকানের দাম থাকলেও index (মানুষ প্রোডাক্টের নাম লিখে খোঁজে; ২ দোকানের নিয়মে
     # ক্লিক আনা পাতাগুলো Google থেকে বাদ পড়েছিল)। কোনো দোকানে দাম না থাকলে noindex থাকে।
@@ -1299,8 +1338,9 @@ def main():
         out = DIST / path / "index.html" if path else DIST / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(env.get_template(template).render(**common, **ctx))
-        if not ctx.get("noindex"):
-            urls.append(f"{SITE_URL}/{path + '/' if path else ''}")
+        own = f"{SITE_URL}/{path + '/' if path else ''}"
+        if not ctx.get("noindex") and (not ctx.get("canonical") or ctx["canonical"] == own):  # অন্য পাতার canonical হলে সাইটম্যাপে নয়
+            urls.append(own)
 
     by_cat, by_cat_all = defaultdict(list), defaultdict(list)
     for it in items.values():

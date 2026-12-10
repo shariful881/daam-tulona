@@ -532,8 +532,10 @@ def build(*, items, history, enabled, stores, today, write, crumbs_ld, SITE_URL,
               "mainEntityOfPage": url or f"{site}/{r['path']}/", "isAccessibleForFree": True}
         others = [x for x in [daily] + reports + days[::-1][:3] if x["id"] != r["id"] and x["path"] != r["path"]][:6]
         today_page = next((x for x in days if x["date"] == r["date"]), None) if r["kind"] == "daily" else None
+        # "আজকের বাজার" (/bazar/aj/) আর আজকের তারিখের স্থায়ী পাতা হুবহু এক: Google-এ একটাই — স্থায়ী পাতাটা (canonical)
+        canon = f"{SITE_URL}/{today_page['path']}/" if (today_page and SITE_URL) else url
         write(r["path"], "bazar_report.html", r=r, others=others, nav=day_nav(r), wdays=week_days(r), wreps=week_of(r), today_page=today_page, editor=EDITOR, n_stores=len(enabled), share_url=url or f"{site}/{r['path']}/",
-              title=r["title"][:95] + " | দামতুলনা", description=r["desc"], canonical=url, og_image=img, og_type="article", big_og=True,
+              title=r["title"][:95] + " | দামতুলনা", description=r["desc"], canonical=canon, og_image=img, og_type="article", big_og=True,
               crumbs=crumbs_ld(*crumbs), lds=[json.dumps(ld, ensure_ascii=False)])
         d = DIST / r["path"]
         (d / "ig.html").write_text(IG_HEAD + r["svg"].replace('class="ig"', 'class="ig static"') + "</body></html>")
