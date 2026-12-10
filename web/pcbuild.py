@@ -160,6 +160,15 @@ def build_all(items, pick_ok=lambda i: True):
             rams.append((i, g, f"DDR{d.group(1)}"))
     ssds = [(i, ssd_info(i["name"])) for i in pool("ssd")]
     ssds = [(i, s_) for i, s_ in ssds if s_ and s_["nvme"] or (s_ and re.search(r"M\.2", i["name"].upper()))]
+    # অস্বাভাবিক কম দাম (যেমন ২TB SSD ৳৪,৯০০ — দোকানের ভুল দাম) বিল্ডে নয়: প্রতি GB দাম মাঝামাঝির ৪০%-এর নিচে হলে বাদ
+    def _per_gb_ok(lst, gb_of_x):
+        per = sorted(pr(x[0]) / gb_of_x(x) for x in lst if gb_of_x(x))
+        if len(per) < 10:
+            return lst
+        med = per[len(per) // 2]
+        return [x for x in lst if gb_of_x(x) and pr(x[0]) / gb_of_x(x) >= med * 0.4]
+    ssds = _per_gb_ok(ssds, lambda x: x[1]["gb"])
+    rams = _per_gb_ok(rams, lambda x: x[1])
     psus = [(i, psu_watt(i["name"])) for i in pool("power-supply")]
     psus = [(i, w) for i, w in psus if w]
     cases = [i for i in pool("casing") if not re.search(r"MINI[\s-]?ITX|\bITX\b|PSU|POWER SUPPLY|\bWITH\s+\d{3}\s?W", i["name"].upper())]

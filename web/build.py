@@ -700,6 +700,24 @@ def _spec_line(it, nums_of, prof):
     return " · ".join(parts)
 
 
+_ACC_RX = re.compile(r"\b(accessor(?:y|ies)|holder|grip tape|charging (?:dock|stand|station|base)|keycaps?(?: set| kit)?|"
+                     r"stickers?|skins?|screen protector|carrying (?:case|bag))\b", re.I)
+
+
+def _is_accessory(name):
+    """"সেরা …" তালিকায় মূল প্রোডাক্টের বদলে আনুষঙ্গিক জিনিস (গেমপ্যাড হোল্ডার, গ্রিপ টেপ, চার্জিং ডক, কিক্যাপ সেট) নয়।
+    "Keyboard with Charging Dock" বা "Keycaps Gaming Keyboard"-এর মতো আসল প্রোডাক্ট থাকে (শব্দের আগে with/and, বা পরে মূল প্রোডাক্টের নাম)।"""
+    for m in _ACC_RX.finditer(name):
+        if re.search(r"\b(with|w/|and|\+|incl\w*)\s+(\S+\s+){0,3}$", name[:m.start()], re.I):
+            continue
+        after = name[m.end():]
+        if re.search(r"\b(keyboard|mouse|microphone|headphones?|headset|controller|gamepad|speaker)\b", after, re.I) \
+                and not re.match(r"\s*(for|\()", after, re.I):
+            continue
+        return True
+    return False
+
+
 def build_budget_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_URL, need_hub=None, peer_pool=None, cat_profile=None,
                        guides=None, stores=None):
     """config/budget_pages.json থেকে "৳X-এর মধ্যে সেরা" পেজ, আর যেখানে যথেষ্ট মডেল আছে সেখানে ব্র্যান্ড × বাজেট পেজ।
@@ -712,7 +730,7 @@ def build_budget_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_UR
     peer_pool, cat_profile, guides = peer_pool or {}, cat_profile or {}, guides or {}
     by_cat = defaultdict(list)
     for it in items.values():
-        if it["best"] and not it["sus"]:
+        if it["best"] and not it["sus"] and not _is_accessory(it["name"]):
             by_cat[it["category"]].append(it)
     month = f"{BN_MONTHS[int(today[5:7]) - 1]} {today[:4]}".translate(BN_DIGITS)
     hub, links = [], {}
@@ -736,7 +754,6 @@ def build_budget_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_UR
             if len(vals) >= 4:
                 v, i = max(vals, key=lambda x: (x[0], -x[1]["best"]["price"]))
                 q.append((f"এই বাজেটে সবচেয়ে বেশি {noun} কোনটায়?", f"{i['name']} ({INS.fmt_val(v, unit)}), দাম {taka(i['best']['price'])}।"))
-        q.append(("এই তালিকার দাম কত দিন পরপর হালনাগাদ হয়?", "প্রতিদিন। সব দোকানের দাম নতুন করে তুলে তালিকা আবার সাজানো হয়।"))
         return q
 
     def render(slug, cat, leaf, amt, pool, ranked, sibl, brand=None, brand_links=None):
@@ -881,8 +898,7 @@ def build_pc_pages(items, write, today, crumbs_ld, SITE_URL, stores):
                ("এই বিল্ডে কোন প্রসেসর?", f"{cpu['name']}, আজ {taka(cpu['best']['price'])} ({stores[cpu['best']['store']]['name']})।"),
                ("গেম খেলা যাবে?", (f"হ্যাঁ, {gpu['name']} গ্রাফিক্স কার্ড আছে; {b['use']}।" if gpu else
                                    "এই বিল্ডে আলাদা গ্রাফিক্স কার্ড নেই, প্রসেসরের গ্রাফিক্সে হালকা ও পুরনো গেম চলবে। নিয়মিত গেম খেললে উপরের বাজেটের বিল্ড দেখুন।")),
-               ("পার্টসগুলো কি একসাথে চলবে?", f"হ্যাঁ, প্রসেসর আর মাদারবোর্ডের সকেট এক ({b['socket']}), র‍্যাম {b['ddr']}, আর মাদারবোর্ড মাইক্রো-ATX যা প্রায় সব কেসিংয়ে ধরে। তবু কেনার আগে দোকানে একবার নিশ্চিত হয়ে নিন।"),
-               ("দাম কত দিন পরপর হালনাগাদ হয়?", "প্রতিদিন। পার্টসের দাম বা স্টক বদলালে বিল্ডও নিজে থেকে বদলে যায়।")]
+               ("পার্টসগুলো কি একসাথে চলবে?", f"হ্যাঁ, প্রসেসর আর মাদারবোর্ডের সকেট এক ({b['socket']}), র‍্যাম {b['ddr']}, আর মাদারবোর্ড মাইক্রো-ATX যা প্রায় সব কেসিংয়ে ধরে। তবু কেনার আগে দোকানে একবার নিশ্চিত হয়ে নিন।")]
         ld = [{"@context": "https://schema.org", "@type": "ItemList", "name": f"{words} টাকায় পিসি বিল্ড", "itemListElement": [
                   {"@type": "ListItem", "position": k + 1, "url": f"{SITE_URL}/p/{p['id']}/", "name": p["name"]} for k, (_, p) in enumerate(b["parts"])]},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
