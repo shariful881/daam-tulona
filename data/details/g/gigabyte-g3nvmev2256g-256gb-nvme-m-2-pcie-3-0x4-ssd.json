@@ -1,0 +1,39 @@
+{
+ "specs": {
+  "Key Features": {
+   "Capacity": "256GB",
+   "Form Factor": "M.2 2280",
+   "Interface": "PCI-Express 3.0 x4, NVMe 1.4",
+   "Flash Type": "3D TLC NAND Flash",
+   "MTBF": "1.5 million hours",
+   "Sequential R/W": "Up to 3,200 MB/s (Read) / Up to 1,200 MB/s (Write)",
+   "TBW": "100 TBW",
+   "IOPs (4K Random Write)": "N/A",
+   "Humidity": "N/A",
+   "Voltage": "3.3V"
+  },
+  "Temperature": {
+   "Operating Temperature": "0°C to 70°C",
+   "Storage Temperature": "-40°C to 85°C",
+   "Shock resistance": "1500G/0.5ms",
+   "Vibration Resistance": "20G (10-2000Hz)"
+  },
+  "Warranty Information": {
+   "Warranty": "3 Years or 100TBW (whichever comes first)"
+  },
+  "Image": {
+   "Model": "Gigabyte 256GB NVMe"
+  }
+ },
+ "key_features": [
+  "Interface: PCI-Express 3.0 x4, NVMe 1.4",
+  "Total Capacity: 256GB",
+  "NAND Flash: 3D TLC NAND Flash",
+  "Sequential Read/Write Speed: Up to 3,200 MB/s; Up to 1,200 MB/s"
+ ],
+ "model": "Gigabyte 256GB NVMe",
+ "warranty": "3 Years or 100TBW (whichever comes first)",
+ "fetched": "2026-12-11T00:56+06:00",
+ "source": "https://www.creatus.com.bd/gigabyte-nvme-ssd-v2-256gb",
+ "store": "creatus"
+}
