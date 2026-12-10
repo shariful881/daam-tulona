@@ -196,7 +196,7 @@
     {% endfor %}
     </div>
     {% endif %}
-    {% if best %}<p class="embtn"><button type="button" class="emb" data-c="{{ it.category }}" data-i="{{ it.id }}" data-n="{{ p.name }}">🔗 এই দাম আপনার সাইটে বসান</button></p>{% endif %}
+    {% if best %}<p class="embtn"><button type="button" class="emb" data-c="{{ it.category }}" data-i="{{ it.id }}" data-n="{{ p.name }}"><span class="ei" aria-hidden="true">&lt;/&gt;</span><span class="et"><b>এই দাম আপনার সাইটে বসান</b><small>ব্লগ বা পেজে ফ্রি দামের উইজেট, নিজে থেকে আপডেট হয়</small></span><span class="eg">কোড নিন ›</span></button></p>{% endif %}
   </section>
   <div class="o2">{{ follow("product", "📉 " ~ cat.name_bn ~ "-এর দাম কমলেই জানুন", "দামতুলনা প্রতিদিন দোকানগুলোর দাম মিলিয়ে কোনটা কমল, কোনটা বাড়ল জানায়। ফেসবুক পেজ ফলো করে রাখুন।") }}</div>
   {% if pguide %}
