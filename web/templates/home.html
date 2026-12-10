@@ -112,6 +112,11 @@
   </div>
 
   {% if new_list %}
+  {% if trending %}
+  <section class="card"><h2>সবাই যা খুঁজছে <span class="sub">· জনপ্রিয় প্রোডাক্টের আজকের দাম</span></h2>
+    <div class="nscroll">{% for i in trending %}<a class="ncard" href="{{ base }}/p/{{ i.id }}/">{{ pimg(i, 64) }}<span class="nn">{{ i.name }}</span><span class="nw">{{ i.cat_name }} · {{ stores[i.best.store].name }}</span><b class="price">{{ i.best.price | taka }}</b></a>{% endfor %}</div>
+  </section>
+  {% endif %}
   <section class="card"><h2>নতুন যোগ হয়েছে <span class="sub">· আজ</span></h2>
     <div class="nscroll">{% for i in new_list %}<a class="ncard" href="{{ base }}/p/{{ i.id }}/">{{ pimg(i, 64) }}<span class="nn">{{ i.name }}</span><span class="nw">{{ i.cat_name }} · {{ stores[i.best.store].name }}</span><b class="price">{{ i.best.price | taka }}</b></a>{% endfor %}</div>
   </section>

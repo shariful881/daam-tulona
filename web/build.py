@@ -1193,6 +1193,18 @@ def main():
     MIN_STORES = max(1, int(SEO.get("index_min_stores") or 2))
     for pid, it in items.items():
         it["indexed"] = it["listed"] and (it["store_count"] >= MIN_STORES or pid in force_index)
+    # জনপ্রিয় প্রোডাক্ট (হোম আর ক্যাটাগরি পাতা থেকে বেশি লিংক পায়): আগে config/priority.json-এর তালিকা
+    # (Google/ChatGPT থেকে ভিজিটর পাওয়া), তারপর ৩+ দোকানে আজ স্টকে থাকা প্রোডাক্ট; মোট ২৫০টা। স্টকে না থাকলে বাদ।
+    _pf = ROOT / "config/priority.json"
+    _pri_cfg = json.loads(_pf.read_text()).get("ids", []) if _pf.exists() else []
+
+    def _pri_ok(i):
+        return i["indexed"] and i["best"] and not i["best"].get("stale") and not i["sus"]
+    _manual = [p_ for p_ in dict.fromkeys(_pri_cfg) if p_ in items and _pri_ok(items[p_])]
+    _auto = [i["id"] for i in sorted((i for i in items.values() if _pri_ok(i) and i["live_count"] >= 3 and i["id"] not in _manual),
+                                     key=popular_first)]
+    PRIORITY = (_manual + _auto)[:250]
+    pri_rank = {p_: n_ for n_, p_ in enumerate(PRIORITY)}
     from matcher.match import bad_id as _bad_id, full_slug as _full_slug
     _same_name = defaultdict(list)
     for pid_, it_ in items.items():
@@ -1663,7 +1675,8 @@ def main():
                 _mc = sum(1 for i in lst if i["live_count"] > 1)
                 if _mc:
                     cat_answer += f" {bn_num(_mc)}টির দাম একাধিক দোকানে মিলিয়ে দেখা যায়।"
-            price_table = [i for i in sorted(lst, key=lambda i: (-i["live_count"], (i["best"] or {}).get("price") or 0)) if i["best"] and not i["sus"]][:15]
+            price_table = [i for i in sorted(lst, key=lambda i: (pri_rank.get(i["id"], 10**6), -i["live_count"], (i["best"] or {}).get("price") or 0))
+                           if i["best"] and not i["sus"]][:15]  # জনপ্রিয় তালিকার প্রোডাক্ট আগে
             for n in range(1, pages + 1):
                 chunk = lst[(n - 1) * PER_PAGE:n * PER_PAGE]
                 _il = json.dumps({"@context": "https://schema.org", "@type": "ItemList", "name": f"বাংলাদেশে {leaf['name_bn']} দাম",
@@ -1821,6 +1834,7 @@ def main():
           popular=[] if drops_top else sorted([i for i in vals if i["best"] and i["live_count"] > 2 and not i["sus"]],
                                              key=lambda i: (-i["live_count"], -i["best"]["price"]))[:10],
           multi=sum(1 for i in vals if i["live_count"] > 1),
+          trending=[items[p_] for p_ in PRIORITY[:20]],
           store_names=", ".join(stores[s]["name"] for s in enabled), store_count=len(enabled),
           lds=[json.dumps({"@context": "https://schema.org", "@graph": [
               {"@type": "WebSite", "@id": f"{SITE_URL or BASE}/#website", "url": f"{SITE_URL or BASE}/", "name": "দামতুলনা",
