@@ -1317,7 +1317,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     (DIST / "static").mkdir(parents=True)
-    for f in ("style.css", "home.js", "compare.js", "go.js", "admin.css", "admin.js", "gallery.js", "cat-icons.svg", "share.jpg", "filters.js", "search.js", "livesearch.js", "alert.js", "pcbuilder.js", "ig.css", "share.js"):
+    for f in ("style.css", "home.js", "compare.js", "go.js", "admin.css", "admin.js", "gallery.js", "cat-icons.svg", "share.jpg", "filters.js", "search.js", "livesearch.js", "alert.js", "pcbuilder.js", "ig.css", "share.js", "embed.js"):
         shutil.copy(ROOT / "web/static" / f, DIST / "static" / f)
     for d in ("logos", "sponsors", "brands", "icons", "fonts"):
         if (ROOT / "web/static" / d).exists():
@@ -1897,6 +1897,7 @@ def main():
                "alternateName": ["Daam Tulona", "DaamTulona"], "inLanguage": "bn-BD", "publisher": {"@id": f"{SITE_URL or BASE}/#org"}},
               {"@type": "Organization", "@id": f"{SITE_URL or BASE}/#org", "name": "দামতুলনা", "alternateName": "Daam Tulona",
                "url": f"{SITE_URL or BASE}/", "logo": common["og_default"], "areaServed": "BD",
+               **({"sameAs": [ads["contact"]["facebook"]]} if ads.get("contact", {}).get("facebook") else {}),
                "description": f"বাংলাদেশের কম্পিউটার, মোবাইল ও ইলেকট্রনিক্সের দাম তুলনার ওয়েবসাইট। {len(enabled)}টি দোকানের দাম প্রতিদিন এক পাতায় পাশাপাশি দেখায়।"}]},
               ensure_ascii=False)],
           title="দামতুলনা | কম্পিউটার, মোবাইল ও ইলেকট্রনিক্সের দাম তুলনা বাংলাদেশে",
@@ -1905,6 +1906,9 @@ def main():
     write("compare", "compare.html", title="তুলনা করুন | দামতুলনা", description="প্রোডাক্ট পাশাপাশি তুলনা", noindex=True,
           section_bn=SECTION_BN)
     write("search", "search.html", title="খুঁজুন | দামতুলনা", description="প্রোডাক্ট খুঁজুন", noindex=True)
+    # অন্য সাইট/ব্লগে বসানোর ছোট দামের উইজেট (/embed/?c=<ক্যাটাগরি>&id=<প্রোডাক্ট>) — ক্যাটাগরির items.json থেকে প্রতিদিনের দাম
+    (DIST / "embed").mkdir(parents=True, exist_ok=True)
+    (DIST / "embed" / "index.html").write_text(env.get_template("embed.html").render(site=SITE_URL or BASE))
     for slug, title, desc in (("about", "আমাদের সম্পর্কে", "দামতুলনা কী, দাম কোথা থেকে আসে, কীভাবে আয় হয়।"),
                               ("advertise", "বিজ্ঞাপন দিন", "দামতুলনায় ব্র্যান্ড বা স্টোরের বিজ্ঞাপন দেওয়ার নিয়ম।"),
                               ("privacy", "প্রাইভেসি নীতি", "দামতুলনা কোন তথ্য রাখে, কুকি ও বিজ্ঞাপন সংক্রান্ত নীতি।")):

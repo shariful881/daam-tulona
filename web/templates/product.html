@@ -196,6 +196,7 @@
     {% endfor %}
     </div>
     {% endif %}
+    {% if best %}<p class="embtn"><button type="button" class="emb" data-c="{{ it.category }}" data-i="{{ it.id }}" data-n="{{ p.name }}">🔗 এই দাম আপনার সাইটে বসান</button></p>{% endif %}
   </section>
   <div class="o2">{{ follow("product", "📉 " ~ cat.name_bn ~ "-এর দাম কমলেই জানুন", "দামতুলনা প্রতিদিন দোকানগুলোর দাম মিলিয়ে কোনটা কমল, কোনটা বাড়ল জানায়। ফেসবুক পেজ ফলো করে রাখুন।") }}</div>
   {% if pguide %}
@@ -251,6 +252,7 @@
 <script>/* হোমের "শেষবার যা দেখেছিলেন"-এর জন্য এই ফোনে মনে রাখা */try{(function(){var k="dt_seen",l=JSON.parse(localStorage.getItem(k)||"[]"),me={{ {"i": it.id, "n": p.name, "c": it.category, "p": best.price if best else None, "m": (it.imgs[0][0] if it.imgs else None)} | tojson }};me.t=Date.now();l=l.filter(function(x){return x.i!==me.i});l.unshift(me);localStorage.setItem(k,JSON.stringify(l.slice(0,12)))})()}catch(e){}</script>
 {% if lead_cfg.endpoint or lead_cfg.wa %}<script>window.DT_LEAD={{ {"id": it.id, "product": p.name, "price": best.price if best else "", "store": stores[best.store].name if best else "", "category": cat.name_bn, "endpoint": lead_cfg.endpoint, "wa": lead_cfg.wa, "kind": "price" if best else "stock"} | tojson }};</script>
 <script src="{{ base }}/static/alert.js?v={{ build_id }}" defer></script>{% endif %}
+{% if best %}<script src="{{ base }}/static/embed.js?v={{ build_id }}" defer></script>{% endif %}
 {% if gallery %}<script type="application/json" id="galdata">{{ gallery | tojson }}</script><script src="{{ base }}/static/gallery.js?v={{ build_id }}" defer></script>{% endif %}
 {% if best %}
 <div class="buy"><div class="col">

@@ -1248,3 +1248,8 @@ main.col>.foot,main.col>.footnav{order:99}
 .ffb{text-align:center;margin:4px 0 10px;order:98}
 .ffb a{display:inline-flex;align-items:center;gap:8px;font-weight:600;font-size:.88rem;color:var(--ink);min-height:40px}
 .ffb svg{width:22px;height:22px}
+
+/* দাম বসানোর উইজেট বোতাম */
+.embtn{margin:10px 0 0}.emb{background:none;border:1px dashed var(--line,#ccc);border-radius:8px;padding:6px 10px;font:inherit;font-size:.8rem;color:var(--muted);cursor:pointer}
+.embbox{margin:8px 0 0;font-size:.82rem}.embbox textarea{width:100%;font:12px/1.4 monospace;padding:8px;border:1px solid var(--line,#ccc);border-radius:8px;background:var(--bg,#fff);color:inherit;box-sizing:border-box}
+.embbox button{margin-top:6px;padding:6px 12px;border:0;border-radius:8px;background:var(--accent);color:#fff;font:inherit;cursor:pointer}
