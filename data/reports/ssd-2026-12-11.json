@@ -1,0 +1,398 @@
+{
+ "id": "ssd-2026-12-11",
+ "kind": "week",
+ "cat": "ssd",
+ "cat_name": "এসএসডি",
+ "path": "bazar/ssd/2026-12-11",
+ "title": "এই সপ্তাহে এসএসডির দাম: ৫৪টির কমেছে, ১৯টির বেড়েছে (৫–১১ ডিসেম্বর ২০২৬)",
+ "h1": "এই সপ্তাহে এসএসডির দাম: ৫৪টির কমেছে, ১৯টির বেড়েছে (৫–১১ ডিসেম্বর ২০২৬)",
+ "date": "2026-12-11",
+ "start": "2026-12-04",
+ "span": "৫–১১ ডিসেম্বর ২০২৬",
+ "desc": "৫–১১ ডিসেম্বর ২০২৬ সপ্তাহে ৭৩টি এসএসডির দাম বদলেছে: ৫৪টির কমেছে, ১৯টির বেড়েছে। দুই সপ্তাহেই স্টকে থাকা ৮০০টি এসএসডির গড় দাম ০.২% কমেছে।",
+ "key": [
+  "৫–১১ ডিসেম্বর ২০২৬ সপ্তাহে ৭৩টি এসএসডির দাম বদলেছে: ৫৪টির কমেছে, ১৯টির বেড়েছে।",
+  "দুই সপ্তাহেই স্টকে থাকা ৮০০টি এসএসডির গড় দাম ০.২% কমেছে।",
+  "সবচেয়ে বেশি কমেছে Patriot VP4300 Lite M.2 2280 NVMe PCIe Gen4x4 4TB Gaming SS…: ৳৯,২০০ (১২%)।",
+  "সবচেয়ে বেশি বেড়েছে SanDisk Extreme V2 2TB USB-C USB 3.2 Gen 2 Portable SSD: ৳৫,৩০০ (১৪%)।",
+  "সপ্তাহে ৪টি নতুন এসএসডি দোকানে এসেছে।"
+ ],
+ "idx": -0.1606267707334366,
+ "n_cmp": 800,
+ "tabs": [
+  {
+   "key": "ssd",
+   "name": "এসএসডি",
+   "dn": [
+    {
+     "id": "patriot-vp4300-lite-m-2-2280-nvme-pcie-gen4x4-4tb-gaming-ssd-with-black-graphene",
+     "name": "Patriot VP4300 Lite M.2 2280 NVMe PCIe Gen4x4 4TB Gaming SSD with Black Graphene Heatspreader",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "ryans",
+     "old": 76000,
+     "new": 66800,
+     "diff": -9200,
+     "pct": -12.105263157894736
+    },
+    {
+     "id": "msi-spatium-m580-pro-2tb-pcie-5-0-m-2-nvme-ssd-frozr",
+     "name": "MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe SSD FROZR",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "applegadgets",
+     "old": 58000,
+     "new": 51500,
+     "diff": -6500,
+     "pct": -11.206896551724139
+    },
+    {
+     "id": "apacer-as721-1tb-usb-3-2-gen-2-type-c-black-portable-external-ssd",
+     "name": "Apacer AS721 1TB USB 3.2 Gen 2 Type-C Black Portable External SSD",
+     "category": "portable-ssd",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "store": "ryans",
+     "old": 25700,
+     "new": 20800,
+     "diff": -4900,
+     "pct": -19.06614785992218
+    },
+    {
+     "id": "seagate-ultra-compact-2tb-type-c-portable-ssd",
+     "name": "Seagate Ultra Compact 2TB Type-C Portable SSD",
+     "category": "portable-ssd",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "store": "computervision",
+     "old": 35000,
+     "new": 30400,
+     "diff": -4600,
+     "pct": -13.142857142857142
+    },
+    {
+     "id": "xoc-g400-512gb-m-2-2280-pcie-4-0-nvme-ssd",
+     "name": "XOC G400 512GB M.2 2280 PCIe 4.0 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "ultratech",
+     "old": 13000,
+     "new": 9500,
+     "diff": -3500,
+     "pct": -26.923076923076923
+    },
+    {
+     "id": "kingspec-xg7000-series-m-2-pcie-gen4x4-1tb-nvme-ssd",
+     "name": "Kingspec XG7000 Series M.2 PCIe Gen4x4 1TB NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "creatus",
+     "old": 22100,
+     "new": 19100,
+     "diff": -3000,
+     "pct": -13.574660633484163
+    },
+    {
+     "id": "netac-n535n-1tb-m-2-2280-ssd",
+     "name": "Netac N535N 1TB M.2 2280 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 17500,
+     "new": 14900,
+     "diff": -2600,
+     "pct": -14.857142857142858
+    },
+    {
+     "id": "netac-sa500-1tb-2-5-inch-sataiii-ssd",
+     "name": "Netac SA500 1TB 2.5-inch SATAIII SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 16500,
+     "new": 13900,
+     "diff": -2600,
+     "pct": -15.757575757575756
+    },
+    {
+     "id": "apacer-as2280q4l-1tb-m-2-2280-internal-ssd-ap1tbas2280q4l-1",
+     "name": "Apacer AS2280Q4L 1TB M.2 2280 Internal SSD #AP1TBAS2280Q4L-1",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 24750,
+     "new": 22249,
+     "diff": -2501,
+     "pct": -10.105050505050507
+    },
+    {
+     "id": "apacer-as2280q4u-1tb-m-2-2280-nvme-pcie-gen4-x4-ssd-ap1tbas2280q4u-1",
+     "name": "Apacer AS2280Q4U 1TB M.2 2280 NVMe PCIe Gen4 x4 SSD #AP1TBAS2280Q4U-1",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 24750,
+     "new": 22249,
+     "diff": -2501,
+     "pct": -10.105050505050507
+    },
+    {
+     "id": "netac-n600s-1tb-2-5-inch-sata3-ssd",
+     "name": "Netac N600S 1TB 2.5 inch SATA3 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "ryans",
+     "old": 17000,
+     "new": 14500,
+     "diff": -2500,
+     "pct": -14.705882352941178
+    },
+    {
+     "id": "apacer-as2280p4-1tb-m-2-pcie-gen-3-x4-ssd",
+     "name": "Apacer AS2280P4 1TB M.2 PCIe Gen 3 x4 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 20650,
+     "new": 18249,
+     "diff": -2401,
+     "pct": -11.627118644067796
+    }
+   ],
+   "up": [
+    {
+     "id": "sandisk-extreme-v2-2tb-usb-c-usb-3-2-gen-2-portable-ssd",
+     "name": "SanDisk Extreme V2 2TB USB-C USB 3.2 Gen 2 Portable SSD",
+     "category": "portable-ssd",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "store": "computervision",
+     "old": 37500,
+     "new": 42800,
+     "diff": 5300,
+     "pct": 14.133333333333335
+    },
+    {
+     "id": "apacer-as350-2-5-sataiii-512gb-ssd",
+     "name": "Apacer AS350 2.5″ SATAIII 512GB SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "smartbd",
+     "old": 11000,
+     "new": 15000,
+     "diff": 4000,
+     "pct": 36.36363636363637
+    },
+    {
+     "id": "patriot-viper-vp4300-lite-2tb-m-2-pcie-internal-ssd",
+     "name": "Patriot Viper VP4300 Lite 2TB M.2 PCIe Internal SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "ryans",
+     "old": 39000,
+     "new": 42500,
+     "diff": 3500,
+     "pct": 8.974358974358974
+    },
+    {
+     "id": "oscoo-on1000-1tb-pcie-4-0-nvme-m-2-ssd",
+     "name": "OSCOO ON1000 1TB PCIe 4.0 NVMe M.2 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 17999,
+     "new": 20900,
+     "diff": 2901,
+     "pct": 16.1175620867826
+    },
+    {
+     "id": "oscoo-on900-1tb-pcie-gen3-m-2-nvme-ssd",
+     "name": "OSCOO ON900 1TB PCIe Gen3 M.2 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 15700,
+     "new": 18500,
+     "diff": 2800,
+     "pct": 17.8343949044586
+    },
+    {
+     "id": "apacer-as350x-2-5-sataiii-2tb-ssd",
+     "name": "Apacer AS350X 2.5″ SATAIII 2TB SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 32450,
+     "new": 35249,
+     "diff": 2799,
+     "pct": 8.62557781201849
+    },
+    {
+     "id": "oscoo-on901-1tb-pcie-nvme-m-2-ssd",
+     "name": "OSCOO ON901 1TB PCIe NVMe M.2 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 15800,
+     "new": 18500,
+     "diff": 2700,
+     "pct": 17.088607594936708
+    },
+    {
+     "id": "ocpc-mfl-300-1tb-m-2-nvme-ssd",
+     "name": "OCPC MFL-300 1TB M.2 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 17700,
+     "new": 19900,
+     "diff": 2200,
+     "pct": 12.429378531073446
+    },
+    {
+     "id": "corsair-mp600-pro-nh-1tb-pcie-gen4-x4-nvme-m-2-ssd-with-dram-cache",
+     "name": "Corsair MP600 PRO NH 1TB PCIe Gen4 x4 NVMe M.2 SSD With DRAM Cache",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 26500,
+     "new": 27999,
+     "diff": 1499,
+     "pct": 5.656603773584905
+    },
+    {
+     "id": "netac-n535n-2tb-m-2-2280-sataiii-ssd",
+     "name": "Netac N535N 2TB M.2 2280 SATAIII SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "ryans",
+     "old": 25500,
+     "new": 26900,
+     "diff": 1400,
+     "pct": 5.490196078431373
+    },
+    {
+     "id": "ocpc-xtl-200-1tb-sata-iii-ssd",
+     "name": "OCPC XTL-200 1TB SATA III SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 15000,
+     "new": 16000,
+     "diff": 1000,
+     "pct": 6.666666666666667
+    },
+    {
+     "id": "aitc-kingsman-km600-ultra-512gb-m-2-nvme-pcie-ssd",
+     "name": "AITC KINGSMAN KM600 ULTRA 512GB M.2 NVME PCIE SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "computervision",
+     "old": 10750,
+     "new": 11700,
+     "diff": 950,
+     "pct": 8.837209302325581
+    }
+   ],
+   "n_dn": 54,
+   "n_up": 19,
+   "new": [
+    {
+     "id": "ocpc-xtl-200-1-tb-2-5-inch-sata-iii-ssd",
+     "name": "OCPC XTL-200 1 TB 2.5 Inch SATA III SSD",
+     "cat_name": "এসএসডি",
+     "price": 16000,
+     "store": "ultratech",
+     "n": 1
+    },
+    {
+     "id": "nexora-g512s-512gb-2-5-inch-sataiii-ssd",
+     "name": "Nexora G512S 512GB 2.5 Inch SATAIII SSD",
+     "cat_name": "এসএসডি",
+     "price": 7890,
+     "store": "creatus",
+     "n": 1
+    },
+    {
+     "id": "nexora-g512s-256gb-2-5-inch-sataiii-ssd",
+     "name": "Nexora G512S 256GB 2.5 Inch SATAIII SSD",
+     "cat_name": "এসএসডি",
+     "price": 4590,
+     "store": "creatus",
+     "n": 1
+    },
+    {
+     "id": "nexora-g512s-128gb-2-5-inch-sataiii-ssd",
+     "name": "Nexora G512S 128GB 2.5 Inch SATAIII SSD",
+     "cat_name": "এসএসডি",
+     "price": 2900,
+     "store": "creatus",
+     "n": 1
+    }
+   ],
+   "n_new": 4,
+   "gaps": [
+    {
+     "id": "corsair-ex100u-4tb-usb-type-c-storage-portable-solid-state-drive",
+     "name": "Corsair EX100U 4TB USB Type-C Storage Portable Solid State Drive",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 96000,
+     "los": "pqs",
+     "hi": 112000,
+     "his": "ryans",
+     "diff": 16000,
+     "n": 3
+    },
+    {
+     "id": "transcend-esd360c-2tb-usb-3-2-gen-2-type-c-portable-ssd",
+     "name": "Transcend ESD360C 2TB USB 3.2 Gen 2 Type-C Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 37000,
+     "los": "bme",
+     "hi": 45500,
+     "his": "startech",
+     "diff": 8500,
+     "n": 3
+    },
+    {
+     "id": "corsair-mp600-pro-lpx-2tb-m-2-2280-nvme-internal-ssd-f2000gbmp600plp",
+     "name": "CORSAIR MP600 PRO LPX 2TB M.2 2280 NVMe Internal SSD #F2000GBMP600PLP",
+     "cat_name": "এসএসডি",
+     "lo": 59500,
+     "los": "ryans",
+     "hi": 67000,
+     "his": "pqs",
+     "diff": 7500,
+     "n": 2
+    },
+    {
+     "id": "transcend-esd270c-2tb-usb-3-1-gen-2-type-c-external-ssd",
+     "name": "Transcend ESD270C 2TB USB 3.1 Gen 2 Type-C External SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 33800,
+     "los": "bme",
+     "hi": 40999,
+     "his": "ryans",
+     "diff": 7199,
+     "n": 4
+    },
+    {
+     "id": "msi-spatium-m580-pro-2tb-pcie-5-0-m-2-nvme-ssd-frozr",
+     "name": "MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe SSD FROZR",
+     "cat_name": "এসএসডি",
+     "lo": 44900,
+     "los": "creatus",
+     "hi": 51500,
+     "his": "applegadgets",
+     "diff": 6600,
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"এই সপ্তাহে এসএসডি · ৫–১১ ডিসেম্বর ২০২৬\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">এই সপ্তাহে এসএসডি · ৫–১১ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">৮০০টি এসএসডির হিসাব</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\">−০.২%</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">গড় দাম</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের সপ্তাহের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"54\">৫৪</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"19\">১৯</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">Patriot VP4300 Lite M.2 2280 NVMe PCIe Gen4…</text><text x=\"70\" y=\"536\" class=\"sm\">এসএসডি · Ryans · ৳৭৬,০০০ → ৳৬৬,৮০০</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳৯,২০০ (১২%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe…</text><text x=\"70\" y=\"624\" class=\"sm\">এসএসডি · Apple Gadgets · ৳৫৮,০০০ → ৳৫১,৫০০</text><rect x=\"70\" y=\"636\" width=\"396\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"480\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳৬,৫০০ (১১%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">Apacer AS721 1TB USB 3.2 Gen 2 Type-C Black…</text><text x=\"70\" y=\"712\" class=\"sm\">পোর্টেবল এসএসডি · Ryans · ৳২৫,৭০০ → ৳২০,৮০০</text><rect x=\"70\" y=\"724\" width=\"298\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"382\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳৪,৯০০ (১৯%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">SanDisk Extreme V2 2TB USB-C USB 3.2 Gen 2…</text><text x=\"70\" y=\"880\" class=\"sm\">পোর্টেবল এসএসডি · Computer Vision · ৳৩৭,৫০০ → ৳৪২,৮০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳৫,৩০০ (১৪%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">Apacer AS350 2.5″ SATAIII 512GB SSD</text><text x=\"70\" y=\"968\" class=\"sm\">এসএসডি · Smart Technologies · ৳১১,০০০ → ৳১৫,০০০</text><rect x=\"70\" y=\"980\" width=\"423\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"507\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳৪,০০০ (৩৬%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">Patriot Viper VP4300 Lite 2TB M.2 PCIe Inte…</text><text x=\"70\" y=\"1056\" class=\"sm\">এসএসডি · Ryans · ৳৩৯,০০০ → ৳৪২,৫০০</text><rect x=\"70\" y=\"1068\" width=\"370\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"454\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳৩,৫০০ (৯%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">নতুন এসেছে ৪টি এসএসডি</text><text x=\"110\" y=\"1220\" class=\"sm\">সবচেয়ে দামি নতুন মডেল: OCPC XTL-200 1 TB 2.5 Inch SATA III SSD</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ৫–১১ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">এসএসডি · সাপ্তাহিক রিপোর্ট · ৫–১১ ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">এই সপ্তাহে এসএসডির গড় দাম −০.২%</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">৫৪টির দাম কমেছে, ১৯টির বেড়েছে</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">−০.২%</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">গড় দাম</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৫৪</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">১৯</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "এসএসডি কেনার পরিকল্পনা থাকলে সময়টা ভালো: দাম কমার দিকে। তবু কেনার আগে প্রোডাক্ট পাতায় সব দোকানের দাম মিলিয়ে নিন।",
+  "যে মডেল চান তার দাম আরও কমবে কিনা দেখতে প্রোডাক্ট পাতায় \"দাম কমলে জানান\" চালু রাখুন।"
+ ],
+ "label": "এসএসডি · সাপ্তাহিক",
+ "created": "2026-12-11"
+}
