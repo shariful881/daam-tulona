@@ -331,7 +331,6 @@ def blurb(p, leaf, det):
     hint = HINTS.get(leaf["slug"])
     if hint:
         parts.append(hint)
-    parts.append("নিচে বিভিন্ন স্টোরের দাম পাশাপাশি দেওয়া আছে, যাতে কম দামে কোথায় পাওয়া যায় এক নজরে দেখতে পারেন।")
     return " ".join(parts)
 
 
@@ -1484,11 +1483,9 @@ def main():
               if best.get("stale") else f"আজকের হিসাবে সর্বনিম্ন দাম {taka(best['price'])}, {stores[best['store']]['name']}-এ।") if best
              else "এই মুহূর্তে আমাদের তালিকার কোনো স্টোরে এটা স্টকে নেই।"),
         ] + ([("এর ওয়ারেন্টি কত দিনের?", f"বিক্রেতার পাতায় লেখা আছে: {warranty}। কেনার সময় ওয়ারেন্টি কার্ড ও শর্ত মিলিয়ে নিন।")]
-             if warranty else []) + ins_faq + [
-            ("এই দাম কখন আপডেট হয়?", "দাম প্রতিদিন হালনাগাদ হয়। শেষ হালনাগাদের তারিখ পাতার নিচে লেখা থাকে।"),
-        ]
-        if not ins_faq:
-            faq.append(("কোন স্টোর থেকে কেনা ভালো?", "দামের পাশাপাশি ওয়ারেন্টি, ডেলিভারি আর বাসার কাছে শাখা আছে কিনা দেখে নিন।"))
+             if warranty else []) + ins_faq
+        # সব পাতায় হুবহু একই প্রশ্ন-উত্তর (দাম কখন আপডেট হয়, কোন স্টোর ভালো) রাখা হয় না: Google-এর কাছে এগুলো
+        # টেমপ্লেটের পুনরাবৃত্তি; শুধু এই প্রোডাক্টের নিজস্ব তথ্যের প্রশ্ন থাকে।
         priced_s = sorted(((s_, o) for s_, o in so.items() if o.get("price") and o.get("in_stock") and s_ not in it["sus"]),
                           key=lambda x: x[1]["price"])
         priced_s = [x for x in priced_s if not is_stale(x[1])] or priced_s  # আজকের দাম থাকলে শুধু সেগুলো
