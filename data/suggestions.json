@@ -343,13 +343,6 @@
   "b_name": "PC Power OBSIDIAN PGM-P7 Bluetooth Mouse (White)"
  },
  {
-  "a": "a4tech-g3-200n-v-track-wireless-mouse",
-  "b": "a4tech-g3-200n-v-track-wireless-mouse-black-blue",
-  "score": 1.0,
-  "a_name": "A4TECH G3-200N V-TRACK Wireless Mouse",
-  "b_name": "A4TECH G3-200N V-TRACK Wireless Mouse (Black Blue)"
- },
- {
   "a": "logitech-signature-m650-wireless-mouse",
   "b": "logitech-signature-m650-wireless-mouse-off-white",
   "score": 1.0,
@@ -1134,18 +1127,25 @@
   "b_name": "CORSAIR TC60 FABRIC GAMING CHAIR (WHITE)"
  },
  {
-  "a": "fantech-alpha-gc-182-gaming-chair",
-  "b": "fantech-gc-182-alpha-gaming-chair-sakura",
+  "a": "fantech-gc-182-alpha-gaming-chair-sakura",
+  "b": "fantech-alpha-gc-182-gaming-chair",
   "score": 1.0,
-  "a_name": "Fantech Alpha GC-182 Gaming Chair",
-  "b_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)"
+  "a_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)",
+  "b_name": "Fantech Alpha GC-182 Gaming Chair"
  },
  {
-  "a": "fantech-alpha-gc-182-gaming-chair",
-  "b": "fantech-gc-182-alpha-gaming-chair-white",
+  "a": "fantech-gc-182-alpha-gaming-chair-white",
+  "b": "fantech-alpha-gc-182-gaming-chair",
   "score": 1.0,
-  "a_name": "Fantech Alpha GC-182 Gaming Chair",
-  "b_name": "Fantech GC-182 Alpha Gaming Chair (white)"
+  "a_name": "Fantech GC-182 Alpha Gaming Chair (white)",
+  "b_name": "Fantech Alpha GC-182 Gaming Chair"
+ },
+ {
+  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
+  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
+  "score": 1.0,
+  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
+  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
  },
  {
   "a": "fantech-alpha-gc-182-gaming-chair",
@@ -1160,13 +1160,6 @@
   "score": 1.0,
   "a_name": "Fantech Alpha GC-182 Gaming Chair",
   "b_name": "Fantech GC-182 Alpha Gaming Chair (Blue)"
- },
- {
-  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
-  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
-  "score": 1.0,
-  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
-  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
  },
  {
   "a": "tenda-nova-mx3-ax1500-dual-band-wifi-6-mesh-router-1-pack",
@@ -1398,5 +1391,12 @@
   "score": 1.0,
   "a_name": "Power Pac 1200VA Offline UPS (Plastic Body)",
   "b_name": "Power Pac 1200VA Offline UPS (Metal Body)"
+ },
+ {
+  "a": "eset-internet-security-3-user-for-1-year",
+  "b": "eset-internet-security-1-user-3-year",
+  "score": 1.0,
+  "a_name": "ESET Internet Security 3 User for 1 Year",
+  "b_name": "ESET Internet Security 1 User 3 Year"
  }
 ]

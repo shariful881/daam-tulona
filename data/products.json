@@ -57423,6 +57423,21 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P4182606002/anker-power-station-solix-f3800-plus-cover.webp"
  },
+ "anker-solix-ps100-bifacial-portable-solar-panel": {
+  "brand": "Anker",
+  "category": "solar",
+  "created": "2026-12-12",
+  "features": [
+   "Rated Power: 100W, Next-Gen Solar Cells",
+   "Up to 25% Conversion Efficiency",
+   "Up to 10% More Dual-Sided Output, Foldable Design",
+   "IP68 Waterproof, N-type Solar Cells"
+  ],
+  "key": "solar|anker bifacial panel portable ps100 solar solix",
+  "name": "Anker SOLIX PS100 Bifacial Portable Solar Panel",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/solar-panel/anker/solix-ps100/solix-ps100-01-228x228.webp"
+ },
  "anker-soundcore-a20i-true-wireless-earbuds": {
   "brand": "Anker",
   "category": "earbuds",
@@ -115781,10 +115796,10 @@
   "category": "motherboard",
   "created": "2026-11-11",
   "features": [
-   "CPU: B550 Chipset, AM4 Socket, Ryzen 5000/3000/G-Series",
-   "RAM: 2x DIMM, 64GB Max, DDR4",
-   "Storage: 2x M.2 + 4x SATA 6Gb/s",
-   "Feature: AI PC Ready, Heatsink, Aura RGB"
+   "Supported CPU: Ryzen 5000/5000 G/4000 G/3000 Series Processors AM4 Socket",
+   "Supported RAM: 2 x DDR4 DIMM slots, Max. 64GB, Up to 5100 Mhz (OC)",
+   "Graphics Output: 1 x DisplayPort, 1 x HDMI",
+   "Features: 2 x M.2 slots, Realtek 1Gb Ethernet, Wi-Fi 6"
   ],
   "key": "motherboard|am4 amd asus atx b550m k motherboard prime ryzen wifi",
   "name": "Asus PRIME B550M-K WIFI AMD Ryzen AM4 M-ATX Motherboard",
@@ -142838,6 +142853,27 @@
    "capacity": "16GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/asus-vivobook-16-a1607aa-intel-core-ultra-5-325-11791807198.webp"
+ },
+ "asus-vivobook-16-d1652da-ryzen-5-3501u-8gb-ram-256gb-ssd-16-inch-fhd-display": {
+  "brand": "Asus",
+  "category": "laptop",
+  "created": "2026-12-12",
+  "features": [
+   "Processor Type.: Ryzen 5",
+   "Generation: Ryzen",
+   "RAM: 8GB",
+   "Storage: 256GB SSD",
+   "Graphics Memory: Shared",
+   "Graphics Chipset: AMD Radeon Vega 8 Graphics",
+   "Display Size (Inch): 16",
+   "Color: Cool Silver"
+  ],
+  "key": "laptop|16 256gb 3501u 5 8gb asus cool d1652da display fhd ryzen silver vivobook",
+  "name": "Asus VivoBook 16 D1652DA Ryzen 5 3501U 8GB RAM 256GB SSD 16 Inch FHD+ Display Cool Silver Laptop",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.ryans.com/storage/products/small/asus-vivobook-16-d1652da-ryzen-5-3501u-8gb-ram-11796904480.webp"
  },
  "asus-vivobook-16-d1652da-ryzen-r5-3501u-16-wuxga-laptop": {
   "brand": "Asus",
@@ -181585,6 +181621,21 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0242506097/benq-monitor-rd240q-cover.webp"
  },
+ "benq-rd270q-27-144hz-2k-qhd-ips-monitor": {
+  "brand": "BenQ",
+  "category": "monitor-all",
+  "created": "2026-12-12",
+  "features": [
+   "Resolution: QHD (2560x1440)",
+   "Display: 27 inch,  IPS, 144Hz, 5ms (GTG)",
+   "Ports: 1 x HDMI2.0, 1 x DisplayPort1.4, 2 x Type-C, 2 x USB 3.2",
+   "Features: 2Wx2 In-built Speaker, Flicker-free, Low Blue Light"
+  ],
+  "key": "monitor-all|144hz 27 2k benq ips monitor qhd rd270q",
+  "name": "BenQ RD270Q 27\" 144Hz 2K QHD IPS Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/benq/rd270q/rd270q-01-228x228.webp"
+ },
  "benq-rd270q-27-inch-2k-qhd-144hz-ips-programming-monitor": {
   "brand": "BenQ",
   "category": "monitor-all",
@@ -201385,10 +201436,14 @@
   "category": "printer",
   "created": "2026-11-10",
   "features": [
-   "Print Speed (B&W/ Color): A4 print speed up to 17/16.5 ipm",
-   "Resolution: Up to 6000 x 1200 dpi",
-   "Display: 1.8 Inch Colour LCD",
-   "Connectivity: USB, LAN, WiFi"
+   "Functions: Print, Scan, Copy, Fax",
+   "Output Color: Color",
+   "Print Speed (Black): 16ipm (ESAT) (A4),  27ppm (Eco) (A4)",
+   "Print Speed (Color): 15.5ipm (ESAT) (A4),  23ppm (Eco) (A4)",
+   "Printer Resolution (Black): 1200 x 6000dpi",
+   "Printer Resolution (Color): 1200 x 6000dpi",
+   "Print Paper Size Max.: Legal",
+   "Interface (Built-in): USB, LAN, WiFi"
   ],
   "key": "printer|brother color ink mfc multifunction printer t930dw tank",
   "name": "Brother MFC-T930DW Multifunction Color Ink Tank Printer",
@@ -248605,6 +248660,24 @@
   "name": "Corsair CARBIDE SPEC-DELTA RGB ATX Gaming Case",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/casing/corsair/carbide-spec-delta-rgb/carbide-spec-delta-rgb-228x228.jpg"
+ },
+ "corsair-champion-series-k70-rgb-tkl-wired-gaming-keyboard-ch-9119014-na": {
+  "brand": "CORSAIR",
+  "category": "keyboard",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Mechanical Gaming Keyboard",
+   "Interface: USB",
+   "Lighting: Yes",
+   "Mechanical (Key): Yes",
+   "Switch Type: Speed Silver Switch",
+   "Color: Black",
+   "Combo Package: Keyboard only"
+  ],
+  "key": "keyboard|9119014 ch champion corsair k70 keyboard na rgb tkl wired",
+  "name": "CORSAIR Champion Series K70 RGB TKL Wired Gaming Keyboard #CH-9119014-NA",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/corsair-champion-series-k70-rgb-tkl-wired-gaming-11632810431.webp"
  },
  "corsair-crystal-icue-465x-rgb-mid-tower-atx-smart-case": {
   "brand": "Corsair",
@@ -334336,6 +334409,57 @@
   "specs": {},
   "store_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6AQMAAACyIsh+AAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB5JREFUaN7twQEBAAAAgiD/r25IQAEAAAAAAAAAvwYgOgAB6msFXwAAAABJRU5ErkJggg=="
  },
+ "denon-ah-d5200-wired-brown-over-ear-headphone": {
+  "brand": "Denon",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Regular",
+   "Connection Type: Wired",
+   "Microphone: No",
+   "Plug Type: 2x3.5mm, 1x6.35mm",
+   "Cable Length: 9.8 ft",
+   "Color: Brown"
+  ],
+  "key": "headphone|ah brown d5200 denon ear headphone over wired",
+  "name": "Denon AH-D5200 Wired Brown Over-Ear Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/denon-ah-d5200-wired-brown-over-ear-11796989627.webp"
+ },
+ "denon-ah-d7200-wired-brown-over-ear-headphone": {
+  "brand": "Denon",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Regular",
+   "Connection Type: Wired",
+   "Microphone: No",
+   "Plug Type: 2x3.5mm, 1x6.35mm",
+   "Cable Length: 9.8 ft",
+   "Color: Brown"
+  ],
+  "key": "headphone|ah brown d7200 denon ear headphone over wired",
+  "name": "Denon AH-D7200 Wired Brown Over-Ear Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/denon-ah-d7200-wired-brown-over-ear-11796989177.webp"
+ },
+ "denon-ah-d9200-wired-brown-over-ear-headphone": {
+  "brand": "Denon",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Regular",
+   "Connection Type: Wired",
+   "Microphone: No",
+   "Plug Type: 1x3.5mm, 1x6.35mm",
+   "Cable Length: 4.2 ft",
+   "Color: Brown"
+  ],
+  "key": "headphone|ah brown d9200 denon ear headphone over wired",
+  "name": "Denon AH-D9200 Wired Brown Over-Ear Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/denon-ah-d9200-wired-brown-over-ear-11796987958.webp"
+ },
  "denon-avc-x3700h-8k-ultra-hd-9-2-channel-wireless-streaming-av-receiver": {
   "brand": "Denon",
   "category": "speaker",
@@ -381770,6 +381894,25 @@
   "name": "FanTech GS201 USB Wired Mini Subwoofer Speaker (Black)",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P1272506123/fantech-speakers-fantech-gs201-cover.webp"
+ },
+ "fantech-gs202-sakura-edition-usb-pink-speaker": {
+  "brand": "Fantech",
+  "category": "speaker",
+  "created": "2026-12-12",
+  "features": [
+   "Channel: 2:0",
+   "Connectivity Mode: Wired",
+   "Memory Card Slot: No",
+   "USB Port: No",
+   "Remote Control: Yes",
+   "FM Radio: No",
+   "Voice Enabled: No",
+   "Touch Controls: No"
+  ],
+  "key": "speaker|fantech gs202 pink sakura speaker usb",
+  "name": "Fantech GS202 Sakura Edition USB Pink Speaker",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/fantech-gs202-sakura-edition-usb-pink-11611643501.webp"
  },
  "fantech-gs203-beat-black-speaker": {
   "brand": "Fantech",
@@ -506718,7 +506861,7 @@
   "features": [
    "Number of Input Channel: 16 Channel",
    "Video Recording Res.: 8MP, 6MP, 5MP, 4MP, 3MP, 1080P, UXGA, 720P, VGA, 4CIF, DCIF, 2CIF, CIF, QCIF",
-   "Dual Stream Support: Unmentioned",
+   "Dual Stream Support: No",
    "Number HDD Interface (SATA): 1 SATA",
    "Max. Storage Support: 8TB",
    "Color: Black"
@@ -539026,9 +539169,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Printing Color: Tri-Color",
-   "Printing Technology: Ink",
-   "Duty Cycle up to (Yield): 100 Pages"
+   "Compatibility: DeskJet 2320, 2710, 2720, 2721, 2723, DeskJet Plus 4120, 4122, 4130",
+   "Duty Cycle up to (Yield): 100 Pages",
+   "Printing Technology: Inkjet",
+   "Printing Color: Tri-color"
   ],
   "key": "printer-supplies|305 cartridge color hp ink original tri",
   "name": "HP 305 Tri-color Original Ink Cartridge",
@@ -637173,6 +637317,25 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/ktc/m27p6s/m27p6s-01-228x228.webp"
  },
+ "ktc-m27p6s-27-inch-4k-uhd-fast-ips-160hz-dual-hdmi-dp-usb-c-gaming-monitor": {
+  "brand": "KTC",
+  "category": "gaming-monitor",
+  "created": "2026-12-12",
+  "features": [
+   "Display Size (Inch): 27",
+   "Display Resolution: 3840x2160",
+   "Panel Type: IPS",
+   "Refresh Rate (Hz): 160Hz",
+   "App Name: Not Applicable",
+   "Rotatable: Yes",
+   "HDMI Port: 2",
+   "Color: White"
+  ],
+  "key": "gaming-monitor|160hz 27 4k c dp dual fast hdmi ips ktc m27p6s monitor uhd usb",
+  "name": "KTC M27P6S 27 Inch 4K UHD Fast IPS 160Hz Dual HDMI, DP & USB-C Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ktc-m27p6s-27-inch-4k-uhd-fast-ips-160hz-dual-11796965528.webp"
+ },
  "kubin-pgd-4g-android-smart-watch-with-dual-camera": {
   "brand": "Kubin",
   "category": "smart-watch",
@@ -688540,6 +688703,24 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/mouse/logitech/g603/g603-228x228.jpg"
  },
+ "logitech-g613-wireless-black-mechanical-gaming-keyboard": {
+  "brand": "Logitech",
+  "category": "keyboard",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Mechanical Gaming Keyboard",
+   "Interface: Bluetooth",
+   "Lighting: No",
+   "Mechanical (Key): Yes",
+   "Switch Type: Romer-G Switch",
+   "Color: Black",
+   "Combo Package: Keyboard only"
+  ],
+  "key": "keyboard|black g613 keyboard logitech mechanical wireless",
+  "name": "Logitech G613 Wireless Black Mechanical Gaming Keyboard",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/logitech-g613-wireless-black-mechanical-gaming-11636547040.webp"
+ },
  "logitech-g613-wireless-mechanical-gaming-keyboard": {
   "brand": "Logitech",
   "category": "keyboard",
@@ -698976,10 +699157,10 @@
   "category": "graphics-card",
   "created": "2026-11-11",
   "features": [
-   "Memory Size - 8GB",
-   "Memory Type - GDDR7",
-   "Memory Clock - 2407/2602MHz",
-   "Memory Bus (Bit) - 128-bit"
+   "Video Memory: 8GB GDDR7, Memory Clock: 28 Gbps",
+   "Core Clock: Base: 2407 MHz; Boost: 2602 MHz",
+   "CUDA Cores: 4608, Memory Bandwidth: Up to 448 GB/s",
+   "Display Outputs: 3x DisplayPort, 1x HDMI"
   ],
   "key": "graphics-card|5060 8gb card fox gddr7 geforce manli oc polar rtx ti",
   "name": "Manli Polar Fox GeForce RTX 5060 Ti OC 8GB GDDR7 Graphics Card",
@@ -699044,10 +699225,10 @@
   "category": "graphics-card",
   "created": "2026-11-11",
   "features": [
-   "Memory Size - 16GB",
-   "Memory Type - GDDR7",
-   "Bus Speed - 30.0 Gbps",
-   "Memory Bandwidth - Up to 960 GB/s"
+   "Video Memory: 16GB GDDR7, Memory Clock: 30 Gbps",
+   "Core Clock: Base: 2295 MHz; Boost: 2640 MHz",
+   "CUDA Cores: 10752, Memory Bandwidth: Up to 960 GB/s",
+   "Display Outputs: 3 x DisplayPort, 1 x HDMI"
   ],
   "key": "graphics-card|16gb 5080 card fox gddr7 geforce manli oc polar rtx",
   "name": "Manli Polar Fox GeForce RTX 5080 OC 16GB GDDR7 Graphics Card",
@@ -757461,8 +757642,7 @@
    "Efficiency: 90% Efficiency",
    "Efficiency Rating: 80 Plus Gold",
    "Protection: OCP, OVP, OPP, OTP, SCP, UVP",
-   "Color: Black",
-   "Warranty Info: 7 Year"
+   "Color: Black"
   ],
   "key": "power-supply|80 850w a850gl certified fully gold mag modular msi pcie5 pg5 plus power supply",
   "name": "MSI MAG A850GL PCIE5 850W PG5 80 Plus Gold Certified Fully-Modular Power Supply",
@@ -776624,6 +776804,27 @@
    "interface": "NVMe PCIe"
   },
   "store_image": "https://www.startech.com.bd/image/cache/catalog/ssd/netac/nv3000/nv3000-01-228x228.webp"
+ },
+ "netac-nv3000-250gb-m-2-2280-pcie-3-0-x4-nvme-ssd-nt01nv3000-250-e4x": {
+  "brand": "Netac",
+  "category": "ssd",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Internal SSD",
+   "Storage: 250GB",
+   "Form Factor (Inch): M.2 2280",
+   "Read Speed (Max.): 3100MB/s",
+   "Write Speed (Max.): 1400MB/s",
+   "Color: Black"
+  ],
+  "key": "ssd|250 250gb 3.0 e4x m.2 netac nt01nv3000 nv3000 pcie x4",
+  "name": "Netac NV3000 250GB M.2 2280 PCIe 3.0 x4 NVMe SSD #NT01NV3000-250-E4X",
+  "specs": {
+   "capacity": "250GB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.ryans.com/storage/products/small/netac-nv3000-250gb-m2-2280-pcie-30-x4-nvme-ssd-11763985714.webp"
  },
  "netac-nv3000-500gb-m-2-2280-nvme-pcie-gen-3-x4-ssd": {
   "brand": "Netac",
@@ -811478,6 +811679,23 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/onten-otn-8318-hdmi-20-male-to-male-10-meter-11767416983.webp"
  },
+ "onten-otn-8318-hdmi-2-0-male-to-male-15-meter-black-cable-otn-8318-4k": {
+  "brand": "Onten",
+  "category": "hub-dock",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Video",
+   "Port Side-1: HDMI Male",
+   "Port Side-2: HDMI Male",
+   "Length.: 15 Meter",
+   "Display Resolution (Pixels): 3840 x 2160",
+   "Color: Black"
+  ],
+  "key": "hub-dock|15 2.0 8318 black cable hdmi male meter onten otn to",
+  "name": "Onten OTN-8318 HDMI 2.0 Male to Male 15 Meter, Black Cable #OTN-8318 (4K)",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/onten-otn-8318-hdmi-20-male-to-male-15-meter-11767418906.webp"
+ },
  "onten-otn-8318-hdmi-2-0-male-to-male-2-meter-black-cable-otn-8318-4k": {
   "brand": "Onten",
   "category": "hub-dock",
@@ -813852,6 +814070,22 @@
   "name": "Onten OTN-DP303 DisplayPort Male to HDMI Male, 1.8 Meter, Black Cable #OTN-DP303",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/onten-otn-dp303-displayport-male-to-hdmi-male-11767436061.webp"
+ },
+ "onten-otn-dp935-displayport-male-to-triple-displayport-mst-splitter-hub-with": {
+  "brand": "Onten",
+  "category": "hub-dock",
+  "created": "2026-12-12",
+  "features": [
+   "Item Category: Converter",
+   "Type: Video",
+   "Interface(s): DisplayPort Male, DisplayPort Female",
+   "Resolution: 4K (3840 x 2160)",
+   "Color: Black"
+  ],
+  "key": "hub-dock|displayport dp935 hub instant male mst off onten otn screen splitter to triple",
+  "name": "Onten OTN-DP935 DisplayPort Male to Triple DisplayPort MST Splitter Hub with Instant Screen-Off",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/onten-otn-dp935-displayport-male-to-tri-11780229994.webp"
  },
  "onten-otn-dp935-displayport-splitter-with-instant-screen-off": {
   "brand": "Onten",
@@ -854819,6 +855053,25 @@
   "specs": {},
   "store_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6AQMAAACyIsh+AAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB5JREFUaN7twQEBAAAAgiD/r25IQAEAAAAAAAAAvwYgOgAB6msFXwAAAABJRU5ErkJggg=="
  },
+ "pc-power-pcm-101g-rgb-wired-black-gaming-mouse": {
+  "brand": "Pc",
+  "category": "mouse",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Gaming Mouse",
+   "Connection Type: Wired",
+   "Interface: USB",
+   "Style & Size: Regular Big",
+   "Resolution: 1200-1800-2400-3600 DPI",
+   "Lighting: RGB",
+   "Click Sound: Yes",
+   "Color: Black"
+  ],
+  "key": "mouse|101g black mouse pcm power rgb wired",
+  "name": "Pc Power PCM 101G RGB Wired Black Gaming Mouse",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/pc-power-pcm-101g-wired-black-gaming-11726994257.webp"
+ },
  "pc-power-pcm-101g-wired-rgb-gaming-mouse": {
   "brand": "Pc",
   "category": "mouse",
@@ -876584,14 +876837,10 @@
   "category": "graphics-card",
   "created": "2026-11-10",
   "features": [
-   "Chipset: AMD Radeon",
-   "Capacity (GB/TB): 16GB",
-   "Graphics Resolution Max.: 7680x4320",
-   "VGA Port: No",
-   "HDMI Port: 1",
-   "Display Port: 2",
-   "Multi Display Capability: Triple Display",
-   "Body Color: Black"
+   "Engine Clock: Up to 2620 MHz (Game) / 3230 MHz (Boost)",
+   "Memory Speed: 20 Gbps, Memory Interface: 128-bit",
+   "Stream Processors: 2048 Units, AMD RDNA 4 Architecture",
+   "Output Ports: 1 x HDMI 2.1b, 2 x DisplayPort 2.1a"
   ],
   "key": "graphics-card|16gb 9060 amd card gddr6 powercolor reaper rx xt",
   "name": "PowerColor Reaper AMD Radeon RX 9060 XT 16GB GDDR6 Graphics Card",
@@ -891187,6 +891436,23 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/headphone/rapoo/vh160/vh160-228x228.jpg"
  },
+ "rapoo-vh300s-rgb-wired-black-gaming-headphone": {
+  "brand": "Rapoo",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Gaming",
+   "Connection Type: Wired",
+   "Microphone: Yes",
+   "Plug Type: Unmentioned",
+   "Cable Length: 7.8 ft",
+   "Color: Black"
+  ],
+  "key": "headphone|black headphone rapoo rgb vh300s wired",
+  "name": "Rapoo VH300S RGB Wired Black Gaming Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/rapoo-vh300s-rgb-wired-black-gaming-11796987390.webp"
+ },
  "rapoo-vh310-virtual-7-1-led-gaming-headphone": {
   "brand": "Rapoo",
   "category": "headphone",
@@ -891299,6 +891565,23 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/rapoo-vh360c-wired-black-gaming-11793246433.webp"
  },
+ "rapoo-vh500c-rgb-wired-black-gaming-headphone": {
+  "brand": "Rapoo",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Gaming",
+   "Connection Type: Wired",
+   "Microphone: Yes",
+   "Plug Type: Unmentioned",
+   "Cable Length: 7.8 ft",
+   "Color: Black"
+  ],
+  "key": "headphone|black headphone rapoo rgb vh500c wired",
+  "name": "Rapoo VH500C RGB Wired Black Gaming Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/rapoo-vh500c-rgb-wired-black-gaming-11796986470.webp"
+ },
  "rapoo-vh510-wired-black-virtual-7-1-channels-gaming-headphone": {
   "brand": "Rapoo",
   "category": "headphone",
@@ -891394,6 +891677,53 @@
   "name": "Rapoo VH800 Bluetooth (Tri Mode) Space Gray Over-Ear Gaming Headphone",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/rapoo-vh800-bluetooth-tri-mode-space-gray-11771320736.webp"
+ },
+ "rapoo-vh800-pro-rgb-berry-pink-multi-mode-gaming-headphone": {
+  "brand": "Rapoo",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Gaming",
+   "Connection Type: Wireless",
+   "Microphone: Yes",
+   "Plug Type: 1x3.5mm"
+  ],
+  "key": "headphone|berry headphone mode multi pink pro rapoo rgb vh800",
+  "name": "Rapoo VH800 Pro RGB Berry Pink Multi-Mode Gaming Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/rapoo-vh800-pro-rgb-berry-pink-multi-mode-gaming-11796983300.webp"
+ },
+ "rapoo-vh800-pro-rgb-black-red-multi-mode-gaming-headphone": {
+  "brand": "Rapoo",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Gaming",
+   "Connection Type: Wireless",
+   "Microphone: Yes",
+   "Plug Type: 1x3.5mm",
+   "Color: Black & Red"
+  ],
+  "key": "headphone|black headphone mode multi pro rapoo red rgb vh800",
+  "name": "Rapoo VH800 Pro RGB Black Red Multi-Mode Gaming Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/rapoo-vh800-pro-rgb-black-red-multi-mode-gaming-11796984613.webp"
+ },
+ "rapoo-vh800-pro-rgb-white-blue-multi-mode-gaming-headphone": {
+  "brand": "Rapoo",
+  "category": "headphone",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Gaming",
+   "Connection Type: Wireless",
+   "Microphone: Yes",
+   "Plug Type: 1x3.5mm",
+   "Color: White Blue"
+  ],
+  "key": "headphone|blue headphone mode multi pro rapoo rgb vh800 white",
+  "name": "Rapoo VH800 Pro RGB White Blue Multi-Mode Gaming Headphone",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/rapoo-vh800-pro-rgb-white-blue-multi-mode-gaming-11796985695.webp"
  },
  "rapoo-vh800-wireless-gaming-headphone": {
   "brand": "Rapoo",
@@ -1066394,6 +1066724,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/tp-link-deco-x60-wi-fi-dual-band-ax3000-mbps-11618721223.webp"
  },
+ "tp-link-deco-x60-ax3000-whole-home-mesh-wi-fi-6-system": {
+  "brand": "TP-Link",
+  "category": "router",
+  "created": "2026-12-12",
+  "key": "router|6 ax3000 deco fi home link mesh system tp whole wi x60",
+  "name": "TP-Link Deco X60 AX3000 Whole Home Mesh Wi-Fi 6 System",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/TP-Link-Deco-X60-AX3000-Whole-Home-Mesh-Wi-Fi-6-System-8574.png"
+ },
  "tp-link-deco-x60-ax3000-wi-fi-6-mesh-3-pack-router": {
   "brand": "TP-LINK",
   "category": "router",
@@ -1098237,6 +1098576,23 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/ugreen-vga-male-to-male-5-meter-black-cable-11632660483.webp"
  },
+ "ugreen-11635-vga-male-to-male-20-meter-black-cable-11635": {
+  "brand": "UGREEN",
+  "category": "hub-dock",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Video",
+   "Port Side-1: VGA Male",
+   "Port Side-2: VGA Male",
+   "Length.: 20 Meter",
+   "Display Resolution (Pixels): 1920 x 1080",
+   "Color: Black"
+  ],
+  "key": "hub-dock|11635 20 black cable male meter to ugreen vga",
+  "name": "UGREEN 11635 VGA Male to Male 20 Meter Black Cable # 11635",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/ugreen-vga-male-to-male-20-meter-black-cable-11632661093.webp"
+ },
  "ugreen-145w-power-bank-25000mah-portable-charger-usb-c-3-port-pd3-0-battery-pack": {
   "brand": "UGREEN",
   "category": "power-bank",
@@ -1109533,12 +1109889,10 @@
   "category": "hub-dock",
   "created": "2026-11-11",
   "features": [
-   "Type: Data",
-   "Port Side-1: USB Type-C Male",
-   "Port Side-2: USB Type-C Male",
-   "Length.: 1 Meter",
-   "Display Resolution (Pixels): Not Applicable",
-   "Color: Orange"
+   "Interface: USB Type-C To Type-C Male",
+   "Transfer: Supports USB 2.0 (480Mbps)",
+   "Built-in intelligent E-Marker chip",
+   "100W Superfast Charging"
   ],
   "key": "hub-dock|1 95493 c cable charging l502 male meter orange to type ugreen usb",
   "name": "Ugreen L502 (95493) USB Type-C Male to Male, 1 Meter, Orange Charging Cable #95493 (5A,100W)",
@@ -1135379,6 +1135733,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/veikk-voila-l-v2-vo1060-black-drawing-graphics-11788694034.webp"
  },
+ "vemo-b628-4g-lte-6-antenna-wireless-wi-fi-router": {
+  "brand": "VEMO",
+  "category": "router",
+  "created": "2026-12-12",
+  "key": "router|4g 6 antenna b628 fi lte router vemo wi wireless",
+  "name": "VEMO B628 4G+LTE 6 Antenna Wireless Wi-Fi Router",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/VEMO-B628-4G+LTE-6-Antenna-Wireless-Wi-Fi-Router-5796.png"
+ },
  "vemo-b628-4g-lte-cpe-router-modem": {
   "brand": "VEMO",
   "category": "router",
@@ -1136475,6 +1136838,22 @@
   "name": "VENTION AFJH0 3 In 1 Out HDMI Switcher With Audio Separation",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/converter/vention/afjh0/afjh0-228x228.webp"
+ },
+ "vention-afjh0-hdmi-female-to-hdmi-female-gray-metal-switcher-with-audio": {
+  "brand": "Vention",
+  "category": "hub-dock",
+  "created": "2026-12-12",
+  "features": [
+   "Type: Video",
+   "Length.: 0 Meter",
+   "Interface(s): HDMI Female, 3.5mm Female, & Optical Audio",
+   "Resolution: 4K (3840 x 2160)",
+   "Color: Gray Metal"
+  ],
+  "key": "hub-dock|1 3 afjh0 audio female gray hdmi metal out separation switcher to vention",
+  "name": "Vention AFJH0 HDMI Female to HDMI Female Gray METAl Switcher with Audio Separation # 3 in 1 out, AFJH0",
+  "specs": {},
+  "store_image": "https://www.ryans.com/storage/products/small/vention-afjh0-hdmi-female-to-hdmi-female-gray-61770453149.webp"
  },
  "vention-afuh0-2-port-hdmi-bi-direction-switcher": {
   "brand": "VENTION",
@@ -1205559,6 +1205938,66 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P8242610060/xo-headphone-headsets-ep84-cover.webp"
  },
+ "xo-ep92-wired-3-5mm-earphone": {
+  "brand": "XO",
+  "category": "earphone",
+  "created": "2026-12-12",
+  "features": [
+   "Driver: 14mm",
+   "Frequency Response: 20–20000Hz",
+   "Type of earphones: In-ear",
+   "Microphone: Yes (voice calling support)"
+  ],
+  "key": "earphone|3.5mm earphone ep92 wired xo",
+  "name": "XO EP92 Wired 3.5mm Earphone",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/xo-/ep92/ep92-01-228x228.webp"
+ },
+ "xo-ep93-wired-usb-type-c-earphone": {
+  "brand": "XO",
+  "category": "earphone",
+  "created": "2026-12-12",
+  "features": [
+   "Driver: 10mm",
+   "Frequency Response: 20–20000Hz",
+   "Type of earphones: In-ear",
+   "Microphone: Yes (voice calling support)"
+  ],
+  "key": "earphone|c earphone ep93 type usb wired xo",
+  "name": "XO EP93 Wired USB Type-C Earphone",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/xo-/ep93/ep93-01-228x228.webp"
+ },
+ "xo-ep94-wired-usb-type-c-earphone": {
+  "brand": "XO",
+  "category": "earphone",
+  "created": "2026-12-12",
+  "features": [
+   "Driver: 14mm",
+   "Frequency Response: 20–20000Hz",
+   "Type of earphones: In-ear",
+   "Microphone: Yes (voice calling support)"
+  ],
+  "key": "earphone|c earphone ep94 type usb wired xo",
+  "name": "XO EP94 Wired USB Type-C Earphone",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/xo-/ep94/ep94-01-228x228.webp"
+ },
+ "xo-ep95-wired-3-5mm-earphone": {
+  "brand": "XO",
+  "category": "earphone",
+  "created": "2026-12-12",
+  "features": [
+   "Driver: 14mm",
+   "Frequency Response: 20–20000Hz",
+   "Type of earphones: In-ear",
+   "Microphone: Yes (voice calling support)"
+  ],
+  "key": "earphone|3.5mm earphone ep95 wired xo",
+  "name": "XO EP95 Wired 3.5mm Earphone",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/xo-/ep95/ep95-01-228x228.webp"
+ },
  "xo-f51-10w-bluetooth-speaker-with-microphone": {
   "brand": "XO",
   "category": "speaker",
@@ -1232571,6 +1233010,15 @@
   "name": "ZENO S01 14-27 Inch LCD, LED & PLASMA TV Wall Mount Bracket",
   "specs": {},
   "store_image": "https://www.ultratech.com.bd/image/cache/catalog/ZENO/zeno-s01-tv-wall-mount-bracket-250x250.jpg"
+ },
+ "zeno-s510-10-32-inch-lcd-led-plasma-tv-wall-mount-bracket": {
+  "brand": "ZENO",
+  "category": "monitor-arm",
+  "created": "2026-12-12",
+  "key": "monitor-arm|10 32 bracket lcd led mount plasma s510 tv wall zeno",
+  "name": "ZENO S510 10-32 Inch LCD LED & PLASMA TV Wall Mount Bracket",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/ZENO/zeno-s510-wall-mount-bracket-250x250.png"
  },
  "zeno-t750-ceiling-tv-brackets-mount": {
   "brand": "ZENO",
