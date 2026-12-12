@@ -224,18 +224,18 @@
   "b_name": "Fantech Go Pop WK895 Wireless Keyboard & Mouse Combo (Black)"
  },
  {
-  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-red-switch-saturn-stellar-edition",
-  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-switch-saturn-stellar-editio",
   "score": 1.0,
-  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Red Switch) Saturn Stellar Edition Mechanical Gaming Keyboard",
-  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition"
+  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition",
+  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue Switch) Saturn Stellar Edition Mechanical Gaming Keyboard"
  },
  {
-  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-switch-saturn-stellar-editio",
-  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "a": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-blue-red-switch-mechanical-gaming",
+  "b": "fantech-atom-pro63-mk912-tri-mode-rgb-hot-swap-red-switch-saturn-stellar-edition",
   "score": 1.0,
-  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue Switch) Saturn Stellar Edition Mechanical Gaming Keyboard",
-  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition"
+  "a_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Blue/Red Switch) Mechanical Gaming Keyboard - Saturn Stellar Edition",
+  "b_name": "Fantech Atom Pro63 MK912 Tri Mode RGB Hot Swap (Red Switch) Saturn Stellar Edition Mechanical Gaming Keyboard"
  },
  {
   "a": "pc-power-k82-rgb-wired-blue-switch-dark-blue-mechanical-gaming-keyboard",
@@ -1127,25 +1127,18 @@
   "b_name": "CORSAIR TC60 FABRIC GAMING CHAIR (WHITE)"
  },
  {
-  "a": "fantech-gc-182-alpha-gaming-chair-sakura",
-  "b": "fantech-alpha-gc-182-gaming-chair",
+  "a": "fantech-alpha-gc-182-gaming-chair",
+  "b": "fantech-gc-182-alpha-gaming-chair-sakura",
   "score": 1.0,
-  "a_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)",
-  "b_name": "Fantech Alpha GC-182 Gaming Chair"
+  "a_name": "Fantech Alpha GC-182 Gaming Chair",
+  "b_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)"
  },
  {
-  "a": "fantech-gc-182-alpha-gaming-chair-white",
-  "b": "fantech-alpha-gc-182-gaming-chair",
+  "a": "fantech-alpha-gc-182-gaming-chair",
+  "b": "fantech-gc-182-alpha-gaming-chair-white",
   "score": 1.0,
-  "a_name": "Fantech GC-182 Alpha Gaming Chair (white)",
-  "b_name": "Fantech Alpha GC-182 Gaming Chair"
- },
- {
-  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
-  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
-  "score": 1.0,
-  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
-  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
+  "a_name": "Fantech Alpha GC-182 Gaming Chair",
+  "b_name": "Fantech GC-182 Alpha Gaming Chair (white)"
  },
  {
   "a": "fantech-alpha-gc-182-gaming-chair",
@@ -1160,6 +1153,13 @@
   "score": 1.0,
   "a_name": "Fantech Alpha GC-182 Gaming Chair",
   "b_name": "Fantech GC-182 Alpha Gaming Chair (Blue)"
+ },
+ {
+  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
+  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
+  "score": 1.0,
+  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
+  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
  },
  {
   "a": "tenda-nova-mx3-ax1500-dual-band-wifi-6-mesh-router-1-pack",
@@ -1352,17 +1352,17 @@
  },
  {
   "a": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier",
-  "b": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier-25ppm-la",
-  "score": 1.0,
-  "a_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier",
-  "b_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier (25ppm, LAN, Wi-Fi, USB, DADF)"
- },
- {
-  "a": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier",
   "b": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier-25ppm",
   "score": 1.0,
   "a_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier",
   "b_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier (25ppm, LAN, Wi-Fi, USB)"
+ },
+ {
+  "a": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier",
+  "b": "canon-imagerunner-2925i-a3-multifunctional-monochrome-laser-photocopier-25ppm-la",
+  "score": 1.0,
+  "a_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier",
+  "b_name": "Canon imageRUNNER 2925i A3 Multifunctional Monochrome Laser Photocopier (25ppm, LAN, Wi-Fi, USB, DADF)"
  },
  {
   "a": "lg-75tr3dk-bm-75-inch-4k-uhd-touch-interactive-flat-panel-display",
