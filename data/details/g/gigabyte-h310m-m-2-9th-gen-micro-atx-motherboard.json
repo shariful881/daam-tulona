@@ -1,0 +1,58 @@
+{
+ "specs": {
+  "Expansion Slots": {
+   "PCI": "1× PCI Express x16 (PCIe 3.0), 2× PCI Express x1 (PCIe 2.0)",
+   "M.2 Socket": "1× M.2 Socket 3, M Key, 2260/2280, SATA & PCIe x2 SSD"
+  },
+  "Memory": {
+   "Slots": "1× PCIe x16, 2× PCIe x1",
+   "Supported Memory": "DDR4 2666/2400/2133 MHz, Dual Channel",
+   "Maximum Memory": "32GB"
+  },
+  "Graphics": {
+   "Graphics": "Intel HD Graphics via CPU; D-Sub & HDMI"
+  },
+  "Connector & Ports": {
+   "HDMI": "1× HDMI, up to 4096×2160 @ 30Hz",
+   "Display Port (s)": "1× D-Sub, 1× HDMI",
+   "USB (s)": "2× USB 3.1 Gen 1 + 4× USB 2.0/1.1 rear; additional internal USB headers",
+   "Front USB": "1× USB 3.1 Gen 1 Header, 1× USB 2.0/1.1 Header",
+   "LAN Port (s)": "1× RJ-45 Gigabit LAN",
+   "Wireless Communication module": "Not Included",
+   "Supported Storage": "1× M.2 Socket 3 (SATA/PCIe x2, 2260/2280), 4× SATA 6Gb/s",
+   "RAID": "Not Specified",
+   "Audio": "Realtek High Definition Audio, up to 7.1-channel",
+   "Internal I/O Ports": "1× 24-pin ATX, 1× 4-pin ATX 12V, 1× CPU Fan, 1× System Fan, Front Panel, Front Audio, USB 3.1 Gen 1, USB 2.0/1.1, TPM, Clear CMOS"
+  },
+  "Network & Connectivity": {
+   "WiFi": "Not Included"
+  },
+  "Basic Information": {
+   "Supported CPU": "8th & 9th Gen Intel Core i9/i7/i5/i3, Pentium, Celeron processors, LGA1151",
+   "Chipset": "Intel H310 Express",
+   "BIOS": "AMI UEFI BIOS, 128 Mbit Flash",
+   "Form Factor": "Micro ATX, 22.6 × 17.4 cm",
+   "Audio": "Realtek Audio Codec, High Definition Audio, 2/4/5.1/7.1-channel"
+  },
+  "Key Features": {
+   "Color": "Black",
+   "Connectors": "4× SATA 6Gb/s, 1× M.2, ATX Power, Fan, USB, Audio, TPM"
+  },
+  "Others": {
+   "Special Features": "Q-Flash, Xpress Install, APP Center, @BIOS, EasyTune, Fast Boot, Game Boost, Smart Fan Control",
+   "Bundled Software": "Norton Internet Security, Realtek 8118 Gaming LAN Bandwidth Control Utility"
+  },
+  "Warranty Information": {
+   "Warranty": "3 Years"
+  },
+  "Image": {
+   "Model": "Gigabyte H310M M.2 9th Gen Micro ATX Motherboard"
+  }
+ },
+ "key_features": [],
+ "model": "Gigabyte H310M M.2 9th Gen Micro ATX Motherboard",
+ "warranty": "3 Years",
+ "fetched": "2026-12-14T00:28+06:00",
+ "source": "https://www.creatus.com.bd/gigabyte-h310m-m-2-9th-gen-micro-atx-motherboard",
+ "store": "creatus"
+}
