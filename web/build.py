@@ -241,12 +241,15 @@ def sparkline(changes: list[tuple[str, int]], today: str, days: int = 90) -> str
         lo, hi = lo - 1, hi + 1
     xs = [pad + i * (w - 2 * pad) / (len(pts) - 1) for i in range(len(pts))]
     ys = [h - pad - (v - lo) * (h - 2 * pad) / (hi - lo) for v in vals]
-    line = " ".join(f"{x:.1f},{y:.1f}" for x, y in zip(xs, ys))
-    area = f"{xs[0]:.1f},{h - pad} " + line + f" {xs[-1]:.1f},{h - pad}"
+    # একই দামের টানা দিনগুলোর মাঝের বিন্দু বাদ (রেখা হুবহু একই থাকে, পাতা ছোট হয়)
+    keep = [k for k in range(len(ys)) if k in (0, len(ys) - 1) or not (ys[k - 1] == ys[k] == ys[k + 1])]
+    n_ = lambda v: f"{round(v, 1):g}"
+    line = " ".join(f"{n_(xs[k])},{n_(ys[k])}" for k in keep)
+    area = f"{n_(xs[0])},{h - pad} " + line + f" {n_(xs[-1])},{h - pad}"
     return (f'<svg class="spark" viewBox="0 0 {w} {h}" role="img" aria-label="দামের ইতিহাস">'
             f'<polygon points="{area}" fill="var(--best-soft)"/>'
             f'<polyline points="{line}" fill="none" stroke="var(--best)" stroke-width="2"/>'
-            f'<circle cx="{xs[-1]:.1f}" cy="{ys[-1]:.1f}" r="3.5" fill="var(--best)"/>'
+            f'<circle cx="{n_(xs[-1])}" cy="{n_(ys[-1])}" r="3.5" fill="var(--best)"/>'
             f'<text x="{pad}" y="12">{taka(max(vals))}</text><text x="{pad}" y="{h - 3}">{taka(min(vals))}</text>'
             f'<text x="{w - pad}" y="{h - 3}" text-anchor="end">{bn_date(pts[-1][0])}</text></svg>')
 
@@ -417,6 +420,24 @@ def make_house_for(ads, leaves=None):
         t = texts[zlib.crc32(f"{where}:{key}".encode()) % len(texts)]
         return {"title": t[0], "text": t[1], "wa": wa, "tel": tel, "phone": c.get("phone") or c.get("whatsapp")}
     return house_for
+
+
+def redirect_stub(url, msg, link_text):
+    """ছোট রিডাইরেক্ট পাতা (~৫০০ বাইট): Google-এর কাছে noindex + canonical, মানুষের জন্য সাথে সাথে নতুন ঠিকানা।"""
+    from html import escape as e_
+    u = e_(url, quote=True)
+    return (f'<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>দামতুলনা</title>'
+            f'<link rel="canonical" href="{u}"><meta name="robots" content="noindex">'
+            f'<meta http-equiv="refresh" content="0; url={u}"></head>'
+            f'<body><p>{e_(msg)} <a href="{u}">{e_(link_text)}</a></p></body></html>')
+
+
+_WS_RX = re.compile(r"[ \t]*\n\s*")
+
+
+def slim_html(t):
+    """পাতার লেখার শুরুর ফাঁকা জায়গা আর খালি লাইন বাদ (দেখতে একই; <pre>/<textarea> সাইটে নেই)।"""
+    return _WS_RX.sub("\n", t)
 
 
 def build_size_pages(items, products, details, write, offers=None, crumbs_ld=None):
@@ -1022,14 +1043,15 @@ def main():
     env.filters["taka"] = taka
     env.filters["bn"] = bn_num
     env.filters["bn_date"] = bn_date
-    env.filters["galts"] = lambda g: json.dumps([[x["u"], x["n"], x["h"]] for x in g], ensure_ascii=False)
-    env.filters["alts_simple"] = lambda l: json.dumps([[u] for u, _ in l])
+    env.filters["galts"] = lambda g: json.dumps([[x["u"], x["n"], x["h"]] for x in g], ensure_ascii=False, separators=(",", ":"))
+    env.filters["alts_simple"] = lambda l: json.dumps([[u] for u, _ in l[:2]], separators=(",", ":"))  # বিকল্প ছবি সর্বোচ্চ ২টা (পাতা ছোট)
+    env.policies["json.dumps_kwargs"] = {"sort_keys": True, "ensure_ascii": False}  # tojson-এ বাংলা \u-কোড নয়
     # ক্যাটাগরি আইকন (config/category_icons.json → static/cat-icons.svg স্প্রাইট)
     from markupsafe import Markup
     _ic_file = ROOT / "config/category_icons.json"
     _ic = json.loads(_ic_file.read_text()) if _ic_file.exists() else {"groups": {}, "leaves": {}}
     _sp = ROOT / "web/static/cat-icons.svg"
-    _icv = zlib.crc32(_sp.read_bytes()) if _sp.exists() else 0  # ফাইল বদলালেই কেবল নতুন করে ডাউনলোড
+    _icv = format(zlib.crc32(_sp.read_bytes()) if _sp.exists() else 0, "x")[:6]  # ফাইল বদলালেই কেবল নতুন করে ডাউনলোড
 
     # রং: ১২টা রঙের প্যালেট (style.css-এর .k0–.k11)। প্রতিটা ক্যাটাগরি আলাদা রং, আর একই পাতায় পাশাপাশি
     # সাব-ক্যাটাগরিগুলোও আলাদা রং পায়।
@@ -1260,6 +1282,14 @@ def main():
                                      key=popular_first)]
     PRIORITY = (_manual + _auto)[:250]
     pri_rank = {p_: n_ for n_, p_ in enumerate(PRIORITY)}
+    # সাইট হালকা রাখা (মালিকের সিদ্ধান্ত, ১৪ ডিসেম্বর ২০২৬): কোথাও স্টকে নেই এমন প্রোডাক্টের পুরো পাতা বানানো হয় না
+    # (এগুলো noindex ছিল, ভিজিটর প্রায় নেই, কিন্তু সাইটের এক-তৃতীয়াংশ জায়গা নিত)। ডাটা থাকে; পুরনো লিংকে ছোট
+    # রিডাইরেক্ট পাতা ক্যাটাগরিতে পাঠায়; আবার স্টকে এলে পরের বিল্ডেই পুরো পাতা ফিরে আসে।
+    # সবসময় পুরো পাতা: জনপ্রিয় তালিকা (config/priority.json), অ্যাডমিনের "সবসময় রাখো" আর force_index।
+    # বন্ধ করতে: config/seo.json-এ "slim_out": false
+    _keep_page = set(_pri_cfg) | force_index | keep_listed
+    for pid_, it_ in items.items():
+        it_["page"] = not (SEO.get("slim_out", True) and it_["state"] == "out" and pid_ not in _keep_page)
     from matcher.match import bad_id as _bad_id, full_slug as _full_slug
     _same_name = defaultdict(list)
     for pid_, it_ in items.items():
@@ -1317,7 +1347,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     (DIST / "static").mkdir(parents=True)
-    for f in ("style.css", "home.js", "compare.js", "go.js", "admin.css", "admin.js", "gallery.js", "cat-icons.svg", "share.jpg", "filters.js", "search.js", "livesearch.js", "alert.js", "pcbuilder.js", "ig.css", "share.js", "embed.js"):
+    for f in ("style.css", "home.js", "compare.js", "go.js", "admin.css", "admin.js", "gallery.js", "cat-icons.svg", "share.jpg", "filters.js", "search.js", "livesearch.js", "alert.js", "pcbuilder.js", "ig.css", "share.js", "embed.js", "ui.svg"):
         shutil.copy(ROOT / "web/static" / f, DIST / "static" / f)
     for d in ("logos", "sponsors", "brands", "icons", "fonts"):
         if (ROOT / "web/static" / d).exists():
@@ -1337,8 +1367,8 @@ def main():
     def write(path, template, **ctx):
         out = DIST / path / "index.html" if path else DIST / "index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(env.get_template(template).render(**common, **ctx))
-        own = f"{SITE_URL}/{path + '/' if path else ''}"
+        out.write_text(slim_html(env.get_template(template).render(**common, **ctx)))
+        own =f"{SITE_URL}/{path + '/' if path else ''}"
         if not ctx.get("noindex") and (not ctx.get("canonical") or ctx["canonical"] == own):  # অন্য পাতার canonical হলে সাইটম্যাপে নয়
             urls.append(own)
 
@@ -1492,6 +1522,12 @@ def main():
     for pid, it in items.items():
         p, leaf, grp, so = products[pid], leaves[it["category"]], group_of[it["category"]], offers[pid]
         if it["state"] == "gone":  # টানা ৯০ দিন কোথাও নেই: পাতা সরানো হয় (রিডাইরেক্ট পাতা নয়)
+            continue
+        if not it["page"]:  # স্টকে নেই: পুরো পাতার বদলে ক্যাটাগরিতে পাঠানো ছোট পাতা (লিংক ভাঙে না)
+            out = DIST / f"p/{pid}/index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(redirect_stub(f"{SITE_URL or BASE}/c/{leaf['slug']}/", f"{p['name']} এখন কোনো দোকানে স্টকে নেই।",
+                                         f"{leaf['name_bn']}-এর সব দাম দেখুন"))
             continue
         det = details.get(pid, {})
         rows = []
@@ -1648,7 +1684,7 @@ def main():
         pguide = {"own": [], "tips": _tips} if _tips else None
         out = DIST / f"p/{pid}/index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(product_tpl.render(pguide=pguide,
+        out.write_text(slim_html(product_tpl.render(pguide=pguide,
             **common, p=p, it=it, cat=leaf, group=grp, det=det, warranty=warranty, spec_sections=spec_sections, spec_credit=spec_credit, feat_rows=feat_rows, feat_extra=feat_extra,
             best=best, saving=it["saving"], worst=it.get("worst"), live_count=it["live_count"], store_rows=rows, alts=alts,
             binfo=BR.info.get(it["bslug"], {}) if it["bslug"] else {}, bcount=bcount_all.get(it["bslug"], 0),
@@ -1669,7 +1705,7 @@ def main():
             crumbs=crumbs_ld(("হোম", ""), (grp["name_bn"], f"g/{grp['slug']}/"), (leaf["name_bn"], f"c/{leaf['slug']}/"), (p["name"], f"p/{pid}/")),
             answer=answer,
             title=_title, description=_desc,
-            canonical=f"{SITE_URL}/p/{pid}/" if SITE_URL else None, noindex=not it["indexed"]))
+            canonical=f"{SITE_URL}/p/{pid}/" if SITE_URL else None, noindex=not it["indexed"])))
         if it["indexed"]:  # সাইটম্যাপে শুধু কেনা যায় আর একাধিক দোকানে দাম আছে এমন প্রোডাক্ট
             urls.append(f"{SITE_URL}/p/{pid}/")
 
@@ -1711,7 +1747,8 @@ def main():
                      "items": [{"i": i["id"], "n": i["name"], "b": i["brand"], "p": (i["best"] or {}).get("price"), "a": i["any_price"],
                                 "s": (i["best"] or {}).get("store"), "k": i["store_count"], "l": i["live_count"], "v": i["saving"],
                                 "im": [u for u, _ in i["imgs"][:3]], **({"f": {k: v[0] for k, v in i["fx"].items()}} if i["fx"] else {}),
-                                **({} if i["listed"] else {"h": 1, "lp": i["last_price"]}), **({"cs": 1} if i["state"] == "coming" else {})}
+                                **({} if i["listed"] else {"h": 1, "lp": i["last_price"]}), **({"cs": 1} if i["state"] == "coming" else {}),
+                                **({} if i["page"] else {"x": 1})}  # x: আলাদা পাতা নেই (স্টকে নেই), সারিতে লিংক নয়
                                for i in lst_all if i["state"] != "gone"]}
             (DIST / f"c/{leaf['slug']}").mkdir(parents=True, exist_ok=True)
             (DIST / f"c/{leaf['slug']}/items.json").write_text(json.dumps(fdata, ensure_ascii=False, separators=(",", ":")))
@@ -1780,12 +1817,12 @@ def main():
         o_dir, k_page = DIST / f"p/{old_}", DIST / f"p/{keep_}/index.html"
         if k_page.exists() and not (o_dir / "index.html").exists():
             o_dir.mkdir(parents=True, exist_ok=True)
-            u_ = f"{SITE_URL or BASE}/p/{keep_}/"
-            (o_dir / "index.html").write_text(
-                f'<!doctype html><html lang="bn"><head><meta charset="utf-8"><title>সরানো হয়েছে</title>'
-                f'<link rel="canonical" href="{u_}"><meta name="robots" content="noindex">'
-                f'<meta http-equiv="refresh" content="0; url={u_}"></head>'
-                f'<body><p>এই প্রোডাক্টের পাতা সরানো হয়েছে: <a href="{u_}">এখানে দেখুন</a></p></body></html>')
+            k_it = items.get(keep_)
+            if k_it and not k_it["page"]:  # আসল প্রোডাক্টও স্টকে নেই: সরাসরি ক্যাটাগরিতে (দুই ধাপের রিডাইরেক্ট নয়)
+                u_ = f"{SITE_URL or BASE}/c/{k_it['category']}/"
+            else:
+                u_ = f"{SITE_URL or BASE}/p/{keep_}/"
+            (o_dir / "index.html").write_text(redirect_stub(u_, "এই প্রোডাক্টের পাতা সরানো হয়েছে।", "এখানে দেখুন"))
     # ===== হোম: বাজারের অবস্থা (web/market.py) =====
     M = market.compute(history, items, offers, set(enabled), today)
     # ===== বাজার আপডেট (web/bazar.py): আজকের বাজার + প্রকাশিত সাপ্তাহিক/মাসিক রিপোর্ট =====
@@ -2031,7 +2068,8 @@ def main():
     # একটা খোঁজে সাধারণত ২-৩টা ছোট ফাইল নামে, পুরো তালিকা নয়। (search.json থাকছে শুধু অ্যাডমিনের জন্য)
     # ক্রম: একই ক্যাটাগরির প্রোডাক্ট পাশাপাশি (একটা খোঁজের ফল কম টুকরোয় থাকে), প্রতিটায় নিজের র‍্যাঙ্ক (বেশি স্টোর = আগে)
     rank = {i["id"]: r_ for r_, i in enumerate(sorted(vals, key=lambda i: (-i["live_count"], -i["store_count"], i["best"] is None, i["name"].lower())))}
-    ranked = sorted(vals, key=lambda i: (i["category"], rank[i["id"]]))
+    ranked = sorted((i for i in vals if i.get("page", True) and i["state"] != "gone"),  # যার পাতা আছে শুধু সেগুলো খোঁজে
+                    key=lambda i: (i["category"], rank[i["id"]]))
     sdir = DIST / "s"
     (sdir / "d").mkdir(parents=True, exist_ok=True)
     (sdir / "p").mkdir(parents=True, exist_ok=True)
