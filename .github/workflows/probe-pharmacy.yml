@@ -5,10 +5,12 @@ on:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 30
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: "3.12"}
       - run: pip install requests
-      - run: python tools/probe/arogga_api.py
+      - run: python -m med.arogga --sample --limit 300 --out out/arogga_sample.jsonl
+      - uses: actions/upload-artifact@v4
+        with: {name: arogga-sample, path: out/arogga_sample.jsonl}
