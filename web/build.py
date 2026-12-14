@@ -1227,7 +1227,7 @@ def main():
     SEO = {"title_product": "{name} দাম বাংলাদেশে | {price}", "title_product_oos": "{name} দাম বাংলাদেশে", "desc_product": "",
            "title_category": "{cat} দাম বাংলাদেশে {year} | {cat_en} Price in BD", "desc_category": "", "gone_days": 90,
            "force_index": [], "force_noindex": [], "ai_snippet": "full", "indexnow": False, "indexnow_key": "",
-           "index_min_stores": 1}
+           "index_min_stores": 1, "out_keep_days": 7}
     _sf = ROOT / "config/seo.json"
     if _sf.exists():
         SEO.update({k: v for k, v in json.loads(_sf.read_text()).items() if not k.startswith("_")})
@@ -1262,7 +1262,7 @@ def main():
             state = "gone"
         else:
             state = "out"
-        it.update(state=state, listed=(state in LISTED or pid in keep_listed) and pid not in force_noindex, last_live=last_live,
+        it.update(state=state, listed=(state in LISTED or pid in keep_listed) and pid not in force_noindex, last_live=last_live, sus_only=sus_only,
                   last_price=None if sus_only else (last_price or it["any_price"]), out_days=days, pre=bool(sts & {"pre"}))
     # Google-এ দেখানো (index + সাইটম্যাপ): তালিকায় আছে এবং কমপক্ষে index_min_stores দোকানে দাম আছে।
     # মালিকের সিদ্ধান্ত (২৫ নভেম্বর ২০২৬): ১টা দোকানের দাম থাকলেও index (মানুষ প্রোডাক্টের নাম লিখে খোঁজে; ২ দোকানের নিয়মে
@@ -1270,6 +1270,15 @@ def main():
     MIN_STORES = max(1, int(SEO.get("index_min_stores") or 2))
     for pid, it in items.items():
         it["indexed"] = it["listed"] and (it["store_count"] >= MIN_STORES or pid in force_index)
+    # সদ্য স্টক শেষ (মালিকের নিয়ম, ১৪ ডিসেম্বর ২০২৬): শেষবার স্টকে থাকার পর out_keep_days (৭) দিন পর্যন্ত পুরো পাতা থাকে,
+    # "স্টকে নেই" লেখাসহ, আর Google-এ (index + সাইটম্যাপ) থাকে — যাতে Google থেকে আসা ভিজিটর প্রোডাক্টটাই দেখে।
+    # তালিকায় (ক্যাটাগরি/ব্র্যান্ড) দেখায় না। এর পরেও না ফিরলে পাতার বদলে ক্যাটাগরিতে রিডাইরেক্ট (নিচে "page")।
+    OUT_KEEP = max(0, int(SEO.get("out_keep_days") if SEO.get("out_keep_days") is not None else 7))
+    for pid, it in items.items():
+        it["recent_out"] = (it["state"] in ("out", "grace") and not it["sus_only"] and it["out_days"] is not None
+                            and it["out_days"] <= OUT_KEEP)
+        if it["recent_out"] and pid not in force_noindex:
+            it["indexed"] = True
     # জনপ্রিয় প্রোডাক্ট (হোম আর ক্যাটাগরি পাতা থেকে বেশি লিংক পায়): আগে config/priority.json-এর তালিকা
     # (Google/ChatGPT থেকে ভিজিটর পাওয়া), তারপর ৩+ দোকানে আজ স্টকে থাকা প্রোডাক্ট; মোট ২৫০টা। স্টকে না থাকলে বাদ।
     _pf = ROOT / "config/priority.json"
@@ -1289,7 +1298,7 @@ def main():
     # বন্ধ করতে: config/seo.json-এ "slim_out": false
     _keep_page = set(_pri_cfg) | force_index | keep_listed
     for pid_, it_ in items.items():
-        it_["page"] = not (SEO.get("slim_out", True) and it_["state"] == "out" and pid_ not in _keep_page)
+        it_["page"] = not (SEO.get("slim_out", True) and it_["state"] == "out" and not it_["recent_out"] and pid_ not in _keep_page)
     from matcher.match import bad_id as _bad_id, full_slug as _full_slug
     _same_name = defaultdict(list)
     for pid_, it_ in items.items():
@@ -1639,6 +1648,9 @@ def main():
         elif it["state"] == "coming":
             jsonld["offers"] = {"@type": "Offer", "priceCurrency": "BDT", "availability": "https://schema.org/PreOrder" if it["pre"] else "https://schema.org/PreSale",
                                 **({"price": it["last_price"]} if it["last_price"] else {})}
+        elif it["recent_out"] and it["last_price"]:  # সদ্য স্টক শেষ: শেষ জানা দাম, "স্টকে নেই" হিসেবে
+            jsonld["offers"] = {"@type": "Offer", "priceCurrency": "BDT", "price": it["last_price"],
+                                "availability": "https://schema.org/OutOfStock", "itemCondition": "https://schema.org/NewCondition"}
         # Google: Product-এ দাম (offers.price/lowPrice) না থাকলে ভুল দেখায় — তখন Product schema বাদ, শুধু Breadcrumb
         _of = jsonld.get("offers") or {}
         if not (_of.get("price") or _of.get("lowPrice")):
