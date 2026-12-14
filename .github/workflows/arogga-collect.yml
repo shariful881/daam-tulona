@@ -1,0 +1,48 @@
+# Arogga থেকে সব প্রোডাক্ট তোলা (ওষুধের মূল তালিকা)। ৮ ভাগ, একসাথে ২টা চলে (দোকানের সার্ভারে চাপ কম)।
+# ফল জমা হয় `med-data` ব্রাঞ্চে: arogga/part_N.jsonl.gz। আবার চালালে আগে তোলাগুলো বাদ দিয়ে বাকিটা তোলে।
+name: arogga-collect
+on:
+  push:
+    branches: [med-run]
+  workflow_dispatch:
+concurrency:
+  group: arogga-collect
+  cancel-in-progress: false
+permissions:
+  contents: write
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    strategy:
+      fail-fast: false
+      max-parallel: 2
+      matrix:
+        part: [0, 1, 2, 3, 4, 5, 6, 7]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - name: আগের ফল আনা
+        run: |
+          git fetch -q origin med-data || true
+          git show origin/med-data:arogga/part_${{ matrix.part }}.jsonl.gz > prev.jsonl.gz 2>/dev/null || rm -f prev.jsonl.gz
+          ls -la prev.jsonl.gz 2>/dev/null || echo "আগের ফল নেই"
+      - name: তোলা
+        run: python -m med.arogga --parts 8 --part ${{ matrix.part }} --out new.jsonl --skip prev.jsonl.gz --max-minutes 330 --delay 1.0
+      - name: জমা রাখা (med-data ব্রাঞ্চে)
+        if: always()
+        run: |
+          touch new.jsonl
+          { [ -f prev.jsonl.gz ] && zcat prev.jsonl.gz; cat new.jsonl; } | gzip -9 > part.jsonl.gz
+          echo "এই ভাগে মোট: $(zcat part.jsonl.gz | wc -l) প্রোডাক্ট (নতুন $(wc -l < new.jsonl))"
+          git config user.name "damtulona-bot"; git config user.email "bot@users.noreply.github.com"
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            rm -rf /tmp/md; git fetch -q origin med-data
+            git worktree add -q -f /tmp/md origin/med-data && cd /tmp/md && git checkout -q -B med-data
+            mkdir -p arogga && cp "$GITHUB_WORKSPACE/part.jsonl.gz" arogga/part_${{ matrix.part }}.jsonl.gz
+            git add arogga && (git diff --cached --quiet || git commit -qm "Arogga ভাগ ${{ matrix.part }}: $(zcat arogga/part_${{ matrix.part }}.jsonl.gz | wc -l)")
+            if git push -q origin med-data; then echo "জমা হয়েছে"; break; fi
+            cd "$GITHUB_WORKSPACE"; git worktree remove -f /tmp/md || true; sleep $((RANDOM % 20 + 5))
+          done

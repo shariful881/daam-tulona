@@ -80,31 +80,69 @@ def parse(u, t):
     return d
 
 
+def _done_ids(paths):
+    """আগের রানে তোলা প্রোডাক্টের id (আবার চালালে সেগুলো বাদ, যেখানে থেমেছিল সেখান থেকে)।"""
+    ids = set()
+    for p in paths:
+        p = Path(p)
+        if not p.exists():
+            continue
+        op = gzip.open if p.suffix == ".gz" else open
+        with op(p, "rt") as f:
+            for line in f:
+                try:
+                    ids.add(str(json.loads(line)["id"]))
+                except Exception:
+                    pass
+    return ids
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--limit", type=int, default=0); ap.add_argument("--out", default="data/med/arogga.jsonl")
     ap.add_argument("--part", type=int, default=0); ap.add_argument("--parts", type=int, default=1)
     ap.add_argument("--sample", action="store_true"); ap.add_argument("--delay", type=float, default=1.0)
+    ap.add_argument("--skip", nargs="*", default=[], help="আগের ফলের ফাইল: এগুলোর id আবার তোলা হবে না")
+    ap.add_argument("--max-minutes", type=float, default=0, help="এত মিনিট পরে ভদ্রভাবে থামা (পরের রানে বাকিটা)")
     a = ap.parse_args()
+    t0 = time.time()
     urls = sitemap_products()
     print("সাইটম্যাপে প্রোডাক্ট:", len(urls), flush=True)
-    urls = [u for i, u in enumerate(urls) if i % a.parts == a.part]
+    pid = lambda u: re.search(r"/product/(\d+)", u).group(1)
+    urls = [u for u in urls if int(pid(u)) % a.parts == a.part]  # id ধরে ভাগ: সাইটম্যাপের ক্রম বদলালেও ভাগ একই
+    done = _done_ids(a.skip)
+    todo = [u for u in urls if pid(u) not in done]
+    print(f"এই ভাগে: {len(urls)}, আগে তোলা: {len(urls) - len(todo)}, বাকি: {len(todo)}", flush=True)
     if a.sample:
-        random.seed(7); random.shuffle(urls)
-    if a.limit: urls = urls[:a.limit]
+        random.seed(7); random.shuffle(todo)
+    if a.limit: todo = todo[:a.limit]
     Path(a.out).parent.mkdir(parents=True, exist_ok=True)
-    ok = bad = 0
-    with open(a.out, "w") as f:
-        for u in urls:
+    ok = bad = streak = 0
+    with open(a.out, "a") as f:
+        for n, u in enumerate(todo, 1):
+            if a.max_minutes and (time.time() - t0) / 60 > a.max_minutes:
+                print(f"সময় শেষ, থামছি ({n - 1}/{len(todo)})", flush=True); break
             try:
                 r = S.get(u, timeout=40)
                 if r.status_code != 200:
-                    bad += 1; print("HTTP", r.status_code, u, flush=True); time.sleep(a.delay * 3); continue
-                f.write(json.dumps(parse(u, r.text), ensure_ascii=False) + "\n"); ok += 1
+                    bad += 1; streak += 1
+                    print("HTTP", r.status_code, u, flush=True)
+                    if r.status_code in (403, 429) or r.status_code >= 500:
+                        time.sleep(min(300, 15 * streak))  # দোকানের সার্ভারকে চাপ না দিয়ে অপেক্ষা
+                    if streak >= 40:
+                        print("টানা ৪০ বার সমস্যা: থামছি, পরে আবার চালাতে হবে", flush=True); break
+                    continue
+                f.write(json.dumps(parse(u, r.text), ensure_ascii=False) + "\n"); f.flush()
+                ok += 1; streak = 0
             except Exception as e:
-                bad += 1; print("ERR", u, e, flush=True)
+                bad += 1; streak += 1; print("ERR", u, e, flush=True)
+                time.sleep(min(120, 5 * streak))
+                if streak >= 40:
+                    print("টানা ৪০ বার সমস্যা: থামছি", flush=True); break
+            if n % 500 == 0:
+                print(f"অগ্রগতি: {n}/{len(todo)} ({ok} ঠিক, {bad} সমস্যা), {(time.time() - t0) / 60:.0f} মিনিট", flush=True)
             time.sleep(a.delay)
-    print(f"শেষ: {ok} ঠিক, {bad} সমস্যা", flush=True)
+    print(f"শেষ: {ok} ঠিক, {bad} সমস্যা, বাকি থাকল {max(0, len(todo) - ok - bad)}", flush=True)
 
 
 if __name__ == "__main__":
