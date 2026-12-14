@@ -1,0 +1,47 @@
+{
+ "specs": {
+  "Display Port": {
+   "Type": "GDDR6",
+   "Size": "16GB",
+   "Resolution": "7680×4320"
+  },
+  "Core Clock": {
+   "Memory Clock": "up to 2400MHz(Game) | up to 2970MHz(Boost)"
+  },
+  "Memory Bandwidth": {
+   "Memory Interface": "256-bit",
+   "Stream Processors": "4096"
+  },
+  "Power Specifications": {
+   "Recommended PSU": "800W"
+  },
+  "Application Programming Interfaces": {
+   "DirectX": "12",
+   "OpenGL": "4.6"
+  },
+  "Connectivity": {
+   "HDMI": "1 x HDMI 2.1",
+   "Display Port": "3 x DisplayPort 2.1 (only 2x simultaneous DP2.1 connections can be supported)"
+  },
+  "Physical Specification": {
+   "Dimension": "327mm*128mm*49mm | 340mm*142mm*49mm(with bracket)"
+  },
+  "Warranty Information": {
+   "Warranty": "2 year Warranty"
+  },
+  "Image": {
+   "Model": "RX9070XT 16G-L/OC"
+  }
+ },
+ "key_features": [
+  "Stream Processors: 4096",
+  "Memory Speed: 20.0 Gbps",
+  "Engine Clock(OC): up to 2460MHz(Game) | up to 3010MHz(Boost)",
+  "Engine Clock(STD/Silent): up to 2400MHz(Game) | up to 2970MHz(Boost)"
+ ],
+ "model": "RX9070XT 16G-L/OC",
+ "warranty": "2 year Warranty",
+ "fetched": "2026-12-15T03:04+06:00",
+ "source": "https://www.creatus.com.bd/powercolor-hellhound-amd-radeontm-rx-9070-xt-oc-16gb-gddr6-graphics-card",
+ "store": "creatus"
+}
