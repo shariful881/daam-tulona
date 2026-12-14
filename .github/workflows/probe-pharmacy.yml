@@ -12,5 +12,4 @@ jobs:
         with: {python-version: "3.12"}
       - run: pip install requests
       - run: python -m med.arogga --sample --limit 300 --out out/arogga_sample.jsonl
-      - uses: actions/upload-artifact@v4
-        with: {name: arogga-sample, path: out/arogga_sample.jsonl}
+      - run: sed 's/^/JL /' out/arogga_sample.jsonl
