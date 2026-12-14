@@ -1,0 +1,1486 @@
+{
+ "id": "day-2026-12-15",
+ "kind": "day",
+ "path": "bazar/2026-12-15",
+ "title": "১৫ ডিসেম্বর ২০২৬-এর বাজার: ৩৩১টি প্রোডাক্টের দাম কমেছে, ২৪৭টির বেড়েছে",
+ "h1": "১৫ ডিসেম্বর ২০২৬-এর বাজার: ৩৩১টি প্রোডাক্টের দাম কমেছে, ২৪৭টির বেড়েছে; সবচেয়ে বেশি নড়াচড়া মনিটর-এ",
+ "date": "2026-12-15",
+ "desc": "আগের দামের তুলনায় ১৫ ডিসেম্বর ৩৩১টি প্রোডাক্টের দাম কমেছে আর ২৪৭টির বেড়েছে। সবচেয়ে বেশি কমেছে METZ 75HD1 75\" H Series Interactive Flat Panel Display: ৳৮০,০০০ (২৫%)।",
+ "key": [
+  "আগের দামের তুলনায় ১৫ ডিসেম্বর ৩৩১টি প্রোডাক্টের দাম কমেছে আর ২৪৭টির বেড়েছে।",
+  "সবচেয়ে বেশি কমেছে METZ 75HD1 75\" H Series Interactive Flat Panel Display: ৳৮০,০০০ (২৫%)।",
+  "সবচেয়ে বেশি বেড়েছে MSI EdgeXpert MS-C931 Personal AI Supercomputer On NVIDIA D…: ৳২৪৫,০০০ (২৯%)।",
+  "দোকানগুলোতে ১৫ ডিসেম্বর ১১টি নতুন প্রোডাক্ট এসেছে।",
+  "ক্যাটাগরির মধ্যে সবচেয়ে বেশি দাম বদলেছে মনিটর-এ: ১৪৬টি কমেছে, ১১টি বেড়েছে।"
+ ],
+ "n_chg": 578,
+ "tabs": [
+  {
+   "key": "all",
+   "name": "সব",
+   "dn": [
+    {
+     "id": "metz-75hd1-75-h-series-interactive-flat-panel-display",
+     "name": "METZ 75HD1 75\" H Series Interactive Flat Panel Display",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 320000,
+     "new": 240000,
+     "diff": -80000,
+     "pct": -25.0
+    },
+    {
+     "id": "hikvision-ds-d5b86rb-fl-86-4k-uhd-interactive-flat-panel-display",
+     "name": "Hikvision DS-D5B86RB/FL 86\" 4K UHD Interactive Flat Panel Display",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 400000,
+     "new": 360000,
+     "diff": -40000,
+     "pct": -10.0
+    },
+    {
+     "id": "zkteco-sc02-i386a-86-inch-4k-uhd-interactive-flat-panel-display",
+     "name": "ZKTeco SC02-I386A 86 Inch 4K UHD Interactive Flat Panel Display",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 380000,
+     "new": 340000,
+     "diff": -40000,
+     "pct": -10.526315789473683
+    },
+    {
+     "id": "hithium-heroee-16-16kwh-lithium-solar-battery",
+     "name": "Hithium HeroEE 16 16kWh Lithium Solar Battery",
+     "category": "battery",
+     "cat_name": "ইউপিএস ও সোলার ব্যাটারি",
+     "store": "computervision",
+     "old": 306250,
+     "new": 271500,
+     "diff": -34750,
+     "pct": -11.346938775510203
+    },
+    {
+     "id": "ecoflow-delta-pro-portable-power-station",
+     "name": "EcoFlow DELTA Pro Portable Power Station",
+     "category": "power-station",
+     "cat_name": "পোর্টেবল পাওয়ার স্টেশন",
+     "store": "computervision",
+     "old": 224000,
+     "new": 191900,
+     "diff": -32100,
+     "pct": -14.330357142857142
+    },
+    {
+     "id": "logitech-sight-video-conference-camera-960-001510",
+     "name": "Logitech Sight Video Conference Camera (960-001510)",
+     "category": "conference",
+     "cat_name": "কনফারেন্স ও পিএ সিস্টেম",
+     "store": "computervision",
+     "old": 350000,
+     "new": 320000,
+     "diff": -30000,
+     "pct": -8.571428571428571
+    },
+    {
+     "id": "zkteco-sc02-i365a-65-inch-4k-uhd-interactive-flat-panel-display",
+     "name": "ZKTeco SC02-I365A 65 Inch 4K UHD Interactive Flat Panel Display",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 260000,
+     "new": 230000,
+     "diff": -30000,
+     "pct": -11.538461538461538
+    },
+    {
+     "id": "msi-stealth-a16-ai-a3xwjg-ryzen-ai-9-hx-370-rtx-5090-24gb-graphics-qhd-240hz-ole",
+     "name": "MSI Stealth A16 AI+ A3XWJG Ryzen AI 9 HX 370 RTX 5090 24GB Graphics QHD+ 240Hz OLED Gaming Laptop Copilot+PC",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 670000,
+     "new": 640000,
+     "diff": -30000,
+     "pct": -4.477611940298507
+    },
+    {
+     "id": "goodwe-lx-a5-0-30-5-12kwh-lithium-solar-battery",
+     "name": "GoodWe LX A5.0-30 5.12kWh Lithium Solar Battery",
+     "category": "battery",
+     "cat_name": "ইউপিএস ও সোলার ব্যাটারি",
+     "store": "startech",
+     "old": 170000,
+     "new": 144900,
+     "diff": -25100,
+     "pct": -14.76470588235294
+    },
+    {
+     "id": "logitech-meetup-2-video-conference-camera-960-001681",
+     "name": "Logitech Meetup 2 Video Conference Camera (960-001681)",
+     "category": "conference",
+     "cat_name": "কনফারেন্স ও পিএ সিস্টেম",
+     "store": "computervision",
+     "old": 155000,
+     "new": 135000,
+     "diff": -20000,
+     "pct": -12.903225806451612
+    }
+   ],
+   "up": [
+    {
+     "id": "msi-edgexpert-ms-c931-personal-ai-supercomputer-on-nvidia-dgx-spark-platform",
+     "name": "MSI EdgeXpert MS-C931 Personal AI Supercomputer On NVIDIA DGX Spark Platform",
+     "category": "ai-pc",
+     "cat_name": "এআই পিসি",
+     "store": "pqs",
+     "old": 850000,
+     "new": 1095000,
+     "diff": 245000,
+     "pct": 28.823529411764703
+    },
+    {
+     "id": "deye-sun-20k-sg05lp3-eu-sm2-20kw-three-phase-on-grid-hybrid-solar-inverter",
+     "name": "Deye SUN-20K-SG05LP3-EU-SM2 20kW Three Phase On-Grid Hybrid Solar Inverter",
+     "category": "solar",
+     "cat_name": "সোলার প্যানেল, ইনভার্টার ও প্যাকেজ",
+     "store": "startech",
+     "old": 370000,
+     "new": 415000,
+     "diff": 45000,
+     "pct": 12.162162162162163
+    },
+    {
+     "id": "maxgreen-b10ks-l-10kva-low-frequency-online-ups",
+     "name": "MaxGreen B10KS/L 10kVA Low-Frequency Online UPS",
+     "category": "online-ups",
+     "cat_name": "অনলাইন ইউপিএস",
+     "store": "computervision",
+     "old": 175000,
+     "new": 210000,
+     "diff": 35000,
+     "pct": 20.0
+    },
+    {
+     "id": "dahua-lph86-mc470-p-86-4k-smart-interactive-flat-panel-display-with-48mp-camera",
+     "name": "Dahua LPH86-MC470-P 86'' 4K Smart Interactive Flat Panel Display with 48MP Camera",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 350000,
+     "new": 375000,
+     "diff": 25000,
+     "pct": 7.142857142857142
+    },
+    {
+     "id": "sony-playstation-5-digital-edition-gaming-console",
+     "name": "Sony PlayStation 5 Digital Edition Gaming Console",
+     "category": "gaming-console",
+     "cat_name": "গেমিং কনসোল",
+     "store": "fourstar",
+     "old": 91000,
+     "new": 116000,
+     "diff": 25000,
+     "pct": 27.472527472527474
+    },
+    {
+     "id": "growatt-spe-12000-es-12kw-on-grid-hybrid-solar-inverter",
+     "name": "Growatt SPE 12000 ES 12KW ON -Grid Hybrid Solar Inverter",
+     "category": "solar",
+     "cat_name": "সোলার প্যানেল, ইনভার্টার ও প্যাকেজ",
+     "store": "startech",
+     "old": 112000,
+     "new": 135000,
+     "diff": 23000,
+     "pct": 20.535714285714285
+    },
+    {
+     "id": "hikvision-ds-d6055un-d-s-55-4k-uhd-android-floor-standing-digital-signage-displa",
+     "name": "Hikvision DS-D6055UN-D/S 55\" 4K UHD Android Floor Standing Digital Signage Display",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 170000,
+     "new": 190000,
+     "diff": 20000,
+     "pct": 11.76470588235294
+    },
+    {
+     "id": "infocus-inf7513-75-4k-interactive-touch-display-inbuilt-48mp-ai-camera",
+     "name": "InFocus INF7513 75\" 4K Interactive Touch Display Inbuilt 48mp AI Camera",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 295000,
+     "new": 315000,
+     "diff": 20000,
+     "pct": 6.779661016949152
+    },
+    {
+     "id": "innovtech-43-inch-e-poster-non-touch-floor-standing-kiosk",
+     "name": "Innovtech 43 inch E-Poster Non-Touch Floor Standing Kiosk",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 125000,
+     "new": 145000,
+     "diff": 20000,
+     "pct": 16.0
+    },
+    {
+     "id": "sony-ps5-slim-digital-edition-825gb-ssd-black-white-gaming-console",
+     "name": "Sony PS5 Slim Digital Edition 825GB SSD Black & White Gaming Console",
+     "category": "gaming-console",
+     "cat_name": "গেমিং কনসোল",
+     "store": "fourstar",
+     "old": 100000,
+     "new": 118000,
+     "diff": 18000,
+     "pct": 18.0
+    }
+   ],
+   "n_dn": 331,
+   "n_up": 247,
+   "new": [
+    {
+     "id": "samyang-af-24mm-f1-8-fe-lens-for-sony-e-mount",
+     "name": "Samyang AF 24mm F1.8 FE Lens for Sony E-Mount",
+     "cat_name": "ক্যামেরা লেন্স",
+     "price": 41000,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "hp-s27q-27-144hz-qhd-ips-gaming-monitor",
+     "name": "HP S27Q 27\" 144Hz QHD IPS Gaming Monitor",
+     "cat_name": "মনিটর",
+     "price": 25300,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "playstation-5-dualsense-wireless-controller-grand-theft-auto-vi-limited-edition",
+     "name": "PlayStation 5 DualSense Wireless Controller – Grand Theft Auto VI Limited Edition",
+     "cat_name": "গেমিং কনসোল",
+     "price": 18500,
+     "store": "diamu",
+     "n": 1
+    },
+    {
+     "id": "hp-s27-27-144hz-fhd-ips-monitor",
+     "name": "HP S27 27\" 144Hz FHD IPS Monitor",
+     "cat_name": "মনিটর",
+     "price": 18300,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "playstation-5-dualsense-wireless-controller-marvel-s-wolverine",
+     "name": "PlayStation 5 DualSense Wireless Controller – Marvel’s Wolverine",
+     "cat_name": "গেমিং কনসোল",
+     "price": 14500,
+     "store": "diamu",
+     "n": 1
+    },
+    {
+     "id": "grand-theft-auto-vi-gta-6-standard-edition-ps5",
+     "name": "Grand Theft Auto VI (GTA 6) Standard Edition – PS5",
+     "cat_name": "গেমিং কনসোল",
+     "price": 12500,
+     "store": "diamu",
+     "n": 1
+    },
+    {
+     "id": "pc-power-pcm22frx144b-21-45-144hz-fhd-ips-monitor",
+     "name": "PC Power PCM22FRX144B 21.45\" 144Hz FHD IPS Monitor",
+     "cat_name": "মনিটর",
+     "price": 12000,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "pc-power-pcgmx22f144w-21-45-144hz-fhd-ips-monitor",
+     "name": "PC Power PCGMX22F144W 21.45\" 144Hz FHD IPS Monitor",
+     "cat_name": "মনিটর",
+     "price": 9200,
+     "store": "startech",
+     "n": 1
+    }
+   ],
+   "n_new": 11,
+   "gaps": [
+    {
+     "id": "sony-bravia-5-k-98xr50-98-4k-mini-led-smart-google-tv",
+     "name": "Sony Bravia 5 K-98XR50 98\" 4K Mini LED Smart Google TV",
+     "cat_name": "টিভি",
+     "lo": 1060199,
+     "los": "startech",
+     "hi": 1275900,
+     "his": "eerna",
+     "diff": 215701,
+     "n": 5
+    },
+    {
+     "id": "sony-bravia-9-k-85xr90-85-4k-mini-led-qled-hdr-google-tv",
+     "name": "Sony Bravia 9 K-85XR90 85\" 4K Mini LED QLED HDR Google TV",
+     "cat_name": "টিভি",
+     "lo": 770000,
+     "los": "diamu",
+     "hi": 898500,
+     "his": "bme",
+     "diff": 128500,
+     "n": 2
+    },
+    {
+     "id": "samsung-100qn80f-100-neo-qled-4k-uhd-ai-smart-tv-unofficial",
+     "name": "Samsung 100QN80F 100\" Neo QLED 4K UHD AI Smart TV (Unofficial)",
+     "cat_name": "টিভি",
+     "lo": 620000,
+     "los": "startech",
+     "hi": 734500,
+     "his": "bme",
+     "diff": 114500,
+     "n": 3
+    },
+    {
+     "id": "asus-rog-zephyrus-g16-gu605cr-core-ultra-9-285h-rtx-5070-ti-graphics-16-2-5k-wqx",
+     "name": "Asus ROG Zephyrus G16 GU605CR Core Ultra 9 285H RTX 5070 Ti Graphics 16\" 2.5K WQXGA Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 385000,
+     "los": "computervision",
+     "hi": 499000,
+     "his": "startech",
+     "diff": 114000,
+     "n": 2
+    },
+    {
+     "id": "sony-pxw-fx9-xdcam-6k-full-frame-camcorder-body-only",
+     "name": "Sony PXW-FX9 XDCAM 6K Full-Frame Camcorder (Body Only)",
+     "cat_name": "ডিজিটাল ও ভিডিও ক্যামেরা",
+     "lo": 1379900,
+     "los": "eerna",
+     "hi": 1470000,
+     "his": "startech",
+     "diff": 90100,
+     "n": 2
+    }
+   ]
+  },
+  {
+   "key": "ssd",
+   "name": "এসএসডি",
+   "dn": [
+    {
+     "id": "msi-spatium-m580-pro-2tb-pcie-5-0-m-2-nvme-ssd-frozr",
+     "name": "MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe SSD FROZR",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "applegadgets",
+     "old": 58000,
+     "new": 51500,
+     "diff": -6500,
+     "pct": -11.206896551724139
+    },
+    {
+     "id": "kingston-nv3-500gb-m-2-pcie-gen-4-0-nvme-ssd",
+     "name": "Kingston NV3 500GB M.2 PCIe Gen 4.0 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 13299,
+     "new": 11999,
+     "diff": -1300,
+     "pct": -9.775171065493646
+    },
+    {
+     "id": "netac-nv3000-q-512gb-m-2-2280-pcie-gen-3x4-ssd",
+     "name": "Netac NV3000-Q 512GB M.2 2280 PCIe Gen 3x4 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 9990,
+     "new": 8990,
+     "diff": -1000,
+     "pct": -10.01001001001001
+    },
+    {
+     "id": "kingston-kc3000-4tb-pcie-4-0-nvme-m-2-ssd",
+     "name": "Kingston KC3000 4TB PCIe 4.0 NVMe M.2 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 92799,
+     "new": 92699,
+     "diff": -100,
+     "pct": -0.10775978189420145
+    }
+   ],
+   "up": [
+    {
+     "id": "msi-spatium-m571-dlp-2tb-pcie-5-0-nvme-m-2-ssd",
+     "name": "MSI SPATIUM M571 DLP 2TB PCIe 5.0 NVMe M.2 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 62000,
+     "new": 65000,
+     "diff": 3000,
+     "pct": 4.838709677419355
+    },
+    {
+     "id": "kingston-nv3-1tb-m-2-pcie-gen-4-0-nvme-ssd",
+     "name": "Kingston NV3 1TB M.2 PCIe Gen 4.0 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 21800,
+     "new": 22900,
+     "diff": 1100,
+     "pct": 5.045871559633028
+    },
+    {
+     "id": "msi-spatium-m470-pro-500gb-pcie-4-0-nvme-m-2-ssd",
+     "name": "MSI SPATIUM M470 PRO 500GB PCIe 4.0 NVMe M.2 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 13500,
+     "new": 13899,
+     "diff": 399,
+     "pct": 2.9555555555555557
+    }
+   ],
+   "n_dn": 4,
+   "n_up": 3,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "corsair-ex100u-4tb-type-c-portable-ssd",
+     "name": "Corsair EX100U 4TB Type-C Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 96000,
+     "los": "pqs",
+     "hi": 115000,
+     "his": "eerna",
+     "diff": 19000,
+     "n": 4
+    },
+    {
+     "id": "transcend-esd360c-2tb-usb-3-2-gen-2-type-c-portable-ssd",
+     "name": "Transcend ESD360C 2TB USB 3.2 Gen 2 Type-C Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 37000,
+     "los": "bme",
+     "hi": 45500,
+     "his": "startech",
+     "diff": 8500,
+     "n": 3
+    },
+    {
+     "id": "msi-spatium-m580-pro-2tb-pcie-5-0-m-2-nvme-ssd-frozr",
+     "name": "MSI SPATIUM M580 PRO 2TB PCIe 5.0 M.2 NVMe SSD FROZR",
+     "cat_name": "এসএসডি",
+     "lo": 44900,
+     "los": "creatus",
+     "hi": 51500,
+     "his": "applegadgets",
+     "diff": 6600,
+     "n": 3
+    },
+    {
+     "id": "apacer-pe4430-r-1tb-m-2-2230-nvme-pcie-gen4-x4-ssd-ap3ae4430ri-0001",
+     "name": "Apacer PE4430-R 1TB M.2 2230 NVMe PCIe Gen4 x4 SSD #AP3AE4430RI-0001",
+     "cat_name": "এসএসডি",
+     "lo": 23949,
+     "los": "pqs",
+     "hi": 30000,
+     "his": "smartbd",
+     "diff": 6051,
+     "n": 4
+    },
+    {
+     "id": "sandisk-extreme-v2-2tb-usb-c-usb-3-2-gen-2-portable-ssd",
+     "name": "SanDisk Extreme V2 2TB USB-C USB 3.2 Gen 2 Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 37500,
+     "los": "bme",
+     "hi": 43500,
+     "his": "startech",
+     "diff": 6000,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "key": "ram",
+   "name": "র‍্যাম",
+   "dn": [
+    {
+     "id": "v-color-manta-xsky-rgb-8gb-ddr5-6000mhz-cl36-desktop-ram",
+     "name": "V-Color Manta XSky RGB 8GB DDR5 6000MHz CL36 Desktop RAM",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "ultratech",
+     "old": 18000,
+     "new": 17500,
+     "diff": -500,
+     "pct": -2.7777777777777777
+    }
+   ],
+   "up": [
+    {
+     "id": "g-skill-aegis-5-16gb-5200mhz-ddr5-desktop-ram",
+     "name": "G.Skill Aegis 5 16GB 5200MHz DDR5 Desktop Ram",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "creatus",
+     "old": 26500,
+     "new": 30500,
+     "diff": 4000,
+     "pct": 15.09433962264151
+    },
+    {
+     "id": "twinmos-16gb-3200mhz-ddr4-so-dimm-laptop-ram",
+     "name": "TwinMOS 16GB 3200MHz DDR4 SO-DIMM Laptop RAM",
+     "category": "laptop-ram",
+     "cat_name": "ল্যাপটপ র‍্যাম",
+     "store": "startech",
+     "old": 13500,
+     "new": 14400,
+     "diff": 900,
+     "pct": 6.666666666666667
+    },
+    {
+     "id": "netac-basic-so-ddr4-3200mhz-8gb-laptop-ram",
+     "name": "Netac Basic SO DDR4 3200MHz 8GB Laptop RAM",
+     "category": "laptop-ram",
+     "cat_name": "ল্যাপটপ র‍্যাম",
+     "store": "startech",
+     "old": 6950,
+     "new": 7800,
+     "diff": 850,
+     "pct": 12.23021582733813
+    },
+    {
+     "id": "corsair-vengeance-rgb-16gb-ddr5-6000mhz-cl36-desktop-ram",
+     "name": "Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL36 Desktop RAM",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "startech",
+     "old": 37000,
+     "new": 37800,
+     "diff": 800,
+     "pct": 2.1621621621621623
+    },
+    {
+     "id": "apacer-nox-8gb-ddr4-3200mhz-desktop-ram-rgb-white",
+     "name": "Apacer NOX 8GB DDR4 3200MHz Desktop RAM RGB WHITE",
+     "category": "desktop-ram",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "store": "eerna",
+     "old": 8500,
+     "new": 9000,
+     "diff": 500,
+     "pct": 5.88235294117647
+    }
+   ],
+   "n_dn": 1,
+   "n_up": 5,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "v-color-manta-xsky-rgb-32gb-ddr5-6000mhz-cl30-desktop-ram",
+     "name": "V-Color Manta XSky RGB 32GB DDR5 6000MHz CL30 Desktop RAM",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 63000,
+     "los": "pqs",
+     "hi": 76000,
+     "his": "startech",
+     "diff": 13000,
+     "n": 4
+    },
+    {
+     "id": "g-skill-trident-z5-rgb-32gb-ddr5-5600mhz-desktop-ram",
+     "name": "G.Skill Trident Z5 RGB 32GB DDR5 5600MHz Desktop RAM",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 67500,
+     "los": "creatus",
+     "hi": 77000,
+     "his": "startech",
+     "diff": 9500,
+     "n": 3
+    },
+    {
+     "id": "apacer-panther-16gb-ddr5-6000mhz-gray-black-desktop-ram-ah5u16g60c6227baa-1",
+     "name": "Apacer Panther 16GB DDR5 6000MHz Gray & Black Desktop RAM #AH5U16G60C6227BAA-1",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 34249,
+     "los": "pqs",
+     "hi": 42000,
+     "his": "smartbd",
+     "diff": 7751,
+     "n": 4
+    },
+    {
+     "id": "team-t-force-delta-rgb-16gb-ddr5-6000mhz-cl38-desktop-ram",
+     "name": "Team T-FORCE DELTA RGB 16GB DDR5 6000MHz CL38 Desktop RAM",
+     "cat_name": "ডেস্কটপ র‍্যাম",
+     "lo": 34500,
+     "los": "creatus",
+     "hi": 42000,
+     "his": "startech",
+     "diff": 7500,
+     "n": 3
+    },
+    {
+     "id": "g-skill-ripjaws-16gb-ddr5-4800mhz-so-dimm-laptop-ram",
+     "name": "G.Skill Ripjaws 16GB DDR5 4800MHz SO-DIMM Laptop RAM",
+     "cat_name": "ল্যাপটপ র‍্যাম",
+     "lo": 31500,
+     "los": "pqs",
+     "hi": 38000,
+     "his": "startech",
+     "diff": 6500,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "key": "monitor",
+   "name": "মনিটর",
+   "dn": [
+    {
+     "id": "msi-mpg-271qr-qd-oled-x50-26-5-2k-wqhd-500hz-0-03ms-gaming-monitor-with-ai-senso",
+     "name": "MSI MPG 271QR QD-OLED X50 26.5\" 2K WQHD 500Hz 0.03ms Gaming Monitor With AI Sensor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "pqs",
+     "old": 155000,
+     "new": 143990,
+     "diff": -11010,
+     "pct": -7.103225806451613
+    },
+    {
+     "id": "msi-mag-275qf-e20-27-inch-200hz-wqhd-ips-monitor",
+     "name": "MSI MAG 275QF E20 27 inch 200Hz WQHD IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 35500,
+     "new": 25499,
+     "diff": -10001,
+     "pct": -28.17183098591549
+    },
+    {
+     "id": "viewsonic-omni-vx2758a-2k-pro-2-27-170hz-2k-qhd-ips-gaming-monitor",
+     "name": "Viewsonic Omni VX2758A-2K-PRO-2 27\" 170Hz 2K QHD IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "computervision",
+     "old": 44500,
+     "new": 36000,
+     "diff": -8500,
+     "pct": -19.101123595505616
+    },
+    {
+     "id": "msi-mpg-272urx-qd-oled-27-240hz-uhd-4k-gaming-monitor",
+     "name": "MSI MPG 272URX QD-OLED 27\" 240Hz UHD 4K Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "computervision",
+     "old": 163800,
+     "new": 155500,
+     "diff": -8300,
+     "pct": -5.067155067155067
+    },
+    {
+     "id": "gigabyte-mo34wqc2-34-wqhd-240hz-oled-curved-gaming-monitor",
+     "name": "Gigabyte MO34WQC2 34\" WQHD 240Hz OLED Curved Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "computervision",
+     "old": 138000,
+     "new": 129800,
+     "diff": -8200,
+     "pct": -5.942028985507246
+    },
+    {
+     "id": "dahua-dhi-lm49-ew410ca-49-120hz-dqhd-eled-va-curved-ultrawide-gaming-monitor",
+     "name": "Dahua DHI-LM49-EW410CA 49\" 120Hz DQHD ELED VA Curved Ultrawide Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "computervision",
+     "old": 98000,
+     "new": 90399,
+     "diff": -7601,
+     "pct": -7.756122448979593
+    },
+    {
+     "id": "msi-mpg-271qrx-26-5-2k-qd-oled-360hz-gaming-monitor",
+     "name": "MSI MPG 271QRX 26.5\" 2K QD-OLED 360Hz Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "computervision",
+     "old": 133000,
+     "new": 125899,
+     "diff": -7101,
+     "pct": -5.3390977443609025
+    },
+    {
+     "id": "philips-evnia-27m2n8500-27-inch-qd-oled-2k-qhd-g-sync-360hz-gaming-monitor",
+     "name": "Philips Evnia 27M2N8500 27-inch QD OLED 2K QHD G-SYNC 360Hz Gaming Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "computervision",
+     "old": 105000,
+     "new": 98000,
+     "diff": -7000,
+     "pct": -6.666666666666667
+    },
+    {
+     "id": "philips-creator-series-27e2f7901-27-4k-uhd-professional-monitor",
+     "name": "Philips Creator Series 27E2F7901 27\" 4K UHD Professional Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "computervision",
+     "old": 82000,
+     "new": 76499,
+     "diff": -5501,
+     "pct": -6.708536585365854
+    },
+    {
+     "id": "msi-mpg-274urdfw-e16m-27-320hz-4k-fhd-rapid-ips-dual-mode-gaming-monitor",
+     "name": "MSI MPG 274URDFW E16M 27\" 320Hz 4K FHD Rapid IPS Dual Mode Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "computervision",
+     "old": 88900,
+     "new": 83799,
+     "diff": -5101,
+     "pct": -5.737907761529809
+    }
+   ],
+   "up": [
+    {
+     "id": "value-top-s24ifr144w-23-8-144hz-fhd-ips-monitor",
+     "name": "Value-Top S24IFR144W 23.8\" 144Hz FHD IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "selltech",
+     "old": 11000,
+     "new": 13500,
+     "diff": 2500,
+     "pct": 22.727272727272727
+    },
+    {
+     "id": "lenovo-legion-27-10-27-240hz-fhd-0-5-ms-ips-gaming-monitor",
+     "name": "Lenovo Legion 27-10 27\" 240Hz FHD 0.5 ms IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 17799,
+     "new": 18800,
+     "diff": 1001,
+     "pct": 5.6239114556997585
+    },
+    {
+     "id": "lenovo-legion-27q-10-27-240hz-2k-qhd-0-5-ms-ips-gaming-monitor",
+     "name": "Lenovo Legion 27Q-10 27\" 240Hz 2K QHD 0.5 ms IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 27999,
+     "new": 28999,
+     "diff": 1000,
+     "pct": 3.571556127004536
+    },
+    {
+     "id": "pc-power-pcg24f100d-24-fhd-100hz-ips-monitor",
+     "name": "PC Power PCG24F100D 24\" FHD 100Hz IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "selltech",
+     "old": 13000,
+     "new": 13900,
+     "diff": 900,
+     "pct": 6.923076923076923
+    },
+    {
+     "id": "value-top-x22ifr100-21-5-inch-full-hd-ips-monitor",
+     "name": "Value-Top X22IFR100 21.5 inch Full HD IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "selltech",
+     "old": 8200,
+     "new": 9000,
+     "diff": 800,
+     "pct": 9.75609756097561
+    },
+    {
+     "id": "lenovo-d32-40-32-fhd-va-monitor",
+     "name": "Lenovo D32-40 32\" FHD VA Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 25799,
+     "new": 26499,
+     "diff": 700,
+     "pct": 2.713283460599248
+    },
+    {
+     "id": "pc-power-pcgm-king22-21-45-ips-fhd-100hz-monitor",
+     "name": "PC Power PCGM-King22 21.45\" IPS FHD 100Hz Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "selltech",
+     "old": 8800,
+     "new": 9500,
+     "diff": 700,
+     "pct": 7.954545454545454
+    },
+    {
+     "id": "geesuu-blazewheel-mg270l2q-27-200hz-2k-qhd-ips-gaming-monitor",
+     "name": "GEESUU BlazeWheel MG270L2Q 27\" 200Hz 2K QHD IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 19199,
+     "new": 19699,
+     "diff": 500,
+     "pct": 2.604302307411844
+    },
+    {
+     "id": "gigabyte-gs25f14-24-5-144hz-fhd-ss-ips-gaming-monitor",
+     "name": "Gigabyte GS25F14 24.5\" 144Hz FHD SS IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "creatus",
+     "old": 13000,
+     "new": 13500,
+     "diff": 500,
+     "pct": 3.8461538461538463
+    },
+    {
+     "id": "lenovo-l24d-4c-24-144hz-fhd-1ms-ips-monitor",
+     "name": "Lenovo L24D-4C 24\" 144Hz FHD 1ms IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 19899,
+     "new": 20299,
+     "diff": 400,
+     "pct": 2.010151263882607
+    }
+   ],
+   "n_dn": 146,
+   "n_up": 11,
+   "new": [
+    {
+     "id": "hp-s27q-27-144hz-qhd-ips-gaming-monitor",
+     "name": "HP S27Q 27\" 144Hz QHD IPS Gaming Monitor",
+     "cat_name": "মনিটর",
+     "price": 25300,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "hp-s27-27-144hz-fhd-ips-monitor",
+     "name": "HP S27 27\" 144Hz FHD IPS Monitor",
+     "cat_name": "মনিটর",
+     "price": 18300,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "pc-power-pcm22frx144b-21-45-144hz-fhd-ips-monitor",
+     "name": "PC Power PCM22FRX144B 21.45\" 144Hz FHD IPS Monitor",
+     "cat_name": "মনিটর",
+     "price": 12000,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "pc-power-pcgmx22f144w-21-45-144hz-fhd-ips-monitor",
+     "name": "PC Power PCGMX22F144W 21.45\" 144Hz FHD IPS Monitor",
+     "cat_name": "মনিটর",
+     "price": 9200,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "pc-power-pcgmx22f144b-21-45-144hz-fhd-ips-monitor",
+     "name": "PC Power PCGMX22F144B 21.45\" 144Hz FHD IPS Monitor",
+     "cat_name": "মনিটর",
+     "price": 9000,
+     "store": "startech",
+     "n": 1
+    }
+   ],
+   "n_new": 5,
+   "gaps": [
+    {
+     "id": "gigabyte-mo34wqc2-34-wqhd-240hz-oled-curved-gaming-monitor",
+     "name": "Gigabyte MO34WQC2 34\" WQHD 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 129800,
+     "los": "computervision",
+     "hi": 160000,
+     "his": "smartbd",
+     "diff": 30200,
+     "n": 6
+    },
+    {
+     "id": "benq-ma320u-32-4k-uhd-ips-monitor-for-macbook",
+     "name": "BenQ MA320U 32\" 4K UHD IPS Monitor for MacBook",
+     "cat_name": "মনিটর",
+     "lo": 85500,
+     "los": "pqs",
+     "hi": 102000,
+     "his": "smartbd",
+     "diff": 16500,
+     "n": 6
+    },
+    {
+     "id": "lg-ultragear-34gs95qe-b-34-240hz-oled-curved-gaming-monitor",
+     "name": "LG UltraGear 34GS95QE-B 34\" 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 251999,
+     "los": "startech",
+     "hi": 267000,
+     "his": "pqs",
+     "diff": 15001,
+     "n": 7
+    },
+    {
+     "id": "asus-rog-swift-pg42uq-41-5-uhd-4k-hdr-138hz-oled-gaming-monitor",
+     "name": "ASUS ROG Swift PG42UQ 41.5\" UHD 4K HDR 138Hz OLED Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 271000,
+     "los": "pqs",
+     "hi": 285000,
+     "his": "eerna",
+     "diff": 14000,
+     "n": 6
+    },
+    {
+     "id": "aoc-agon-ag493qcx-49-dual-fhd-144hz-va-curved-gaming-monitor",
+     "name": "AOC AGON AG493QCX 49\" Dual FHD 144Hz VA Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 121400,
+     "los": "selltech",
+     "hi": 135000,
+     "his": "bme",
+     "diff": 13600,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "key": "laptop",
+   "name": "ল্যাপটপ",
+   "dn": [
+    {
+     "id": "msi-stealth-a16-ai-a3xwjg-ryzen-ai-9-hx-370-rtx-5090-24gb-graphics-qhd-240hz-ole",
+     "name": "MSI Stealth A16 AI+ A3XWJG Ryzen AI 9 HX 370 RTX 5090 24GB Graphics QHD+ 240Hz OLED Gaming Laptop Copilot+PC",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 670000,
+     "new": 640000,
+     "diff": -30000,
+     "pct": -4.477611940298507
+    }
+   ],
+   "up": [
+    {
+     "id": "acer-aspire-14-as14h-53-intel-core-5-210h-16gb-ram-512gb-ssd-14-inch-fhd-silver",
+     "name": "Acer Aspire 14 AS14H-53 Intel Core 5 210H 16GB RAM 512GB SSD 14 Inch FHD Silver Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 111000,
+     "new": 123000,
+     "diff": 12000,
+     "pct": 10.81081081081081
+    },
+    {
+     "id": "dell-pro-14-pc14250-core-ultra-5-225u-14-fhd-laptop",
+     "name": "Dell PRO 14 PC14250 Core Ultra 5 225U 14\" FHD+ Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 113500,
+     "new": 123500,
+     "diff": 10000,
+     "pct": 8.81057268722467
+    },
+    {
+     "id": "hp-15-fc0626au-ryzen-3-7320u-15-6-fhd-copilot-pc-laptop",
+     "name": "HP 15-fc0626AU Ryzen 3 7320U 15.6\" FHD Copilot+PC Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 72000,
+     "new": 78000,
+     "diff": 6000,
+     "pct": 8.333333333333332
+    },
+    {
+     "id": "lenovo-ideapad-1-15amn7-ryzen-3-7320u-15-6-fhd-ips-laptop",
+     "name": "Lenovo IdeaPad 1 15AMN7 Ryzen 3 7320U 15.6\" FHD IPS Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 74000,
+     "new": 80000,
+     "diff": 6000,
+     "pct": 8.108108108108109
+    },
+    {
+     "id": "acer-aspire-3-a311-45-un-354si-01a-intel-celeron-n4500-11-6-inch-hd-laptop",
+     "name": "Acer Aspire 3-A311-45 (UN.354SI.01A) Intel Celeron N4500 11.6 Inch HD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 50000,
+     "new": 55000,
+     "diff": 5000,
+     "pct": 10.0
+    },
+    {
+     "id": "asus-tuf-gaming-f16-fx607vb-rl012w-core-5-210h-8gb-ram-512gb-ssd-rtx-3050a-16-0-inch",
+     "name": "ASUS TUF Gaming F16 FX607VB-RL012W Core 5-210H 8GB RAM 512GB SSD RTX 3050A 16.0-inch Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "creatus",
+     "old": 114000,
+     "new": 119000,
+     "diff": 5000,
+     "pct": 4.385964912280701
+    },
+    {
+     "id": "hp-15-fd0180tu-intel-core-i3-13th-gen-15-6-fhd-laptop",
+     "name": "HP 15-fd0180TU Intel Core i3 13th Gen 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 81000,
+     "new": 85500,
+     "diff": 4500,
+     "pct": 5.555555555555555
+    },
+    {
+     "id": "dell-pro-15-essential-pv15250-core-3-100u-15-6-fhd-laptop",
+     "name": "Dell Pro 15 Essential PV15250 Core 3 100U 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "startech",
+     "old": 73000,
+     "new": 77000,
+     "diff": 4000,
+     "pct": 5.47945205479452
+    },
+    {
+     "id": "dell-pro-14-essential-pv14250-core-3-100u-14-fhd-laptop",
+     "name": "Dell Pro 14 Essential PV14250 Core 3 100U 14\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 74000,
+     "new": 78000,
+     "diff": 4000,
+     "pct": 5.405405405405405
+    },
+    {
+     "id": "acer-aspire-lite-al15-41-amd-ryzen-5-5625u-15-6-fhd-laptop-un-31zsi-075",
+     "name": "Acer Aspire Lite AL15-41 AMD Ryzen 5 5625U 15.6\" FHD Laptop (UN.31ZSI.075)",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 76000,
+     "new": 79000,
+     "diff": 3000,
+     "pct": 3.9473684210526314
+    }
+   ],
+   "n_dn": 1,
+   "n_up": 16,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "asus-rog-zephyrus-g16-gu605cr-core-ultra-9-285h-rtx-5070-ti-graphics-16-2-5k-wqx",
+     "name": "Asus ROG Zephyrus G16 GU605CR Core Ultra 9 285H RTX 5070 Ti Graphics 16\" 2.5K WQXGA Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 385000,
+     "los": "computervision",
+     "hi": 499000,
+     "his": "startech",
+     "diff": 114000,
+     "n": 2
+    },
+    {
+     "id": "acer-predator-helios-neo-16-ai-ph16-73-core-ultra-9-275hx-rtx-5090-24gb-graphics",
+     "name": "Acer Predator Helios Neo 16 AI-PH16-73 Core Ultra 9 275HX RTX 5090 24GB Graphics 32GB DDR5 RAM 16 Inch OLED Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 610000,
+     "los": "startech",
+     "hi": 660000,
+     "his": "bme",
+     "diff": 50000,
+     "n": 2
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-9-275hx-rtx-5070-8gb-graphi",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 9 275HX RTX 5070 8GB Graphics 16 Inch OLED Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 305000,
+     "los": "startech",
+     "hi": 340000,
+     "his": "bme",
+     "diff": 35000,
+     "n": 3
+    },
+    {
+     "id": "hp-probook-440-g11-core-ultra-7-14-fhd-laptop",
+     "name": "HP ProBook 440 G11 Core Ultra 7 14\" FHD Laptop",
+     "cat_name": "ল্যাপটপ",
+     "lo": 114000,
+     "los": "bme",
+     "hi": 147900,
+     "his": "selltech",
+     "diff": 33900,
+     "n": 8
+    },
+    {
+     "id": "hp-probook-460-g11-core-ultra-5-16-wuxga-laptop",
+     "name": "HP ProBook 460 G11 Core Ultra 5 16\" WUXGA Laptop",
+     "cat_name": "ল্যাপটপ",
+     "lo": 99500,
+     "los": "bme",
+     "hi": 124800,
+     "his": "selltech",
+     "diff": 25300,
+     "n": 7
+    }
+   ]
+  },
+  {
+   "key": "graphics-card",
+   "name": "গ্রাফিক্স কার্ড",
+   "dn": [
+    {
+     "id": "msi-geforce-rtx-5070-ti-16g-ventus-3x-oc-16gb-gddr7-graphics-card",
+     "name": "MSI GeForce RTX 5070 Ti 16G VENTUS 3X OC 16GB GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "pqs",
+     "old": 210500,
+     "new": 194600,
+     "diff": -15900,
+     "pct": -7.553444180522566
+    },
+    {
+     "id": "gunnir-intel-arc-pro-b70-tf-32gb-gddr6-workstation-graphics-card",
+     "name": "GUNNIR Intel Arc Pro B70 TF 32GB GDDR6 Workstation Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "startech",
+     "old": 299000,
+     "new": 293999,
+     "diff": -5001,
+     "pct": -1.6725752508361205
+    },
+    {
+     "id": "gunnir-intel-arc-pro-b60-tf-24gb-gddr6-workstation-graphics-card",
+     "name": "GUNNIR Intel Arc Pro B60 TF 24GB GDDR6 Workstation Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "startech",
+     "old": 129900,
+     "new": 124999,
+     "diff": -4901,
+     "pct": -3.772902232486528
+    },
+    {
+     "id": "msi-geforce-rtx-3060-ventus-2x-oc-12gb-graphics-card",
+     "name": "MSI GeForce RTX 3060 VENTUS 2X OC 12GB Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "pqs",
+     "old": 65000,
+     "new": 62500,
+     "diff": -2500,
+     "pct": -3.8461538461538463
+    },
+    {
+     "id": "asus-dual-geforce-rtx-5060-white-oc-edition-8gb-gddr7-graphics-card",
+     "name": "ASUS Dual GeForce RTX 5060 White OC Edition 8GB GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "startech",
+     "old": 72499,
+     "new": 72199,
+     "diff": -300,
+     "pct": -0.413798811018083
+    }
+   ],
+   "up": [
+    {
+     "id": "msi-geforce-rtx-5080-16g-ventus-3x-oc-16gb-gddr7-graphics-card",
+     "name": "MSI GeForce RTX 5080 16G VENTUS 3X OC 16GB GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "creatus",
+     "old": 249900,
+     "new": 264900,
+     "diff": 15000,
+     "pct": 6.002400960384153
+    },
+    {
+     "id": "msi-geforce-rtx-5070-12g-ventus-2x-oc-12gb-gddr7-graphics-card-white",
+     "name": "MSI GeForce RTX 5070 12G VENTUS 2X OC 12GB GDDR7 Graphics Card WHITE",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "pqs",
+     "old": 126500,
+     "new": 134300,
+     "diff": 7800,
+     "pct": 6.16600790513834
+    }
+   ],
+   "n_dn": 5,
+   "n_up": 2,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "zotac-gaming-geforce-rtx-5080-amp-extreme-infinity-16gb-gddr7-graphics-card",
+     "name": "ZOTAC GAMING GeForce RTX 5080 AMP Extreme INFINITY 16GB GDDR7 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 254500,
+     "los": "creatus",
+     "hi": 289900,
+     "his": "startech",
+     "diff": 35400,
+     "n": 3
+    },
+    {
+     "id": "zotac-gaming-geforce-rtx-5080-solid-core-oc-16gb-gddr7-graphics-card",
+     "name": "ZOTAC GAMING GeForce RTX 5080 SOLID CORE OC 16GB GDDR7 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 250900,
+     "los": "creatus",
+     "hi": 285900,
+     "his": "startech",
+     "diff": 35000,
+     "n": 3
+    },
+    {
+     "id": "gigabyte-geforce-rtx-5070-windforce-oc-sff-12g-gddr7-graphics-card",
+     "name": "Gigabyte GeForce RTX 5070 WINDFORCE OC SFF 12G GDDR7 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 120000,
+     "los": "smartbd",
+     "hi": 147000,
+     "his": "creatus",
+     "diff": 27000,
+     "n": 3
+    },
+    {
+     "id": "asus-prime-geforce-rtx-5070-ti-16gb-gddr7-oc-edition-graphics-card",
+     "name": "ASUS PRIME GeForce RTX 5070 Ti 16GB GDDR7 OC Edition Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 169000,
+     "los": "bme",
+     "hi": 191000,
+     "his": "pqs",
+     "diff": 22000,
+     "n": 5
+    },
+    {
+     "id": "powercolor-reaper-amd-radeon-rx-9070-16gb-gddr6-graphics-card",
+     "name": "PowerColor Reaper AMD Radeon RX 9070 16GB GDDR6 Graphics Card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "lo": 97999,
+     "los": "creatus",
+     "hi": 118300,
+     "his": "startech",
+     "diff": 20301,
+     "n": 4
+    }
+   ]
+  },
+  {
+   "key": "processor",
+   "name": "প্রসেসর",
+   "dn": [
+    {
+     "id": "intel-core-i7-14700kf-14th-gen-raptor-lake-processor",
+     "name": "Intel Core i7 14700KF 14th Gen Raptor Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 42400,
+     "new": 41500,
+     "diff": -900,
+     "pct": -2.1226415094339623
+    },
+    {
+     "id": "intel-13th-gen-core-i5-13400-raptor-lake-processor",
+     "name": "Intel 13th Gen Core i5 13400 Raptor Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 18600,
+     "new": 17900,
+     "diff": -700,
+     "pct": -3.763440860215054
+    },
+    {
+     "id": "intel-core-ultra-5-250k-plus-arrow-lake-processor",
+     "name": "Intel Core Ultra 5 250K Plus Arrow Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 26500,
+     "new": 26300,
+     "diff": -200,
+     "pct": -0.7547169811320755
+    },
+    {
+     "id": "amd-ryzen-9-7950x-processor",
+     "name": "AMD Ryzen 9 7950X Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 45999,
+     "new": 45800,
+     "diff": -199,
+     "pct": -0.4326181003934868
+    },
+    {
+     "id": "intel-12th-gen-core-i5-12400-alder-lake-processor",
+     "name": "Intel 12th Gen Core i5-12400 Alder Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 16800,
+     "new": 16650,
+     "diff": -150,
+     "pct": -0.8928571428571428
+    },
+    {
+     "id": "amd-ryzen-5-9600x-gaming-processor",
+     "name": "AMD Ryzen 5 9600X Gaming Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 20999,
+     "new": 20900,
+     "diff": -99,
+     "pct": -0.47145102147721324
+    }
+   ],
+   "up": [],
+   "n_dn": 6,
+   "n_up": 0,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "amd-ryzen-7-9800x3d-gaming-processor",
+     "name": "AMD Ryzen 7 9800X3D Gaming Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 45700,
+     "los": "creatus",
+     "hi": 58450,
+     "his": "bme",
+     "diff": 12750,
+     "n": 7
+    },
+    {
+     "id": "intel-core-i7-14700k-14th-gen-raptor-lake-processor",
+     "name": "Intel Core i7 14700K 14th Gen Raptor Lake Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 40499,
+     "los": "startech",
+     "hi": 50500,
+     "his": "eerna",
+     "diff": 10001,
+     "n": 8
+    },
+    {
+     "id": "intel-12th-gen-core-i7-12700k-alder-lake-processor",
+     "name": "Intel 12th Gen Core i7-12700K Alder Lake Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 30400,
+     "los": "bme",
+     "hi": 39500,
+     "his": "eerna",
+     "diff": 9100,
+     "n": 8
+    },
+    {
+     "id": "intel-core-i7-14700-14th-gen-raptor-lake-processor",
+     "name": "Intel Core i7 14700 14th Gen Raptor Lake Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 37000,
+     "los": "creatus",
+     "hi": 45600,
+     "his": "eerna",
+     "diff": 8600,
+     "n": 9
+    },
+    {
+     "id": "intel-core-i9-14900k-14th-gen-raptor-lake-processor",
+     "name": "Intel Core i9 14900K 14th Gen Raptor Lake Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 54499,
+     "los": "startech",
+     "hi": 62500,
+     "his": "bme",
+     "diff": 8001,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "key": "mobile",
+   "name": "মোবাইল",
+   "dn": [
+    {
+     "id": "iphone-18-pro",
+     "name": "iPhone 18 Pro",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "applegadgets",
+     "old": 177999,
+     "new": 176999,
+     "diff": -1000,
+     "pct": -0.5618009089938708
+    }
+   ],
+   "up": [],
+   "n_dn": 1,
+   "n_up": 0,
+   "new": [],
+   "n_new": 0,
+   "gaps": []
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"দিনের বাজার · ১৫ ডিসেম্বর ২০২৬\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">দিনের বাজার · ১৫ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">১৭ দোকান</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"331\">৩৩১</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের দামের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"247\">২৪৭</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের দামের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#c97a12\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#c97a12\" data-n=\"11\">১১</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">নতুন প্রোডাক্ট</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">১৫ ডিসেম্বর দোকানে এসেছে</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">METZ 75HD1 75&quot; H Series Interactive Flat Pa…</text><text x=\"70\" y=\"536\" class=\"sm\">ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ · Computer Vision · ৳৩২০,০০০ → ৳২৪০,০০০</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳৮০,০০০ (২৫%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">Hikvision DS-D5B86RB/FL 86&quot; 4K UHD Interact…</text><text x=\"70\" y=\"624\" class=\"sm\">ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ · Computer Vision · ৳৪০০,০০০ → ৳৩৬০,০০০</text><rect x=\"70\" y=\"636\" width=\"280\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"364\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳৪০,০০০ (১০%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">ZKTeco SC02-I386A 86 Inch 4K UHD Interactiv…</text><text x=\"70\" y=\"712\" class=\"sm\">ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ · Computer Vision · ৳৩৮০,০০০ → ৳৩৪০,০০০</text><rect x=\"70\" y=\"724\" width=\"280\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"364\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳৪০,০০০ (১১%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">MSI EdgeXpert MS-C931 Personal AI Supercomp…</text><text x=\"70\" y=\"880\" class=\"sm\">এআই পিসি · PQS · ৳৮৫০,০০০ → ৳১,০৯৫,০০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳২৪৫,০০০ (২৯%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">Deye SUN-20K-SG05LP3-EU-SM2 20kW Three Phas…</text><text x=\"70\" y=\"968\" class=\"sm\">সোলার প্যানেল, ইনভার্টার ও প্যাকেজ · Star Tech · ৳৩৭০,০০০ → ৳৪১৫,০০০</text><rect x=\"70\" y=\"980\" width=\"103\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"187\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳৪৫,০০০ (১২%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">MaxGreen B10KS/L 10kVA Low-Frequency Online…</text><text x=\"70\" y=\"1056\" class=\"sm\">অনলাইন ইউপিএস · Computer Vision · ৳১৭৫,০০০ → ৳২১০,০০০</text><rect x=\"70\" y=\"1068\" width=\"80\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"164\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳৩৫,০০০ (২০%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">দিনের ধারা: সবচেয়ে বেশি নড়াচড়া মনিটর-এ</text><text x=\"110\" y=\"1220\" class=\"sm\">মনিটর: ১৪৬টির দাম কমেছে, ১১টির বেড়েছে</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ১৫ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">দিনের বাজার · ১৫ ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">৩৩১টির দাম কমেছে, ২৪৭টির বেড়েছে</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">সবচেয়ে বেশি নড়াচড়া মনিটর-এ</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৩৩১</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">২৪৭</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#c97a12\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">১১</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">নতুন প্রোডাক্ট</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "মনিটর কিনতে চাইলে: ১৫ ডিসেম্বর এখানে দাম সবচেয়ে বেশি বদলেছে। তালিকা দেখে নিন, আর কেনার আগে প্রোডাক্ট পাতায় সব দোকানের দাম মিলিয়ে নিন।",
+  "দাম কমার অপেক্ষায় থাকলে: প্রোডাক্ট পাতায় \"দাম কমলে জানান\" চালু রাখুন।",
+  "একই প্রোডাক্ট দোকানভেদে আলাদা দামে বিক্রি হয়। কেনার আগে প্রোডাক্ট পাতায় আজকের দাম মিলিয়ে নিন।"
+ ],
+ "label": "দিনের বাজার",
+ "created": "2026-12-15"
+}
