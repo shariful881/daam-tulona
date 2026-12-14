@@ -1,12 +1,12 @@
 {
- "date": "2026-12-14",
- "scraped_at": "2026-12-14T02:00+06:00",
+ "date": "2026-12-15",
+ "scraped_at": "2026-12-15T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32236,
+   "items": 32253,
    "errors": [],
-   "seconds": 1894,
+   "seconds": 1798,
    "failed_cats": []
   },
   "ultratech": {
@@ -20,28 +20,32 @@
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 289,
+   "seconds": 290,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
-   "items": 4029,
-   "errors": [],
-   "seconds": 1240,
-   "failed_cats": []
+   "items": 3986,
+   "errors": [
+    "ac: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/ac); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
+   ],
+   "seconds": 1219,
+   "failed_cats": [
+    "ac"
+   ]
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 637,
+   "seconds": 641,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 484,
+   "seconds": 497,
    "failed_cats": []
   },
   "walton": {
@@ -59,7 +63,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 673,
+   "seconds": 653,
    "failed_cats": []
   },
   "ryans": {
@@ -334,16 +338,16 @@
   },
   "diamu": {
    "enabled": true,
-   "items": 1855,
+   "items": 1858,
    "errors": [],
-   "seconds": 583,
+   "seconds": 522,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 137,
+   "seconds": 131,
    "failed_cats": []
   },
   "computervision": {
@@ -352,43 +356,43 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3139,
+   "seconds": 3167,
    "failed_cats": [],
-   "matched": 6916,
+   "matched": 6911,
    "scraped": 9737
   },
   "eerna": {
    "enabled": true,
-   "items": 4125,
+   "items": 4284,
    "errors": [],
-   "seconds": 1748,
+   "seconds": 3233,
    "failed_cats": [],
-   "matched": 2833,
-   "scraped": 4084
+   "matched": 2750,
+   "scraped": 4239
   },
   "pqs": {
    "enabled": true,
    "items": 11586,
    "errors": [],
-   "seconds": 1418,
+   "seconds": 1391,
    "failed_cats": [],
    "matched": 7494,
    "scraped": 11496
   },
   "bme": {
    "enabled": true,
-   "items": 9417,
+   "items": 9428,
    "errors": [],
-   "seconds": 2472,
+   "seconds": 2325,
    "failed_cats": [],
-   "matched": 4039,
-   "scraped": 9417
+   "matched": 4045,
+   "scraped": 9428
   },
   "selltech": {
    "enabled": true,
    "items": 1211,
    "errors": [],
-   "seconds": 427,
+   "seconds": 406,
    "failed_cats": [],
    "matched": 798,
    "scraped": 1209
