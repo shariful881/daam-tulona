@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=2e6a2b1f95e7199a918d3cfb378d7868&nonce=80e6206bcb1181d7098ef1a66380d70c&code_challenge=-ms0FanVTxKv_YZpwYb7wIzPKD6Cv1byrDujsfA4jxg&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=5c7e3d007c04352d16601a8b2e95edc7&nonce=14a6bf663034fa54e9177b9cbc5a669e&code_challenge=cW1S5ovZLSK5X11Tv43P58hzbYHqctmn3rmGDJbFSUw&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -1377,6 +1377,1287 @@
    "final": "https://medlineplus.gov/druginfo/meds/a609014.html"
   }
  },
+ "cephradine": {
+  "https://patient.info/medicine/cefradine-for-infection": {
+   "code": 200,
+   "title": "Cefradine capsules information and uses at Patient",
+   "final": "https://patient.info/medicine/cefradine-for-infection"
+  }
+ },
+ "cefuroxime-plus-clavulanic-acid": {
+  "https://medlineplus.gov/druginfo/meds/a601206.html": {
+   "code": 200,
+   "title": "Cefuroxime: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601206.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a685024.html": {
+   "code": 200,
+   "title": "Amoxicillin and Clavulanic Acid: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a685024.html"
+  }
+ },
+ "etoricoxib": {
+  "https://www.medicines.org.uk/emc/product/10616/pil": {
+   "code": 200,
+   "title": "Arcoxia 60 mg Film-coated Tablets - Patient Information Leaflet (PIL) - (emc) | 10616",
+   "final": "https://www.medicines.org.uk/emc/product/10616/pil"
+  }
+ },
+ "aceclofenac": {
+  "https://www.medicines.org.uk/emc/product/6578/pil": {
+   "code": 200,
+   "title": "Preservex 100 mg film-coated tablets - Patient Information Leaflet (PIL) - (emc) | 6578",
+   "final": "https://www.medicines.org.uk/emc/product/6578/pil"
+  },
+  "https://www.gov.uk/drug-safety-update/aceclofenac-preservex-updated-cardiovascular-advice-in-line-with-diclofenac-and-cox-2-inhibitors": {
+   "code": 200,
+   "title": "Aceclofenac (Preservex): updated cardiovascular advice in line with diclofenac and COX-2 inhibitors - GOV.UK",
+   "final": "https://www.gov.uk/drug-safety-update/aceclofenac-preservex-updated-cardiovascular-advice-in-line-with-diclofenac-and-cox-2-inhibitors"
+  }
+ },
+ "bilastine": {
+  "https://www.medicines.org.uk/emc/product/4551/pil": {
+   "code": 200,
+   "title": "Ilaxten 20 mg tablets - Patient Information Leaflet (PIL) - (emc) | 4551",
+   "final": "https://www.medicines.org.uk/emc/product/4551/pil"
+  }
+ },
+ "rupatadine": {
+  "https://www.medicines.org.uk/emc/product/2501/pil": {
+   "code": 200,
+   "title": "Rupatadine 10mg Tablets - Patient Information Leaflet (PIL) - (emc) | 2501",
+   "final": "https://www.medicines.org.uk/emc/product/2501/pil"
+  }
+ },
+ "ambroxol": {
+  "https://www.ema.europa.eu/en/medicines/human/referrals/ambroxol-bromhexine-containing-medicines": {
+   "code": 200,
+   "title": "Ambroxol and bromhexine-containing medicines - referral | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/ambroxol-bromhexine-containing-medicines"
+  },
+  "https://pubmed.ncbi.nlm.nih.gov/18680446/": {
+   "code": 203,
+   "title": "Checking your browser...",
+   "final": "https://pubmed.ncbi.nlm.nih.gov/18680446/"
+  }
+ },
+ "bromhexine-hydrochloride": {
+  "https://www.ema.europa.eu/en/medicines/human/referrals/ambroxol-bromhexine-containing-medicines": {
+   "code": 200,
+   "title": "Ambroxol and bromhexine-containing medicines - referral | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/ambroxol-bromhexine-containing-medicines"
+  }
+ },
+ "ketotifen": {
+  "https://patient.info/medicine/ketotifen-zaditen": {
+   "code": 200,
+   "title": "Ketotifen - Zaditen",
+   "final": "https://patient.info/medicine/ketotifen-zaditen"
+  },
+  "https://www.medicines.org.uk/emc/product/4327/smpc": {
+   "code": 200,
+   "title": "Zaditen 0.25 mg/ml, eye drops, solution. - Summary of Product Characteristics (SmPC) - (emc) | 4327",
+   "final": "https://www.medicines.org.uk/emc/product/4327/smpc"
+  }
+ },
+ "flunarizine": {
+  "https://www.ncbi.nlm.nih.gov/books/NBK525505/": {
+   "code": 200,
+   "title": "Checking your browser - reCAPTCHA",
+   "final": "https://www.ncbi.nlm.nih.gov/books/NBK525505/"
+  },
+  "https://www.nice.org.uk/advice/esuom33": {
+   "code": 200,
+   "title": "Key points from the evidence | Migraine prophylaxis: flunarizine | Advice | NICE",
+   "final": "https://www.nice.org.uk/advice/esuom33/chapter/Key-points-from-the-evidence"
+  }
+ },
+ "roxadustat": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/evrenzo": {
+   "code": 200,
+   "title": "Evrenzo | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/evrenzo"
+  }
+ },
+ "trimetazidine-dihydrochloride": {
+  "https://www.ema.europa.eu/en/medicines/human/referrals/trimetazidine": {
+   "code": 200,
+   "title": "Trimetazidine - referral | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/trimetazidine"
+  }
+ },
+ "ceftibuten": {
+  "https://medlineplus.gov/druginfo/meds/a698023.html": {
+   "code": 200,
+   "title": "Ceftibuten: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698023.html"
+  }
+ },
+ "finerenone": {
+  "https://medlineplus.gov/druginfo/meds/a621045.html": {
+   "code": 200,
+   "title": "Pegcetacoplan Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a621045.html"
+  }
+ },
+ "trihexyphenidyl-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a682160.html": {
+   "code": 200,
+   "title": "Trihexyphenidyl: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682160.html"
+  }
+ },
+ "isotretinoin": {
+  "https://medlineplus.gov/druginfo/meds/a681043.html": {
+   "code": 200,
+   "title": "Isotretinoin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a681043.html"
+  },
+  "https://www.nhs.uk/medicines/isotretinoin-capsules/": {
+   "code": 200,
+   "title": "Isotretinoin: a medicine for severe acne - NHS",
+   "final": "https://www.nhs.uk/medicines/isotretinoin-roaccutane/"
+  }
+ },
+ "semaglutide": {
+  "https://medlineplus.gov/druginfo/meds/a618008.html": {
+   "code": 200,
+   "title": "Semaglutide Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a618008.html"
+  }
+ },
+ "permethrin": {
+  "https://medlineplus.gov/druginfo/meds/a698037.html": {
+   "code": 200,
+   "title": "Permethrin Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698037.html"
+  }
+ },
+ "obeticholic-acid": {
+  "https://medlineplus.gov/druginfo/meds/a616033.html": {
+   "code": 200,
+   "title": "Obeticholic Acid: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a616033.html"
+  }
+ },
+ "tofacitinib": {
+  "https://medlineplus.gov/druginfo/meds/a613025.html": {
+   "code": 200,
+   "title": "Tofacitinib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a613025.html"
+  }
+ },
+ "rifaximin": {
+  "https://medlineplus.gov/druginfo/meds/a604027.html": {
+   "code": 200,
+   "title": "Rifaximin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604027.html"
+  }
+ },
+ "levothyroxine-sodium": {
+  "https://medlineplus.gov/druginfo/meds/a682461.html": {
+   "code": 200,
+   "title": "Levothyroxine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682461.html"
+  },
+  "https://www.nhs.uk/medicines/levothyroxine/": {
+   "code": 200,
+   "title": "Levothyroxine: a medicine for an underactive thyroid (hypothyroidism) - NHS",
+   "final": "https://www.nhs.uk/medicines/levothyroxine/"
+  }
+ },
+ "terbinafine-topical": {
+  "https://www.nhs.uk/medicines/terbinafine/": {
+   "code": 200,
+   "title": "Terbinafine: medicine to treat fungal infections - NHS",
+   "final": "https://www.nhs.uk/medicines/terbinafine/"
+  }
+ },
+ "atorvastatin-plus-ezetimibe": {
+  "https://medlineplus.gov/druginfo/meds/a600045.html": {
+   "code": 200,
+   "title": "Atorvastatin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a600045.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a603015.html": {
+   "code": 200,
+   "title": "Ezetimibe: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a603015.html"
+  }
+ },
+ "entecavir": {
+  "https://medlineplus.gov/druginfo/meds/a605028.html": {
+   "code": 200,
+   "title": "Entecavir: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605028.html"
+  }
+ },
+ "sucralfate": {
+  "https://medlineplus.gov/druginfo/meds/a681049.html": {
+   "code": 200,
+   "title": "Sucralfate: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a681049.html"
+  }
+ },
+ "rivastigmine": {
+  "https://medlineplus.gov/druginfo/meds/a602009.html": {
+   "code": 200,
+   "title": "Rivastigmine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a602009.html"
+  }
+ },
+ "prucalopride": {
+  "https://medlineplus.gov/druginfo/meds/a619011.html": {
+   "code": 200,
+   "title": "Prucalopride: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a619011.html"
+  }
+ },
+ "ticagrelor": {
+  "https://medlineplus.gov/druginfo/meds/a611050.html": {
+   "code": 200,
+   "title": "Ticagrelor: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a611050.html"
+  },
+  "https://www.nhs.uk/medicines/ticagrelor/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/ticagrelor/"
+  }
+ },
+ "febuxostat": {
+  "https://medlineplus.gov/druginfo/meds/a609020.html": {
+   "code": 200,
+   "title": "Febuxostat: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a609020.html"
+  }
+ },
+ "mometasone-furoate": {
+  "https://medlineplus.gov/druginfo/meds/a602024.html": {
+   "code": 200,
+   "title": "Mometasone Nasal Spray: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a602024.html"
+  }
+ },
+ "ispaghula-husk-psyllium": {
+  "https://medlineplus.gov/druginfo/meds/a601104.html": {
+   "code": 200,
+   "title": "Psyllium: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601104.html"
+  }
+ },
+ "mebeverine-hydrochloride": {
+  "https://www.nhs.uk/medicines/mebeverine/": {
+   "code": 200,
+   "title": "Mebeverine: medicine that relieves muscle spasms - NHS",
+   "final": "https://www.nhs.uk/medicines/mebeverine/"
+  }
+ },
+ "insulin-human-r": {
+  "https://medlineplus.gov/druginfo/meds/a682611.html": {
+   "code": 200,
+   "title": "Human Insulin Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682611.html"
+  }
+ },
+ "prazosin-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a682245.html": {
+   "code": 200,
+   "title": "Prazosin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682245.html"
+  }
+ },
+ "bisoprolol-plus-hydrochlorothiazide": {
+  "https://medlineplus.gov/druginfo/meds/a693024.html": {
+   "code": 200,
+   "title": "Bisoprolol: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a693024.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a682571.html": {
+   "code": 200,
+   "title": "Hydrochlorothiazide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682571.html"
+  }
+ },
+ "hydrochlorothiazide-plus-telmisartan": {
+  "https://medlineplus.gov/druginfo/meds/a601249.html": {
+   "code": 200,
+   "title": "Telmisartan: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601249.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a682571.html": {
+   "code": 200,
+   "title": "Hydrochlorothiazide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682571.html"
+  }
+ },
+ "ipratropium-bromide-plus-salbutamol": {
+  "https://medlineplus.gov/druginfo/meds/a601063.html": {
+   "code": 200,
+   "title": "Albuterol and Ipratropium Oral Inhalation: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601063.html"
+  }
+ },
+ "simethicone": {
+  "https://medlineplus.gov/druginfo/meds/a618062.html": {
+   "code": 200,
+   "title": "Baloxavir Marboxil: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a618062.html"
+  }
+ },
+ "letrozole": {
+  "https://medlineplus.gov/druginfo/meds/a698004.html": {
+   "code": 200,
+   "title": "Letrozole: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698004.html"
+  },
+  "https://www.nhs.uk/medicines/letrozole/": {
+   "code": 200,
+   "title": "Letrozole - NHS",
+   "final": "https://www.nhs.uk/medicines/letrozole/"
+  }
+ },
+ "olopatadine": {
+  "https://medlineplus.gov/druginfo/meds/a602025.html": {
+   "code": 200,
+   "title": "Olopatadine Ophthalmic: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a602025.html"
+  }
+ },
+ "duloxetine": {
+  "https://medlineplus.gov/druginfo/meds/a604030.html": {
+   "code": 200,
+   "title": "Duloxetine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604030.html"
+  },
+  "https://www.nhs.uk/medicines/duloxetine/": {
+   "code": 200,
+   "title": "Duloxetine: an antidepressant medicine - NHS",
+   "final": "https://www.nhs.uk/medicines/duloxetine/"
+  }
+ },
+ "mirabegron": {
+  "https://medlineplus.gov/druginfo/meds/a612038.html": {
+   "code": 200,
+   "title": "Mirabegron: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a612038.html"
+  }
+ },
+ "vildagliptin": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/galvus": {
+   "code": 200,
+   "title": "Galvus | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/galvus"
+  }
+ },
+ "clotrimazole": {
+  "https://medlineplus.gov/druginfo/meds/a682753.html": {
+   "code": 200,
+   "title": "Clotrimazole Vaginal: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682753.html"
+  },
+  "https://www.nhs.uk/medicines/clotrimazole-cream/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/clotrimazole-cream/"
+  }
+ },
+ "amlodipine-plus-valsartan": {
+  "https://medlineplus.gov/druginfo/meds/a692044.html": {
+   "code": 200,
+   "title": "Amlodipine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a692044.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a697015.html": {
+   "code": 200,
+   "title": "Valsartan: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a697015.html"
+  }
+ },
+ "miconazole-2-oral-gel": {
+  "https://www.nhs.uk/medicines/miconazole/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/miconazole/"
+  }
+ },
+ "olanzapine": {
+  "https://medlineplus.gov/druginfo/meds/a601213.html": {
+   "code": 200,
+   "title": "Olanzapine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601213.html"
+  },
+  "https://www.nhs.uk/medicines/olanzapine/": {
+   "code": 200,
+   "title": "Olanzapine - NHS",
+   "final": "https://www.nhs.uk/medicines/olanzapine/"
+  }
+ },
+ "hydrochlorothiazide-plus-olmesartan-medoxomil": {
+  "https://medlineplus.gov/druginfo/meds/a603006.html": {
+   "code": 200,
+   "title": "Olmesartan: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a603006.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a682571.html": {
+   "code": 200,
+   "title": "Hydrochlorothiazide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682571.html"
+  }
+ },
+ "calcitriol": {
+  "https://medlineplus.gov/druginfo/meds/a682335.html": {
+   "code": 200,
+   "title": "Calcitriol: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682335.html"
+  }
+ },
+ "beclomethasone-dipropionate": {
+  "https://medlineplus.gov/druginfo/meds/a601098.html": {
+   "code": 200,
+   "title": "Neomycin, Polymyxin, and Bacitracin Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601098.html"
+  }
+ },
+ "eltrombopag-olamine": {
+  "https://medlineplus.gov/druginfo/meds/a609011.html": {
+   "code": 200,
+   "title": "Eltrombopag: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a609011.html"
+  }
+ },
+ "minoxidil": {
+  "https://medlineplus.gov/druginfo/meds/a682608.html": {
+   "code": 200,
+   "title": "Minoxidil: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682608.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a689003.html": {
+   "code": 200,
+   "title": "Minoxidil Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a689003.html"
+  }
+ },
+ "medroxyprogesterone-acetate": {
+  "https://medlineplus.gov/druginfo/meds/a604039.html": {
+   "code": 200,
+   "title": "Medroxyprogesterone Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604039.html"
+  }
+ },
+ "dexamethasone": {
+  "https://medlineplus.gov/druginfo/meds/a682792.html": {
+   "code": 200,
+   "title": "Dexamethasone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682792.html"
+  }
+ },
+ "aripiprazole": {
+  "https://medlineplus.gov/druginfo/meds/a603012.html": {
+   "code": 200,
+   "title": "Aripiprazole: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a603012.html"
+  },
+  "https://www.nhs.uk/medicines/aripiprazole/": {
+   "code": 200,
+   "title": "Aripiprazole: medicine for schizophrenia and bipolar disorder - NHS",
+   "final": "https://www.nhs.uk/medicines/aripiprazole/"
+  }
+ },
+ "amikacin": {
+  "https://medlineplus.gov/druginfo/meds/a682661.html": {
+   "code": 200,
+   "title": "Amikacin Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682661.html"
+  }
+ },
+ "ivermectin": {
+  "https://medlineplus.gov/druginfo/meds/a607069.html": {
+   "code": 200,
+   "title": "Ivermectin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a607069.html"
+  }
+ },
+ "folinic-acid-calcium-folinate": {
+  "https://medlineplus.gov/druginfo/meds/a682736.html": {
+   "code": 404,
+   "title": "We're sorry, we can't find the page you requested",
+   "final": "https://medlineplus.gov/druginfo/meds/a682736.html"
+  }
+ },
+ "vericiguat": {
+  "https://medlineplus.gov/druginfo/meds/a621021.html": {
+   "code": 200,
+   "title": "Aspirin Rectal: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a621021.html"
+  }
+ },
+ "fenofibrate": {
+  "https://medlineplus.gov/druginfo/meds/a601052.html": {
+   "code": 200,
+   "title": "Fenofibrate: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601052.html"
+  }
+ },
+ "ibandronic-acid": {
+  "https://medlineplus.gov/druginfo/meds/a605036.html": {
+   "code": 200,
+   "title": "Isocarboxazid: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605036.html"
+  }
+ },
+ "gemifloxacin": {
+  "https://medlineplus.gov/druginfo/meds/a608021.html": {
+   "code": 200,
+   "title": "Liotrix: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a608021.html"
+  }
+ },
+ "tamsulosin-plus-dutasteride": {
+  "https://medlineplus.gov/druginfo/meds/a698012.html": {
+   "code": 200,
+   "title": "Tamsulosin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698012.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a603001.html": {
+   "code": 200,
+   "title": "Dutasteride: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a603001.html"
+  }
+ },
+ "doxylamine-plus-pyridoxine": {
+  "https://medlineplus.gov/druginfo/meds/a613045.html": {
+   "code": 200,
+   "title": "Doxylamine and Pyridoxine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a613045.html"
+  }
+ },
+ "hydroxyzine-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a682866.html": {
+   "code": 200,
+   "title": "Hydroxyzine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682866.html"
+  },
+  "https://www.nhs.uk/medicines/hydroxyzine/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/hydroxyzine/"
+  }
+ },
+ "silodosin": {
+  "https://medlineplus.gov/druginfo/meds/a609002.html": {
+   "code": 200,
+   "title": "Silodosin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a609002.html"
+  }
+ },
+ "insulin-aspart": {
+  "https://medlineplus.gov/druginfo/meds/a605013.html": {
+   "code": 200,
+   "title": "Insulin Aspart (rDNA Origin) Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605013.html"
+  }
+ },
+ "hydrocortisone": {
+  "https://medlineplus.gov/druginfo/meds/a682206.html": {
+   "code": 200,
+   "title": "Hydrocortisone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682206.html"
+  },
+  "https://www.nhs.uk/medicines/hydrocortisone-tablets/": {
+   "code": 200,
+   "title": "Hydrocortisone tablets: a steroid used for treating adrenal gland problems - NHS",
+   "final": "https://www.nhs.uk/medicines/hydrocortisone-tablets/"
+  }
+ },
+ "glimepiride-plus-metformin": {
+  "https://medlineplus.gov/druginfo/meds/a696016.html": {
+   "code": 200,
+   "title": "Glimepiride: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a696016.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a696005.html": {
+   "code": 200,
+   "title": "Metformin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a696005.html"
+  }
+ },
+ "tobramycin": {
+  "https://medlineplus.gov/druginfo/meds/a601182.html": {
+   "code": 404,
+   "title": "We're sorry, we can't find the page you requested",
+   "final": "https://medlineplus.gov/druginfo/meds/a601182.html"
+  }
+ },
+ "lamotrigine": {
+  "https://medlineplus.gov/druginfo/meds/a695007.html": {
+   "code": 200,
+   "title": "Lamotrigine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a695007.html"
+  },
+  "https://www.nhs.uk/medicines/lamotrigine/": {
+   "code": 200,
+   "title": "Lamotrigine: medicine to treat epilepsy and bipolar disorder - NHS",
+   "final": "https://www.nhs.uk/medicines/lamotrigine/"
+  }
+ },
+ "gabapentin": {
+  "https://medlineplus.gov/druginfo/meds/a694007.html": {
+   "code": 200,
+   "title": "Gabapentin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a694007.html"
+  },
+  "https://www.nhs.uk/medicines/gabapentin/": {
+   "code": 200,
+   "title": "Gabapentin: medicine to treat epilepsy and nerve pain - NHS",
+   "final": "https://www.nhs.uk/medicines/gabapentin/"
+  }
+ },
+ "metoprolol-tartrate": {
+  "https://medlineplus.gov/druginfo/meds/a682864.html": {
+   "code": 200,
+   "title": "Metoprolol: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682864.html"
+  }
+ },
+ "tiotropium": {
+  "https://medlineplus.gov/druginfo/meds/a604018.html": {
+   "code": 200,
+   "title": "Tiotropium Oral Inhalation: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604018.html"
+  }
+ },
+ "imatinib": {
+  "https://medlineplus.gov/druginfo/meds/a606018.html": {
+   "code": 200,
+   "title": "Imatinib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a606018.html"
+  }
+ },
+ "filgrastim": {
+  "https://medlineplus.gov/druginfo/meds/a692033.html": {
+   "code": 200,
+   "title": "Filgrastim Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a692033.html"
+  }
+ },
+ "dicycloverine-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a684007.html": {
+   "code": 200,
+   "title": "Dicyclomine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a684007.html"
+  }
+ },
+ "mesalazine-5-aminosalicylic-acid": {
+  "https://medlineplus.gov/druginfo/meds/a688021.html": {
+   "code": 200,
+   "title": "Mesalamine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a688021.html"
+  },
+  "https://www.nhs.uk/medicines/mesalazine/": {
+   "code": 200,
+   "title": "Mesalazine: a medicine to treat inflammatory bowel conditions including ulcerative colitis and Crohn&#x27;s disease - NH",
+   "final": "https://www.nhs.uk/medicines/mesalazine/"
+  }
+ },
+ "progesterone": {
+  "https://medlineplus.gov/druginfo/meds/a604017.html": {
+   "code": 200,
+   "title": "Progesterone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604017.html"
+  }
+ },
+ "silver-sulfadiazine": {
+  "https://medlineplus.gov/druginfo/meds/a682598.html": {
+   "code": 200,
+   "title": "Silver Sulfadiazine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682598.html"
+  }
+ },
+ "vardenafil": {
+  "https://medlineplus.gov/druginfo/meds/a603035.html": {
+   "code": 200,
+   "title": "Vardenafil: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a603035.html"
+  }
+ },
+ "levocetirizine-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a607056.html": {
+   "code": 200,
+   "title": "Levocetirizine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a607056.html"
+  }
+ },
+ "lubiprostone": {
+  "https://medlineplus.gov/druginfo/meds/a607034.html": {
+   "code": 200,
+   "title": "Lubiprostone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a607034.html"
+  }
+ },
+ "norethisterone": {
+  "https://medlineplus.gov/druginfo/meds/a604034.html": {
+   "code": 200,
+   "title": "Norethindrone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604034.html"
+  },
+  "https://www.nhs.uk/medicines/norethisterone/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/norethisterone/"
+  }
+ },
+ "methotrexate": {
+  "https://medlineplus.gov/druginfo/meds/a682019.html": {
+   "code": 200,
+   "title": "Methotrexate: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682019.html"
+  },
+  "https://www.nhs.uk/medicines/methotrexate/": {
+   "code": 200,
+   "title": "Methotrexate: a medicine to treat autoimmune conditions and cancer - NHS",
+   "final": "https://www.nhs.uk/medicines/methotrexate/"
+  }
+ },
+ "repaglinide": {
+  "https://medlineplus.gov/druginfo/meds/a600010.html": {
+   "code": 200,
+   "title": "Repaglinide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a600010.html"
+  }
+ },
+ "phenoxymethyl-penicillin": {
+  "https://medlineplus.gov/druginfo/meds/a685015.html": {
+   "code": 200,
+   "title": "Penicillin V Potassium: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a685015.html"
+  },
+  "https://www.nhs.uk/medicines/phenoxymethylpenicillin/": {
+   "code": 200,
+   "title": "Phenoxymethylpenicillin: antibiotic for bacterial infections - NHS",
+   "final": "https://www.nhs.uk/medicines/phenoxymethylpenicillin/"
+  }
+ },
+ "tacrolimus-0-1-0-03-topical": {
+  "https://medlineplus.gov/druginfo/meds/a602020.html": {
+   "code": 200,
+   "title": "Tacrolimus Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a602020.html"
+  }
+ },
+ "indomethacin": {
+  "https://medlineplus.gov/druginfo/meds/a681027.html": {
+   "code": 200,
+   "title": "Indomethacin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a681027.html"
+  }
+ },
+ "sofosbuvir": {
+  "https://medlineplus.gov/druginfo/meds/a614014.html": {
+   "code": 200,
+   "title": "Sofosbuvir: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614014.html"
+  }
+ },
+ "solifenacin-succinate": {
+  "https://medlineplus.gov/druginfo/meds/a605019.html": {
+   "code": 200,
+   "title": "Solifenacin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605019.html"
+  }
+ },
+ "topiramate": {
+  "https://medlineplus.gov/druginfo/meds/a697012.html": {
+   "code": 200,
+   "title": "Topiramate: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a697012.html"
+  },
+  "https://www.nhs.uk/medicines/topiramate/": {
+   "code": 200,
+   "title": "Topiramate: medicine used to treat epilepsy and prevent migraines - NHS",
+   "final": "https://www.nhs.uk/medicines/topiramate/"
+  }
+ },
+ "ivabradine": {
+  "https://medlineplus.gov/druginfo/meds/a615027.html": {
+   "code": 200,
+   "title": "Ivabradine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a615027.html"
+  }
+ },
+ "insulin-glargine": {
+  "https://medlineplus.gov/druginfo/meds/a600027.html": {
+   "code": 200,
+   "title": "Insulin Glargine (rDNA origin) Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a600027.html"
+  }
+ },
+ "melatonin": {
+  "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know": {
+   "code": 200,
+   "title": "Melatonin: What You Need To Know | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/melatonin-what-you-need-to-know"
+  }
+ },
+ "torasemide": {
+  "https://medlineplus.gov/druginfo/meds/a601212.html": {
+   "code": 200,
+   "title": "Torsemide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601212.html"
+  }
+ },
+ "betahistine-dihydrochloride": {
+  "https://www.nhs.uk/medicines/betahistine/": {
+   "code": 200,
+   "title": "Betahistine: a medicine used to treat Ménière&#x27;s disease - NHS",
+   "final": "https://www.nhs.uk/medicines/betahistine/"
+  }
+ },
+ "oxcarbazepine": {
+  "https://medlineplus.gov/druginfo/meds/a601245.html": {
+   "code": 200,
+   "title": "Oxcarbazepine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601245.html"
+  }
+ },
+ "pancreatin": {
+  "https://medlineplus.gov/druginfo/meds/a614038.html": {
+   "code": 200,
+   "title": "Tedizolid: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614038.html"
+  }
+ },
+ "tenofovir-alafenamide": {
+  "https://medlineplus.gov/druginfo/meds/a617001.html": {
+   "code": 200,
+   "title": "Hydrocortisone Rectal: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a617001.html"
+  }
+ },
+ "ciclopirox-topical": {
+  "https://medlineplus.gov/druginfo/meds/a604021.html": {
+   "code": 200,
+   "title": "Ciclopirox Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604021.html"
+  }
+ },
+ "fosfomycin": {
+  "https://medlineplus.gov/druginfo/meds/a697008.html": {
+   "code": 200,
+   "title": "Fosfomycin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a697008.html"
+  }
+ },
+ "ruxolitinib": {
+  "https://medlineplus.gov/druginfo/meds/a612006.html": {
+   "code": 200,
+   "title": "Ruxolitinib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a612006.html"
+  }
+ },
+ "vortioxetine-hydrobromide": {
+  "https://medlineplus.gov/druginfo/meds/a614003.html": {
+   "code": 200,
+   "title": "Vortioxetine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614003.html"
+  }
+ },
+ "dapagliflozin-propanediol": {
+  "https://medlineplus.gov/druginfo/meds/a614015.html": {
+   "code": 200,
+   "title": "Dapagliflozin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614015.html"
+  },
+  "https://www.nhs.uk/medicines/dapagliflozin/": {
+   "code": 200,
+   "title": "Dapagliflozin: a medicine used to treat type 2 diabetes - NHS",
+   "final": "https://www.nhs.uk/medicines/dapagliflozin/"
+  }
+ },
+ "frusemide-furosemide": {
+  "https://medlineplus.gov/druginfo/meds/a682858.html": {
+   "code": 200,
+   "title": "Furosemide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682858.html"
+  },
+  "https://www.nhs.uk/medicines/furosemide/": {
+   "code": 200,
+   "title": "Furosemide: a medicine to treat oedema - NHS",
+   "final": "https://www.nhs.uk/medicines/furosemide/"
+  }
+ },
+ "sulindac": {
+  "https://medlineplus.gov/druginfo/meds/a681037.html": {
+   "code": 200,
+   "title": "Sulindac: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a681037.html"
+  }
+ },
+ "fluticasone-propionate-nasal-prep": {
+  "https://medlineplus.gov/druginfo/meds/a695002.html": {
+   "code": 200,
+   "title": "Fluticasone Nasal Spray: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a695002.html"
+  }
+ },
+ "misoprostol": {
+  "https://medlineplus.gov/druginfo/meds/a689009.html": {
+   "code": 200,
+   "title": "Misoprostol: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a689009.html"
+  }
+ },
+ "diclofenac-sodium-plus-misoprostol": {
+  "https://medlineplus.gov/druginfo/meds/a601017.html": {
+   "code": 200,
+   "title": "Amlexanox: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601017.html"
+  }
+ },
+ "drospirenone-plus-ethinylestradiol": {
+  "https://medlineplus.gov/druginfo/meds/a601050.html": {
+   "code": 200,
+   "title": "Ethinyl Estradiol and Norethindrone (Oral Contraceptives): MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601050.html"
+  }
+ },
+ "orlistat": {
+  "https://medlineplus.gov/druginfo/meds/a601244.html": {
+   "code": 200,
+   "title": "Orlistat: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601244.html"
+  }
+ },
+ "bismuth-subsalicylate": {
+  "https://medlineplus.gov/druginfo/meds/a607040.html": {
+   "code": 200,
+   "title": "Bismuth Subsalicylate: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a607040.html"
+  }
+ },
+ "metformin-hydrochloride-plus-pioglitazone": {
+  "https://medlineplus.gov/druginfo/meds/a696005.html": {
+   "code": 200,
+   "title": "Metformin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a696005.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a699016.html": {
+   "code": 200,
+   "title": "Pioglitazone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a699016.html"
+  }
+ },
+ "ulipristal-acetate": {
+  "https://www.medicines.org.uk/emc/product/6739/pil": {
+   "code": 404,
+   "title": "Not found",
+   "final": "https://www.medicines.org.uk/emc/product/6739/pil"
+  }
+ },
+ "pirfenidone": {
+  "https://medlineplus.gov/druginfo/meds/a615011.html": {
+   "code": 200,
+   "title": "Secukinumab Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a615011.html"
+  }
+ },
+ "ranolazine": {
+  "https://medlineplus.gov/druginfo/meds/a606015.html": {
+   "code": 200,
+   "title": "Ranolazine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a606015.html"
+  }
+ },
+ "dantrolene-sodium": {
+  "https://medlineplus.gov/druginfo/meds/a682576.html": {
+   "code": 200,
+   "title": "Dantrolene: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682576.html"
+  }
+ },
+ "azilsartan-medoxomil": {
+  "https://medlineplus.gov/druginfo/meds/a611028.html": {
+   "code": 200,
+   "title": "Azilsartan: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a611028.html"
+  }
+ },
+ "ipratropium-bromide": {
+  "https://medlineplus.gov/druginfo/meds/a695021.html": {
+   "code": 200,
+   "title": "Ipratropium Oral Inhalation: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a695021.html"
+  }
+ },
+ "erlotinib": {
+  "https://medlineplus.gov/druginfo/meds/a605008.html": {
+   "code": 200,
+   "title": "Erlotinib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605008.html"
+  }
+ },
+ "upadacitinib": {
+  "https://medlineplus.gov/druginfo/meds/a619051.html": {
+   "code": 200,
+   "title": "Upadacitinib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a619051.html"
+  }
+ },
+ "diltiazem-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a684027.html": {
+   "code": 200,
+   "title": "Diltiazem: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a684027.html"
+  }
+ },
+ "levocarnitine": {
+  "https://medlineplus.gov/druginfo/meds/a603026.html": {
+   "code": 200,
+   "title": "Lidocaine Transdermal Patch: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a603026.html"
+  },
+  "https://ods.od.nih.gov/factsheets/Carnitine-Consumer/": {
+   "code": 200,
+   "title": "Carnitine - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Carnitine-Consumer/"
+  }
+ },
+ "piperacillin-plus-tazobactam": {
+  "https://medlineplus.gov/druginfo/meds/a694003.html": {
+   "code": 200,
+   "title": "Piperacillin and Tazobactam Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a694003.html"
+  }
+ },
+ "zolmitriptan": {
+  "https://medlineplus.gov/druginfo/meds/a601129.html": {
+   "code": 200,
+   "title": "Zolmitriptan: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601129.html"
+  }
+ },
+ "indapamide": {
+  "https://medlineplus.gov/druginfo/meds/a684062.html": {
+   "code": 200,
+   "title": "Indapamide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a684062.html"
+  },
+  "https://www.nhs.uk/medicines/indapamide/": {
+   "code": 200,
+   "title": "Indapamide: a medicine to treat high blood pressure - NHS",
+   "final": "https://www.nhs.uk/medicines/indapamide/"
+  }
+ },
+ "ofloxacin": {
+  "https://medlineplus.gov/druginfo/meds/a691005.html": {
+   "code": 200,
+   "title": "Ofloxacin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a691005.html"
+  }
+ },
+ "omega-3-fatty-acids": {
+  "https://medlineplus.gov/druginfo/meds/a605032.html": {
+   "code": 200,
+   "title": "Sodium Oxybate: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605032.html"
+  },
+  "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/": {
+   "code": 200,
+   "title": "Omega-3 Fatty Acids - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/"
+  }
+ },
+ "prasugrel": {
+  "https://medlineplus.gov/druginfo/meds/a609027.html": {
+   "code": 200,
+   "title": "Prasugrel: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a609027.html"
+  }
+ },
+ "osimertinib": {
+  "https://medlineplus.gov/druginfo/meds/a616005.html": {
+   "code": 200,
+   "title": "Osimertinib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a616005.html"
+  }
+ },
+ "diphenhydramine-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a682539.html": {
+   "code": 200,
+   "title": "Diphenhydramine: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682539.html"
+  }
+ },
+ "apixaban": {
+  "https://medlineplus.gov/druginfo/meds/a613032.html": {
+   "code": 200,
+   "title": "Apixaban: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a613032.html"
+  },
+  "https://www.nhs.uk/medicines/apixaban/": {
+   "code": 200,
+   "title": "Apixaban: medicine used to prevent blood clots - NHS",
+   "final": "https://www.nhs.uk/medicines/apixaban/"
+  }
+ },
+ "propranolol-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a682607.html": {
+   "code": 200,
+   "title": "Propranolol: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682607.html"
+  },
+  "https://www.nhs.uk/medicines/propranolol/": {
+   "code": 200,
+   "title": "Propranolol: medicine for heart problems, anxiety and migraine - NHS",
+   "final": "https://www.nhs.uk/medicines/propranolol/"
+  }
+ },
+ "valacyclovir": {
+  "https://medlineplus.gov/druginfo/meds/a695010.html": {
+   "code": 200,
+   "title": "Valacyclovir: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a695010.html"
+  },
+  "https://www.nhs.uk/medicines/valaciclovir/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/valaciclovir/"
+  }
+ },
+ "sorafenib": {
+  "https://medlineplus.gov/druginfo/meds/a607051.html": {
+   "code": 200,
+   "title": "Sorafenib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a607051.html"
+  }
+ },
+ "spironolactone": {
+  "https://medlineplus.gov/druginfo/meds/a682627.html": {
+   "code": 200,
+   "title": "Spironolactone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682627.html"
+  },
+  "https://www.nhs.uk/medicines/spironolactone/": {
+   "code": 200,
+   "title": "Spironolactone - NHS",
+   "final": "https://www.nhs.uk/medicines/spironolactone/"
+  }
+ },
+ "tenofovir-disoproxil-fumarate": {
+  "https://medlineplus.gov/druginfo/meds/a602018.html": {
+   "code": 200,
+   "title": "Tenofovir alafenamide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a602018.html"
+  }
+ },
+ "valsartan": {
+  "https://medlineplus.gov/druginfo/meds/a697015.html": {
+   "code": 200,
+   "title": "Valsartan: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a697015.html"
+  },
+  "https://www.nhs.uk/medicines/valsartan/": {
+   "code": 200,
+   "title": "Valsartan: a medicine for high blood pressure - NHS",
+   "final": "https://www.nhs.uk/medicines/valsartan/"
+  }
+ },
+ "cefdinir": {
+  "https://medlineplus.gov/druginfo/meds/a698001.html": {
+   "code": 200,
+   "title": "Cefdinir: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698001.html"
+  }
+ },
+ "aprepitant": {
+  "https://medlineplus.gov/druginfo/meds/a604003.html": {
+   "code": 200,
+   "title": "Aprepitant: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604003.html"
+  }
+ },
+ "lurasidone-hydrochloride": {
+  "https://medlineplus.gov/druginfo/meds/a611016.html": {
+   "code": 200,
+   "title": "Lurasidone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a611016.html"
+  }
+ },
+ "evening-primrose-oil": {
+  "https://www.nccih.nih.gov/health/evening-primrose-oil": {
+   "code": 200,
+   "title": "Evening Primrose Oil: Usefulness and Safety | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/evening-primrose-oil"
+  }
+ },
+ "ginkgo-biloba": {
+  "https://www.nccih.nih.gov/health/ginkgo": {
+   "code": 200,
+   "title": "Ginkgo: Usefulness and Safety | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/ginkgo"
+  }
+ },
+ "coenzyme-q10-ubidecarenone": {
+  "https://www.nccih.nih.gov/health/coenzyme-q10": {
+   "code": 200,
+   "title": "Coenzyme Q10 | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/coenzyme-q10"
+  }
+ },
+ "probiotic-combination": {
+  "https://www.nccih.nih.gov/health/probiotics-what-you-need-to-know": {
+   "code": 200,
+   "title": "Probiotics: Usefulness and Safety | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
+  }
+ },
+ "chondroitin-plus-glucosamine": {
+  "https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis": {
+   "code": 200,
+   "title": "Glucosamine and Chondroitin for Osteoarthritis | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis-what-you-need-to-know"
+  }
+ },
+ "folic-acid": {
+  "https://ods.od.nih.gov/factsheets/Folate-Consumer/": {
+   "code": 200,
+   "title": "Folate - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Folate-Consumer/"
+  },
+  "https://www.nhs.uk/medicines/folic-acid/": {
+   "code": 200,
+   "title": "Folic acid: used to keep your baby healthy in pregnancy and to treat folate deficiency anaemia. - NHS",
+   "final": "https://www.nhs.uk/medicines/folic-acid/"
+  }
+ },
+ "mecobalamin": {
+  "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/": {
+   "code": 200,
+   "title": "Vitamin B12 - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/VitaminB12-Consumer/"
+  }
+ },
+ "cholecalciferol": {
+  "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/": {
+   "code": 200,
+   "title": "Vitamin D - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+  }
+ },
+ "saccharomyces-boulardii": {
+  "https://www.nccih.nih.gov/health/probiotics-what-you-need-to-know": {
+   "code": 200,
+   "title": "Probiotics: Usefulness and Safety | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/probiotics-usefulness-and-safety"
+  }
+ },
+ "silymarin-milk-thistle": {
+  "https://www.nccih.nih.gov/health/milk-thistle": {
+   "code": 200,
+   "title": "Milk Thistle: Usefulness and Safety | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/milk-thistle"
+  }
+ },
  "guide:sunscreen": {
   "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun": {
    "code": 200,
@@ -1422,20 +2703,8 @@
    "final": "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes"
   }
  },
- "guide:hair-oil": {
-  "https://www.aad.org/public/diseases/hair-loss/insider/shed": {
-   "code": 404,
-   "title": "404 Error",
-   "final": "https://www.aad.org/public/diseases/hair-loss/insider/shed"
-  }
- },
- "guide:hair-removal-shaving": {
-  "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/how-to-shave": {
-   "code": 404,
-   "title": "404 Error",
-   "final": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/how-to-shave"
-  }
- },
+ "guide:hair-oil": {},
+ "guide:hair-removal-shaving": {},
  "guide:deodorant": {},
  "guide:perfume-body-spray": {},
  "guide:oral-care": {
@@ -1445,13 +2714,7 @@
    "final": "https://www.cdc.gov/oral-health/prevention/about-fluoride.html"
   }
  },
- "guide:sanitary-pad": {
-  "https://www.fda.gov/medical-devices/products-and-medical-procedures/menstrual-tampons-and-pads": {
-   "code": 404,
-   "title": "Page Not Found | FDA",
-   "final": "https://www.fda.gov/medical-devices/products-and-medical-procedures/menstrual-tampons-and-pads"
-  }
- },
+ "guide:sanitary-pad": {},
  "guide:scrub-exfoliator": {
   "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home": {
    "code": 200,
