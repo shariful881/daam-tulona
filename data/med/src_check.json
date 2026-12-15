@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=a34cda31480d0f1e3d8de938d45837bb&nonce=40bca2756b2ed24c1060a01eed8c2e5e&code_challenge=5XtHQzONZ8RD9bpnskntK-MKcZCv1TqVh9PDEluMSEg&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=2e6a2b1f95e7199a918d3cfb378d7868&nonce=80e6206bcb1181d7098ef1a66380d70c&code_challenge=-ms0FanVTxKv_YZpwYb7wIzPKD6Cv1byrDujsfA4jxg&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -1375,6 +1375,115 @@
    "code": 200,
    "title": "Midazolam Injection: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a609014.html"
+  }
+ },
+ "guide:sunscreen": {
+  "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun": {
+   "code": 200,
+   "title": "Sunscreen: How to Help Protect Your Skin from the Sun | FDA",
+   "final": "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun"
+  },
+  "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen": {
+   "code": 200,
+   "title": "How to select a sunscreen",
+   "final": "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen"
+  }
+ },
+ "guide:lip-care": {},
+ "guide:lipstick": {},
+ "guide:nail-care": {},
+ "guide:face-wash": {
+  "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101": {
+   "code": 200,
+   "title": "Face washing 101",
+   "final": "https://www.aad.org/public/everyday-care/skin-care-basics/care/face-washing-101"
+  }
+ },
+ "guide:hand-wash-sanitizer": {
+  "https://www.cdc.gov/clean-hands/about/hand-sanitizer.html": {
+   "code": 200,
+   "title": "Hand Sanitizer Guidelines and Recommendations | Clean Hands | CDC",
+   "final": "https://www.cdc.gov/clean-hands/about/hand-sanitizer.html"
+  }
+ },
+ "guide:body-wash-soap": {},
+ "guide:shampoo": {
+  "https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/treat-dandruff": {
+   "code": 200,
+   "title": "How to treat dandruff",
+   "final": "https://www.aad.org/public/everyday-care/hair-scalp-care/scalp/treat-dandruff"
+  }
+ },
+ "guide:conditioner-hair-mask": {},
+ "guide:hair-color": {
+  "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes": {
+   "code": 200,
+   "title": "Hair Dyes | FDA",
+   "final": "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes"
+  }
+ },
+ "guide:hair-oil": {
+  "https://www.aad.org/public/diseases/hair-loss/insider/shed": {
+   "code": 404,
+   "title": "404 Error",
+   "final": "https://www.aad.org/public/diseases/hair-loss/insider/shed"
+  }
+ },
+ "guide:hair-removal-shaving": {
+  "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/how-to-shave": {
+   "code": 404,
+   "title": "404 Error",
+   "final": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/how-to-shave"
+  }
+ },
+ "guide:deodorant": {},
+ "guide:perfume-body-spray": {},
+ "guide:oral-care": {
+  "https://www.cdc.gov/oral-health/prevention/about-fluoride.html": {
+   "code": 200,
+   "title": "About Fluoride | Oral Health | CDC",
+   "final": "https://www.cdc.gov/oral-health/prevention/about-fluoride.html"
+  }
+ },
+ "guide:sanitary-pad": {
+  "https://www.fda.gov/medical-devices/products-and-medical-procedures/menstrual-tampons-and-pads": {
+   "code": 404,
+   "title": "Page Not Found | FDA",
+   "final": "https://www.fda.gov/medical-devices/products-and-medical-procedures/menstrual-tampons-and-pads"
+  }
+ },
+ "guide:scrub-exfoliator": {
+  "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home": {
+   "code": 200,
+   "title": "How to safely exfoliate at home",
+   "final": "https://www.aad.org/public/everyday-care/skin-care-secrets/routine/safely-exfoliate-at-home"
+  }
+ },
+ "guide:toner": {},
+ "guide:face-mask": {},
+ "guide:serum": {},
+ "guide:foundation-face-makeup": {},
+ "guide:eye-makeup": {
+  "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety": {
+   "code": 200,
+   "title": "Eye Cosmetic Safety | FDA",
+   "final": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+  }
+ },
+ "guide:body-lotion": {
+  "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health": {
+   "code": 200,
+   "title": "Mercury",
+   "final": "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health"
+  }
+ },
+ "guide:skin-oil": {},
+ "guide:makeup-tools": {},
+ "guide:moisturizer": {
+  "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health": {
+   "code": 200,
+   "title": "Mercury",
+   "final": "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health"
   }
  }
 }
