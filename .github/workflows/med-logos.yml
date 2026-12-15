@@ -1,0 +1,34 @@
+name: med-logos
+# ওষুধ কোম্পানির লোগো (config/med_companies.json-এর যাচাই করা অফিসিয়াল ওয়েবসাইট থেকে)। একবারের কাজ, হাতে চালানো হয়।
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "--check (শুধু যেগুলো নেই/ভাঙা) বা ফাঁকা (সব নতুন করে)"
+        default: ""
+permissions:
+  contents: write
+  actions: write
+jobs:
+  logos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt pillow
+      - env:
+          M: ${{ github.event.inputs.mode }}
+        run: python -m tools.fetch_med_logos $M
+      - name: সেভ
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git config user.name "daam-tulona-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add web/static/medlogos
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "ওষুধ কোম্পানির লোগো"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
+          gh workflow run deploy-now.yml --ref main || true
