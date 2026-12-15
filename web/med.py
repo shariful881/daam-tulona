@@ -474,6 +474,11 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     date = meta.get("date") or ""
 
     ctx = dict(med_date=bn_date(date) if date else "", med_stores=STORES, med_path=PATH)
+    import os
+    _gd_f = root / "config/med_generics.json"
+    _gd_all = json.loads(_gd_f.read_text()).get("generics", {}) if _gd_f.exists() else {}
+    _drafts = os.environ.get("MED_SHOW_DRAFTS") == "1"  # শুধু ডেমো বিল্ডে খসড়া দেখানোর জন্য
+    gdesc = {g: d for g, d in _gd_all.items() if d.get("status") == "approved" or _drafts}
     home = (f"{PATH}", "ওষুধ ও স্বাস্থ্যপণ্য")
 
     def ldjson(o):
@@ -558,7 +563,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
-              more_co=more_co, rel_g=rel_g, intro=intro, sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
+              more_co=more_co, rel_g=rel_g, intro=intro, gd=gdesc.get(it["gslug"]) if it["cat"] == "Medicine" else None, sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
               title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
@@ -582,7 +587,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             if i["in"] and i["company"]:
                 cos_g[i["company"]].append(i)
         g_cos = sorted(((c, li[0]["co_slug"], len(li)) for c, li in cos_g.items()), key=lambda x: (-x[2], x[0].lower()))
-        write(f"{PATH}/generic/{g}", "med_list.html", **ctx, kind="generic", heading=f"{name} — সব ব্র্যান্ডের দাম",
+        write(f"{PATH}/generic/{g}", "med_list.html", **ctx, kind="generic", heading=f"{name} — সব ব্র্যান্ডের দাম", gd=gdesc.get(g),
               g_cos=g_cos, rel_g=related_gens(g), gname_cur=name,
               groups=gl, lead=(f"{name} জেনেরিকের {n_live}টি ব্র্যান্ড এখন স্টকে আছে, {len({i['company'] for i in l})}টি কোম্পানির। "
                                "একই শক্তি ও ধরনের ওষুধ পাশাপাশি সাজানো, প্রতি পিস/প্যাকের দাম কম থেকে বেশি। "

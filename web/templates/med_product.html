@@ -30,6 +30,8 @@
   </section>
 
   {% if intro %}<section class="card"><h2>{{ m.name }} — পরিচিতি</h2><p class="pintro" style="margin:0">{{ intro }}</p></section>{% endif %}
+  {% if gd %}<section class="card gdesc"><h2>{{ m.generic }} কী কাজে ব্যবহার হয়</h2>{% if gd.status != "approved" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায়</p>{% endif %}<p>{{ gd.uses }}</p><p>{{ gd.how }}</p>
+    <p style="margin:6px 0 0"><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/#about">পার্শ্বপ্রতিক্রিয়া, সতর্কতা ও সংরক্ষণ — বিস্তারিত পড়ুন ›</a></p></section>{% endif %}
   {% set tabs = [] %}
   {% if m.offers and m.offers | length > 1 %}{% set _ = tabs.append(("stores", "দোকানের দাম")) %}{% endif %}
   {% if same %}{% set _ = tabs.append(("alt", "বিকল্প ব্র্যান্ড · " ~ (same_n | bn))) %}{% endif %}

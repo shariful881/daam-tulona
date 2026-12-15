@@ -48,6 +48,20 @@
   {% endif %}
 
   {% if kind == "generic" %}
+  {% set gdname = heading.split(" — ")[0] %}
+  {% if gd %}
+  <section class="card gdesc" id="about">
+    <h2>{{ gdname }} সম্পর্কে</h2>
+    {% if gd.status != "approved" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায় (শুধু ডেমোতে দেখা যায়)</p>{% endif %}
+    <h3>কী কাজে ব্যবহার হয়</h3><p>{{ gd.uses }}</p>
+    <h3>কীভাবে কাজ করে</h3><p>{{ gd.how }}</p>
+    <h3>সাধারণ পার্শ্বপ্রতিক্রিয়া</h3><p>{{ gd.side }}</p>
+    <h3>সতর্কতা — যা আগে ডাক্তারকে জানাবেন</h3><p>{{ gd.caution }}</p>
+    {% if gd.storage %}<h3>সংরক্ষণ</h3><p>{{ gd.storage }}</p>{% endif %}
+    <p class="gwarn">⚕️ এখানে ডোজ বা চিকিৎসা-পরামর্শ দেওয়া হয়নি। কোন ওষুধ, কতটা, কতদিন — ডাক্তার ঠিক করবেন। ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ খাবেন না।</p>
+    <p class="gmeta">লিখেছে: দামতুলনা টিম{% if gd.reviewed_by %} · যাচাই করেছেন: {{ gd.reviewed_by }}{% endif %}{% if gd.reviewed_on %} · হালনাগাদ: {{ gd.reviewed_on | bn_date }}{% endif %}<br>সূত্র: {% for u in gd.sources %}<a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ "MedlinePlus (NIH)" if "medlineplus" in u else u.split('/')[2] | replace('www.', '') }}{% if gd.sources | length > 1 %} {{ loop.index | bn }}{% endif %}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+  </section>
+  {% endif %}
   {% for label, lst in groups %}
   <section class="card"><h2>{{ label }}</h2><div class="rows plist">{% for x in lst %}{% include "_med_row.html" %}{% endfor %}</div></section>
   {% endfor %}
