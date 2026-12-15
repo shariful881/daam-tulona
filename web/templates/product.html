@@ -94,6 +94,7 @@
   {% if feat_rows or feat_extra or warranty %}
   <section class="card o4">
     <h2>এক নজরে</h2>
+    {% if pc_intro %}<p class="pintro">{{ pc_intro }}</p>{% endif %}
     {% if feat_rows %}<dl class="kf">{% for k, v in feat_rows %}<div><dt>{{ k }}</dt><dd>{{ v }}</dd></div>{% endfor %}</dl>{% endif %}
     {% if feat_extra %}<ul class="feat">{% for f in feat_extra %}<li>{{ f }}</li>{% endfor %}</ul>{% endif %}
     <dl style="margin-top:8px">
@@ -185,22 +186,18 @@
     </div>
     {% set missing = store_rows | rejectattr("offer") | map(attribute="store") | list %}
     {% if missing %}
-    <h3 class="nfh"><span class="ic" aria-hidden="true">!</span>যেসব স্টোরে পাওয়া যায়নি <span class="sub">· {{ missing|length|bn }}টি</span></h3>
-    <div class="stores nf">
-    {% for s in missing %}
-      <div class="st none">
-        <span class="av{% if stores[s].logo %} logo{% endif %}{% if stores[s].logo_dark %} dark{% endif %}">{% if stores[s].logo %}<img src="{{ base }}/static/{{ stores[s].logo }}" alt="{{ stores[s].name }}" loading="lazy">{% else %}{{ stores[s].short }}{% endif %}</span>
-        <span class="nm">{{ stores[s].name }}</span>
-        <span class="nfl">পাওয়া যায়নি</span>
-      </div>
-    {% endfor %}
-    </div>
+    <p class="nfline"><span class="ic" aria-hidden="true">!</span>আরও {{ missing|length|bn }}টি দোকানে পাওয়া যায়নি <a href="{{ base }}/store/">সব দোকান ›</a></p>
     {% endif %}
     {% if best %}<p class="embtn"><button type="button" class="emb" data-c="{{ it.category }}" data-i="{{ it.id }}" data-n="{{ p.name }}"><span class="ei" aria-hidden="true">&lt;/&gt;</span><span class="et"><b>এই দাম আপনার সাইটে বসান</b><small>ব্লগ বা পেজে ফ্রি দামের উইজেট, নিজে থেকে আপডেট হয়</small></span><span class="eg">কোড নিন ›</span></button></p>{% endif %}
   </section>
   <div class="o2">{{ follow("product", "📉 " ~ cat.name_bn ~ "-এর দাম কমলেই জানুন", "দামতুলনা প্রতিদিন দোকানগুলোর দাম মিলিয়ে কোনটা কমল, কোনটা বাড়ল জানায়। ফেসবুক পেজ ফলো করে রাখুন।") }}</div>
   {% if pguide %}
-  <section class="card o2 pguide">
+  <section class="card o2 pguide{% if pguide.check %} pgcheck{% endif %}">
+    {% if pguide.check %}
+    <h2>এই {{ cat.name_bn }} আপনার জন্য ঠিক কিনা <span class="sub">· কেনার আগে মিলিয়ে নিন</span></h2>
+    <ul class="pcheck">{% for st, t in pguide.check %}<li class="pc-{{ st }}"><span class="pcx" aria-hidden="true">{{ {"ok": "✅", "warn": "⚠️", "info": "ℹ️"}[st] }}</span><span class="pct">{{ t }}</span></li>{% endfor %}</ul>
+    <p class="pgf">স্পেক বিক্রেতার তালিকা থেকে; কেনার আগে দোকানে মিলিয়ে নিন। <a href="{{ base }}/kivabe/">দামতুলনা কীভাবে ব্যবহার করবেন ›</a></p>
+    {% else %}
     <details>
       <summary><span class="pgi" aria-hidden="true">📋</span><span class="pgt">এই {{ cat.name_bn }} কেনার আগে {{ (pguide.own|length + pguide.tips|length)|bn }}টি জিনিস দেখুন</span></summary>
       <ol class="pgl">
@@ -209,14 +206,15 @@
       </ol>
       <p class="pgf"><a href="{{ base }}/kivabe/">দামতুলনা কীভাবে ব্যবহার করবেন ›</a></p>
     </details>
+    {% endif %}
   </section>
   {% endif %}
   {% set srows = [] %}{% for row in store_rows if row.offer %}{% set si = store_info.get(row.store, {}) %}{% if si.address or si.branches or si.delivery or si.emi or si.policy %}{% set _ = srows.append(row) %}{% endif %}{% endfor %}
   {% if srows %}
   <section class="card o2 sprof">
     <h2>স্টোর পরিচিতি <span class="sub">· কেনার আগে জেনে নিন</span></h2>
-    {% for row in srows %}{% set si = store_info.get(row.store, {}) %}
-    <details{% if loop.first %} open{% endif %}>
+    {% for row in srows[:1] %}{% set si = store_info.get(row.store, {}) %}
+    <details open>
       <summary><span class="av{% if stores[row.store].logo %} logo{% endif %}{% if stores[row.store].logo_dark %} dark{% endif %}">{% if stores[row.store].logo %}<img src="{{ base }}/static/{{ stores[row.store].logo }}" alt="" loading="lazy">{% else %}{{ stores[row.store].short }}{% endif %}</span><span class="spn2"><b>{{ stores[row.store].name }}</b>{% if si.hotline %}<small>{{ si.hotline }}</small>{% endif %}</span></summary>
       <dl class="kf">
         {% if si.address %}<div><dt>ঠিকানা</dt><dd>{{ si.address }}</dd></div>{% endif %}
@@ -228,6 +226,7 @@
       <a class="sprof-more" href="{{ base }}/store/{{ row.store }}/">{{ stores[row.store].name }}-এর পুরো প্রোফাইল ›</a>
     </details>
     {% endfor %}
+    {% if srows|length > 1 %}<p class="sprof-others">অন্য দোকান: {% for row in srows[1:] %}<a href="{{ base }}/store/{{ row.store }}/">{{ stores[row.store].name }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
   </section>
   {% endif %}
 

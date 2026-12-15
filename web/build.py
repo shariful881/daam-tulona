@@ -21,6 +21,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 from scraper.details_generic import normalize_specs
 from web.keyspecs import key_specs, schema as spec_schema
 from web import insights as INS
+from web import pagecopy as PC
 from web.facets import facets_for, facet_defs
 from web.automatch import auto_merges
 from web import market
@@ -1531,6 +1532,7 @@ def main():
 
     _pg = ROOT / "config/buying_guides.json"
     PGUIDES = json.loads(_pg.read_text()).get("guides", {}) if _pg.exists() else {}
+    used_descs = set()
     for pid, it in items.items():
         p, leaf, grp, so = products[pid], leaves[it["category"]], group_of[it["category"]], offers[pid]
         if it["state"] == "gone":  # টানা ৯০ দিন কোথাও নেই: পাতা সরানো হয় (রিডাইরেক্ট পাতা নয়)
@@ -1628,6 +1630,13 @@ def main():
                       + (f"; শেষবার {bn_date(it['last_live'])} তারিখে {taka(it['last_price'])} দামে পাওয়া গিয়েছিল।" if it["last_live"] and it["last_price"] else "।"))
         if warranty:
             answer += f" ওয়ারেন্টি: {warranty}।"
+        # নিজস্ব লেখা (মালিকের প্যাকেজ ১, ১৫ ডিসেম্বর ২০২৬): পরিচিতি, চেকলিস্ট, বাড়তি প্রশ্নোত্তর, মেটা ডেসক্রিপশন
+        _live_rows = [r_ for r_ in rows if r_["offer"] and r_["offer"].get("in_stock") and r_["ptype"]]
+        _official = ("official" if any(r_["ptype"] == "official" for r_ in _live_rows) else "unofficial" if _live_rows else None)
+        pc_intro, pc_check, pc_faq, pc_key = PC.make(PC.KIND.get(it["category"]), pid, p["name"], it["brand"], feat_rows,
+                                                      leaf["name_bn"], {"official": _official})
+        _hf = PC.history_faq(p["name"], changes, today) if best else None
+        faq = faq + [x for x in pc_faq + ([_hf] if _hf else []) if x[0] not in {q for q, _ in faq}]
         page_url = f"{SITE_URL}/p/{pid}/" if SITE_URL else f"{BASE}/p/{pid}/"
         jsonld = {"@context": "https://schema.org", "@type": "Product", "name": p["name"], "url": page_url, "sku": pid,
                   "description": answer, "category": leaf["name_en"]}
@@ -1689,18 +1698,27 @@ def main():
                 n_ += 1
         used_titles[_title] = short_name(p["name"])
         _desc = ((tpl(SEO["desc_product"], **_pv) if SEO.get("desc_product") else "") or
+                 (PC.meta_desc(pid, p["name"], [o["price"] for o in priced] if priced and not best.get("stale") else [best["price"]],
+                               stores[best["store"]]["name"], _low30, pc_key, warranty, leaf["name_bn"], stale=bool(best.get("stale")))
+                  if best else "") or
                  ((f"{p['name']}: " + ", ".join(ins_meta) + "।" if ins_meta else
                    f"{p['name']} এর দাম বিভিন্ন স্টোরে মিলিয়ে দেখুন।" + (f" আজকের সর্বনিম্ন দাম {taka(best['price'])}।" if best else ""))
                   + (f" {warranty}।" if warranty else "")))
+        if _desc in used_descs:  # একই বিবরণ দুই পাতায় নয়: পুরো নাম দিয়ে আলাদা করা
+            _desc = PC.meta_desc(pid, p["name"] + " ", [], "", None, [], None, leaf["name_bn"]) if not best else \
+                (fit_name(short_name(p["name"]), 90) + " — " + _desc.split("। ", 1)[-1])[:158]
+        used_descs.add(_desc)
         if it["listed"]:
             seo_titles[pid] = _title
         # কেনার আগে যা দেখবেন: শুধু ক্যাটাগরির টিপস। ওয়ারেন্টি, রিটার্ন নীতি, দামের পার্থক্য পাতায় আগেই আছে, তাই এখানে আবার নয়
         _tips = ((PGUIDES.get(it["category"]) or {}).get("tips") or [])[:5]
         pguide = {"own": [], "tips": _tips} if _tips else None
+        if pc_check:  # বাইয়িং গাইড এই প্রোডাক্টের স্পেক ধরে মিলিয়ে (✅/⚠️/ℹ️), একই টিপসের বদলে
+            pguide = {"check": pc_check, "own": [], "tips": []}
         out = DIST / f"p/{pid}/index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
         out.write_text(slim_html(product_tpl.render(pguide=pguide,
-            **common, p=p, it=it, cat=leaf, group=grp, det=det, warranty=warranty, spec_sections=spec_sections, spec_credit=spec_credit, feat_rows=feat_rows, feat_extra=feat_extra,
+            **common, p=p, it=it, cat=leaf, group=grp, det=det, warranty=warranty, spec_sections=spec_sections, spec_credit=spec_credit, feat_rows=[(PC.LABEL_BN.get(k_, k_), v_) for k_, v_ in feat_rows], feat_extra=feat_extra, pc_intro=pc_intro,
             best=best, saving=it["saving"], worst=it.get("worst"), live_count=it["live_count"], store_rows=rows, alts=alts,
             binfo=BR.info.get(it["bslug"], {}) if it["bslug"] else {}, bcount=bcount_all.get(it["bslug"], 0),
             gallery=[{"u": u, "big": big_image(u), "s": sid, "n": stores[sid]["name"], "h": (so.get(sid) or {}).get("url") or stores[sid]["home"]}

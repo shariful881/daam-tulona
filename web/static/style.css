@@ -1263,3 +1263,19 @@ main.col>.foot,main.col>.footnav{order:99}
 
 .vbadge{margin-top:6px}.vbadge summary{display:inline-flex;align-items:center;gap:4px;cursor:pointer;list-style:none;font-size:.8rem;font-weight:600;color:var(--best);background:var(--best-soft);border:1px solid var(--best);border-radius:999px;padding:3px 10px}.vbadge summary::-webkit-details-marker{display:none}.vbadge p{font-size:.8rem;margin:6px 0 0;color:var(--muted)}.vtick{display:inline-grid;place-items:center;width:16px;height:16px;border-radius:50%;background:var(--best);color:#fff;font-size:.65rem;vertical-align:1px}
 .medhome .mchips{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 12px}.medhome .mchips a{min-height:34px;display:inline-flex;align-items:center;padding:0 12px;border:1px solid var(--line);border-radius:999px;font-size:.84rem;background:var(--bg)}.medhome .mbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
+
+.pintro{font-size:.92rem;line-height:1.65;margin:0 0 10px}
+.pcheck{list-style:none;margin:6px 0 0;padding:0;display:grid;gap:8px}
+.pcheck li{display:flex;gap:8px;align-items:flex-start;font-size:.9rem;line-height:1.55;padding:8px 10px;border-radius:10px;background:var(--bg);border:1px solid var(--line)}
+.pcheck .pcx{flex:0 0 auto;line-height:1.4}
+.pcheck .pc-ok{border-color:var(--best);background:var(--best-soft)}
+.pcheck .pc-warn{border-color:var(--warn);background:var(--warn-soft)}
+.nfline{display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin:10px 0 0}
+.nfline a{margin-left:auto;text-decoration:underline}
+.sprof-others{font-size:.84rem;margin:8px 0 0;color:var(--muted)}
+.sprof-others a{text-decoration:underline}
+.nfline .ic{flex:0 0 18px;height:18px;border-radius:50%;background:var(--warn);color:#fff;display:grid;place-items:center;font-size:.68rem;font-weight:700}
+.pguide.pgcheck{padding:16px}
+.pgcheck h2{margin:0 0 4px}
+.pcheck .pct{flex:1 1 auto;min-width:0}
+.pgcheck .pgf{font-size:.8rem;color:var(--muted);margin:10px 0 0}
