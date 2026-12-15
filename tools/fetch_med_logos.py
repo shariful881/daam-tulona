@@ -30,6 +30,31 @@ def wiki_name(name):
     return re.sub(r"^The\s+", "", n)
 
 
+def verified_home(inf):
+    """config/med_company_sites.json-এর সম্ভাব্য সাইটগুলো খুলে দেখে: পাতার title/og:site_name-এ কোম্পানির key থাকলে সেটাই।"""
+    from bs4 import BeautifulSoup
+    for u in inf.get("try", []):
+        try:
+            html = fetch(u.rstrip("/") + "/", 2, cache=False)
+        except Exception as e:
+            print(f"   {u} খোলেনি ({type(e).__name__})", flush=True)
+            continue
+        soup = BeautifulSoup(html, "html.parser")
+        bits = [soup.title.get_text(" ") if soup.title else ""]
+        for prop in ("og:site_name", "og:title", "application-name"):
+            m = soup.find("meta", attrs={"property": prop}) or soup.find("meta", attrs={"name": prop})
+            if m and m.get("content"):
+                bits.append(m["content"])
+        head = " ".join(bits).lower()
+        if re.search(r"for sale|parked|domain name|coming soon|godaddy|hostinger|index of /", head):
+            print(f"   {u} পার্ক/খালি ডোমেইন: {head[:80]!r}", flush=True)
+            continue
+        if any(k in head for k in inf.get("key", [])):
+            return u, html
+        print(f"   {u} নাম মেলেনি: {head[:80]!r}", flush=True)
+    return None, ""
+
+
 def main(argv):
     check = "--check" in argv
     fb.OUT = OUT  # ব্র্যান্ড-লোগোর ফাংশনগুলো এই ফোল্ডারে সেভ করবে
@@ -59,6 +84,39 @@ def main(argv):
             meta.pop(name, None)
             miss += 1
         print(f"{s:20} লোগো: {logo or '—'} {src or ''}", flush=True)
+    # ২) বাকি কোম্পানি: সম্ভাব্য সাইট খুলে নাম মিলিয়ে (ব্যাজ দেয় না, শুধু লোগো)
+    sites = json.loads((ROOT / "config/med_company_sites.json").read_text()).get("sites", {})
+    rep = {}
+    for name, inf in sites.items():
+        if not inf.get("try"):
+            continue
+        s = slug(name)
+        if meta.get(name) and fb.check_file(s, meta[name])[0]:
+            rep[name] = "আগেই আছে"
+            continue
+        home, html = verified_home(inf)
+        fb.WIKI_TITLE[s] = inf.get("wiki") or wiki_name(name)
+        logo, src = (None, None)
+        if home or inf.get("wiki"):
+            logo, src = fb.find_logo(s, {"website": home or "", "name": inf.get("wiki") or wiki_name(name)}, html)
+        if logo:
+            meta[name] = logo
+            ok += 1
+            rep[name] = f"পাওয়া গেছে ({src}, {home or 'উইকি'})"
+        else:
+            meta.pop(name, None)
+            miss += 1
+            rep[name] = "অফিসিয়াল সাইট মেলেনি" if not home else f"সাইট মিলেছে ({home}) কিন্তু ব্যবহারযোগ্য লোগো নেই"
+        print(f"{s:20} {rep[name]}", flush=True)
+    # একই কোম্পানির অন্য বানান → একই লোগো
+    for name, inf in sites.items():
+        for a in inf.get("alias", []):
+            if meta.get(name):
+                meta[a] = meta[name]
+            else:
+                meta.pop(a, None)
+    rf = ROOT / "data/med/logo_report.json"
+    rf.write_text(json.dumps(rep, ensure_ascii=False, indent=1))
     mf.write_text(json.dumps(meta, ensure_ascii=False, indent=1))
     print(f"লোগো পাওয়া গেছে {ok} | পাওয়া যায়নি {miss}")
 
