@@ -1,0 +1,145 @@
+{
+ "https://www.globalbrand.com.bd/laptop": {
+  "n": 40,
+  "priced": 21,
+  "matched": 0,
+  "err": null,
+  "sec": 10,
+  "sample": [
+   "Lenovo IdeaPad Slim 3 15IWC11 (83RR019SSK) Intel Core 5 320 8GB RAM 512GB SSD 15.3-inch WUXGA IPS Laptop",
+   "ASUS ProArt P16 H7607BA-SE276X NVIDIA RTX Spark N1X 48GB RAM 1TB SSD 16-inch 4K Tandem OLED Touchscreen Laptop",
+   "ASUS Vivobook 16 D1652DA-MB001W AMD Ryzen 5 3501U 8GB RAM 256GB SSD 16-inch WUXGA IPS Laptop"
+  ]
+ },
+ "https://www.globalbrand.com.bd/desktop": {
+  "n": 40,
+  "priced": 20,
+  "matched": 1,
+  "err": null,
+  "sec": 14,
+  "sample": [
+   "ASUS ROG NUC (2026) Intel Core Ultra 9 290HX Plus 32GB RAM 1TB SSD RTX 5070Ti Portable Mini PC",
+   "ASUS NUC 15 Pro Intel Core i3-1315U 8GB RAM 512GB SSD Mini PC",
+   "ASUS ExpertCenter AiO P440VA-BPC2730 Intel Core 7 240H 16GB DDR5 512GB SSD 23.8-inch All-in-one PC"
+  ]
+ },
+ "https://www.globalbrand.com.bd/monitor": {
+  "n": 40,
+  "priced": 27,
+  "matched": 30,
+  "err": null,
+  "sec": 14,
+  "sample": [
+   "ASUS VY279HG2 27-inch FHD 144Hz 1ms IPS Eye Care Gaming Monitor",
+   "ASUS VA329QG3 31.5\" FHD 180Hz 1ms Eye Care Monitor",
+   "ASUS ZenScreen MB16AHVE 16-inch FHD IPS Type-C Portable Monitor"
+  ]
+ },
+ "https://www.globalbrand.com.bd/components": {
+  "n": 40,
+  "priced": 37,
+  "matched": 12,
+  "err": null,
+  "sec": 14,
+  "sample": [
+   "Toshiba MG11 Series 20TB 3.5-Inch SATA 6Gb/s 7200 RPM Enterprise Hard Drive-(MG11ACA20TE)",
+   "NZXT N7 Z890 Wi-Fi 6E ATX Gaming Motherboard - White with Full Cover",
+   "NZXT N7 Z890 Wi-Fi 6E ATX Gaming Motherboard - Black with Full Cover"
+  ]
+ },
+ "https://www.globalbrand.com.bd/accessories": {
+  "n": 40,
+  "priced": 38,
+  "matched": 12,
+  "err": null,
+  "sec": 14,
+  "sample": [
+   "ADATA 128GB UC310 ECO White USB 3.2 Pen Drive",
+   "UGREEN CM619 (40201EU) 1×2 HDMI 4K Splitter",
+   "UGREEN HD178 (45508) 4K HDMI Fiber Optic Cable Male to Male 40m - Aluminum Shell"
+  ]
+ },
+ "https://www.globalbrand.com.bd/gadgets": {
+  "n": 40,
+  "priced": 40,
+  "matched": 16,
+  "err": null,
+  "sec": 14,
+  "sample": [
+   "A4tech BIOSONG B7 AI Wireless Earbuds",
+   "Weofly Spirit 3 Bluetooth Calling Smartwatch",
+   "Weofly Active 3 Bluetooth Calling Smartwatch"
+  ]
+ },
+ "https://www.globalbrand.com.bd/gaming": {
+  "n": 40,
+  "priced": 37,
+  "matched": 15,
+  "err": null,
+  "sec": 14,
+  "sample": [
+   "NZXT N7 Z890 Wi-Fi 6E ATX Gaming Motherboard - White with Full Cover",
+   "NZXT N7 Z890 Wi-Fi 6E ATX Gaming Motherboard - Black with Full Cover",
+   "ASUS TUF Gaming 1200W 80 Plus Platinum Fully Modular Power Supply"
+  ]
+ },
+ "https://www.globalbrand.com.bd/networking": {
+  "n": 40,
+  "priced": 27,
+  "matched": 17,
+  "err": null,
+  "sec": 13,
+  "sample": [
+   "1U Universal PDU 10 Port – 13AMP",
+   "CUDY BU530 - Bluetooth 5.3 Nano USB Adapter",
+   "CUDY C200P - 2-IN-1 Gigabit VPN Router / AP Controller with 4 PoE+ Ports"
+  ]
+ },
+ "https://www.globalbrand.com.bd/office-equipment": {
+  "n": 40,
+  "priced": 11,
+  "matched": 13,
+  "err": null,
+  "sec": 13,
+  "sample": [
+   "Newline TT-9826QELT 98-inch 4K 120Hz Education Interactive Flat Panel",
+   "Newline TT-8626QELT 86-inch 4K 120Hz Education Interactive Flat Panel",
+   "Newline TT-7526QELT 75-inch 4K 120Hz Education Interactive Flat Panel"
+  ]
+ },
+ "https://www.globalbrand.com.bd/printers": {
+  "n": 40,
+  "priced": 20,
+  "matched": 34,
+  "err": null,
+  "sec": 14,
+  "sample": [
+   "Brother DK-22210 (29mm x 30m) Continuous Label Roll for QL-700",
+   "Brother MFC-L8730CDW Multifunction Color Laser Printer",
+   "Brother DCP-L8630CDW Multifunction Color Laser Printer"
+  ]
+ },
+ "https://www.globalbrand.com.bd/server-and-storage": {
+  "n": 40,
+  "priced": 2,
+  "matched": 15,
+  "err": null,
+  "sec": 13,
+  "sample": [
+   "ASUS ProArt GR1X Mini PC Blackwell Superchip Compact Desktop AI Workstation",
+   "UGREEN NASync DXP6800 Pro (25897B) 160TB NAS Storage",
+   "UGREEN NASync DXP2800 (25227) 76TB 2-Bay NAS Storage"
+  ]
+ },
+ "https://www.globalbrand.com.bd/tv": {
+  "n": 2,
+  "priced": 2,
+  "matched": 0,
+  "err": null,
+  "sec": 6,
+  "sample": [
+   "Realview L43D01 43-inch QLED 4K Google TV",
+   "Realview L32D01 32-inch LED Android TV"
+  ]
+ }
+}
