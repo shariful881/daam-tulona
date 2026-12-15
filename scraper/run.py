@@ -49,7 +49,7 @@ def main() -> int:
         if not store["enabled"]:
             health["errors"].append(store.get("disabled_reason", "বন্ধ"))
             return
-        module = importlib.import_module(f"scraper.stores.{store_id}")
+        module = importlib.import_module(f"scraper.stores.{store.get('module', store_id)}")  # "module": "feed" = সাধারণ Shopify/WooCommerce রিডার
         t0 = time.time()
         if store.get("match_pages"):  # শুধু-মিল দোকান: বড় ক্যাটাগরি পাতাগুলো, ক্যাটাগরি "_any" (matcher মিলিয়ে বসায়)
             for url in store["match_pages"]:

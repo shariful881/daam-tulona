@@ -1,0 +1,273 @@
+{
+ "_নোট": "সাধারণ ফিড রিডারে (module: feed) তৈরি দোকানের কনফিগ, এখনো চালু নয়। ১৫ ডিসেম্বর ২০২৬-এর পরীক্ষায় এদের প্রোডাক্ট আমাদের কোনো প্রোডাক্টের সাথে মেলেনি (প্রসাধনী, জুতা, পোশাক, সাধারণ পণ্য)। নতুন ক্যাটাগরি চালু হলে কনফিগটা config/stores.json-এ সরালেই দাম উঠবে।",
+ "stores": {
+  "ohsogo": {
+   "name": "OHSOGO",
+   "short": "O",
+   "home": "https://ohsogo.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://ohsogo.com/products.json"
+   ],
+   "platform": "Shopify"
+  },
+  "ragen": {
+   "name": "Ragen",
+   "short": "R",
+   "home": "https://ragenbd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://ragenbd.com/products.json"
+   ],
+   "platform": "Shopify"
+  },
+  "sneakerzone": {
+   "name": "Sneaker Zone",
+   "short": "SZ",
+   "home": "https://sneakerzonebd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://sneakerzonebd.com/products.json"
+   ],
+   "platform": "Shopify"
+  },
+  "splayd": {
+   "name": "Splayd",
+   "short": "S",
+   "home": "https://splayd.com.bd",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://splayd.com.bd/products.json"
+   ],
+   "platform": "Shopify"
+  },
+  "skincareshop": {
+   "name": "Skincare Shop",
+   "short": "SS",
+   "home": "https://skincareshop.com.bd",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://skincareshop.com.bd/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "ukdirectbd": {
+   "name": "UK Direct BD",
+   "short": "UD",
+   "home": "https://ukdirectbd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://ukdirectbd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce",
+   "problem": "ফিড কাজ করে না (404) — আলাদা রিডার লাগবে"
+  },
+  "glowella": {
+   "name": "Glowella",
+   "short": "G",
+   "home": "https://glowellabd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://glowellabd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "colorworld": {
+   "name": "Color World",
+   "short": "CW",
+   "home": "https://colorworld.com.bd",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://colorworld.com.bd/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "alzak": {
+   "name": "ALZAK",
+   "short": "A",
+   "home": "https://alzakbd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://alzakbd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "cosmeticscorner": {
+   "name": "Cosmetics Corner",
+   "short": "CC",
+   "home": "https://cosmeticscorner.com.bd",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://cosmeticscorner.com.bd/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "kcarebd": {
+   "name": "Korean Care BD",
+   "short": "KC",
+   "home": "https://kcarebd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://kcarebd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "skinrevive": {
+   "name": "Skin Revive BD",
+   "short": "SR",
+   "home": "https://skinrevivebd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://skinrevivebd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "efamas": {
+   "name": "eFamas",
+   "short": "E",
+   "home": "https://efamas.com.bd",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://efamas.com.bd/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "koreanskincare": {
+   "name": "Korean Skincare BD",
+   "short": "KS",
+   "home": "https://koreanskincarebd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://koreanskincarebd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "dob": {
+   "name": "DOB Skateshop",
+   "short": "DS",
+   "home": "https://dob.com.bd",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://dob.com.bd/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "indianmart": {
+   "name": "IndianMartBD",
+   "short": "I",
+   "home": "https://indianmartbd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://indianmartbd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "shavershop": {
+   "name": "Shaver Shop",
+   "short": "SS",
+   "home": "https://shavershop.com.bd",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://shavershop.com.bd/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce",
+   "problem": "ফিড কাজ করে না (JSON আসে না) — আলাদা রিডার লাগবে"
+  },
+  "hashh": {
+   "name": "Hashh Sneaker",
+   "short": "HS",
+   "home": "https://hashh.store",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://hashh.store/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  },
+  "threes": {
+   "name": "Three's",
+   "short": "T",
+   "home": "https://threesbd.com",
+   "enabled": true,
+   "delay": 3,
+   "match_only": true,
+   "module": "feed",
+   "max_pages": 80,
+   "match_pages": [
+    "https://threesbd.com/wp-json/wc/store/v1/products"
+   ],
+   "platform": "WooCommerce"
+  }
+ }
+}
