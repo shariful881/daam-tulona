@@ -8,7 +8,7 @@
         {% if m.img %}<a class="credit" href="{{ m.url }}" target="_blank" rel="nofollow noopener">ছবি: {{ med_stores[m.store].name }}</a>{% endif %}
       </div>
       <div style="min-width:0">
-        <div class="brand">{{ m.company }}</div>
+        <div class="brand">{% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}</a>{% else %}{{ m.company }}{% endif %}</div>
         <h1>{{ m.name }}</h1>
         <div class="tags">{% if m.form %}<span class="tag">{{ m.form }}</span>{% endif %}{% if m.strength %}<span class="tag">{{ m.strength }}</span>{% endif %}{% if m.pack %}<span class="tag">{{ m.pack }}</span>{% endif %}{% if m.rx %}<span class="tag warr">প্রেসক্রিপশন লাগে</span>{% endif %}</div>
       </div>
@@ -30,7 +30,7 @@
       {% if m.generic %}<div><dt>জেনেরিক</dt><dd>{% if m.gslug %}<a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ m.generic }}</a>{% else %}{{ m.generic }}{% endif %}</dd></div>{% endif %}
       {% if m.strength %}<div><dt>শক্তি</dt><dd>{{ m.strength }}</dd></div>{% endif %}
       {% if m.form %}<div><dt>ধরন</dt><dd>{{ m.form }}</dd></div>{% endif %}
-      {% if m.company %}<div><dt>কোম্পানি</dt><dd>{{ m.company }}</dd></div>{% endif %}
+      {% if m.company %}<div><dt>কোম্পানি</dt><dd>{% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}</a>{% else %}{{ m.company }}{% endif %}</dd></div>{% endif %}
       {% if m.pack %}<div><dt>প্যাক</dt><dd>{{ m.pack }}</dd></div>{% endif %}
       {% if m.mrp %}<div><dt>MRP</dt><dd>{{ m.mrp | taka2 }}</dd></div>{% endif %}
       <div><dt>ক্যাটাগরি</dt><dd>{{ m.path | join(" › ") }}</dd></div>

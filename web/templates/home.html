@@ -117,6 +117,15 @@
     <div class="nscroll">{% for i in trending %}<a class="ncard" href="{{ base }}/p/{{ i.id }}/">{{ pimg(i, 64) }}<span class="nn">{{ i.name }}</span><span class="nw">{{ i.cat_name }} · {{ stores[i.best.store].name }}</span><b class="price">{{ i.best.price | taka }}</b></a>{% endfor %}</div>
   </section>
   {% endif %}
+  {% if med_home %}
+  <section class="card medhome"><h2>ওষুধের দাম <span class="sub">· একই ওষুধ, কম দামের ব্র্যান্ড</span></h2>
+    <p class="muted" style="margin:0;font-size:.9rem">{{ med_home.count | bn }}টি ওষুধ ও স্বাস্থ্যপণ্যের দাম, {{ med_home.generics | bn }}টি জেনেরিক, {{ med_home.companies | bn }}টি ওষুধ কোম্পানি।</p>
+    {% if med_home.ex %}<div class="rows plist" style="margin-top:8px">{% for a, b in med_home.ex %}<a class="row" href="{{ base }}/osudh/{{ a.slug }}/#same"><div style="min-width:0"><div class="n">{{ a.name }}</div><div class="w">একই ওষুধ: {{ b.name }} · {{ b.company }}</div></div><div><div class="p">{{ a.unit_price | taka2 }}/পিস</div><div class="d lo">{{ b.unit_price | taka2 }}/পিস</div></div></a>{% endfor %}</div>{% endif %}
+    <div class="mchips">{% for n, s, c in med_home.gens %}<a href="{{ base }}/osudh/generic/{{ s }}/">{{ n }}</a>{% endfor %}</div>
+    <div class="mbtns"><a class="btn sm" href="{{ base }}/osudh/">সব ওষুধ দেখুন ›</a><a class="btn sm" href="{{ base }}/osudh/company/">ওষুধ কোম্পানি ›</a></div>
+    <p class="muted" style="margin:10px 0 0;font-size:.78rem">ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ খাবেন না বা ব্র্যান্ড বদলাবেন না।</p>
+  </section>
+  {% endif %}
   <section class="card"><h2>নতুন যোগ হয়েছে <span class="sub">· আজ</span></h2>
     <div class="nscroll">{% for i in new_list %}<a class="ncard" href="{{ base }}/p/{{ i.id }}/">{{ pimg(i, 64) }}<span class="nn">{{ i.name }}</span><span class="nw">{{ i.cat_name }} · {{ stores[i.best.store].name }}</span><b class="price">{{ i.best.price | taka }}</b></a>{% endfor %}</div>
   </section>

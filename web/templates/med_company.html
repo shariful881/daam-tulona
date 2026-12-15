@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block content %}
+  <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a> › {% endfor %}{{ short }}</nav>
+  <section class="card">
+    <div class="bhead"><span class="blogo lg">{{ short[:2] | upper }}</span><div style="min-width:0">
+      <h1>{{ c.name }}</h1>
+      <p class="muted" style="margin:2px 0 0;font-size:.88rem">{{ kind }}{% if info.founded %} · প্রতিষ্ঠা {{ info.founded | bn_year }}{% endif %}</p>
+      {% if info.website_verified %}<details class="vbadge"><summary>✓ অফিসিয়াল ওয়েবসাইট যাচাই করা</summary><p>দামতুলনা নিশ্চিত হয়েছে যে নিচের ওয়েবসাইট{% if links | length > 1 %} ও সোশ্যাল মিডিয়া পেজ{% endif %} এই কোম্পানির নিজের। এটা কোম্পানির ওষুধের মান বা কার্যকারিতার সনদ নয়।</p></details>{% endif %}
+    </div></div>
+    {% if info.about %}<p class="babout">{{ info.about }}</p>{% else %}<p class="babout muted">{{ c.name }}-এর {{ stats.count | bn }}টি প্রোডাক্টের আজকের দাম আমাদের তালিকায় আছে{% if stats.gens %}, {{ stats.gens | bn }}টি জেনেরিকের{% endif %}।</p>{% endif %}
+    {% if links %}<div class="blinks">{% for k, label, u in links %}<a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ label }} ↗</a>{% endfor %}</div>{% endif %}
+    <div class="astats bst">
+      <div class="astat"><b>{{ stats.count | bn }}</b><span>প্রোডাক্ট স্টকে</span></div>
+      <div class="astat"><b>{{ stats.gens | bn }}</b><span>জেনেরিক</span></div>
+      <div class="astat"><b>{{ stats.min | taka2 }}</b><span>শুরুর দাম</span></div>
+      <div class="astat"><b>{{ stats.rx | bn }}</b><span>প্রেসক্রিপশনের ওষুধ</span></div>
+    </div>
+  </section>
+
+  {% if facts %}
+  <section class="card"><h2>কোম্পানির তথ্য</h2>
+    <dl>{% for k, v in facts %}<div><dt>{{ k }}</dt><dd>{% if k == "প্রতিষ্ঠা" %}{{ v | bn_year }}{% elif k == "হটলাইন" %}<a href="tel:{{ v }}">{{ v }}</a>{% else %}{{ v }}{% endif %}</dd></div>{% endfor %}</dl>
+    {% if info.sources %}<p class="muted" style="font-size:.78rem;margin:8px 0 0">তথ্যসূত্র: {% for u in info.sources %}<a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ u.split('/')[2] | replace('www.', '') }}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>{% endif %}
+  </section>
+  {% endif %}
+
+  {% if forms %}<section class="card"><h2>কী ধরনের প্রোডাক্ট</h2><div class="tags">{% for f, n in forms %}<span class="tag">{{ f }} · {{ n | bn }}টি</span>{% endfor %}</div></section>{% endif %}
+
+  {% if alt %}
+  <section class="card"><h2>{{ short }}-এর যেসব ওষুধের কম দামের বিকল্প আছে</h2>
+    <p class="muted" style="margin:0 0 8px;font-size:.9rem">একই জেনেরিক, শক্তি ও ধরনের অন্য কোম্পানির ব্র্যান্ড, প্রতি পিসে কম দামে। ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।</p>
+    <div class="rows plist">{% for x in alt %}<a class="row" href="{{ base }}/{{ med_path }}/{{ x.slug }}/#same"><div style="min-width:0"><div class="n">{{ x.name }}</div><div class="w">বিকল্প: {{ x.cheaper[0].name }} · {{ x.cheaper[0].company }}</div></div><div><div class="p">{{ x.unit_price | taka2 }}/পিস</div><div class="d lo">{{ x.cheaper[0].unit_price | taka2 }}/পিস</div></div></a>{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  <section class="card"><h2>{{ short }}-এর সব প্রোডাক্ট{% if pages > 1 %} <span class="sub">· পাতা {{ page | bn }}/{{ pages | bn }}</span>{% endif %}</h2>
+    <div class="rows plist">{% for x in plist %}{% include "_med_row.html" %}{% endfor %}</div>
+    {% if pages > 1 %}<nav class="pager" aria-label="পাতা">{% for n in range(1, pages + 1) %}{% if n == page %}<span>{{ n|bn }}</span>{% elif n <= 3 or n > pages - 2 or (n - page)|abs <= 1 %}<a href="{{ base }}/{{ pager_base }}{% if n > 1 %}{{ n }}/{% endif %}">{{ n|bn }}</a>{% elif n == 4 or n == pages - 2 %}<span style="background:none;border:0;color:var(--muted)">…</span>{% endif %}{% endfor %}</nav>{% endif %}
+  </section>
+  <section class="card"><p class="muted" style="margin:0;font-size:.85rem">⚕️ ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ খাবেন না বা ব্র্যান্ড বদলাবেন না। এখানে শুধু দাম আর কোম্পানির সাধারণ তথ্য দেওয়া হয়েছে।</p></section>
+{% endblock %}

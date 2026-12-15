@@ -1041,6 +1041,9 @@ def main():
 
     env = Environment(loader=FileSystemLoader(ROOT / "web/templates"), autoescape=select_autoescape(["html"]))
     env.filters["taka"] = taka
+    from web.med import taka2 as _taka2
+    env.filters["taka2"] = _taka2
+    env.filters["bn_year"] = lambda y: str(y).translate(BN_DIGITS)
     env.filters["bn"] = bn_num
     env.filters["bn_date"] = bn_date
     env.filters["galts"] = lambda g: json.dumps([[x["u"], x["n"], x["h"]] for x in g], ensure_ascii=False, separators=(",", ":"))
@@ -1935,7 +1938,9 @@ def main():
     save_stat = {"n": len(_sv), "med": _sv[len(_sv) // 2] if _sv else 0, "k1": sum(1 for x in _sv if x >= 1000)}
     _pop = json.loads((ROOT / "config/budget_pages.json").read_text()).get("popular", []) if (ROOT / "config/budget_pages.json").exists() else []
     budget_popular = [(c_, a_, f"{c_}-under-{a_}", leaves[c_]) for c_, a_ in _pop if (a_, f"{c_}-under-{a_}") in budget_links.get(c_, [])][:8]
-    write("", "home.html", bz_daily=BZ["daily"], save_stat=save_stat, budget_popular=budget_popular, pc_builds=pc_builds, groups=group_cards, **home_ctx, size_pages=size_pages, top_brands=brand_pages[:12], brand_total=len(brand_pages), deals=deals, drops=drops_top, total=len(listed_items), budget_hub=budget_hub,
+    from web import med as _medh
+    _medh_sum = _medh.home_summary(ROOT)
+    write("", "home.html", med_home=_medh_sum, bz_daily=BZ["daily"], save_stat=save_stat, budget_popular=budget_popular, pc_builds=pc_builds, groups=group_cards, **home_ctx, size_pages=size_pages, top_brands=brand_pages[:12], brand_total=len(brand_pages), deals=deals, drops=drops_top, total=len(listed_items), budget_hub=budget_hub,
           popular=[] if drops_top else sorted([i for i in vals if i["best"] and i["live_count"] > 2 and not i["sus"]],
                                              key=lambda i: (-i["live_count"], -i["best"]["price"]))[:10],
           multi=sum(1 for i in vals if i["live_count"] > 1),

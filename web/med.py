@@ -75,19 +75,33 @@ def prep(rows):
     return items
 
 
-def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
+COMPANY_MIN = 5  # এর কম স্টকে থাকা প্রোডাক্টের কোম্পানির পাতা হয় না (পাতলা পাতা এড়াতে)
+_CO_SUFFIX = re.compile(r"[\s,.]*\b(ltd|limited|plc|pvt|private|inc|co|company|bangladesh)\b\.?", re.I)
+_IDX = {}
+
+
+def co_slug(name):
+    return slugify(_CO_SUFFIX.sub(" ", name)) if name else ""
+
+
+def gkey(i):
+    return (i["strength"].lower().replace(" ", ""), i["form"].lower())
+
+
+def by_unit(l):
+    return sorted(l, key=lambda i: (not i["page"], i["unit_price"] if i["unit_price"] is not None else 1e12, i["name"]))
+
+
+def index(root):
+    """সব পাতার জন্য একবার: প্রোডাক্ট, জেনেরিক দল, কোম্পানি।"""
+    if root in _IDX:
+        return _IDX[root]
     rows, meta = load(root)
-    if not rows:
-        return [], []
-    env.filters["taka2"] = taka2
-    items = prep(rows)
-    date = meta.get("date") or ""
+    items = prep(rows) if rows else []
     for it in items:
         it["page"] = it["in"]
         it["cslug"], it["sslug"] = slugify(it["cat"]), slugify(it["sub"]) if it["sub"] else ""
         it["gslug"] = slugify(it["generic"]) if it["generic"] else ""
-    live = [i for i in items if i["page"]]
-    # জেনেরিক → (শক্তি+ধরন) দল
     gen = defaultdict(list)
     for it in items:
         if it["generic"]:
@@ -97,12 +111,79 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     for it in items:
         if it["gslug"] not in gen:
             it["gslug"] = ""
+    # সস্তা বিকল্প (একই জেনেরিক + শক্তি + ধরন, স্টকে আছে, প্রতি পিস/প্যাক কম দামে)
+    for g, l in gen.items():
+        grp = defaultdict(list)
+        for i in l:
+            grp[gkey(i)].append(i)
+        for v in grp.values():
+            v = by_unit(v)
+            # অস্বাভাবিক কম দাম (গ্রুপের মাঝারি দামের ৩০%-এর নিচে) সম্ভবত দোকানের ভুল তথ্য — "কম দামের বিকল্প" হিসেবে দেখানো হয় না
+            ups = sorted(x["unit_price"] for x in v if x["page"] and x["unit_price"])
+            med_up = ups[len(ups) // 2] if ups else None
+            for i in v:
+                i["odd"] = bool(med_up and i["unit_price"] and i["unit_price"] < 0.3 * med_up)
+            for i in v:
+                i["same"] = [x for x in v if x is not i]
+                i["cheaper"] = [x for x in i["same"] if x["page"] and not x["odd"] and x["unit_price"] is not None and i["unit_price"] is not None
+                                and x["unit_price"] < i["unit_price"] - 0.004]
+    for it in items:
+        it.setdefault("same", [])
+        it.setdefault("cheaper", [])
+    cfg_f = root / "config/med_companies.json"
+    prof = json.loads(cfg_f.read_text()).get("companies", {}) if cfg_f.exists() else {}
+    cos = defaultdict(list)
+    for it in items:
+        if it["page"] and it["company"]:
+            cos[it["company"]].append(it)
+    companies = {}
+    for name, l in cos.items():
+        if len(l) >= COMPANY_MIN:
+            companies[name] = {"name": name, "slug": co_slug(name), "items": l, "info": prof.get(name, {}),
+                               "pharma": sum(i["cat"] == "Medicine" for i in l) * 2 >= len(l)}
+    # একই slug দুই নামে হলে বেশি প্রোডাক্টেরটা থাকে
+    seen = {}
+    for c in sorted(companies.values(), key=lambda c: -len(c["items"])):
+        if c["slug"] in seen:
+            del companies[c["name"]]
+        else:
+            seen[c["slug"]] = c["name"]
+    for it in items:
+        it["co_slug"] = companies[it["company"]]["slug"] if it["company"] in companies else ""
+    _IDX[root] = dict(items=items, live=[i for i in items if i["page"]], gen=gen, gname=gname, companies=companies, meta=meta)
+    return _IDX[root]
 
-    def gkey(i):
-        return (i["strength"].lower().replace(" ", ""), i["form"].lower())
 
-    def by_unit(l):
-        return sorted(l, key=lambda i: (not i["page"], i["unit_price"] if i["unit_price"] is not None else 1e12, i["name"]))
+# হোম পেজের ছোট অংশ: বেশি ব্র্যান্ডের জেনেরিক আর পরিচিত ব্র্যান্ডের সস্তা বিকল্পের উদাহরণ
+HOME_BRANDS = ["napa-extend-tablet-665mg", "seclo-20-capsule-20mg", "sergel-20-capsule-20mg", "monas-10-tablet-10mg",
+               "maxpro-20-capsule-20mg", "fexo-120-tablet-120mg", "napa-tablet-500mg"]
+
+
+def home_summary(root):
+    ix = index(root)
+    if not ix["live"]:
+        return None
+    by = {i["slug"]: i for i in ix["live"]}
+    ex = []
+    for s in HOME_BRANDS:
+        i = by.get(s)
+        if i and i["cheaper"] and i["per"]:
+            ex.append((i, i["cheaper"][0]))
+        if len(ex) == 3:
+            break
+    gens = sorted(((ix["gname"][g], g, sum(x["page"] for x in l)) for g, l in ix["gen"].items()), key=lambda x: -x[2])[:10]
+    return {"count": len(ix["live"]), "gens": gens, "ex": ex, "companies": sum(c["pharma"] for c in ix["companies"].values()),
+            "generics": len(ix["gen"])}
+
+
+def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
+    ix = index(root)
+    if not ix["items"]:
+        return [], []
+    env.filters["taka2"] = taka2
+    env.filters["bn_year"] = lambda y: str(y).translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
+    items, live, gen, gname, companies, meta = ix["items"], ix["live"], ix["gen"], ix["gname"], ix["companies"], ix["meta"]
+    date = meta.get("date") or ""
 
     ctx = dict(med_date=bn_date(date) if date else "", med_stores=STORES, med_path=PATH)
     home = (f"{PATH}", "ওষুধ ও স্বাস্থ্যপণ্য")
@@ -112,11 +193,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
 
     # ---- প্রোডাক্ট পাতা
     for it in live:
-        same = []
-        if it["gslug"]:
-            same = by_unit([x for x in gen[it["gslug"]] if gkey(x) == gkey(it) and x["slug"] != it["slug"]])
-        cheaper = [x for x in same if x["page"] and x["unit_price"] is not None and it["unit_price"] is not None
-                   and x["unit_price"] < it["unit_price"] - 0.004]
+        same, cheaper = it["same"], it["cheaper"]
         crumbs = [("হোম", ""), (home[1], f"{PATH}/"), (CAT_BN.get(it["cat"], it["cat"]), f"{PATH}/c/{it['cslug']}/")]
         if it["sub"]:
             crumbs.append((it["sub"], f"{PATH}/c/{it['cslug']}/{it['sslug']}/"))
@@ -218,6 +295,53 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
           crumbs_l=[("হোম", "")], title="ওষুধের দাম বাংলাদেশে | জেনেরিক অনুযায়ী সব ব্র্যান্ডের দাম",
           description="বাংলাদেশে ওষুধ ও স্বাস্থ্যপণ্যের আজকের দাম, MRP আর ছাড়। একই জেনেরিকের সব ব্র্যান্ডের দাম পাশাপাশি দেখে কম দামেরটা বেছে নিন।",
           canonical=f"{SITE_URL}/{PATH}/", crumbs=crumbs_ld((home[1], f"{PATH}/")), noads=True)
+
+    # ---- কোম্পানির প্রোফাইল
+    SOC = [("website", "ওয়েবসাইট"), ("facebook", "ফেসবুক"), ("linkedin", "লিংকডইন"), ("youtube", "ইউটিউব"),
+           ("instagram", "ইনস্টাগ্রাম"), ("twitter", "এক্স (টুইটার)")]
+    co_rows = []
+    for c in sorted(companies.values(), key=lambda c: -len(c["items"])):
+        info, l = c["info"], sorted(c["items"], key=lambda i: i["name"].lower())
+        gens_c = sorted({i["gslug"] for i in l if i["gslug"]})
+        forms = Counter(i["form"] for i in l if i["form"]).most_common(8)
+        alt = sorted((i for i in l if i["cheaper"] and i["per"]),
+                     key=lambda i: -(i["unit_price"] - i["cheaper"][0]["unit_price"]) / i["unit_price"])[:8]
+        pmin = min((i["price"] for i in l if i["price"]), default=None)
+        pmax = max((i["price"] for i in l if i["price"]), default=None)
+        kind = "ওষুধ কোম্পানি" if c["pharma"] else "ব্র্যান্ড"
+        co_rows.append((c["name"], c["slug"], len(l), c["pharma"], bool(info.get("website_verified"))))
+        stats = {"count": len(l), "gens": len(gens_c), "rx": sum(i["rx"] for i in l), "min": pmin, "max": pmax}
+        facts = [(k, info[f]) for f, k in (("founded", "প্রতিষ্ঠা"), ("hq", "প্রধান কার্যালয়"), ("plants", "কারখানা"),
+                                           ("listed", "শেয়ারবাজার"), ("exports", "রপ্তানি"), ("approvals", "বিদেশি অনুমোদন"),
+                                           ("hotline", "হটলাইন")) if info.get(f)]
+        links = [(k, lab, info[k]) for k, lab in SOC if info.get(k)]
+        org = {"@context": "https://schema.org", "@type": "Organization", "name": c["name"],
+               "url": f"{SITE_URL}/{PATH}/company/{c['slug']}/"}
+        if info.get("founded"):
+            org["foundingDate"] = str(info["founded"])
+        if links:
+            org["sameAs"] = [u for _, _, u in links]
+        pages = max(1, -(-len(l) // PER_PAGE))
+        short = info.get("short") or c["name"]
+        for pg in range(1, pages + 1):
+            path = f"{PATH}/company/{c['slug']}" + (f"/{pg}" if pg > 1 else "")
+            write(path, "med_company.html", **ctx, c=c, info=info, kind=kind, stats=stats, facts=facts, links=links, forms=forms,
+                  alt=alt if pg == 1 else [], plist=l[(pg - 1) * PER_PAGE: pg * PER_PAGE], page=pg, pages=pages,
+                  pager_base=f"{PATH}/company/{c['slug']}/", short=short,
+                  crumbs_l=[("হোম", ""), (home[1], f"{PATH}/"), ("কোম্পানি", f"{PATH}/company/")],
+                  title=f"{c['name']} — {'ওষুধের দাম, পরিচিতি' if c['pharma'] else 'প্রোডাক্টের দাম'}" + (f" (পাতা {pg})" if pg > 1 else ""),
+                  description=(f"{c['name']}" + (f" ({info['founded']} সালে প্রতিষ্ঠিত)" if info.get("founded") else "") +
+                               f": {len(l)}টি {'ওষুধ ও পণ্যের' if c['pharma'] else 'প্রোডাক্টের'} আজকের দাম, {len(gens_c)}টি জেনেরিক" +
+                               (", ওয়েবসাইট ও সোশ্যাল মিডিয়া" if links else "") + "। একই ওষুধের কম দামের বিকল্পও দেখুন।"),
+                  canonical=f"{SITE_URL}/{path}/",
+                  crumbs=crumbs_ld((home[1], f"{PATH}/"), ("কোম্পানি", f"{PATH}/company/"), (c["name"], f"{PATH}/company/{c['slug']}/")),
+                  lds=[ldjson(org)] if pg == 1 else [], noads=True)
+    write(f"{PATH}/company", "med_list.html", **ctx, kind="companies", heading="ওষুধ কোম্পানি ও ব্র্যান্ড",
+          co_pharma=[r for r in co_rows if r[3]], co_other=sorted((r for r in co_rows if not r[3]), key=lambda r: r[0].lower()),
+          lead=f"{sum(r[3] for r in co_rows)}টি ওষুধ কোম্পানি আর {sum(not r[3] for r in co_rows)}টি স্বাস্থ্য ও বিউটি ব্র্যান্ড। ✓ চিহ্ন মানে কোম্পানির অফিসিয়াল ওয়েবসাইট আমরা যাচাই করেছি।".translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")),
+          crumbs_l=[("হোম", ""), (home[1], f"{PATH}/")], title="ওষুধ কোম্পানির তালিকা বাংলাদেশ | প্রোফাইল ও ওষুধের দাম",
+          description="বাংলাদেশের ওষুধ কোম্পানিগুলোর প্রোফাইল — প্রতিষ্ঠা, কারখানা, ওয়েবসাইট, সোশ্যাল মিডিয়া আর প্রতিটা কোম্পানির ওষুধের আজকের দাম।",
+          canonical=f"{SITE_URL}/{PATH}/company/", crumbs=crumbs_ld((home[1], f"{PATH}/"), ("কোম্পানি", f"{PATH}/company/")), noads=True)
 
     # খোঁজার জন্য: [ঠিকানা, নাম, ক্যাটাগরি, দাম, খোঁজার লেখা]
     search = [[f"/{PATH}/{i['slug']}/", i["name"], CAT_BN.get(i["cat"], i["cat"]), i["price"],

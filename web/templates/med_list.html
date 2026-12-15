@@ -13,13 +13,22 @@
   </div></section>
   <section class="card"><h2>বেশি ব্র্যান্ডের জেনেরিক</h2><div class="rows plist">
     {% for n, s, c, k in top_gen %}<a class="row" href="{{ base }}/{{ med_path }}/generic/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div><div class="w">{{ k | bn }}টি কোম্পানি</div></div><div><div class="p">{{ c | bn }}টি ব্র্যান্ড</div></div></a>{% endfor %}
-  </div><p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক দেখুন ›</a></p></section>
+  </div><p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক দেখুন ›</a> · <a href="{{ base }}/{{ med_path }}/company/">সব কোম্পানি দেখুন ›</a></p></section>
   {% endif %}
 
   {% if kind == "cat" %}
   <section class="card"><div class="rows plist">
     {% for n, s, c in subs %}<a class="row" href="{{ base }}/{{ med_path }}/c/{{ cslug }}/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
   </div></section>
+  {% endif %}
+
+  {% if kind == "companies" %}
+  <section class="card"><h2>ওষুধ কোম্পানি</h2><div class="rows plist">
+    {% for n, s, c, ph, v in co_pharma %}<a class="row" href="{{ base }}/{{ med_path }}/company/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}{% if v %} <span class="vtick" title="অফিসিয়াল ওয়েবসাইট যাচাই করা">✓</span>{% endif %}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
+  </div></section>
+  {% if co_other %}<section class="card"><h2>স্বাস্থ্য ও বিউটি ব্র্যান্ড (A–Z)</h2><div class="rows plist">
+    {% for n, s, c, ph, v in co_other %}<a class="row" href="{{ base }}/{{ med_path }}/company/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}{% if v %} <span class="vtick">✓</span>{% endif %}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
+  </div></section>{% endif %}
   {% endif %}
 
   {% if kind == "generics" %}
