@@ -1,0 +1,72 @@
+{% extends "base.html" %}
+{% block content %}
+{% if g %}
+  <nav class="crumb"><a href="{{ base }}/">হোম</a> › <a href="{{ base }}/guide/">কেনার গাইড</a> › {{ g.title }}</nav>
+  <section class="card">
+    <h1 class="ihd"><span class="cic">{{ cicon(cat.slug) }}</span>{{ g.title }}</h1>
+    <p class="ensub">{{ g.en }} · {{ month }}, আজকের দামসহ</p>
+    <p class="tldr" style="margin-top:10px"><b>সংক্ষেপে:</b> {{ g.short }}</p>
+    <p class="muted" style="font-size:.84rem;margin:8px 0 0">লিখেছেন ও সম্পাদনা: {{ editor }} · দামের হিসাব আজকের ({{ day_bn }}) ডাটা থেকে, প্রতিদিন হালনাগাদ</p>
+  </section>
+
+  <section class="card"><h2>শুরুর আগে</h2><p>{{ g.intro }}</p></section>
+
+  <section class="card">
+    <h2>কোন স্পেক কী, কতটা দরকার</h2>
+    <div class="qtw"><table class="qt gspec">
+      <thead><tr><th>বিষয়</th><th>কী কাজে লাগে</th><th>কতটা দরকার</th></tr></thead>
+      <tbody>{% for n, w, r in g.specs %}<tr><td><b>{{ n }}</b></td><td>{{ w }}</td><td>{{ r }}</td></tr>{% endfor %}</tbody>
+    </table></div>
+  </section>
+
+  <section class="card">
+    <h2>বাজারে এখন দাম কত</h2>
+    <div class="gstat">
+      <div><b>{{ st.n|bn }}টি</b><span>মডেল স্টকে</span></div>
+      <div><b>{{ st.lo | taka }}</b><span>সবচেয়ে কম</span></div>
+      <div><b>{{ st.q1 | taka }}–{{ st.q3 | taka }}</b><span>বেশিরভাগের দাম</span></div>
+      <div><b>{{ st.med | taka }}</b><span>মাঝামাঝি দাম</span></div>
+      <div><b>{{ st.multi|bn }}টি</b><span>একাধিক দোকানে</span></div>
+    </div>
+    {% if brands %}<p class="gbr">{% for b, k in brands %}<span>{{ b }} <small>{{ k|bn }}</small></span>{% endfor %}</p>{% endif %}
+  </section>
+
+  <section class="card">
+    <h2>বাজেট অনুযায়ী কী আশা করবেন</h2>
+    {% for t in tiers %}
+    <div class="gtier">
+      <h3>{% if not t.lo %}{{ t.hi | taka }} পর্যন্ত{% elif not t.hi %}{{ t.lo | taka }}-এর বেশি{% else %}{{ t.lo | taka }} – {{ t.hi | taka }}{% endif %} <small class="muted">· আজ {{ t.n|bn }}টি মডেল</small></h3>
+      <p>{{ t.txt }}</p>
+      {% if t.top %}<ul class="gtop">{% for it in t.top %}<li><a href="{{ base }}/p/{{ it.id }}/">{{ it.name }}</a> <b>{{ it.best.price | taka }}</b>{% if it.live_count > 1 %} <span class="badge">{{ it.live_count|bn }} দোকান</span>{% endif %}</li>{% endfor %}</ul>{% endif %}
+      {% if t.best %}<p class="gmore">{% for a, sl in t.best %}<a href="{{ base }}/best/{{ sl }}/">{{ a | taka }}-এর মধ্যে সেরা {{ cat.name_bn }} ›</a>{% endfor %}</p>{% endif %}
+    </div>
+    {% endfor %}
+    <p class="muted" style="font-size:.8rem">মডেলগুলো আজ কতগুলো দোকানে আছে আর দাম দেখে সাজানো — বিজ্ঞাপন বা কারো অনুরোধে নয়।</p>
+  </section>
+
+  {% if needs %}
+  <section class="card"><h2>কাজ অনুযায়ী বাছাই</h2><div class="chips">{% for h in needs %}<a class="chip" href="{{ base }}/need/{{ h.slug }}/">{{ h.title }} <small>({{ h.n|bn }})</small></a>{% endfor %}</div></section>
+  {% endif %}
+
+  <section class="card"><h2>সাধারণ ভুল</h2><ul class="mtips">{% for t in g.mistakes %}<li>{{ t }}</li>{% endfor %}</ul></section>
+
+  <section class="card"><h2>অফিসিয়াল নাকি আনঅফিসিয়াল, ওয়ারেন্টি</h2><p>{{ g.official }}</p></section>
+
+  {% if g.faq %}
+  <section class="card"><h2>সাধারণ প্রশ্ন</h2>{% for q, a in g.faq %}<details class="mfaq"{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}</section>
+  {% endif %}
+
+  <section class="card">
+    <h2>আরও দেখুন</h2>
+    <div class="mlk2">
+      <a href="{{ base }}/c/{{ cat.slug }}/"><b>সব {{ cat.name_bn }}-এর দাম</b><small>{{ st.n|bn }}টি মডেল, দোকান মিলিয়ে</small></a>
+      <a href="{{ base }}/best/"><b>বাজেট অনুযায়ী সেরা</b><small>সব ক্যাটাগরি</small></a>
+      <a href="{{ base }}/guide/"><b>সব কেনার গাইড</b><small>ফোন, ল্যাপটপ, টিভি, ফ্রিজ…</small></a>
+    </div>
+  </section>
+{% else %}
+  <nav class="crumb"><a href="{{ base }}/">হোম</a> › কেনার গাইড</nav>
+  <section class="card"><h1>কেনার গাইড</h1><p class="tldr">কোন স্পেক কতটা দরকার, কোন বাজেটে কী পাবেন, কোন ভুল এড়াবেন — আর আজকের দাম, সব এক জায়গায়।</p></section>
+  <section class="card"><div class="gchips big">{% for g, c, n, med in gcards %}<a href="{{ base }}/{{ g.href }}"><b>{{ cicon(c.slug) }} {{ g.title }}</b><small>{{ n|bn }}টি মডেল · মাঝামাঝি {{ med | taka }}</small></a>{% endfor %}</div></section>
+{% endif %}
+{% endblock %}

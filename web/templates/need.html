@@ -34,6 +34,7 @@
     <h2>{{ cat.name_bn }} কেনার আগে যা দেখবেন</h2>
     <p>{{ guide.intro }}</p>
     <ul>{% for t in guide.tips %}<li>{{ t }}</li>{% endfor %}</ul>
+    {% if eguides.get(cat.slug) %}<a class="gfull" href="{{ base }}/guide/{{ cat.slug }}/">পুরো {{ eguides[cat.slug] }} পড়ুন ›</a>{% endif %}
   </section>
   {% endif %}
   <section class="card">

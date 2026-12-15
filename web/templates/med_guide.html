@@ -41,9 +41,9 @@
     {% if sub_href %}<p style="margin-top:10px"><a href="{{ base }}/{{ sub_href }}">{{ sub_bn }} ভাগের সব পণ্য দেখুন →</a></p>{% endif %}</section>
 
   {% if g.sources %}<section class="card msec"><h2>তথ্যসূত্র</h2><ol class="mref">{% for u in g.sources %}<li><a href="{{ u }}" rel="nofollow noopener" target="_blank">{{ u.split('/')[2] }}</a></li>{% endfor %}</ol></section>{% endif %}
-  <p class="mwarn">ℹ️ এই গাইড সাধারণ জানার জন্য, চিকিৎসা-পরামর্শ নয়। ত্বক বা চুলের সমস্যা দীর্ঘদিন থাকলে চর্মরোগ বিশেষজ্ঞ দেখান। <a href="{{ base }}/{{ med_path }}/guide/">সব ক্রেতা-গাইড</a></p>
+  <p class="mwarn">ℹ️ এই গাইড সাধারণ জানার জন্য, চিকিৎসা-পরামর্শ নয়। {% if g and g.cat == 'Beauty' %}ত্বক বা চুলের সমস্যা দীর্ঘদিন থাকলে চর্মরোগ বিশেষজ্ঞ দেখান।{% elif g and g.cat == 'Pet Care' %}পোষা প্রাণীর অসুস্থতায় পশু চিকিৎসকের পরামর্শ নিন।{% else %}স্বাস্থ্য-সংক্রান্ত সিদ্ধান্তে ডাক্তারের পরামর্শ নিন।{% endif %} <a href="{{ base }}/{{ med_path }}/guide/">সব ক্রেতা-গাইড</a></p>
 {% else %}
   <section class="card chead"><h1>{{ heading }}</h1><p class="tldr">প্রতিটি পণ্য কেনার আগে কী দেখবেন, কোন ভুল এড়াবেন — আর আজকের দামের পরিসর আমাদের তিন দোকানের ডাটা থেকে।</p></section>
-  <section class="card"><div class="gchips big">{% for g, n, med in gcards %}<a href="{{ base }}/{{ g.href }}"><b>{{ g.bn }}</b><small>{{ n | bn }}টি পণ্য · মাঝামাঝি {{ med | taka2 }}</small></a>{% endfor %}</div></section>
+  {% for grp in gcards | groupby('0.cat_bn') %}<section class="card"><h2>{{ grp.grouper }}</h2><div class="gchips big">{% for g, n, med in grp.list %}<a href="{{ base }}/{{ g.href }}"><b>{{ g.bn }}</b><small>{{ n | bn }}টি পণ্য · মাঝামাঝি {{ med | taka2 }}</small></a>{% endfor %}</div></section>{% endfor %}
 {% endif %}
 {% endblock %}

@@ -855,6 +855,54 @@ def build_budget_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_UR
     return hub, links
 
 
+def build_guide_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_URL, budget_links, need_hub):
+    """config/electronics_guides.json থেকে পূর্ণ বাইয়িং গাইড (/guide/<ক্যাটাগরি>/) — লেখা একবার, দাম ও মডেল আজকের ডাটা থেকে।"""
+    f = ROOT / "config/electronics_guides.json"
+    if not f.exists():
+        return []
+    full = json.loads(f.read_text())
+    conf, editor = full.get("guides", {}), full.get("editor", "")
+    month = f"{BN_MONTHS[int(today[5:7]) - 1]} {today[:4]}".translate(BN_DIGITS)
+    by_cat = defaultdict(list)
+    for it in items.values():
+        if it["best"] and not it["sus"] and it.get("indexed") and not _is_accessory(it["name"]):
+            by_cat[it["category"]].append(it)
+    cards = []
+    for cat, g in conf.items():
+        leaf, pool = leaves.get(cat), by_cat.get(cat, [])
+        if not leaf or len(pool) < 10:
+            continue
+        prices = sorted(i["best"]["price"] for i in pool)
+        q = lambda x: prices[min(len(prices) - 1, int(x * (len(prices) - 1)))]
+        rank = lambda l: sorted(l, key=lambda i: (-min(i["live_count"], 5), i["best"]["price"]))
+        tiers = []
+        for lo, hi, txt in g.get("tiers", []):
+            sub = [i for i in pool if i["best"]["price"] > lo and (not hi or i["best"]["price"] <= hi)]
+            best_l = [(a, sl) for a, sl in budget_links.get(cat, []) if a > lo and (not hi or a <= hi)]
+            tiers.append({"lo": lo, "hi": hi, "txt": txt, "n": len(sub), "top": rank(sub)[:4], "best": best_l})
+        brands = Counter(i["brand"] for i in pool if i.get("brand")).most_common(10)
+        needs = [h for h in (need_hub or []) if h["cat"]["slug"] == cat]
+        multi = sum(1 for i in pool if i["live_count"] > 1)
+        st = {"n": len(pool), "lo": prices[0], "q1": q(.25), "med": q(.5), "q3": q(.75), "multi": multi}
+        g["slug"], g["href"] = cat, f"guide/{cat}/"
+        cards.append((g, leaf, len(pool), q(.5)))
+        ld = {"@context": "https://schema.org", "@type": "Article", "headline": g["title"], "inLanguage": "bn", "dateModified": today,
+              "author": {"@type": "Person", "name": editor}, "publisher": {"@type": "Organization", "name": "দামতুলনা"},
+              "url": f"{SITE_URL}/guide/{cat}/", "about": leaf["name_en"]}
+        write(f"guide/{cat}", "guide.html", g=g, cat=leaf, group=group_of[cat], st=st, tiers=tiers, brands=brands, needs=needs,
+              month=month, editor=editor, lds=[json.dumps(ld, ensure_ascii=False)],
+              title=f"{g['title']} {month} — কী দেখে কিনবেন, বাজেট অনুযায়ী দাম | {g['en']}",
+              description=f"{g['short']} আজ {len(pool)}টি মডেলের দাম তুলনা, বেশিরভাগ {taka(q(.25))}–{taka(q(.75))}।".translate(BN_DIGITS),
+              crumbs=crumbs_ld(("হোম", ""), ("কেনার গাইড", "guide/"), (g["title"], f"guide/{cat}/")),
+              canonical=f"{SITE_URL}/guide/{cat}/" if SITE_URL else None)
+    if cards:
+        write("guide", "guide.html", g=None, gcards=cards, month=month,
+              title="কেনার গাইড — ফোন, ল্যাপটপ, টিভি, ফ্রিজ, এসি কী দেখে কিনবেন | দামতুলনা",
+              description=f"{len(cards)}টি ইলেকট্রনিক্স পণ্য কেনার পূর্ণ গাইড — কোন স্পেক কতটা দরকার, বাজেট অনুযায়ী কী পাবেন, সাধারণ ভুল, আর আজকের দাম।".translate(BN_DIGITS),
+              crumbs=crumbs_ld(("হোম", ""), ("কেনার গাইড", "guide/")), canonical=f"{SITE_URL}/guide/" if SITE_URL else None)
+    return cards
+
+
 def build_need_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_URL, peer_pool, cat_profile, guides=None):
     """config/need_pages.json: "পড়াশোনার ল্যাপটপ ৳৬০ হাজারের মধ্যে" ধরনের পাতা — নিয়ম (স্পেকের সর্বনিম্ন) লেখা থাকে,
     তালিকা আজকের দাম আর আমাদের স্পেক থেকে। ফেরত: হাবের তালিকা"""
@@ -1531,6 +1579,8 @@ def main():
         alts_better = INS.better_alternatives(pid, price, prof, nums, peer_pool.get(c), items) if (price and not it["sus"]) else []
         return res + (alts_better,)
 
+    _eg = ROOT / "config/electronics_guides.json"
+    common["eguides"] = {k: v["title"] for k, v in json.loads(_eg.read_text()).get("guides", {}).items()} if _eg.exists() else {}
     _pg = ROOT / "config/buying_guides.json"
     PGUIDES = json.loads(_pg.read_text()).get("guides", {}) if _pg.exists() else {}
     used_descs = set()
@@ -1751,6 +1801,7 @@ def main():
     guides = json.loads(_gf.read_text()).get("guides", {}) if _gf.exists() else {}
     budget_hub, budget_links = build_budget_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_URL, need_hub,
                                                   peer_pool=peer_pool, cat_profile=cat_profile, guides=guides, stores=stores)
+    guide_cards = build_guide_pages(items, leaves, group_of, write, today, crumbs_ld, SITE_URL, budget_links, need_hub)
     store_cards = build_store_pages(items, offers, stores, enabled, leaves, write, crumbs_ld, SITE_URL)
     # পিসি বিল্ডার (যেসব ক্যাটাগরিতে প্রোডাক্ট আছে শুধু সেগুলো)
     pc_slots = [{"key": k, "name": n, "cats": [c for c in cs if by_cat.get(c)], "req": rq} for k, n, cs, rq in (
