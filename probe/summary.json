@@ -1,0 +1,122 @@
+[
+ {
+  "url": "https://pcbstore.com.bd/pc-components/ssd?page=2",
+  "allowed": true,
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /dashboard\nDisallow: /login\nDisallow: /registration\nDisallow: /cart\nDisallow: /checkout\nDisallow: /account\nDisallow: /wishlist\nDisallow: /compare\nDisallow: /admin/\nDisallow: /cdn-cgi/\nDisallow: /print/\nDisallow: /cgi-bin/\nDisallow: /*.html$\nDisallow: /*sort_type=\nDisallow: /*?min_price=\nDisallow: /*in_stock=\nDisallow: /*pre_order=\nDisallow: /*out_stock=\nDisallow: /*category_attribute_id%5B%5D=\nDisallow: /*?taxonomy=\nDisallow: /*?redirect=\nDisallow: /*?product_shipping_class=\nDisallow: /*?wc-ajax=\nDisallow: /*?add-to-cart=\nDisallow: /*?o=\nDisallow: /*?category_slug=\nDisallow: /*?per_page=\nDisallow: /*?stock_status=\nDisallow: /*?category_slug=\nDisallow: /*?filter_product_brand=\nDisallow: /*?shop_view=\nDisallow: /*?per_row=\nDisallow: /*?category_attribute_id\nDisallow: /*?search=\nDisallow: /*_rsc=\nDisallow: /*?filter_color=\nDisallow: /*?filter_size=\nDisallow: /_next/image\n\nUser-Agent: Googlebot\nAllow: /\nDisallow: /dashboard\nDisallow: /login\nDisallow: /registration\nDisallow: /cart\nDisallow: /checkout\nDisallow: /account\nDisallow: /wishlist\nDisallow: /compare\nDisallow: /admin/\nDisallow: /cdn-cgi/\nDisallow: /print/\nDisallow: /cgi-bin/\nDisallow: /*.html$\nDisallow: /*sort_type=\nDisallow: /*?min_price=\nDisallow: /*in_stock=\nDisallow: /*pre_order=\nDisallow: /*out_stock=\nDisallow: /*category_attribute_id%5B%5D=\nDisallow: /*?taxonomy=\nDisallow: /*?redirect=\nDisallow: /*?product_shipping_class=\nDisallow: /*?wc-ajax=\nDisallow: /*?add-to-cart=\nDisallow: /*?o=\nDisallow: /*?category_slug=\nDisallow: /*?per_page=\nDisallow: /*?stock_status=\nDisallow: /*?category_slug=\nDisallow: /*?filter_product_brand=\nDisallow: /*?shop_view=\nDisallow: /*?per_row=\nDisallow: /*?category_attribute_id\nDisallow: /*?search=\nDisallow: /*_rsc=\nDisallow: /*?filter_color=\nDisallow: /*?filter_size=\nDisallow: /_next/image\nDisallow: /api/og-image-jpeg\n\nSitemap: https://pcbstore.com.bd/sitemap.xml\n",
+  "status": 200,
+  "final": "https://pcbstore.com.bd/pc-components/ssd?page=2",
+  "size": 972314,
+  "title": "Buy SSD Online at Best Price in Bangladesh 2026 - Page 2",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "00.html"
+ },
+ {
+  "url": "https://www.salextra.com.bd/category/smartphones-mobile?page=2",
+  "allowed": true,
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /account\nDisallow: /account/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /cart\nDisallow: /compare\nDisallow: /favorites\nDisallow: /order-tracking\nDisallow: /gift-cards/balance\nDisallow: /gift-cards/buy\nDisallow: /pay/\nDisallow: /search\nDisallow: /login\nDisallow: /signup\nDisallow: /forgot-password\nDisallow: /reset-password\nDisallow: /reset-password-phone\nDisallow: /verify-email\nDisallow: /verify-email-pending\nDisallow: /verify-phone\nDisallow: /preview\nDisallow: /preview/\nDisallow: /_dev\nDisallow: /_dev/\nDisallow: /debug-backend\nDisallow: /admin\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: https://www.salextra.com.bd/sitemap.xml\n",
+  "status": 200,
+  "final": "https://www.salextra.com.bd/category/smartphones-mobile?page=2",
+  "size": 162385,
+  "title": "Smart Phone — Shop online (Page 3) — Salextra",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "01.html"
+ },
+ {
+  "url": "https://motionview.com.bd/categories/powerbanks?page=2",
+  "allowed": true,
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /user/*\nDisallow: /login\nDisallow: /register\nDisallow: /checkout\nDisallow: /guest-checkout\nDisallow: /product/campaign/\nDisallow: /campaigns\nDisallow: /campaign/\nDisallow: /order-track\nDisallow: /campaign-claim\nDisallow: /order-track\nDisallow: /payment\nDisallow: /reset-password\n\n# Tracking parameters (crawl budget control)\nDisallow: /*?utm_\nDisallow: /*?fbclid=\nDisallow: /*?ref=\n\nSitemap: https://motionview.com.bd/sitemap.xml",
+  "status": 200,
+  "final": "https://motionview.com.bd/categories/powerbanks?page=2",
+  "size": 389662,
+  "title": "Buy Original Power Bank Price in Bangladesh | Motion View",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "02.html"
+ },
+ {
+  "url": "https://dolbear.com.bd/categories/power-bank?page=2",
+  "allowed": true,
+  "robots": "# robots.txt (Next.js storefront)\n# Site: https://dolbear.com.bd\n\nUser-agent: *\nAllow: /\n\n# Customer account / auth / checkout (private or duplicate content)\nDisallow: /account\nDisallow: /account/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /cart\nDisallow: /cart/\nDisallow: /login\nDisallow: /register\n\n# App API routes on this host (if any)\nDisallow: /api/\n\n# Thin / generated filter & search URLs\nDisallow: /*?*search=\nDisallow: /*?*sort=\nDisallow: /*?*min_price=\nDisallow: /*?*max_price=\nDisallow: /*?*attrs=\nDisallow: /*?*page=\n\n# Major search bots\nUser-agent: Googlebot\nAllow: /\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /api/\n\nUser-agent: Bingbot\nAllow: /\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /api/\n\n# Crawl delay for aggressive SEO crawlers\nUser-agent: AhrefsBot\nCrawl-delay: 10\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /api/\n\nUser-agent: SemrushBot\nCrawl-delay: 10\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /api/\n\nUser-agent: MJ12bot\nCrawl-delay: 10\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /api/\n\n# Sitemap index + child sitemaps (dynamic base URL)\nSitemap: https://dolbear.com.bd/sitemap.xml\nSitemap: https://dolbear.com.bd/sitemap/pages.xml\nSitemap: https://dolbear.com.bd/sitemap/products.xml\nSitemap: https://dolbear.com.bd/sitemap/categories.xml\nSitemap: https://dolbear.com.bd/sitemap/brands.xml\nSitemap: https://dolbear.com.bd/sitemap/blog.xml\nSitemap: https://dolbear.com.bd/sitemap/blogs.xml\n",
+  "status": 200,
+  "final": "https://dolbear.com.bd/categories/power-bank?page=2",
+  "size": 391737,
+  "title": "Power Bank Price in Bangladesh 2026 | Dolbear",
+  "cloudflare": false,
+  "server": "LiteSpeed",
+  "file": "03.html"
+ },
+ {
+  "url": "https://kryinternational.com/products/category/phone?page=2",
+  "allowed": true,
+  "robots": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\n# robots.txt for kryinternational.com\n\nUser-agent: *\nAllow: /\n\n# ---- Private user areas ----\nDisallow: /auth/\nDisallow: /profile/\nDisallow: /checkout/\nDisallow: /guest-checkout/\nDisallow: /cart/\nDisallow: /wishlist/\nDisallow: /compare/\nDisallow: /order/\n\n# ---- Transaction status pages ----\nDisallow: /payment-success/\nDis",
+  "status": 200,
+  "final": "https://kryinternational.com/products/category/phone?page=2",
+  "size": 141196,
+  "title": "Mobile Phone Price in Bangladesh 2026 | KRY International",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "04.html"
+ },
+ {
+  "url": "https://pcbstore.com.bd/sitemap.xml",
+  "allowed": true,
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /dashboard\nDisallow: /login\nDisallow: /registration\nDisallow: /cart\nDisallow: /checkout\nDisallow: /account\nDisallow: /wishlist\nDisallow: /compare\nDisallow: /admin/\nDisallow: /cdn-cgi/\nDisallow: /print/\nDisallow: /cgi-bin/\nDisallow: /*.html$\nDisallow: /*sort_type=\nDisallow: /*?min_price=\nDisallow: /*in_stock=\nDisallow: /*pre_order=\nDisallow: /*out_stock=\nDisallow: /*category_attribute_id%5B%5D=\nDisallow: /*?taxonomy=\nDisallow: /*?redirect=\nDisallow: /*?product_shipping_class=\nDisallow: /*?wc-ajax=\nDisallow: /*?add-to-cart=\nDisallow: /*?o=\nDisallow: /*?category_slug=\nDisallow: /*?per_page=\nDisallow: /*?stock_status=\nDisallow: /*?category_slug=\nDisallow: /*?filter_product_brand=\nDisallow: /*?shop_view=\nDisallow: /*?per_row=\nDisallow: /*?category_attribute_id\nDisallow: /*?search=\nDisallow: /*_rsc=\nDisallow: /*?filter_color=\nDisallow: /*?filter_size=\nDisallow: /_next/image\n\nUser-Agent: Googlebot\nAllow: /\nDisallow: /dashboard\nDisallow: /login\nDisallow: /registration\nDisallow: /cart\nDisallow: /checkout\nDisallow: /account\nDisallow: /wishlist\nDisallow: /compare\nDisallow: /admin/\nDisallow: /cdn-cgi/\nDisallow: /print/\nDisallow: /cgi-bin/\nDisallow: /*.html$\nDisallow: /*sort_type=\nDisallow: /*?min_price=\nDisallow: /*in_stock=\nDisallow: /*pre_order=\nDisallow: /*out_stock=\nDisallow: /*category_attribute_id%5B%5D=\nDisallow: /*?taxonomy=\nDisallow: /*?redirect=\nDisallow: /*?product_shipping_class=\nDisallow: /*?wc-ajax=\nDisallow: /*?add-to-cart=\nDisallow: /*?o=\nDisallow: /*?category_slug=\nDisallow: /*?per_page=\nDisallow: /*?stock_status=\nDisallow: /*?category_slug=\nDisallow: /*?filter_product_brand=\nDisallow: /*?shop_view=\nDisallow: /*?per_row=\nDisallow: /*?category_attribute_id\nDisallow: /*?search=\nDisallow: /*_rsc=\nDisallow: /*?filter_color=\nDisallow: /*?filter_size=\nDisallow: /_next/image\nDisallow: /api/og-image-jpeg\n\nSitemap: https://pcbstore.com.bd/sitemap.xml\n",
+  "status": 200,
+  "final": "https://pcbstore.com.bd/sitemap.xml",
+  "size": 809,
+  "title": "",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "05.html"
+ },
+ {
+  "url": "https://www.salextra.com.bd/sitemap.xml",
+  "allowed": true,
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /account\nDisallow: /account/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /cart\nDisallow: /compare\nDisallow: /favorites\nDisallow: /order-tracking\nDisallow: /gift-cards/balance\nDisallow: /gift-cards/buy\nDisallow: /pay/\nDisallow: /search\nDisallow: /login\nDisallow: /signup\nDisallow: /forgot-password\nDisallow: /reset-password\nDisallow: /reset-password-phone\nDisallow: /verify-email\nDisallow: /verify-email-pending\nDisallow: /verify-phone\nDisallow: /preview\nDisallow: /preview/\nDisallow: /_dev\nDisallow: /_dev/\nDisallow: /debug-backend\nDisallow: /admin\nDisallow: /admin/\nDisallow: /api/\n\nSitemap: https://www.salextra.com.bd/sitemap.xml\n",
+  "status": 200,
+  "final": "https://www.salextra.com.bd/sitemap.xml",
+  "size": 982513,
+  "title": "",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "06.html"
+ },
+ {
+  "url": "https://motionview.com.bd/sitemap.xml",
+  "allowed": true,
+  "robots": "User-Agent: *\nAllow: /\nDisallow: /user/*\nDisallow: /login\nDisallow: /register\nDisallow: /checkout\nDisallow: /guest-checkout\nDisallow: /product/campaign/\nDisallow: /campaigns\nDisallow: /campaign/\nDisallow: /order-track\nDisallow: /campaign-claim\nDisallow: /order-track\nDisallow: /payment\nDisallow: /reset-password\n\n# Tracking parameters (crawl budget control)\nDisallow: /*?utm_\nDisallow: /*?fbclid=\nDisallow: /*?ref=\n\nSitemap: https://motionview.com.bd/sitemap.xml",
+  "status": 200,
+  "final": "https://motionview.com.bd/sitemap.xml",
+  "size": 112262,
+  "title": "",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "07.html"
+ },
+ {
+  "url": "https://dolbear.com.bd/sitemap.xml",
+  "allowed": true,
+  "robots": "# robots.txt (Next.js storefront)\n# Site: https://dolbear.com.bd\n\nUser-agent: *\nAllow: /\n\n# Customer account / auth / checkout (private or duplicate content)\nDisallow: /account\nDisallow: /account/\nDisallow: /checkout\nDisallow: /checkout/\nDisallow: /cart\nDisallow: /cart/\nDisallow: /login\nDisallow: /register\n\n# App API routes on this host (if any)\nDisallow: /api/\n\n# Thin / generated filter & search URLs\nDisallow: /*?*search=\nDisallow: /*?*sort=\nDisallow: /*?*min_price=\nDisallow: /*?*max_price=\nDisallow: /*?*attrs=\nDisallow: /*?*page=\n\n# Major search bots\nUser-agent: Googlebot\nAllow: /\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /api/\n\nUser-agent: Bingbot\nAllow: /\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /login\nDisallow: /register\nDisallow: /api/\n\n# Crawl delay for aggressive SEO crawlers\nUser-agent: AhrefsBot\nCrawl-delay: 10\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /api/\n\nUser-agent: SemrushBot\nCrawl-delay: 10\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /api/\n\nUser-agent: MJ12bot\nCrawl-delay: 10\nDisallow: /account\nDisallow: /checkout\nDisallow: /cart\nDisallow: /api/\n\n# Sitemap index + child sitemaps (dynamic base URL)\nSitemap: https://dolbear.com.bd/sitemap.xml\nSitemap: https://dolbear.com.bd/sitemap/pages.xml\nSitemap: https://dolbear.com.bd/sitemap/products.xml\nSitemap: https://dolbear.com.bd/sitemap/categories.xml\nSitemap: https://dolbear.com.bd/sitemap/brands.xml\nSitemap: https://dolbear.com.bd/sitemap/blog.xml\nSitemap: https://dolbear.com.bd/sitemap/blogs.xml\n",
+  "status": 200,
+  "final": "https://dolbear.com.bd/sitemap.xml",
+  "size": 1032,
+  "title": "",
+  "cloudflare": false,
+  "server": "LiteSpeed",
+  "file": "08.html"
+ },
+ {
+  "url": "https://kryinternational.com/sitemap.xml",
+  "allowed": true,
+  "robots": "# As a condition of accessing this website, you agree to abide by the following\n# content signals:\n\n# (a)  If a Content-Signal = yes, you may collect content for the corresponding\n#      use.\n# (b)  If a Content-Signal = no, you may not collect content for the\n#      corresponding use.\n# (c)  If the website operator does not include a Content-Signal for a\n#      corresponding use, the website operator neither grants nor restricts\n#      permission via Content-Signal with respect to the corresponding use.\n\n# The content signals and their meanings are:\n\n# search:   building a search index and providing search results (e.g., returning\n#           hyperlinks and short excerpts from your website's contents). Search does not\n#           include providing AI-generated search summaries.\n# ai-input: inputting content into one or more AI models (e.g., retrieval\n#           augmented generation, grounding, or other real-time taking of content for\n#           generative AI search answers).\n# ai-train: training or fine-tuning AI models.\n# use:      how AI systems may consume the content (immediate, reference, or full).\n\n# ANY RESTRICTIONS EXPRESSED VIA CONTENT SIGNALS ARE EXPRESS RESERVATIONS OF\n# RIGHTS UNDER ARTICLE 4 OF THE EUROPEAN UNION DIRECTIVE 2019/790 ON COPYRIGHT\n# AND RELATED RIGHTS IN THE DIGITAL SINGLE MARKET.\n\n# BEGIN Cloudflare Managed content\n\n\nUser-agent: *\nContent-Signal: search=yes,ai-train=no,use=reference\nAllow: /\n\n# Training crawlers\nUser-agent: Amazonbot\nDisallow: /\n\nUser-agent: Applebot-Extended\nDisallow: /\n\nUser-agent: Bytespider\nDisallow: /\n\nUser-agent: CCBot\nDisallow: /\n\nUser-agent: ClaudeBot\nDisallow: /\n\nUser-agent: Diffbot\nDisallow: /\n\nUser-agent: Google-Extended\nDisallow: /\n\nUser-agent: GPTBot\nDisallow: /\n\nUser-agent: omgili\nDisallow: /\n\nUser-agent: anthropic-ai\nDisallow: /\n\nUser-agent: Claude-Web\nDisallow: /\n\nUser-agent: cohere-ai\nDisallow: /\n\nUser-agent: MistralAI-Training\nDisallow: /\n\nUser-agent: meta-externalagent\nDisallow: /\n\nUser-agent: GoogleOther\nDisallow: /\n\nUser-agent: Baiduspider\nDisallow: /\n\nUser-agent: PetalBot\nDisallow: /\n\nUser-agent: AwarioSmartBot\nUser-agent: AwarioRssBot\nDisallow: /\n\nUser-agent: Google-CloudVertexBot\nDisallow: /\n\nUser-agent: QualifiedBot\nDisallow: /\n\nUser-agent: Cotoyogi\nDisallow: /\n\nUser-agent: ICC-Crawler\nDisallow: /\n\nUser-agent: atlassian-bot\nDisallow: /\n\nUser-agent: FishBot\nDisallow: /\n\nUser-agent: BorderxBot\nDisallow: /\n\nUser-agent: NavuBot\nDisallow: /\n\nUser-agent: SemrushBot-SWA\nDisallow: /\n\nUser-agent: WARDBot\nDisallow: /\n\nUser-agent: magpie-crawler\nDisallow: /\n\nUser-agent: KimiBot\nDisallow: /\n\nUser-agent: CitibotSiteCrawler\nDisallow: /\n\n# END Cloudflare Managed Content\n\n# robots.txt for kryinternational.com\n\nUser-agent: *\nAllow: /\n\n# ---- Private user areas ----\nDisallow: /auth/\nDisallow: /profile/\nDisallow: /checkout/\nDisallow: /guest-checkout/\nDisallow: /cart/\nDisallow: /wishlist/\nDisallow: /compare/\nDisallow: /order/\n\n# ---- Transaction status pages ----\nDisallow: /payment-success/\nDis",
+  "status": 200,
+  "final": "https://kryinternational.com/sitemap.xml",
+  "size": 520674,
+  "title": "",
+  "cloudflare": false,
+  "server": "cloudflare",
+  "file": "09.html"
+ }
+]
