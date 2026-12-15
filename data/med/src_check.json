@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=af6e0ed9d0511f2caf3a1d2886986df1&nonce=523dc5241d1767fc913fda93ec4a7531&code_challenge=Z5EGjeoBlwxYmPTTExCutR4QUMcVabDq4Hd_lTHESvQ&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=5395715cba6de1f03e9bfb5ad952013f&nonce=11f7dd422735b7d68e8823f3f884fad7&code_challenge=JLkbT0encVkFfLjPJnxb9ujw7bBC3MU8mBWNjFjh3Js&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -2290,10 +2290,10 @@
   }
  },
  "drospirenone-plus-ethinylestradiol": {
-  "https://medlineplus.gov/druginfo/meds/a621011.html": {
+  "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b1f944b-b05b-4ab0-bcf6-42f426b07c45": {
    "code": 200,
-   "title": "Progestin-Only (drospirenone) Oral Contraceptives: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a621011.html"
+   "title": "DailyMed - DROSPIRENONE AND ETHINYL ESTRADIOL kit",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9b1f944b-b05b-4ab0-bcf6-42f426b07c45"
   }
  },
  "orlistat": {
