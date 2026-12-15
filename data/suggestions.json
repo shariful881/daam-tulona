@@ -260,17 +260,17 @@
  },
  {
   "a": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo",
-  "b": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo-black",
-  "score": 1.0,
-  "a_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo",
-  "b_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo (Black)"
- },
- {
-  "a": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo",
   "b": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo-white",
   "score": 1.0,
   "a_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo",
   "b_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo (White)"
+ },
+ {
+  "a": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo",
+  "b": "rapoo-9050s-multi-mode-wireless-keyboard-and-mouse-combo-black",
+  "score": 1.0,
+  "a_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo",
+  "b_name": "Rapoo 9050S Multi-Mode Wireless Keyboard and Mouse Combo (Black)"
  },
  {
   "a": "mofii-geezer-g7-mixed-tri-mode-mechanical-gaming-keyboard",
@@ -390,13 +390,6 @@
   "score": 1.0,
   "a_name": "AJAZZ AJ039 V2 Wired Gaming Mouse",
   "b_name": "Ajazz AJ039 V2 Wired Gaming Mouse (Black)"
- },
- {
-  "a": "ajazz-aj039-v2-wired-gaming-mouse",
-  "b": "ajazz-aj039-v2-wired-gaming-mouse-white",
-  "score": 1.0,
-  "a_name": "AJAZZ AJ039 V2 Wired Gaming Mouse",
-  "b_name": "Ajazz AJ039 V2 Wired Gaming Mouse (White)"
  },
  {
   "a": "ajazz-nj08-ultra-tri-mode-wireless-gaming-mouse",
@@ -1022,20 +1015,6 @@
   "b_name": "DJI Avata 2 Fly Smart Combo Drone (Three Batteries)"
  },
  {
-  "a": "fantech-nova-pro-wgp14v2-multiplatform-wireless-gamepad",
-  "b": "fantech-nova-pro-wgp14v2-multiplatform-wireless-gamepad-atomic-purple",
-  "score": 1.0,
-  "a_name": "Fantech NOVA PRO WGP14V2 Multiplatform Wireless Gamepad",
-  "b_name": "Fantech NOVA PRO WGP14V2 Multiplatform Wireless Gamepad (Atomic Purple)"
- },
- {
-  "a": "fantech-nova-pro-wgp14v2-multiplatform-wireless-gamepad",
-  "b": "fantech-nova-pro-wgp14v2-multiplatform-wireless-gamepad-polaris",
-  "score": 1.0,
-  "a_name": "Fantech NOVA PRO WGP14V2 Multiplatform Wireless Gamepad",
-  "b_name": "Fantech NOVA PRO WGP14V2 Multiplatform Wireless Gamepad (Polaris)"
- },
- {
   "a": "8bitdo-ultimate-2c-tri-mode-wireless-controller",
   "b": "8bitdo-ultimate-2c-wireless-tri-mode-gaming-controller-mint",
   "score": 1.0,
@@ -1393,10 +1372,31 @@
   "b_name": "Power Pac 1200VA Offline UPS"
  },
  {
-  "a": "power-pac-1200va-offline-ups-plastic-body",
-  "b": "power-pac-1200va-offline-ups-metal-body",
+  "a": "eset-internet-security-3-user-for-1-year",
+  "b": "eset-internet-security-1-user-3-year",
   "score": 1.0,
-  "a_name": "Power Pac 1200VA Offline UPS (Plastic Body)",
-  "b_name": "Power Pac 1200VA Offline UPS (Metal Body)"
+  "a_name": "ESET Internet Security 3 User for 1 Year",
+  "b_name": "ESET Internet Security 1 User 3 Year"
+ },
+ {
+  "a": "eset-internet-security-3-user-for-1-year",
+  "b": "eset-internet-security-3-user-1-year",
+  "score": 1.0,
+  "a_name": "ESET Internet Security 3 User for 1 Year",
+  "b_name": "ESET Internet Security 3 User 1 Year"
+ },
+ {
+  "a": "eset-internet-security-3-user-for-1-year",
+  "b": "eset-3-user-1-year-internet-security",
+  "score": 1.0,
+  "a_name": "ESET Internet Security 3 User for 1 Year",
+  "b_name": "ESET 3 User 1 Year Internet Security"
+ },
+ {
+  "a": "eset-internet-security-3-user-1-year",
+  "b": "eset-3-user-1-year-internet-security",
+  "score": 1.0,
+  "a_name": "ESET Internet Security 3 User 1 Year",
+  "b_name": "ESET 3 User 1 Year Internet Security"
  }
 ]
