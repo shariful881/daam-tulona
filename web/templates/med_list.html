@@ -2,7 +2,8 @@
 {% block content %}
   <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a>{% if not loop.last %} › {% endif %}{% endfor %}</nav>
   <section class="card chead">
-    <h1{% if hicon %} class="ihd"{% endif %}>{% if hicon %}<span class="cic">{{ hicon }}</span>{% endif %}<span>{{ heading }}{% if heading_en %}<small class="hen">{{ heading_en }}</small>{% endif %}</span></h1>
+    <h1{% if hicon %} class="ihd"{% endif %}>{% if hicon %}<span class="cic">{{ hicon }}</span>{% endif %}<span>{{ heading }}</span></h1>
+    {% if heading_en %}<p class="hen" lang="en">{{ heading_en }}</p>{% endif %}
     {% if answer %}<p class="muted" style="margin:0;font-size:.9rem">{{ lead }}</p><p class="tldr" id="summary">{{ answer }}</p>
     {% elif lead %}<p class="tldr">{{ lead }}</p>{% endif %}
     {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}
