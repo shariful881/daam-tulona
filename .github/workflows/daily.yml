@@ -39,6 +39,17 @@ jobs:
             [ "${n:-0}" -gt 0 ] && go=0 && echo "আজকের রান আগেই সফল হয়েছে, এটা বাদ"
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
+  # ওষুধের দাম: একই রাতের ধাক্কায় আলাদা রান (Arogga, MedEasy, ePharma) চালু — ইলেকট্রনিক্সের পাশাপাশি চলে
+  med:
+    needs: gate
+    if: needs.gate.outputs.go == '1' && (github.event_name != 'workflow_dispatch' || inputs.stores == '')
+    runs-on: ubuntu-latest
+    permissions:
+      actions: write
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run med-daily.yml --ref main -R ${{ github.repository }} || echo "ওষুধের রান চালু করা যায়নি"
   run:
     needs: gate
     if: needs.gate.outputs.go == '1'

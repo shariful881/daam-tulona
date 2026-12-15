@@ -1,10 +1,9 @@
 name: med-daily
 # ওষুধের দাম (Arogga, MedEasy, ePharma) — প্রতিদিন স্টকে থাকা প্রোডাক্ট, শুক্রবার পুরো তালিকা।
-# বাংলাদেশ সময় সন্ধ্যা ৭:৩০-এ শুরু হয়ে রাত ২টার ইলেকট্রনিক্সের রানের আগেই শেষ হয়; ডাটা main-এ জমা হয়,
-# তারপর রাত ২টার daily রান একই সাইট বানানো আর প্রকাশের সাথে ওষুধের পাতাও হালনাগাদ করে।
+# ইলেকট্রনিক্সের মতোই: রাত ২টায় বাইরের ক্রন daily.yml চালু করে, daily.yml শুরুতেই এই রানটা চালু করে
+# (GitHub-এর নিজের টাইমার দেরি করে, তাই ব্যবহার হয় না)। দাম তোলা শেষে ডাটা main-এ জমা হয় আর deploy-now
+# সাইট আবার প্রকাশ করে — সকালের মধ্যে ওষুধের নতুন দামও সাইটে।
 on:
-  schedule:
-    - cron: "30 13 * * *"
   workflow_dispatch:
     inputs:
       mode:
@@ -13,6 +12,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: med-daily
@@ -100,7 +100,12 @@ jobs:
           git diff --cached --quiet && exit 0
           git commit -qm "ওষুধের দাম $D ($M)"
           for i in 1 2 3 4 5 6 7 8 9 10; do
-            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            git pull -q --rebase origin main && git push -q origin HEAD:main && echo PUSHED=1 >> $GITHUB_ENV && exit 0
             sleep $((i * 10))
           done
           exit 1
+      - name: সাইট আবার প্রকাশ (নতুন ওষুধের দামসহ)
+        if: env.PUSHED == '1'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run deploy-now.yml --ref main -R ${{ github.repository }}
