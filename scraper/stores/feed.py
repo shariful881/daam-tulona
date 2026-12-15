@@ -83,38 +83,58 @@ def shopify(url, max_pages, delay):
     return out
 
 
+def _woo_offer(p, name):
+    pr = p.get("prices") or {}
+    unit = 10 ** int(pr.get("currency_minor_unit") or 0)
+
+    def m(k):
+        try:
+            x = int(pr.get(k) or 0) // unit
+        except (TypeError, ValueError):
+            return None
+        return x or None
+    brands = p.get("brands") or []
+    return offer(name, p.get("permalink"), m("price"), regular=m("regular_price"),
+                 in_stock=bool(p.get("is_in_stock")) and bool(p.get("is_purchasable", True)),
+                 image=((p.get("images") or [{}])[0] or {}).get("src"),
+                 brand=_clean(brands[0].get("name")) if brands and isinstance(brands[0], dict) else None)
+
+
 def woo(url, max_pages, delay):
+    """সাধারণ প্রোডাক্ট এক এক করে; ভ্যারিয়েন্টওয়ালা প্রোডাক্টের (ফোনের ৮/১২৮GB, রং) প্রতিটা ভ্যারিয়েন্ট আলাদা দামে,
+    নামের সাথে ভ্যারিয়েন্ট জুড়ে ("Samsung Galaxy A27 5G Black 8/128GB Unofficial")।"""
     base = url.split("?")[0].rstrip("/")
-    out, skipped = [], 0
+    out, variable = [], 0
     for page in range(1, min(max_pages, MAX_PAGES) + 1):
         data = _get(f"{base}?per_page=100&page={page}", delay, page, out)
         if not data:
             break
         for p in data:
-            pr = p.get("prices") or {}
-            unit = 10 ** int(pr.get("currency_minor_unit") or 0)
-            rng = pr.get("price_range")
-            if rng and rng.get("min_amount") != rng.get("max_amount"):
-                skipped += 1  # একাধিক দামের ভ্যারিয়েন্ট (৮GB/১৬GB): কোনটার দাম বোঝা যায় না, তাই বাদ
+            if p.get("type") == "variable" or p.get("variations"):
+                variable += 1
                 continue
-
-            def m(k):
-                try:
-                    x = int(pr.get(k) or 0) // unit
-                except (TypeError, ValueError):
-                    return None
-                return x or None
-            brands = p.get("brands") or []
-            o = offer(_clean(p.get("name")), p.get("permalink"), m("price"), regular=m("regular_price"),
-                      in_stock=bool(p.get("is_in_stock")) and bool(p.get("is_purchasable", True)),
-                      image=((p.get("images") or [{}])[0] or {}).get("src"),
-                      brand=_clean(brands[0].get("name")) if brands and isinstance(brands[0], dict) else None)
+            o = _woo_offer(p, _clean(p.get("name")))
             if o["url"]:
                 out.append(o)
         if len(data) < 100:
             break
-    if skipped:
-        print(f"  {base.split('/')[2]}: একাধিক দামের ভ্যারিয়েন্ট-প্রোডাক্ট বাদ {skipped}টি", flush=True)
+    if variable:
+        n0 = len(out)
+        for page in range(1, min(max_pages, MAX_PAGES) + 1):
+            data = _get(f"{base}?type=variation&per_page=100&page={page}", delay, page + 1, out)
+            if not data:
+                break
+            for p in data:
+                vals = [_clean(x.split(":", 1)[-1]) for x in (p.get("variation") or "").split(",") if x.strip()]
+                name = " ".join([_clean(p.get("name"))] + [v for v in vals if v])
+                if not re.search(r"(unofficial|official)", name, re.I) and re.search(r"\bunauthori[sz]ed\b", name, re.I):
+                    name = re.sub(r"\bunauthori[sz]ed\b", "Unofficial", name, flags=re.I)
+                o = _woo_offer(p, name)
+                if o["url"]:
+                    out.append(o)
+            if len(data) < 100:
+                break
+        print(f"  {base.split('/')[2]}: ভ্যারিয়েন্টওয়ালা প্রোডাক্ট {variable}টি → ভ্যারিয়েন্ট {len(out) - n0}টি", flush=True)
     return out
 
 

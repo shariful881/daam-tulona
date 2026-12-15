@@ -30,16 +30,20 @@ mo_st = {k for k, v in stores.items() if v.get("match_only")}
 mo = MatchOnly(products, [p for p, st in offers.items() if set(st) - mo_st])
 out = {}
 for k, r in res.items():
-    its = r["items"]; hits = []; miss = []
+    its = r["items"]; hits = []; miss = []; odd = []
     for o in its:
         pid = mo.find(o["name"], o.get("brand") or o["name"].split()[0]) if o.get("price") else None
         if pid:
+            ref = sorted(x["price"] for x in offers.get(pid, {}).values() if x.get("price"))
+            if ref and not (0.6 * ref[len(ref) // 2] <= o["price"] <= 1.5 * ref[len(ref) // 2]):
+                odd.append([o["name"], o["price"], products[pid]["name"], ref[len(ref) // 2]])
+                continue
             hits.append([o["name"], o["price"], o["in_stock"], pid, products[pid]["name"], products[pid]["category"],
                          min([x["price"] for x in offers.get(pid, {}).values() if x.get("price")] or [0])])
         else:
             miss.append(o["name"])
     out[k] = {"name": r["name"], "platform": r["platform"], "error": r["error"], "sec": r["sec"], "items": len(its),
               "priced": sum(1 for o in its if o.get("price")), "in_stock": sum(1 for o in its if o["in_stock"]),
-              "matched": len(hits), "matched_pids": len({h[3] for h in hits}), "hits": hits[:400], "miss_sample": miss[:40]}
+              "matched": len(hits), "matched_pids": len({h[3] for h in hits}), "hits": hits[:400], "miss_sample": miss[:40], "odd": odd[:60], "n_odd": len(odd)}
     print(k, out[k]["items"], "মিল", len(hits), flush=True)
 (ROOT / "data/feed_test.json").write_text(json.dumps(out, ensure_ascii=False, indent=1))
