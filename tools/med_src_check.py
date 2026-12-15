@@ -24,7 +24,8 @@ def look(u):
 
 
 def main(argv):
-    g = json.loads((ROOT / "config/med_generics.json").read_text())["generics"]
+    src = ROOT / "data/med/generics_pending.json"
+    g = json.loads((src if src.exists() else ROOT / "config/med_generics.json").read_text())["generics"]
     only = set(argv)
     urls = sorted({u for k, v in g.items() if not only or k in only for u in v.get("sources", [])})
     with ThreadPoolExecutor(8) as ex:
