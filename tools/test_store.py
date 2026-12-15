@@ -12,7 +12,7 @@ ROOT = Path(__file__).resolve().parent.parent
 def test_match(store_id, store, pages):
     """শুধু-মিল দোকান: বড় পাতাগুলো থেকে (প্রতিটার প্রথম কয়েক পাতা) তুলে আমাদের তালিকার সাথে কতগুলো মেলে।"""
     from matcher.match import MatchOnly
-    mod = importlib.import_module(f"scraper.stores.{store_id}")
+    mod = importlib.import_module(f"scraper.stores.{store.get('module', store_id)}")
     products = json.loads((ROOT / "data/products.json").read_text())
     offers = json.loads((ROOT / "data/offers.json").read_text())
     mo = MatchOnly(products, list(offers))
