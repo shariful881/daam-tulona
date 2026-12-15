@@ -1,7 +1,7 @@
 {# জেনেরিকের বিবরণ (দামতুলনা মডেল) — gd, gname_x, collapse (প্রোডাক্ট পাতায় লম্বা অংশ ভাঁজ করা) #}
 {% set LV = {"a": ("এড়িয়ে চলুন", "lv-a"), "c": ("সতর্ক থাকুন", "lv-c"), "q": ("ডাক্তারকে জিজ্ঞেস করুন", "lv-q"), "o": ("সাধারণত সমস্যা নেই", "lv-o")} %}
 {% set SF = [("alcohol", "অ্যালকোহল", "🍷"), ("pregnancy", "গর্ভাবস্থা", "🤰"), ("breastfeeding", "বুকের দুধ খাওয়ানো", "🍼"), ("driving", "গাড়ি চালানো", "🚗"), ("kidney", "কিডনির রোগ", "💧"), ("liver", "লিভারের রোগ", "🩺")] %}
-{% if gd.status == "draft" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায়</p>{% endif %}
+{% if gd.status == "draft" %}<p class="gdraft">খসড়া — চিকিৎসকের যাচাইয়ের অপেক্ষায়</p>{% endif %}
 <h3 class="mttl">কী কাজে ব্যবহার হয়</h3>
 <p>{{ gd.uses }}</p>
 {% if gd.take %}<h3 class="mttl">কীভাবে খাবেন</h3>
@@ -35,5 +35,5 @@
 <div class="mref">
   <p class="mrt">তথ্যসূত্র</p>
   <ol>{% for u in gd.sources %}<li><a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ "MedlinePlus (যুক্তরাষ্ট্রের জাতীয় স্বাস্থ্য গ্রন্থাগার)" if "medlineplus" in u else ("NHS (যুক্তরাজ্য)" if "nhs.uk" in u else u.split('/')[2]) }}</a></li>{% endfor %}</ol>
-  <p class="gmeta">লিখেছে: দামতুলনা টিম, সূত্র থেকে নিজের ভাষায়{% if gd.reviewed_by %} · যাচাই করেছেন: {{ gd.reviewed_by }}{% else %} · ফার্মাসিস্টের যাচাই চলছে{% endif %}{% if gd.updated %} · হালনাগাদ: {{ gd.updated | bn_date }}{% endif %} · <a href="{{ base }}/{{ med_path }}/niti/">আমাদের ওষুধ তথ্যের নীতিমালা</a></p>
+  <p class="gmeta">লিখেছে: দামতুলনা টিম, সূত্র থেকে নিজের ভাষায়{% if gd.reviewed_by %} · যাচাই করেছেন: <a href="{{ base }}/{{ med_path }}/jachaikari/">{{ gd.reviewed_by }}</a>, মেডিসিন বিশেষজ্ঞ{% if gd.reviewed_on %} ({{ gd.reviewed_on | bn_date }}){% endif %}{% else %} · চিকিৎসকের যাচাই চলছে{% endif %}{% if gd.updated %} · হালনাগাদ: {{ gd.updated | bn_date }}{% endif %} · <a href="{{ base }}/{{ med_path }}/niti/">আমাদের ওষুধ তথ্যের নীতিমালা</a></p>
 </div>
