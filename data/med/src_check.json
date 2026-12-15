@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=5c8faf5ced5d074f9f3c3121878ce7b5&nonce=d2c5dce6c0a75ab41d84f809f02330fb&code_challenge=ZVK28SFRoeCAURZDJjyXjA5yRbka1gs6dcaVMCB8-Dg&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=25552dacb72f5c5a9cf5e1a6e9313eb0&nonce=b821e2315dda37da7326475565b10217&code_challenge=t41G5MG9IjWy6L_9VlyCeAPDrWcXr7plvmBzqdZPgGY&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -3639,6 +3639,503 @@
    "code": 200,
    "title": "Lexotan | Healthdirect | healthdirect",
    "final": "https://www.healthdirect.gov.au/medicines/brand/snomed/3511011000036102/lexotan"
+  }
+ },
+ "lisinopril": {
+  "https://www.nhs.uk/medicines/lisinopril/": {
+   "code": 200,
+   "title": "Lisinopril: a medicine to treat high blood pressure. - NHS",
+   "final": "https://www.nhs.uk/medicines/lisinopril/"
+  }
+ },
+ "enalapril-maleate": {
+  "https://www.nhs.uk/medicines/enalapril/": {
+   "code": 200,
+   "title": "Enalapril: a medicine to treat high blood pressure - NHS",
+   "final": "https://www.nhs.uk/medicines/enalapril/"
+  }
+ },
+ "captopril": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=captopril": {
+   "code": 200,
+   "title": "DailyMed - Search Results for captopril",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=captopril"
+  }
+ },
+ "perindopril-erbumine": {
+  "https://www.nhs.uk/medicines/perindopril/": {
+   "code": 200,
+   "title": "Perindopril: a medicine to treat high blood pressure - NHS",
+   "final": "https://www.nhs.uk/medicines/perindopril/"
+  }
+ },
+ "irbesartan": {
+  "https://www.nhs.uk/medicines/irbesartan/": {
+   "code": 200,
+   "title": "Irbesartan: medicine for high blood pressure - NHS",
+   "final": "https://www.nhs.uk/medicines/irbesartan/"
+  }
+ },
+ "levamlodipine-maleate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=levamlodipine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for levamlodipine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=levamlodipine"
+  }
+ },
+ "labetalol-hydrochloride": {
+  "https://www.nhs.uk/medicines/labetalol/": {
+   "code": 200,
+   "title": "Medicine page no longer available - NHS",
+   "final": "https://www.nhs.uk/medicine-page-no-longer-available/"
+  }
+ },
+ "simvastatin": {
+  "https://www.nhs.uk/medicines/simvastatin/": {
+   "code": 200,
+   "title": "Simvastatin - NHS",
+   "final": "https://www.nhs.uk/medicines/simvastatin/"
+  }
+ },
+ "ciprofibrate": {
+  "https://www.medicines.org.uk/emc/search?q=ciprofibrate": {
+   "code": 200,
+   "title": "Ciprofibrate 100mg Tablets - Summary of Product Characteristics (SmPC) - (emc) | 6650",
+   "final": "https://www.medicines.org.uk/emc/product/6650/smpc"
+  }
+ },
+ "cilostazol": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cilostazol": {
+   "code": 200,
+   "title": "DailyMed - Search Results for cilostazol",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cilostazol"
+  }
+ },
+ "glipizide": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glipizide": {
+   "code": 200,
+   "title": "DailyMed - Search Results for glipizide",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glipizide"
+  }
+ },
+ "allopurinol": {
+  "https://www.nhs.uk/medicines/allopurinol/": {
+   "code": 200,
+   "title": "Allopurinol: a medicine to treat gout - NHS",
+   "final": "https://www.nhs.uk/medicines/allopurinol/"
+  }
+ },
+ "celecoxib": {
+  "https://www.nhs.uk/medicines/celecoxib/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/celecoxib/"
+  }
+ },
+ "diclofenac-potassium": {
+  "https://www.nhs.uk/medicines/diclofenac/": {
+   "code": 200,
+   "title": "Diclofenac: a medicine to treat pain and swelling - NHS",
+   "final": "https://www.nhs.uk/medicines/diclofenac/"
+  }
+ },
+ "fluoxetine": {
+  "https://www.nhs.uk/medicines/fluoxetine/": {
+   "code": 200,
+   "title": "Fluoxetine: an antidepressant medicine - NHS",
+   "final": "https://www.nhs.uk/medicines/fluoxetine/"
+  }
+ },
+ "memantine-hydrochloride": {
+  "https://www.nhs.uk/medicines/memantine/": {
+   "code": 200,
+   "title": "Memantine: a medicine used to treat Alzheimer&#x27;s disease - NHS",
+   "final": "https://www.nhs.uk/medicines/memantine/"
+  }
+ },
+ "memantine-plus-donepezil": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=memantine+donepezil": {
+   "code": 200,
+   "title": "DailyMed - Search Results for memantine donepezil",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=memantine+donepezil"
+  }
+ },
+ "clobazam": {
+  "https://www.nhs.uk/medicines/clobazam/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/clobazam/"
+  }
+ },
+ "prochlorperazine-maleate": {
+  "https://www.nhs.uk/medicines/prochlorperazine/": {
+   "code": 200,
+   "title": "Prochlorperazine: medicine to help stop you feeling or being sick (nausea or vomiting) - NHS",
+   "final": "https://www.nhs.uk/medicines/prochlorperazine/"
+  }
+ },
+ "cinnarizine": {
+  "https://www.nhs.uk/medicines/cinnarizine/": {
+   "code": 200,
+   "title": "Cinnarizine: medicine for travel sickness and vertigo - NHS",
+   "final": "https://www.nhs.uk/medicines/cinnarizine/"
+  }
+ },
+ "carbocisteine": {
+  "https://www.nhs.uk/medicines/carbocisteine/": {
+   "code": 200,
+   "title": "Carbocisteine: a medicine for COPD - NHS",
+   "final": "https://www.nhs.uk/medicines/carbocisteine/"
+  }
+ },
+ "acetylcysteine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=acetylcysteine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for acetylcysteine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=acetylcysteine"
+  }
+ },
+ "roflumilast": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=roflumilast": {
+   "code": 200,
+   "title": "DailyMed - Search Results for roflumilast",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=roflumilast"
+  }
+ },
+ "aminophylline": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=aminophylline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for aminophylline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=aminophylline"
+  }
+ },
+ "fluticasone-propionate-inhalation": {
+  "https://www.nhs.uk/medicines/fluticasone-inhalers/": {
+   "code": 200,
+   "title": "Fluticasone inhalers: medicine to treat asthma - NHS",
+   "final": "https://www.nhs.uk/medicines/fluticasone-inhalers/"
+  }
+ },
+ "vilanterol-trifenatate-plus-fluticasone-furoate-plus-umeclidinium-bromide": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/trelegy-ellipta": {
+   "code": 200,
+   "title": "Trelegy Ellipta | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/trelegy-ellipta"
+  }
+ },
+ "indacaterol-plus-glycopyrronium": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/ultibro-breezhaler": {
+   "code": 200,
+   "title": "Ultibro Breezhaler | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/ultibro-breezhaler"
+  }
+ },
+ "indacaterol-maleate": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/onbrez-breezhaler": {
+   "code": 200,
+   "title": "Onbrez Breezhaler | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/onbrez-breezhaler"
+  }
+ },
+ "tamoxifen": {
+  "https://www.nhs.uk/medicines/tamoxifen/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/tamoxifen/"
+  }
+ },
+ "tolterodine-tartrate": {
+  "https://www.nhs.uk/medicines/tolterodine/": {
+   "code": 200,
+   "title": "Tolterodine – a medicine to treat symptoms of an overactive bladder - NHS",
+   "final": "https://www.nhs.uk/medicines/tolterodine/"
+  }
+ },
+ "tetrabenazine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tetrabenazine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for tetrabenazine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tetrabenazine"
+  }
+ },
+ "carbidopa-plus-entacapone-plus-levodopa": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=carbidopa+levodopa+entacapone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for carbidopa levodopa entacapone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=carbidopa+levodopa+entacapone"
+  }
+ },
+ "levodopa-plus-benserazide": {
+  "https://www.nhs.uk/medicines/co-beneldopa/": {
+   "code": 200,
+   "title": "Co-beneldopa – a medicine for symptoms of Parkinson&#x27;s disease - NHS",
+   "final": "https://www.nhs.uk/medicines/co-beneldopa/"
+  }
+ },
+ "griseofulvin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=griseofulvin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for griseofulvin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=griseofulvin"
+  }
+ },
+ "vancomycin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=vancomycin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for vancomycin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=vancomycin"
+  }
+ },
+ "benzathine-penicillin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=penicillin+g+benzathine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for penicillin g benzathine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=penicillin+g+benzathine"
+  }
+ },
+ "isoniazid-plus-rifampicin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rifampin+isoniazid": {
+   "code": 200,
+   "title": "DailyMed - Search Results for rifampin isoniazid",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rifampin+isoniazid"
+  },
+  "https://www.who.int/news-room/fact-sheets/detail/tuberculosis": {
+   "code": 200,
+   "title": "Tuberculosis",
+   "final": "https://www.who.int/news-room/fact-sheets/detail/tuberculosis"
+  }
+ },
+ "pyrantel-pamoate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=pyrantel": {
+   "code": 200,
+   "title": "DailyMed - Search Results for pyrantel",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=pyrantel"
+  }
+ },
+ "oxytocin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=oxytocin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for oxytocin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=oxytocin"
+  }
+ },
+ "clomiphene-citrate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clomiphene": {
+   "code": 200,
+   "title": "DailyMed - Search Results for clomiphene",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clomiphene"
+  }
+ },
+ "danazol": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=danazol": {
+   "code": 200,
+   "title": "DailyMed - Search Results for danazol",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=danazol"
+  }
+ },
+ "tibolone": {
+  "https://www.medicines.org.uk/emc/search?q=tibolone": {
+   "code": 200,
+   "title": "Search Results - (emc)",
+   "final": "https://www.medicines.org.uk/emc/search?q=tibolone"
+  }
+ },
+ "potassium-chloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=potassium+chloride": {
+   "code": 200,
+   "title": "DailyMed - Search Results for potassium chloride",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=potassium+chloride"
+  }
+ },
+ "sodium-bicarbonate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sodium+bicarbonate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for sodium bicarbonate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sodium+bicarbonate"
+  }
+ },
+ "magnesium-hydroxide": {
+  "https://www.nhs.uk/medicines/laxatives/": {
+   "code": 200,
+   "title": "Laxatives - NHS",
+   "final": "https://www.nhs.uk/medicines/laxatives/"
+  }
+ },
+ "liquid-paraffin-plus-magnesium-hydroxide": {
+  "https://www.nhs.uk/medicines/laxatives/": {
+   "code": 200,
+   "title": "Laxatives - NHS",
+   "final": "https://www.nhs.uk/medicines/laxatives/"
+  }
+ },
+ "ispaghula-husk-psyllium-plus-senna-extract": {
+  "https://www.nhs.uk/medicines/laxatives/": {
+   "code": 200,
+   "title": "Laxatives - NHS",
+   "final": "https://www.nhs.uk/medicines/laxatives/"
+  }
+ },
+ "calcium-lactate": {
+  "https://ods.od.nih.gov/factsheets/Calcium-Consumer/": {
+   "code": 200,
+   "title": "Calcium - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+  }
+ },
+ "calcium-carbonate-plus-calcium-gluconate-plus-vitamin-c": {
+  "https://ods.od.nih.gov/factsheets/Calcium-Consumer/": {
+   "code": 200,
+   "title": "Calcium - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+  },
+  "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/": {
+   "code": 200,
+   "title": "Vitamin C - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/VitaminC-Consumer/"
+  }
+ },
+ "eggshell-calcium-plus-vitamin-d3": {
+  "https://ods.od.nih.gov/factsheets/Calcium-Consumer/": {
+   "code": 200,
+   "title": "Calcium - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+  },
+  "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/": {
+   "code": 200,
+   "title": "Vitamin D - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+  }
+ },
+ "vitamin-d3": {
+  "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/": {
+   "code": 200,
+   "title": "Vitamin D - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
+  }
+ },
+ "vitamin-a-retinol": {
+  "https://ods.od.nih.gov/factsheets/VitaminA-Consumer/": {
+   "code": 200,
+   "title": "Vitamin A and Carotenoids - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/VitaminA-Consumer/"
+  }
+ },
+ "multivitamin-and-multimineral-prenatal": {
+  "https://ods.od.nih.gov/factsheets/MVMS-Consumer/": {
+   "code": 200,
+   "title": "Multivitamin/mineral Supplements - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/MVMS-Consumer/"
+  },
+  "https://ods.od.nih.gov/factsheets/Folate-Consumer/": {
+   "code": 200,
+   "title": "Folate - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Folate-Consumer/"
+  }
+ },
+ "elemental-iron-iron-polymaltose-complex-plus-folic-acid-plus-zinc-plus-vitamin-b-complex": {
+  "https://ods.od.nih.gov/factsheets/Iron-Consumer/": {
+   "code": 200,
+   "title": "Iron - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Iron-Consumer/"
+  },
+  "https://ods.od.nih.gov/factsheets/Folate-Consumer/": {
+   "code": 200,
+   "title": "Folate - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Folate-Consumer/"
+  }
+ },
+ "sodium-chloride-0-9": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sodium+chloride+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for sodium chloride injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sodium+chloride+injection"
+  }
+ },
+ "dextrose-plus-sodium-chloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+and+sodium+chloride": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dextrose and sodium chloride",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+and+sodium+chloride"
+  }
+ },
+ "amino-acids-5-and-10": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=amino+acids+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for amino acids injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=amino+acids+injection"
+  }
+ },
+ "resmetirom": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=resmetirom": {
+   "code": 200,
+   "title": "DailyMed - REZDIFFRA- resmetirom tablet, coated REZDIFFRA- resmetirom tablet, coated REZDIFFRA- resmetirom tablet, coate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e67ea09f-a840-439c-86c8-f98585f978b2"
+  }
+ },
+ "daprodustat": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=daprodustat": {
+   "code": 200,
+   "title": "DailyMed - JESDUVROQ- daprodustat tablet, film coated",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d82aa06e-5a33-4844-99b7-4701313455a4"
+  }
+ },
+ "elagolix-sodium": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=elagolix": {
+   "code": 200,
+   "title": "DailyMed - Search Results for elagolix",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=elagolix"
+  }
+ },
+ "ferric-maltol": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/feraccru": {
+   "code": 200,
+   "title": "Feraccru | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/feraccru"
+  }
+ },
+ "ibandronic-acid-plus-calcium-plus-vitamin-d3": {
+  "https://www.nhs.uk/medicines/ibandronic-acid/": {
+   "code": 404,
+   "title": "Page not found - NHS",
+   "final": "https://www.nhs.uk/medicines/ibandronic-acid/"
+  },
+  "https://ods.od.nih.gov/factsheets/Calcium-Consumer/": {
+   "code": 200,
+   "title": "Calcium - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Calcium-Consumer/"
+  }
+ },
+ "zoledronic-acid-4mg": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zoledronic+acid": {
+   "code": 200,
+   "title": "DailyMed - Search Results for zoledronic acid",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zoledronic+acid"
+  }
+ },
+ "betamethasone": {
+  "https://www.nhs.uk/medicines/betamethasone-tablets/": {
+   "code": 200,
+   "title": "Medicine page no longer available - NHS",
+   "final": "https://www.nhs.uk/medicine-page-no-longer-available/"
+  }
+ },
+ "nandrolone": {
+  "https://www.drugabuse.gov/publications/drugfacts/anabolic-steroids": {
+   "code": 202,
+   "title": "",
+   "final": "https://www.drugabuse.gov/publications/drugfacts/anabolic-steroids"
+  }
+ },
+ "mifepristone-plus-misoprostol": {
+  "https://www.who.int/news-room/fact-sheets/detail/abortion": {
+   "code": 200,
+   "title": "Abortion",
+   "final": "https://www.who.int/news-room/fact-sheets/detail/abortion"
+  },
+  "https://medlineplus.gov/druginfo/meds/a600042.html": {
+   "code": 200,
+   "title": "Mifepristone (Mifeprex): MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a600042.html"
   }
  },
  "guide:sunscreen": {
