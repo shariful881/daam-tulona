@@ -1,74 +1,661 @@
 {
  "_নোট": "শুধু লোগোর জন্য কোম্পানির সম্ভাব্য অফিসিয়াল সাইট। tools/fetch_med_logos সাইট খুলে মিলিয়ে দেখে (পাতার title/og:site_name-এ key থাকতে হবে); না মিললে বাদ। এটা 'অফিসিয়াল ওয়েবসাইট যাচাই করা' ব্যাজ দেয় না — ব্যাজ শুধু med_companies.json থেকে। alias = একই কোম্পানির অন্য বানান (একই লোগো)। wiki = উইকিপিডিয়া পাতার নাম।",
  "sites": {
-  "Beximco Pharmaceuticals Ltd.": {"key": ["beximco"], "try": ["https://www.beximcopharma.com"], "wiki": "Beximco Pharma"},
-  "Eskayef": {"key": ["eskayef", "sk+f", "skf"], "try": ["https://skfbd.com"], "wiki": "Eskayef Bangladesh", "alias": ["SK+F"]},
-  "Renata Limited": {"key": ["renata"], "try": ["https://renata-ltd.com", "https://www.renata-plc.com", "https://renataplc.com"], "wiki": "Renata Limited"},
-  "Unimed Unihealth Pharmaceuticals Ltd.": {"key": ["unimed", "unihealth"], "try": ["https://www.unimedunihealth.com", "https://uuhbd.com", "https://www.unimedunihealthbd.com"], "alias": ["Unimed Unihealth MFG. Ltd.", "Unimed & Unihealth Manufacturers Ltd."]},
-  "Beacon Pharmaceuticals PLC": {"key": ["beacon"], "try": ["https://beaconpharma.com.bd"], "wiki": "Beacon Pharmaceuticals"},
-  "Ziska Pharmaceuticals Ltd.": {"key": ["ziska"], "try": ["https://ziskapharma.com", "https://www.ziskapharmabd.com", "https://ziska.com.bd"]},
-  "Navana Pharmaceuticals Ltd.": {"key": ["navana"], "try": ["https://navanapharma.com", "https://www.navanapharmabd.com"]},
-  "Radiant Pharmaceuticals Ltd.": {"key": ["radiant"], "try": ["https://radiantpharmabd.com", "https://www.radiant.com.bd", "https://radiantpharma.com.bd"], "alias": ["Radiant Pharmaceutical Ltd."]},
-  "Biopharma Ltd.": {"key": ["biopharma"], "try": ["https://biopharmabd.com", "https://www.biopharma.com.bd"]},
-  "Pacific Pharmaceuticals Ltd.": {"key": ["pacific"], "try": ["https://pacificpharmabd.com", "https://www.pacificpharma.com.bd"]},
-  "Orion Pharma Ltd.": {"key": ["orion"], "try": ["https://orionpharmabd.com", "https://www.orion-group.net"]},
-  "General Pharmaceuticals Ltd.": {"key": ["general pharma"], "try": ["https://gplbd.com", "https://generalpharma.com", "https://www.generalpharmabd.com"]},
-  "Globe Pharmaceuticals Ltd.": {"key": ["globe"], "try": ["https://globepharmabd.com", "https://www.globepharma.com.bd", "https://globepharmagroup.com"]},
-  "NIPRO JMI Pharma Limited": {"key": ["nipro", "jmi"], "try": ["https://niprojmipharma.com", "https://www.jmigroup.com.bd", "https://niprojmi.com"]},
-  "Delta Pharma Limited": {"key": ["delta"], "try": ["https://deltapharmabd.com", "https://www.deltapharma.com.bd", "https://deltapharmaltd.com"]},
-  "Synovia Pharma PLC.": {"key": ["synovia"], "try": ["https://synoviapharma.com", "https://www.synovia.com.bd"]},
-  "Hamdard Laboratories (WAQF) Bangladesh": {"key": ["hamdard"], "try": ["https://hamdard.com.bd", "https://www.hamdardbd.com"], "alias": ["Hamdard Laboretories Limited"]},
-  "OSL Pharma Limited": {"key": ["osl"], "try": ["https://oslpharma.com", "https://www.oslpharmabd.com", "https://oslbd.com"]},
-  "Sun Pharmaceutical (Bangladesh) Ltd.": {"key": ["sun pharma"], "try": ["https://sunpharma.com"], "wiki": "Sun Pharma"},
-  "Benham Pharmaceuticals Ltd.": {"key": ["benham"], "try": ["https://benhampharma.com", "https://www.benhampharmabd.com"]},
-  "Nuvista Pharma Ltd": {"key": ["nuvista"], "try": ["https://nuvistapharma.com", "https://www.nuvistapharmabd.com"]},
-  "Everest Pharmaceuticals Ltd.": {"key": ["everest"], "try": ["https://everestpharmabd.com", "https://www.everestpharma.com.bd", "https://everestpharmaceuticals.com"]},
-  "Jayson Pharmaceuticals Ltd.": {"key": ["jayson"], "try": ["https://jaysonpharma.com", "https://www.jaysonbd.com", "https://jaysonpharmabd.com"]},
-  "Albion Laboratories Ltd.": {"key": ["albion"], "try": ["https://albionlab.com", "https://www.albion-bd.com", "https://albionlaboratories.com", "https://albionbd.com"]},
-  "Euro Pharma": {"key": ["euro pharma", "europharma"], "try": ["https://europharmabd.com", "https://www.europharma.com.bd"]},
-  "DBL Pharmaceuticals Ltd.": {"key": ["dbl"], "try": ["https://dblpharma.com", "https://www.dbl-group.com", "https://dblpharmabd.com"]},
-  "Pharmasia Ltd.": {"key": ["pharmasia"], "try": ["https://pharmasiabd.com", "https://www.pharmasia.com.bd", "https://pharmasialtd.com"]},
-  "Naafco Pharma": {"key": ["naafco"], "try": ["https://naafco.com", "https://www.naafcopharma.com", "https://naafcobd.com"]},
-  "Kumudini Pharma Ltd.": {"key": ["kumudini"], "try": ["https://kumudinipharma.com", "https://www.kumudini.org.bd"]},
-  "Nevian Lifescience PLC": {"key": ["nevian"], "try": ["https://nevianlifescience.com", "https://www.nevian.com.bd"]},
-  "Ad-din Pharmaceuticals Ltd.": {"key": ["ad-din", "addin", "ad din"], "try": ["https://ad-dinpharma.com", "https://www.addinpharma.com", "https://ad-din.org"]},
-  "Labaid Pharmaceuticals Ltd.": {"key": ["labaid"], "try": ["https://labaidpharma.com", "https://www.labaidpharmaceuticals.com", "https://labaidgroup.com"]},
-  "Apex Pharma Ltd.": {"key": ["apex"], "try": ["https://apexpharmabd.com", "https://www.apexpharma.com.bd"]},
-  "Concord Pharmaceuticals Ltd.": {"key": ["concord"], "try": ["https://concordpharmabd.com", "https://www.concordpharma.com.bd", "https://concordpharmaceuticals.com"]},
-  "The White Horse Pharmaceuticals Ltd": {"key": ["white horse"], "try": ["https://whitehorsepharma.com", "https://www.whitehorsepharmabd.com"]},
-  "Ergon Pharmaceuticals (AY)": {"key": ["ergon"], "try": ["https://ergonpharma.com", "https://www.ergonpharmabd.com"]},
-  "Team Pharmaceuticals Ltd.": {"key": ["team pharma"], "try": ["https://teampharmabd.com", "https://www.teampharma.com.bd"]},
-  "Dayee Laboratories Ltd": {"key": ["dayee"], "try": ["https://dayeelab.com", "https://www.dayeebd.com", "https://dayeelaboratories.com"]},
-  "Julphar Bangladesh Ltd.": {"key": ["julphar"], "try": ["https://www.julphar.net", "https://julphar.com"], "wiki": "Julphar"},
-  "Index Laboratories LTD": {"key": ["index lab"], "try": ["https://indexlab.com.bd", "https://www.indexlaboratories.com", "https://indexlabbd.com"]},
-  "Sharif Pharmaceuticals Ltd.": {"key": ["sharif"], "try": ["https://sharifpharma.com", "https://www.sharifpharmabd.com"]},
-  "Jenphar Bangladesh Ltd.": {"key": ["jenphar"], "try": ["https://jenphar.com", "https://www.jenpharbd.com"]},
-  "Chemist Laboratories Ltd.": {"key": ["chemist"], "try": ["https://chemistlab.com.bd", "https://www.chemistbd.com", "https://chemistlaboratories.com"]},
-  "Gaco Pharmaceuticals(G.A Company Ltd)": {"key": ["gaco", "g.a company"], "try": ["https://gacobd.com", "https://www.gaco.com.bd", "https://gacopharma.com"]},
-  "Optimum Pharmaceuticals (HBL)": {"key": ["optimum"], "try": ["https://optimumpharmabd.com", "https://www.optimumpharma.com.bd"]},
-  "Mundipharma (BD)": {"key": ["mundipharma"], "try": ["https://www.mundipharma.com"], "wiki": "Mundipharma"},
-  "Somatec Pharmaceuticals Ltd.": {"key": ["somatec"], "try": ["https://somatecpharma.com", "https://www.somatecbd.com"]},
-  "Novartis (Bangladesh) Ltd.": {"key": ["novartis"], "try": ["https://www.novartis.com"], "wiki": "Novartis"},
-  "SANDOZ (A Novartis Division)": {"key": ["sandoz"], "try": ["https://www.sandoz.com"], "wiki": "Sandoz"},
-  "Rangs Pharmaceuticals Ltd.": {"key": ["rangs"], "try": ["https://rangspharma.com", "https://www.rangspharmabd.com"]},
-  "Avien Laboratories Limited": {"key": ["avien"], "try": ["https://avienlab.com", "https://www.avien.com.bd", "https://avienlaboratories.com"]},
-  "Novo Nordisk": {"key": ["novo nordisk"], "try": ["https://www.novonordisk.com"], "wiki": "Novo Nordisk"},
-  "Eli Lilly": {"key": ["lilly"], "try": ["https://www.lilly.com"], "wiki": "Eli Lilly and Company"},
-  "UNIDO Pharmaceuticals Ltd.": {"key": ["unido"], "try": ["https://unidopharma.com", "https://www.unidopharmabd.com"]},
-  "Silva Pharmaceuticals Ltd.": {"key": ["silva"], "try": ["https://silvapharma.com", "https://www.silvapharmabd.com"]},
-  "Ambee Pharmaceuticals Ltd.": {"key": ["ambee"], "try": ["https://ambeepharma.com", "https://www.ambeebd.com"]},
-  "Desh Pharmaceuticals Ltd.": {"key": ["desh"], "try": ["https://deshpharma.com", "https://www.deshpharmabd.com"]},
-  "Bronson Laboratories (BD) Ltd": {"key": ["bronson"], "try": ["https://bronsonlab.com", "https://www.bronsonbd.com"]},
-  "Premier Pharmaceuticals": {"key": ["premier pharma"], "try": ["https://premierpharmabd.com", "https://www.premierpharma.com.bd"]},
-  "Unity Laboratories Ltd.": {"key": ["unity"], "try": ["https://unitylabbd.com", "https://www.unitylaboratories.com"]},
-  "Ethical Drug Ltd.": {"key": ["ethical"], "try": ["https://ethicaldrugbd.com", "https://www.ethicaldrug.com.bd"]},
-  "Army Pharma Limited (BMTF)": {"key": ["army pharma"], "try": ["https://armypharma.com.bd", "https://www.armypharmabd.com"]},
-  "Genial Unani Laboratories": {"key": ["genial"], "try": ["https://genialunani.com", "https://www.genialbd.com"]},
-  "Nature Pharmaceuticals (U) Ltd.": {"key": ["nature pharma"], "try": ["https://naturepharmabd.com", "https://www.naturepharma.com.bd"]},
-  "Renix Laboratories (Unani) Ltd": {"key": ["renix"], "try": ["https://renixlab.com", "https://www.renixbd.com"]},
-  "Drug International Ltd.": {"key": ["drug international"], "try": ["https://www.drug-international.com", "https://druginternational.com.bd", "https://dilbd.com"], "wiki": "Drug International"},
-  "Healthcare Pharmaceuticals Ltd.": {"key": ["healthcare"], "try": ["https://www.hplbd.com", "https://healthcarepharma.com.bd"], "alias": ["Healthcare Pharmacuticals Ltd."]},
-  "The ACME Laboratories Ltd.": {"alias": ["Acme Laboratories Ltd."]},
-  "The Ibn Sina Pharmaceutical Ind. Ltd.": {"alias": ["Ibne Sina Pharmaceuticals", "Ibn-Sina Pharmaceuticals Ltd."]}
+  "Beximco Pharmaceuticals Ltd.": {
+   "key": [
+    "beximco"
+   ],
+   "try": [
+    "https://www.beximcopharma.com"
+   ],
+   "wiki": "Beximco Pharma"
+  },
+  "Eskayef": {
+   "key": [
+    "eskayef",
+    "sk+f",
+    "skf"
+   ],
+   "try": [
+    "https://skfbd.com"
+   ],
+   "wiki": "Eskayef Bangladesh",
+   "alias": [
+    "SK+F"
+   ]
+  },
+  "Renata Limited": {
+   "key": [
+    "renata"
+   ],
+   "try": [
+    "https://renata-ltd.com",
+    "https://www.renata-plc.com",
+    "https://renataplc.com"
+   ],
+   "wiki": "Renata Limited"
+  },
+  "Unimed Unihealth Pharmaceuticals Ltd.": {
+   "key": [
+    "unimed",
+    "unihealth"
+   ],
+   "try": [
+    "https://www.unimedunihealth.com",
+    "https://uuhbd.com",
+    "https://www.unimedunihealthbd.com"
+   ],
+   "alias": [
+    "Unimed Unihealth MFG. Ltd.",
+    "Unimed & Unihealth Manufacturers Ltd."
+   ]
+  },
+  "Beacon Pharmaceuticals PLC": {
+   "key": [
+    "beacon"
+   ],
+   "try": [
+    "https://beaconpharma.com.bd"
+   ],
+   "wiki": "Beacon Pharmaceuticals"
+  },
+  "Ziska Pharmaceuticals Ltd.": {
+   "key": [
+    "ziska"
+   ],
+   "try": [
+    "https://ziskapharma.com",
+    "https://www.ziskapharmabd.com",
+    "https://ziska.com.bd"
+   ]
+  },
+  "Navana Pharmaceuticals Ltd.": {
+   "key": [
+    "navana"
+   ],
+   "try": [
+    "https://navanapharma.com",
+    "https://www.navanapharmabd.com"
+   ]
+  },
+  "Radiant Pharmaceuticals Ltd.": {
+   "key": [
+    "radiant"
+   ],
+   "alias": [
+    "Radiant Pharmaceutical Ltd."
+   ],
+   "skip": "সাইটের ছবি কোম্পানির নয়, অ্যাপের লোগো (Medi Search) — বাদ"
+  },
+  "Biopharma Ltd.": {
+   "key": [
+    "biopharma"
+   ],
+   "try": [
+    "https://biopharmabd.com",
+    "https://www.biopharma.com.bd"
+   ]
+  },
+  "Pacific Pharmaceuticals Ltd.": {
+   "key": [
+    "pacific"
+   ],
+   "try": [
+    "https://pacificpharmabd.com",
+    "https://www.pacificpharma.com.bd"
+   ]
+  },
+  "Orion Pharma Ltd.": {
+   "key": [
+    "orion"
+   ],
+   "try": [
+    "https://orionpharmabd.com",
+    "https://www.orion-group.net"
+   ]
+  },
+  "General Pharmaceuticals Ltd.": {
+   "key": [
+    "general pharma"
+   ],
+   "try": [
+    "https://gplbd.com",
+    "https://generalpharma.com",
+    "https://www.generalpharmabd.com"
+   ]
+  },
+  "Globe Pharmaceuticals Ltd.": {
+   "key": [
+    "globe"
+   ],
+   "try": [
+    "https://globepharmabd.com",
+    "https://www.globepharma.com.bd",
+    "https://globepharmagroup.com"
+   ]
+  },
+  "NIPRO JMI Pharma Limited": {
+   "key": [
+    "nipro",
+    "jmi"
+   ],
+   "try": [
+    "https://niprojmipharma.com",
+    "https://www.jmigroup.com.bd",
+    "https://niprojmi.com"
+   ]
+  },
+  "Delta Pharma Limited": {
+   "key": [
+    "delta"
+   ],
+   "try": [
+    "https://deltapharmabd.com",
+    "https://www.deltapharma.com.bd",
+    "https://deltapharmaltd.com"
+   ]
+  },
+  "Synovia Pharma PLC.": {
+   "key": [
+    "synovia"
+   ],
+   "try": [
+    "https://synoviapharma.com",
+    "https://www.synovia.com.bd"
+   ]
+  },
+  "Hamdard Laboratories (WAQF) Bangladesh": {
+   "key": [
+    "hamdard"
+   ],
+   "try": [
+    "https://hamdard.com.bd",
+    "https://www.hamdardbd.com"
+   ],
+   "alias": [
+    "Hamdard Laboretories Limited"
+   ]
+  },
+  "OSL Pharma Limited": {
+   "key": [
+    "osl"
+   ],
+   "try": [
+    "https://oslpharma.com",
+    "https://www.oslpharmabd.com",
+    "https://oslbd.com"
+   ]
+  },
+  "Sun Pharmaceutical (Bangladesh) Ltd.": {
+   "key": [
+    "sun pharma"
+   ],
+   "try": [
+    "https://sunpharma.com"
+   ],
+   "wiki": "Sun Pharma"
+  },
+  "Benham Pharmaceuticals Ltd.": {
+   "key": [
+    "benham"
+   ],
+   "try": [
+    "https://benhampharma.com",
+    "https://www.benhampharmabd.com"
+   ]
+  },
+  "Nuvista Pharma Ltd": {
+   "key": [
+    "nuvista"
+   ],
+   "try": [
+    "https://nuvistapharma.com",
+    "https://www.nuvistapharmabd.com"
+   ]
+  },
+  "Everest Pharmaceuticals Ltd.": {
+   "key": [
+    "everest"
+   ],
+   "try": [
+    "https://everestpharmabd.com",
+    "https://www.everestpharma.com.bd",
+    "https://everestpharmaceuticals.com"
+   ]
+  },
+  "Jayson Pharmaceuticals Ltd.": {
+   "key": [
+    "jayson"
+   ],
+   "try": [
+    "https://jaysonpharma.com",
+    "https://www.jaysonbd.com",
+    "https://jaysonpharmabd.com"
+   ]
+  },
+  "Albion Laboratories Ltd.": {
+   "key": [
+    "albion"
+   ],
+   "try": [
+    "https://albionlab.com",
+    "https://www.albion-bd.com",
+    "https://albionlaboratories.com",
+    "https://albionbd.com"
+   ]
+  },
+  "Euro Pharma": {
+   "key": [
+    "euro pharma",
+    "europharma"
+   ],
+   "try": [
+    "https://europharmabd.com",
+    "https://www.europharma.com.bd"
+   ]
+  },
+  "DBL Pharmaceuticals Ltd.": {
+   "key": [
+    "dbl"
+   ],
+   "try": [
+    "https://dblpharma.com",
+    "https://www.dbl-group.com",
+    "https://dblpharmabd.com"
+   ]
+  },
+  "Pharmasia Ltd.": {
+   "key": [
+    "pharmasia"
+   ],
+   "try": [
+    "https://pharmasiabd.com",
+    "https://www.pharmasia.com.bd",
+    "https://pharmasialtd.com"
+   ]
+  },
+  "Naafco Pharma": {
+   "key": [
+    "naafco"
+   ],
+   "try": [
+    "https://naafco.com",
+    "https://www.naafcopharma.com",
+    "https://naafcobd.com"
+   ]
+  },
+  "Kumudini Pharma Ltd.": {
+   "key": [
+    "kumudini"
+   ],
+   "try": [
+    "https://kumudinipharma.com",
+    "https://www.kumudini.org.bd"
+   ]
+  },
+  "Nevian Lifescience PLC": {
+   "key": [
+    "nevian"
+   ],
+   "try": [
+    "https://nevianlifescience.com",
+    "https://www.nevian.com.bd"
+   ]
+  },
+  "Ad-din Pharmaceuticals Ltd.": {
+   "key": [
+    "ad-din",
+    "addin",
+    "ad din"
+   ],
+   "try": [
+    "https://ad-dinpharma.com",
+    "https://www.addinpharma.com",
+    "https://ad-din.org"
+   ]
+  },
+  "Labaid Pharmaceuticals Ltd.": {
+   "key": [
+    "labaid"
+   ],
+   "try": [
+    "https://labaidpharma.com",
+    "https://www.labaidpharmaceuticals.com",
+    "https://labaidgroup.com"
+   ]
+  },
+  "Apex Pharma Ltd.": {
+   "key": [
+    "apex"
+   ],
+   "try": [
+    "https://apexpharmabd.com",
+    "https://www.apexpharma.com.bd"
+   ]
+  },
+  "Concord Pharmaceuticals Ltd.": {
+   "key": [
+    "concord"
+   ],
+   "try": [
+    "https://concordpharmabd.com",
+    "https://www.concordpharma.com.bd",
+    "https://concordpharmaceuticals.com"
+   ]
+  },
+  "The White Horse Pharmaceuticals Ltd": {
+   "key": [
+    "white horse"
+   ],
+   "try": [
+    "https://whitehorsepharma.com",
+    "https://www.whitehorsepharmabd.com"
+   ]
+  },
+  "Ergon Pharmaceuticals (AY)": {
+   "key": [
+    "ergon"
+   ],
+   "try": [
+    "https://ergonpharma.com",
+    "https://www.ergonpharmabd.com"
+   ]
+  },
+  "Team Pharmaceuticals Ltd.": {
+   "key": [
+    "team pharma"
+   ],
+   "try": [
+    "https://teampharmabd.com",
+    "https://www.teampharma.com.bd"
+   ]
+  },
+  "Dayee Laboratories Ltd": {
+   "key": [
+    "dayee"
+   ],
+   "try": [
+    "https://dayeelab.com",
+    "https://www.dayeebd.com",
+    "https://dayeelaboratories.com"
+   ]
+  },
+  "Julphar Bangladesh Ltd.": {
+   "key": [
+    "julphar"
+   ],
+   "try": [
+    "https://www.julphar.net",
+    "https://julphar.com"
+   ],
+   "wiki": "Julphar"
+  },
+  "Index Laboratories LTD": {
+   "key": [
+    "index lab"
+   ],
+   "try": [
+    "https://indexlab.com.bd",
+    "https://www.indexlaboratories.com",
+    "https://indexlabbd.com"
+   ]
+  },
+  "Sharif Pharmaceuticals Ltd.": {
+   "key": [
+    "sharif"
+   ],
+   "try": [
+    "https://sharifpharma.com",
+    "https://www.sharifpharmabd.com"
+   ]
+  },
+  "Jenphar Bangladesh Ltd.": {
+   "key": [
+    "jenphar"
+   ],
+   "skip": "সাইটে শুধু 'J' চিহ্ন, পুরো লোগো নয় — বাদ"
+  },
+  "Chemist Laboratories Ltd.": {
+   "key": [
+    "chemist"
+   ],
+   "try": [
+    "https://chemistlab.com.bd",
+    "https://www.chemistbd.com",
+    "https://chemistlaboratories.com"
+   ]
+  },
+  "Gaco Pharmaceuticals(G.A Company Ltd)": {
+   "key": [
+    "gaco",
+    "g.a company"
+   ],
+   "try": [
+    "https://gacobd.com",
+    "https://www.gaco.com.bd",
+    "https://gacopharma.com"
+   ]
+  },
+  "Optimum Pharmaceuticals (HBL)": {
+   "key": [
+    "optimum"
+   ],
+   "try": [
+    "https://optimumpharmabd.com",
+    "https://www.optimumpharma.com.bd"
+   ]
+  },
+  "Mundipharma (BD)": {
+   "key": [
+    "mundipharma"
+   ],
+   "try": [
+    "https://www.mundipharma.com"
+   ],
+   "wiki": "Mundipharma"
+  },
+  "Somatec Pharmaceuticals Ltd.": {
+   "key": [
+    "somatec"
+   ],
+   "try": [
+    "https://somatecpharma.com",
+    "https://www.somatecbd.com"
+   ]
+  },
+  "Novartis (Bangladesh) Ltd.": {
+   "key": [
+    "novartis"
+   ],
+   "try": [
+    "https://www.novartis.com"
+   ],
+   "wiki": "Novartis"
+  },
+  "SANDOZ (A Novartis Division)": {
+   "key": [
+    "sandoz"
+   ],
+   "try": [
+    "https://www.sandoz.com"
+   ],
+   "wiki": "Sandoz"
+  },
+  "Rangs Pharmaceuticals Ltd.": {
+   "key": [
+    "rangs"
+   ],
+   "try": [
+    "https://rangspharma.com",
+    "https://www.rangspharmabd.com"
+   ]
+  },
+  "Avien Laboratories Limited": {
+   "key": [
+    "avien"
+   ],
+   "try": [
+    "https://avienlab.com",
+    "https://www.avien.com.bd",
+    "https://avienlaboratories.com"
+   ]
+  },
+  "Novo Nordisk": {
+   "key": [
+    "novo nordisk"
+   ],
+   "try": [
+    "https://www.novonordisk.com"
+   ],
+   "wiki": "Novo Nordisk"
+  },
+  "Eli Lilly": {
+   "key": [
+    "lilly"
+   ],
+   "try": [
+    "https://www.lilly.com"
+   ],
+   "wiki": "Eli Lilly and Company"
+  },
+  "UNIDO Pharmaceuticals Ltd.": {
+   "key": [
+    "unido"
+   ],
+   "try": [
+    "https://unidopharma.com",
+    "https://www.unidopharmabd.com"
+   ]
+  },
+  "Silva Pharmaceuticals Ltd.": {
+   "key": [
+    "silva"
+   ],
+   "try": [
+    "https://silvapharma.com",
+    "https://www.silvapharmabd.com"
+   ]
+  },
+  "Ambee Pharmaceuticals Ltd.": {
+   "key": [
+    "ambee"
+   ],
+   "try": [
+    "https://ambeepharma.com",
+    "https://www.ambeebd.com"
+   ]
+  },
+  "Desh Pharmaceuticals Ltd.": {
+   "key": [
+    "desh"
+   ],
+   "try": [
+    "https://deshpharma.com",
+    "https://www.deshpharmabd.com"
+   ]
+  },
+  "Bronson Laboratories (BD) Ltd": {
+   "key": [
+    "bronson"
+   ],
+   "try": [
+    "https://bronsonlab.com",
+    "https://www.bronsonbd.com"
+   ]
+  },
+  "Premier Pharmaceuticals": {
+   "key": [
+    "premier pharma"
+   ],
+   "try": [
+    "https://premierpharmabd.com",
+    "https://www.premierpharma.com.bd"
+   ]
+  },
+  "Unity Laboratories Ltd.": {
+   "key": [
+    "unity"
+   ],
+   "try": [
+    "https://unitylabbd.com",
+    "https://www.unitylaboratories.com"
+   ]
+  },
+  "Ethical Drug Ltd.": {
+   "key": [
+    "ethical"
+   ],
+   "try": [
+    "https://ethicaldrugbd.com",
+    "https://www.ethicaldrug.com.bd"
+   ]
+  },
+  "Army Pharma Limited (BMTF)": {
+   "key": [
+    "army pharma"
+   ],
+   "try": [
+    "https://armypharma.com.bd",
+    "https://www.armypharmabd.com"
+   ]
+  },
+  "Genial Unani Laboratories": {
+   "key": [
+    "genial"
+   ],
+   "skip": "genialbd.com অন্য কোম্পানির (Genial Apparels) — বাদ"
+  },
+  "Nature Pharmaceuticals (U) Ltd.": {
+   "key": [
+    "nature pharma"
+   ],
+   "try": [
+    "https://naturepharmabd.com",
+    "https://www.naturepharma.com.bd"
+   ]
+  },
+  "Renix Laboratories (Unani) Ltd": {
+   "key": [
+    "renix"
+   ],
+   "try": [
+    "https://renixlab.com",
+    "https://www.renixbd.com"
+   ]
+  },
+  "Drug International Ltd.": {
+   "key": [
+    "drug international"
+   ],
+   "try": [
+    "https://www.drug-international.com",
+    "https://druginternational.com.bd",
+    "https://dilbd.com"
+   ],
+   "wiki": "Drug International"
+  },
+  "Healthcare Pharmaceuticals Ltd.": {
+   "key": [
+    "healthcare"
+   ],
+   "try": [
+    "https://www.hplbd.com",
+    "https://healthcarepharma.com.bd"
+   ],
+   "alias": [
+    "Healthcare Pharmacuticals Ltd."
+   ]
+  },
+  "The ACME Laboratories Ltd.": {
+   "alias": [
+    "Acme Laboratories Ltd."
+   ]
+  },
+  "The Ibn Sina Pharmaceutical Ind. Ltd.": {
+   "alias": [
+    "Ibne Sina Pharmaceuticals",
+    "Ibn-Sina Pharmaceuticals Ltd."
+   ]
+  }
  }
 }
