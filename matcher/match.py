@@ -133,6 +133,32 @@ def _accessory(name):
     return bool(re.search(r"\bfor\b", name, re.I)) or bool(re.search(r"\b(charger|adapter|case|cover|protector|strap)\b", name, re.I))
 
 
+PHONE_CATS = {"smartphone", "tablet", "feature-phone"}
+_CHIP = {"mediatek", "helio", "unisoc", "snapdragon", "dimensity", "exynos", "tiger", "kirin", "tensor", "bionic", "octa", "core",
+         "processor", "chip", "chipset"}
+_VAR = {"pro", "max", "plus", "ultra", "lite", "neo", "prime", "fe", "mini", "edge", "5g", "4g", "s", "x", "e", "t", "go", "power",
+        "play", "turbo", "fold", "flip", "air", "se", "c", "a", "note", "z"}
+
+
+def phone_key(name, brand):
+    """ফোন/ট্যাবলেট: (ব্র্যান্ড, মডেলের নাম, র‍্যাম+স্টোরেজ)। "Vivo Y05 4GB RAM, 64GB ROM Haze Blue" আর
+    "Vivo Y05 4/64GB Haze Blue" একই। মডেলের নাম = শুরু থেকে প্রথম চিপ/ক্যাপাসিটি শব্দের আগ পর্যন্ত, শেষের
+    রং/বর্ণনার শব্দ বাদ (শেষ সংখ্যাওয়ালা শব্দ বা Pro/Max/5G পর্যন্ত)।"""
+    n = name.lower().replace("+", " plus ")
+    n = re.sub(r"\b(\d{1,2})\s*(?:gb)?\s*(?:ram)?\s*[/+]\s*(\d{2,4})\s*(gb|tb)\b", r" \1gb \2\3 ", n)
+    caps = tuple(sorted(f"{a}{b}" for a, b in re.findall(r"\b(\d{1,4})\s*(gb|tb)\b", n)))
+    head = []
+    for t in re.findall(r"[a-z0-9]+", re.split(r"[(,|#]", n)[0]):
+        if t in _CHIP or re.fullmatch(r"\d{1,4}(gb|tb)", t) or t in ("ram", "rom", "storage", "smartphone", "phone", "tablet"):
+            break
+        head.append(t)
+    last = max((i for i, t in enumerate(head) if re.search(r"\d", t) or t in _VAR), default=-1)
+    words = frozenset(t for t in head[:last + 1] if t not in ("galaxy", "mobile", "the") and t != re.sub(r"[^a-z0-9]", "", (brand or "").lower()))
+    if not caps or not words or not any(re.search(r"\d", t) for t in words):
+        return None
+    return words, caps
+
+
 class MatchOnly:
     """শুধু-মিল দোকান (stores.json-এ "match_only": true): এদের প্রোডাক্ট আমাদের তালিকার কোনো প্রোডাক্টের সাথে
     নিশ্চিতভাবে মিললে সেই প্রোডাক্টে দাম যোগ হয়; না মিললে বাদ (নতুন প্রোডাক্ট তৈরি হয় না)।
@@ -142,11 +168,15 @@ class MatchOnly:
     def __init__(self, products, live_ids):
         from web import automatch as A
         self.A, self.products = A, products
-        self.by_sig, self.by_model = defaultdict(set), defaultdict(set)
+        self.by_sig, self.by_model, self.by_phone = defaultdict(set), defaultdict(set), defaultdict(set)
         for pid in live_ids:
             p = products.get(pid)
             if not p:
                 continue
+            if p["category"] in PHONE_CATS:
+                k = phone_key(p["name"], p.get("brand"))
+                if k:
+                    self.by_phone[(A.brand_key(p.get("brand"))[:4],) + k].add(pid)
             self.by_sig[A.signature(p["name"])].add(pid)
             for m in A.models(p["name"], p.get("brand")):
                 self.by_model[m].add(pid)
@@ -156,6 +186,14 @@ class MatchOnly:
         hit = self.by_sig.get(A.signature(name)) or set()
         if len(hit) == 1:
             return next(iter(hit))
+        k = phone_key(name, brand) if not _accessory(name) else None
+        if k:
+            cands = self.by_phone.get((A.brand_key(brand)[:4],) + k)
+            if cands:
+                ca = A.colors(name)
+                same_col = [c for c in cands if ca and A.colors(self.products[c]["name"]) & ca]
+                pick = same_col or [c for c in cands if not ca or not A.colors(self.products[c]["name"])] or sorted(cands)
+                return sorted(pick)[0]
         ms = A.models(name, brand)
         cands = set()
         for m in ms:
