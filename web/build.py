@@ -24,6 +24,7 @@ from web import insights as INS
 from web import pagecopy as PC
 from web.facets import facets_for, facet_defs
 from web.automatch import auto_merges
+from web import variants as VARIANTS
 from web import market
 from web import bazar
 
@@ -1533,6 +1534,7 @@ def main():
     _pg = ROOT / "config/buying_guides.json"
     PGUIDES = json.loads(_pg.read_text()).get("guides", {}) if _pg.exists() else {}
     used_descs = set()
+    variant_map = VARIANTS.families(items, products)  # একই মডেলের অন্য রং/স্টোরেজের পাতা
     for pid, it in items.items():
         p, leaf, grp, so = products[pid], leaves[it["category"]], group_of[it["category"]], offers[pid]
         if it["state"] == "gone":  # টানা ৯০ দিন কোথাও নেই: পাতা সরানো হয় (রিডাইরেক্ট পাতা নয়)
@@ -1717,7 +1719,7 @@ def main():
             pguide = {"check": pc_check, "own": [], "tips": []}
         out = DIST / f"p/{pid}/index.html"
         out.parent.mkdir(parents=True, exist_ok=True)
-        out.write_text(slim_html(product_tpl.render(pguide=pguide,
+        out.write_text(slim_html(product_tpl.render(pguide=pguide, variants=variant_map.get(pid),
             **common, p=p, it=it, cat=leaf, group=grp, det=det, warranty=warranty, spec_sections=spec_sections, spec_credit=spec_credit, feat_rows=[(PC.LABEL_BN.get(k_, k_), v_) for k_, v_ in feat_rows], feat_extra=feat_extra, pc_intro=pc_intro,
             best=best, saving=it["saving"], worst=it.get("worst"), live_count=it["live_count"], store_rows=rows, alts=alts,
             binfo=BR.info.get(it["bslug"], {}) if it["bslug"] else {}, bcount=bcount_all.get(it["bslug"], 0),

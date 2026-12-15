@@ -18,15 +18,19 @@
 import re
 from collections import Counter, defaultdict
 
-UNIT = re.compile(r"(\d+(?:\.\d+)?)[\s-]*(gb|tb|mah|ltr|litre|liter|l|kg|ton|inch|va|w|hz|lumens?|mp|mm|pack|pcs|users?)\b", re.I)
+UNIT = re.compile(r"(\d+(?:\.\d+)?)[\s-]*(?:ansi\s*)?(gb|tb|mah|ltr|litre|liter|l|kg|ton|inch|va|w|hz|lumens?|mp|mm|pack|pcs|users?)\b", re.I)
 STRICT = {"gb", "tb", "mah", "l", "kg", "ton", "inch", "va", "pack", "user", "users"}
 NORM = {"ltr": "l", "litre": "l", "liter": "l", "lumen": "lumens"}
 GENERIC = re.compile(r"(gen|pcie|usb|ddr|gddr|wifi|wi|ax|ac|be|rtx|gtx|rx|hdmi|ipx?|bt|v)\d", re.I)
-SKIP = re.compile(r"\d+(gb|tb|mb|w|hz|mah|l|kg|va|mm|th|nd|rd|st|gen|mhz|k|p|x|m|cm|ft|v|a|ah|pcs|in1)$", re.I)
+# সকেট/প্ল্যাটফর্মের নাম (AM4, LGA1700, sWRX8, sTR5): অনেক আলাদা প্রসেসর/মাদারবোর্ডে একই থাকে, মডেল কোড নয়
+PLATFORM = re.compile(r"(am[2-5]\+?|lga\d{3,4}|s?wrx\d0?|s?trx\d0?|str\d|fm2\+?|sp\d)$", re.I)
+SKIP = re.compile(r"\d+(gb|tb|mb|w|hz|mah|l|kg|va|mm|th|nd|rd|st|gen|mhz|ghz|k|p|x|m|cm|ft|v|a|ah|pcs|in1|mp|db|rpm|wh)$", re.I)
+DEC_UNIT = re.compile(r"\d+\.\d+(mp|mm|ghz|db|m|tb|gb|kg|l|ton|inch|w|v|a)$", re.I)  # 4.0MP, 2.8mm: মডেল কোড নয়
 COLORS = {"black", "white", "red", "blue", "green", "pink", "silver", "gold", "grey", "gray", "purple", "yellow",
           "orange", "brown", "beige", "titanium", "graphite", "midnight", "starlight", "cream", "navy", "violet",
           "lavender", "mint", "rose", "copper", "bronze", "cyan", "magenta", "ice", "snow"}
 COLOR_ALIAS = {"gray": "grey"}
+DASH = re.compile(r"[\u2010-\u2015\u2212]")  # ইউনিকোড হাইফেন (PA‑92) = সাধারণ হাইফেন
 # এক মডেলে র‍্যাম/প্রসেসর/স্টোরেজ ভেদ থাকে, তাই নাম পুরোপুরি মিলতে হয়
 STRICT_CATS = {"gaming-laptop", "ultrabook", "laptop", "gaming-pc", "ai-pc", "brand-pc", "all-in-one-pc", "mini-pc",
                "mac-desktop", "desktop-pc", "smartphone", "feature-phone", "tablet", "tv", "workstation", "server"}
@@ -46,7 +50,9 @@ def units(name):
 
 def bare_numbers(name):
     """৩+ অঙ্কের খালি সংখ্যা (RTX 3060, Core 7 155H-এর 155 নয়): দুই নামে ভিন্ন হলে আলাদা প্রোডাক্ট।"""
-    return set(re.findall(r"(?<![\w.])(\d{3,5})(?![\w.])", name))
+    n = re.sub(r"\d{3,4}\s*[x×*]\s*\d{3,4}", " ", name)  # রেজোলিউশন (1920×1080) মডেল নম্বর নয়
+    n = UNIT.sub(" ", INCH.sub(" ", n))  # একক-সহ সংখ্যা (100 Hz, 450 Lumens) আলাদা হিসাব হয়
+    return set(re.findall(r"(?<![\w.])(\d{3,5})(?![\w.])", n))
 
 
 def numbers_ok(a, b):
@@ -99,18 +105,67 @@ def colors(name):
     return {COLOR_ALIAS.get(w, w) for w in re.findall(r"[a-z]+", name.lower()) if w in COLORS}
 
 
-def models(name, brand=None):
+def _is_code(t):
+    return (len(t) >= 4 and not DEC_UNIT.fullmatch(t) and not PLATFORM.match(t) and re.search(r"\d", t) and re.search(r"[a-z]", t)
+            and not SKIP.fullmatch(t) and not GENERIC.match(t))
+
+
+def models(name, brand=None, alias=None):
     out = set()
     bk = brand_key(brand)
-    for t in re.split(r"[\s,()/\[\]|#]+", name):
+    for t in re.split(r"[\s,()/\[\]|#]+", DASH.sub("-", name)):
         t = t.strip(".-").lower()
-        if (len(t) >= 4 and re.search(r"\d", t) and re.search(r"[a-z]", t)
-                and not SKIP.fullmatch(t) and not GENERIC.match(t)):
+        if _is_code(t):
             k = t.replace("-", "")
             if bk and (k == bk or (len(bk) >= 3 and bk.startswith(k))):
                 continue  # ব্র্যান্ডের নাম (1MORE, 1STPLAYER) মডেল নয়
-            out.add(k)
+            out.add(alias.get(k, k) if alias else k)
     return out
+
+
+def prefix_tails(name):
+    """ব্র্যান্ডের উপসর্গসহ কোড (DHI-LM55-F400N, HV-MS989GT, GP-UD750GM, TR-TB850S) → উপসর্গ ছাড়া অংশ।"""
+    out = {}
+    for t in re.split(r"[\s,()/\[\]|#]+", DASH.sub("-", name)):
+        t = t.strip(".-").lower()
+        m = re.match(r"([a-z]{2,4})-(.+)$", t)
+        if m and _is_code(t):
+            for tail in (m.group(2), re.sub(r"^[a-z]{2,4}-", "", m.group(2))):
+                k = tail.replace("-", "")
+                if len(k) >= 6 and _is_code(tail):
+                    out[t.replace("-", "")] = k
+    return out
+
+
+def prefix_alias(items):
+    """items: [(নাম, ব্র্যান্ড)]। উপসর্গসহ কোডের উপসর্গ-ছাড়া রূপটা অন্য কোনো নামে আলাদা কোড হিসেবে থাকলে
+    দুটোকে একই কোড ধরা হয় (Dahua DHI-LM55-F400N = Dahua LM55-F400N)।"""
+    codes, tails = set(), {}
+    for n, b in items:
+        codes |= models(n, b)
+        tails.update(prefix_tails(n))
+    alias = {}
+    for c, t in tails.items():
+        while t in tails and tails[t] != t and t not in codes:
+            t = tails[t]
+        if t in codes and t != c:
+            alias[c] = t
+    return alias
+
+
+def conflict(na, nb, ba=None, bb=None, alias=None):
+    """দুই নাম নিশ্চিতভাবে ভিন্ন প্রোডাক্ট: দুই নামেই মডেল কোড আছে কিন্তু একটাও মেলে না, ক্যাপাসিটি/সংখ্যা ভিন্ন,
+    বা ল্যাপটপ/ডেস্কটপ ধরনের শব্দে অমিল। জোড়া লাগানোর শিকল (A=B, B=C) দিয়ে A আর C ভুল করে এক হওয়া আটকায়।"""
+    ma, mb = models(na, ba, alias), models(nb, bb, alias)
+    if ma and mb and not (ma & mb):
+        return True
+    ua, ub = units(na), units(nb)
+    if any(ua[u] != ub[u] for u in set(ua) & set(ub) if u in STRICT):
+        return True
+    xa, xb = bare_numbers(re.sub(r"#\s*\S+", " ", na)), bare_numbers(re.sub(r"#\s*\S+", " ", nb))
+    if xa and xb and not (xa & xb):
+        return True
+    return word_conflict(na, nb)
 
 
 def words(name):
@@ -156,10 +211,15 @@ def _score(a, b):
     return len(wa & wb) / max(1, len(wa | wb))
 
 
-def match_pairs(products, offers, not_same=(), group_of=None):
+def match_pairs(products, offers, not_same=(), group_of=None, alias=None):
     """ফেরত: (নিশ্চিত জোড়া [(score, a, b)], সম্ভাব্য জোড়া [(score, a, b, কারণ)])"""
     blocked = set(not_same)
     group_of = group_of or {}
+    if alias is None:
+        alias = prefix_alias([(products[p]["name"], products[p].get("brand")) for p in offers if p in products])
+
+    def models(name, brand=None):  # noqa: F811 — এই ফাংশনের ভেতরে উপসর্গ-মিলসহ মডেল কোড
+        return _models(name, brand, alias)
     by, nocap = defaultdict(list), defaultdict(list)
     for pid in offers:
         p = products.get(pid)
@@ -291,10 +351,25 @@ def match_pairs(products, offers, not_same=(), group_of=None):
     return sure, maybe
 
 
+_models = models
+LAST = {}  # শেষ চালানোর হিসাব (ডেমো/যাচাইয়ের জন্য)
+
+
 def auto_merges(products, offers, not_same=(), group_of=None, with_suggestions=False):
     """ফেরত: {বাদ-যাওয়া id: রাখা id} (with_suggestions হলে সাথে সম্ভাব্য জোড়ার তালিকা)"""
-    sure, maybe = match_pairs(products, offers, not_same, group_of)
+    alias = prefix_alias([(products[p]["name"], products[p].get("brand")) for p in offers if p in products])
+    sure, maybe = match_pairs(products, offers, not_same, group_of, alias)
     blocked = set(not_same)
+    chain_blocked = []
+    # নিশ্চিত জোড়াতেও দুই নামের মডেল কোড/ক্যাপাসিটিতে সরাসরি অমিল থাকলে নিজে না মিশিয়ে প্রস্তাবে
+    _sure = []
+    for sc, a, b in sure:
+        pa, pb = products[a], products[b]
+        if conflict(pa["name"], pb["name"], pa.get("brand"), pb.get("brand"), alias):
+            chain_blocked.append((sc, a, b))
+        else:
+            _sure.append((sc, a, b))
+    sure = _sure
     par, members = {}, {}
 
     def find(x):
@@ -318,6 +393,11 @@ def auto_merges(products, offers, not_same=(), group_of=None, with_suggestions=F
             continue
         if any("|".join(sorted((x, y))) in blocked for x in ga for y in gb):
             continue
+        if len(ga) + len(gb) > 2 and any(conflict(products[x]["name"], products[y]["name"], products[x].get("brand"),
+                                                  products[y].get("brand"), alias)
+                                         for x in ga for y in gb if (x, y) != (a, b) and (y, x) != (a, b)):
+            chain_blocked.append((sc, a, b))  # শিকল দিয়ে দুটো ভিন্ন প্রোডাক্ট এক হয়ে যেত — নিজে না মিশিয়ে প্রস্তাবে
+            continue
         par[ra] = rb
         members[rb] = ga | gb
     # সাইটের নিয়ম: হুবহু একই নাম (বড়/ছোট অক্ষর আর চিহ্ন বাদে) = একই প্রোডাক্ট = একটাই পাতা, কোনো শর্ত ছাড়া।
@@ -340,6 +420,7 @@ def auto_merges(products, offers, not_same=(), group_of=None, with_suggestions=F
         for x in g:
             if x != keep:
                 out[x] = keep
+    LAST["chain_blocked"] = chain_blocked
     if not with_suggestions:
         return out
     # প্রস্তাব: যা নিজে থেকে জোড়া লাগেনি আর জোড়া লাগালে দোকান দুইবার আসে না
@@ -347,6 +428,7 @@ def auto_merges(products, offers, not_same=(), group_of=None, with_suggestions=F
     for k, v in out.items():
         grp[v].add(k)
     sugg, used = [], set()
+    maybe = maybe + [(sc, a, b, "অন্য মিলের সাথে অমিল") for sc, a, b in chain_blocked]
     for sc, a, b, why in sorted(maybe, key=lambda x: -x[0]):
         ka, kb = out.get(a, a), out.get(b, b)
         if ka == kb or "|".join(sorted((ka, kb))) in used:

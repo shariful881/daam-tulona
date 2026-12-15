@@ -24,6 +24,9 @@
         <div class="tags">{% for k, v in p.specs.items() if not (k == "capacity" and cat.slug in ("laptop", "gaming-laptop", "desktop-pc", "all-in-one-pc", "mini-pc", "gaming-pc", "brand-pc")) %}<span class="tag">{{ v }}</span>{% endfor %}{% if warranty %}<span class="tag warr">{{ warranty }}</span>{% endif %}</div>
       </div>
     </div>
+    {% if variants %}
+    <nav class="pvar" aria-label="এই মডেলের ভ্যারিয়েন্ট"><span class="l">ভ্যারিয়েন্ট:</span>{% for v in variants %}{% if v.id == it.id %}<span class="vch cur" aria-current="page">{{ v.label }}{% if v.price %}<small>{{ v.price | taka }}</small>{% endif %}</span>{% else %}<a class="vch{% if not v.in_stock %} oos{% endif %}" href="{{ base }}/p/{{ v.id }}/">{{ v.label }}<small>{{ v.price | taka if v.price else "স্টকে নেই" }}</small></a>{% endif %}{% endfor %}</nav>
+    {% endif %}
     {% if answer %}<p class="tldr" id="summary">{{ answer }}</p>{% endif %}
     <div class="low">
       {% if best %}
