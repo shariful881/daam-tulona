@@ -29,6 +29,7 @@
     {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}
   </section>
 
+  {% if intro %}<section class="card"><h2>{{ m.name }} — পরিচিতি</h2><p class="pintro" style="margin:0">{{ intro }}</p></section>{% endif %}
   {% set tabs = [] %}
   {% if m.offers and m.offers | length > 1 %}{% set _ = tabs.append(("stores", "দোকানের দাম")) %}{% endif %}
   {% if same %}{% set _ = tabs.append(("alt", "বিকল্প ব্র্যান্ড · " ~ (same_n | bn))) %}{% endif %}

@@ -146,7 +146,7 @@ def prep(rows, today=""):
         last_in = max((x.get("last_in") or "" for x in rs), default="") or None
         inn = bool(r.get("in_stock")) and price is not None and fresh
         items.append({
-            "slug": slug, "name": r["name"].strip(), "company": (r.get("company") or "").strip(),
+            "slug": slug, "name": " ".join(r["name"].split()), "company": (r.get("company") or "").strip(),
             "generic": (r.get("generic") or "").strip(), "strength": (r.get("strength") or "").strip(),
             "form": unit[:1].upper() + unit[1:] if unit else "", "pack": (r.get("pack") or "").strip(),
             "mrp": mrp, "price": price, "disc": round((mrp - price) / mrp * 100) if mrp and price and mrp > price else 0,
@@ -359,6 +359,71 @@ def _bn(n):
     return str(n).translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
 
 
+FORM_BN = {"tablet": "ট্যাবলেট", "capsule": "ক্যাপসুল", "syrup": "সিরাপ", "suspension": "সাসপেনশন", "injection": "ইনজেকশন",
+           "cream": "ক্রিম", "ointment": "মলম", "gel": "জেল", "eye/ear drops": "চোখ/কানের ড্রপ", "eye drops": "চোখের ড্রপ",
+           "drops": "ড্রপ", "oral drops": "খাওয়ার ড্রপ", "powder for suspension": "সাসপেনশন বানানোর পাউডার", "inhaler": "ইনহেলার",
+           "suppository": "সাপোজিটরি", "lotion": "লোশন", "solution": "দ্রবণ", "spray": "স্প্রে", "nasal spray": "নাকের স্প্রে",
+           "sachet": "স্যাশে", "powder": "পাউডার", "infusion": "স্যালাইন/ইনফিউশন", "chewable tablet": "চিবিয়ে খাওয়ার ট্যাবলেট",
+           "shampoo": "শ্যাম্পু", "soap": "সাবান", "mouthwash": "মাউথওয়াশ", "emulsion": "ইমালশন", "elixir": "ইলিক্সির"}
+
+
+def _intro(it, same, cheaper, co_n):
+    """পাতার পরিচিতি — শুধু আমাদের ডাটা থেকে (চিকিৎসা-দাবি বা ডোজ নয়)। বাক্যের গঠন প্রোডাক্টভেদে বদলায়।"""
+    import zlib
+    v = zlib.crc32(it["slug"].encode()) % 3
+    nm, co, gen, st = it["name"], it["company"], it["generic"], it["strength"]
+    at = lambda st_: STORES[st_]["name"] + "-তে"
+    fbn = FORM_BN.get((it["form"] or "").lower(), it["form"])
+    sub = SUB_BN.get(it["sub"], it["sub"]) or CAT_BN.get(it["cat"], it["cat"])
+    out, facts = [], 0
+    if it["cat"] == "Medicine" and gen:
+        what = f"{gen}" + (f" {st}" if st else "") + (f" {fbn}" if fbn else "")
+        out.append([f"{nm} হলো {co + '-এর তৈরি ' if co else ''}{what}।",
+                    f"{co + ' বাজারজাত করে ' if co else ''}{nm}, যার মূল উপাদান (জেনেরিক) {gen}" + (f", শক্তি {st}" if st else "") + "।",
+                    f"{nm} একটি {fbn or 'ওষুধ'}; জেনেরিক {gen}" + (f" {st}" if st else "") + (f", প্রস্তুতকারক {co}" if co else "") + "।"][v])
+        facts += 1 + bool(co) + bool(st)
+        if sub:
+            out.append(f"ওষুধটি \"{sub}\" ভাগের।")
+    else:
+        out.append([f"{nm} একটি {sub} পণ্য" + (f", বাজারজাত করে {co}" if co else "") + "।",
+                    f"{co + '-এর ' if co else ''}{nm} পাওয়া যায় আমাদের \"{sub}\" ভাগে।",
+                    f"{sub} ভাগের এই পণ্যটি" + (f" {co}-এর" if co else "") + "।"][v])
+        facts += 1 + bool(co)
+    if it["pack"]:
+        out.append(f"প্যাক: {it['pack']}।")
+        facts += 1
+    live = [o for o in it.get("offers", []) if o["in"]]
+    if live:
+        b = live[0]
+        t = (f"আজ {_bn(len(live))}টি অনলাইন ফার্মেসিতে স্টকে আছে; সবচেয়ে কম দাম {at(b['store'])} {taka2(b['price'])}"
+             if len(live) > 1 else f"আজ {at(b['store'])} দাম {taka2(b['price'])}")
+        if it.get("per"):
+            t += f" (প্রতি পিস {taka2(b['unit'])})"
+        if b["mrp"] and b["mrp"] > b["price"]:
+            t += f", যা MRP {taka2(b['mrp'])}-এর চেয়ে {taka2(round(b['mrp'] - b['price'], 2))} কম"
+        out.append(t + "।")
+        facts += 2
+        c = it.get("cmp")
+        if c and c["diff"] > 0:
+            out.append(f"দোকানভেদে {'প্রতি পিসে ' if it.get('piece') else ''}দামের পার্থক্য {taka2(c['diff'])} ({_bn(c['pct'])}%)।")
+    elif it.get("last_in"):
+        out.append(f"এখন কোনো দোকানে স্টকে নেই; শেষবার স্টকে ছিল {bn_d(it['last_in'])}।")
+    if same:
+        t = f"একই জেনেরিক, শক্তি ও ধরনের আরও {_bn(len(same))}টি ব্র্যান্ড আছে"
+        if cheaper:
+            x = cheaper[0]
+            t += f"; এর মধ্যে {_bn(len(cheaper))}টি কম দামে, সবচেয়ে কম {x['name']} ({x['company']}) {taka2(x['unit_price'])}{'/পিস' if it.get('per') else ''}"
+        else:
+            t += "; এদের মধ্যে এটির দাম সবচেয়ে কম বা সমান"
+        out.append(t + "।")
+        facts += 1
+    if it["cat"] == "Medicine":
+        out.append("দোকানের তালিকায় এটি প্রেসক্রিপশনের ওষুধ হিসেবে চিহ্নিত।" if it["rx"] else "দোকানের তালিকায় এটি প্রেসক্রিপশন ছাড়া বিক্রির ওষুধ হিসেবে আছে, তবুও ডাক্তারের পরামর্শ নিন।")
+    if co and co_n > 1:
+        out.append(f"{co}-এর মোট {_bn(co_n)}টি প্রোডাক্টের দাম দামতুলনায় আছে।")
+    return " ".join(out) if facts >= 3 else ""
+
+
 def _faq(it, same, cheaper):
     """প্রশ্নোত্তর — শুধু দাম, দোকান আর সাধারণ তথ্য; ডোজ বা চিকিৎসা-পরামর্শ নয়।"""
     nm, q = it["name"], []
@@ -482,6 +547,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
                                   "availability": "https://schema.org/InStock", "url": o["url"],
                                   "seller": {"@type": "Organization", "name": STORES[o["store"]]["name"]}} for o in live_o]
         faq = _faq(it, same, cheaper) if it.get("offers") else []
+        intro = _intro(it, same, cheaper, len(co_live.get(it["company"], [])))
         spark, hist_start = _spark(it, date) if it.get("offers") else ("", "")
         lds = []
         if faq:
@@ -492,7 +558,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
-              more_co=more_co, rel_g=rel_g, sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
+              more_co=more_co, rel_g=rel_g, intro=intro, sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
               title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
