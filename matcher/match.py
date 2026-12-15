@@ -128,6 +128,42 @@ def load(path: Path, default):
     return json.loads(path.read_text()) if path.exists() else default
 
 
+def _accessory(name):
+    """নামটা কি অন্য কোনো প্রোডাক্টের আনুষঙ্গিক জিনিস ("... for MSI GF63", "Charger", "Case")?"""
+    return bool(re.search(r"\bfor\b", name, re.I)) or bool(re.search(r"\b(charger|adapter|case|cover|protector|strap)\b", name, re.I))
+
+
+PHONE_CATS = {"smartphone", "tablet", "feature-phone"}
+_CHIP = {"mediatek", "helio", "unisoc", "snapdragon", "dimensity", "exynos", "tiger", "kirin", "tensor", "bionic", "octa", "core",
+         "processor", "chip", "chipset"}
+_VAR = {"pro", "max", "plus", "ultra", "lite", "neo", "prime", "fe", "mini", "edge", "5g", "4g", "s", "x", "e", "t", "go", "power",
+        "play", "turbo", "fold", "flip", "air", "se", "c", "a", "note", "z"}
+
+
+_MAKERS = {"samsung", "galaxy", "apple", "xiaomi", "mi", "vivo", "oppo", "realme", "oneplus", "nokia", "tecno", "infinix", "itel",
+           "symphony", "walton", "honor", "huawei", "motorola", "moto", "google", "nothing", "zte", "lava", "benco", "lenovo",
+           "mobile", "the", "new"}
+
+
+def phone_key(name, brand=None):
+    """ফোন/ট্যাবলেট: (ব্র্যান্ড, মডেলের নাম, র‍্যাম+স্টোরেজ)। "Vivo Y05 4GB RAM, 64GB ROM Haze Blue" আর
+    "Vivo Y05 4/64GB Haze Blue" একই। মডেলের নাম = শুরু থেকে প্রথম চিপ/ক্যাপাসিটি শব্দের আগ পর্যন্ত, শেষের
+    রং/বর্ণনার শব্দ বাদ (শেষ সংখ্যাওয়ালা শব্দ বা Pro/Max/5G পর্যন্ত)।"""
+    n = name.lower().replace("+", " plus ")
+    n = re.sub(r"\b(\d{1,2})\s*(?:gb)?\s*(?:ram)?\s*[/+]\s*(\d{2,4})\s*(gb|tb)\b", r" \1gb \2\3 ", n)
+    caps = tuple(sorted(f"{a}{b}" for a, b in re.findall(r"\b(\d{1,4})\s*(gb|tb)\b", n)))
+    head = []
+    for t in re.findall(r"[a-z0-9]+", re.split(r"[(,|#]", n)[0]):
+        if t in _CHIP or re.fullmatch(r"\d{1,4}(gb|tb)", t) or t in ("ram", "rom", "storage", "smartphone", "phone", "tablet"):
+            break
+        head.append(t)
+    last = max((i for i, t in enumerate(head) if re.search(r"\d", t) or t in _VAR), default=-1)
+    words = frozenset(t for t in head[:last + 1] if t not in _MAKERS)
+    if not caps or not words or not any(re.search(r"\d", t) for t in words):
+        return None
+    return words, caps
+
+
 class MatchOnly:
     """শুধু-মিল দোকান (stores.json-এ "match_only": true): এদের প্রোডাক্ট আমাদের তালিকার কোনো প্রোডাক্টের সাথে
     নিশ্চিতভাবে মিললে সেই প্রোডাক্টে দাম যোগ হয়; না মিললে বাদ (নতুন প্রোডাক্ট তৈরি হয় না)।
@@ -137,11 +173,15 @@ class MatchOnly:
     def __init__(self, products, live_ids):
         from web import automatch as A
         self.A, self.products = A, products
-        self.by_sig, self.by_model = defaultdict(set), defaultdict(set)
+        self.by_sig, self.by_model, self.by_phone = defaultdict(set), defaultdict(set), defaultdict(set)
         for pid in live_ids:
             p = products.get(pid)
             if not p:
                 continue
+            if p["category"] in PHONE_CATS:
+                k = phone_key(p["name"], p.get("brand"))
+                if k:
+                    self.by_phone[k].add(pid)
             self.by_sig[A.signature(p["name"])].add(pid)
             for m in A.models(p["name"], p.get("brand")):
                 self.by_model[m].add(pid)
@@ -151,6 +191,16 @@ class MatchOnly:
         hit = self.by_sig.get(A.signature(name)) or set()
         if len(hit) == 1:
             return next(iter(hit))
+        k = phone_key(name, brand) if not _accessory(name) else None
+        if k:
+            bk = A.brand_key(brand)
+            cands = {c for c in self.by_phone.get(k, ()) if A.same_brand(self.products[c].get("brand"), brand)
+                     or (len(bk) >= 3 and bk in A.brand_key(self.products[c]["name"]))}  # Woo-তে ব্র্যান্ড না থাকলে নামের প্রথম শব্দ (iPhone)
+            if cands:
+                ca = A.colors(name)
+                same_col = [c for c in cands if ca and A.colors(self.products[c]["name"]) & ca]
+                pick = same_col or [c for c in cands if not ca or not A.colors(self.products[c]["name"])] or sorted(cands)
+                return sorted(pick)[0]
         ms = A.models(name, brand)
         cands = set()
         for m in ms:
@@ -161,6 +211,8 @@ class MatchOnly:
             p = self.products[pid]
             pn = p["name"]
             if not A.same_brand(p.get("brand"), brand) or not A.compatible(name, pn):
+                continue
+            if _accessory(name) != _accessory(pn):  # "MSI GF63 ল্যাপটপ" আর "MSI GF63-এর চার্জার" এক নয়
                 continue
             ca, cb = A.colors(name), A.colors(pn)
             if ca and cb and not (ca & cb):
@@ -215,7 +267,7 @@ def main():
     stores_conf = load(ROOT / "config/stores.json", {}).get("stores", {})
     match_only = {k for k, v in stores_conf.items() if v.get("match_only")}
     mo = MatchOnly(products, [pid for pid, st in old_offers.items() if set(st) - match_only]) if match_only else None
-    mo_stats = defaultdict(lambda: [0, 0])  # দোকান: [মোট, মিলেছে]
+    mo_stats = defaultdict(lambda: [0, 0, 0])  # দোকান: [মোট, মিলেছে, দামে অমিল বলে বাদ]
 
     offers: dict[str, dict] = defaultdict(dict)
     for o in raw["offers"]:
@@ -230,6 +282,12 @@ def main():
             pid = redirect.get(pid, pid)
             if pid in ignored:
                 continue
+            if stores_conf[o["store"]].get("price_guard") and o.get("price"):
+                # নতুন দোকান: অন্য দোকানের দামের চেয়ে অনেক বেশি/কম হলে মিলটা ভুল ভ্যারিয়েন্টের (৮GB বনাম ১৬GB) হতে পারে
+                ref = sorted(x["price"] for s_, x in old_offers.get(pid, {}).items() if s_ != o["store"] and x.get("price"))
+                if ref and not (0.6 * ref[len(ref) // 2] <= o["price"] <= 1.5 * ref[len(ref) // 2]):
+                    mo_stats[o["store"]][2] += 1
+                    continue
             mo_stats[o["store"]][1] += 1
             cur = offers[pid].get(o["store"])
             if cur is None or (o["price"] or 10**9) < (cur["price"] or 10**9):
@@ -339,10 +397,12 @@ def main():
             sstate[pid] = [today, min(live)]
     sstate = {k: v for k, v in sstate.items() if k in offers}
     _sp.write_text(json.dumps(sstate, separators=(",", ":"), sort_keys=True))
-    for st, (n_all, n_hit) in mo_stats.items():  # শুধু-মিল দোকান: কতগুলো তোলা হলো, কতগুলো মিলল
+    for st, (n_all, n_hit, n_odd) in mo_stats.items():  # শুধু-মিল দোকান: কতগুলো তোলা হলো, কতগুলো মিলল
         if st in raw["health"]:
             raw["health"][st]["matched"] = n_hit
             raw["health"][st]["scraped"] = n_all
+            if n_odd:
+                raw["health"][st]["price_mismatch"] = n_odd
     (DATA / "health.json").write_text(json.dumps({"date": today, "scraped_at": raw["scraped_at"], "stores": raw["health"]}, ensure_ascii=False, indent=1))
     multi = sum(1 for s in offers.values() if len([o for o in s.values() if o.get("price")]) > 1)
     print(f"প্রোডাক্ট: {len(offers)} | একাধিক স্টোরে দাম আছে: {multi} | আজ নতুন: {sum(1 for p in products.values() if p['created'] == today)} | সম্ভাব্য মিল: {len(sugg)}")

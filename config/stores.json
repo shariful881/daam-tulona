@@ -219,6 +219,156 @@
         "https://www.selltech.com.bd/SOFTWARE",
         "https://www.selltech.com.bd/television-Selltech"
       ]
+    },
+    "arafatelecom": {
+      "name": "Arafa Telecom",
+      "short": "AT",
+      "home": "https://arafatelecom.com",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://arafatelecom.com/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
+    },
+    "sheitech": {
+      "name": "Shei Tech",
+      "short": "SH",
+      "home": "https://sheitech.com.bd",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://sheitech.com.bd/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
+    },
+    "gadgetbd": {
+      "name": "Gadget BD",
+      "short": "GB",
+      "home": "https://gadgetbd.com",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://gadgetbd.com/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
+    },
+    "custommacbd": {
+      "name": "CustomMacBD",
+      "short": "CU",
+      "home": "https://custommacbd.com",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://custommacbd.com/products.json"
+      ],
+      "platform": "Shopify",
+      "price_guard": true
+    },
+    "istockbd": {
+      "name": "iStockBD",
+      "short": "IS",
+      "home": "https://istockbd.com",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://istockbd.com/products.json"
+      ],
+      "platform": "Shopify",
+      "price_guard": true
+    },
+    "nexttech": {
+      "name": "Next Tech BD",
+      "short": "NT",
+      "home": "https://nexttech.com.bd",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://nexttech.com.bd/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
+    },
+    "trimmershop": {
+      "name": "Trimmer Shop BD",
+      "short": "TS",
+      "home": "https://trimmershopbd.com.bd",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://trimmershopbd.com.bd/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
+    },
+    "executivemachines": {
+      "name": "Executive Machines",
+      "short": "EM",
+      "home": "https://executivemachines.com",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://executivemachines.com/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
+    },
+    "bdamajan": {
+      "name": "BD Amajan Shop",
+      "short": "BA",
+      "home": "https://bdamajanshop.com",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://bdamajanshop.com/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
+    },
+    "techmarvels": {
+      "name": "Tech Marvels",
+      "short": "TM",
+      "home": "https://techmarvels.com.bd",
+      "enabled": true,
+      "delay": 3,
+      "match_only": true,
+      "module": "feed",
+      "max_pages": 80,
+      "match_pages": [
+        "https://techmarvels.com.bd/wp-json/wc/store/v1/products"
+      ],
+      "platform": "WooCommerce",
+      "price_guard": true
     }
   }
 }
