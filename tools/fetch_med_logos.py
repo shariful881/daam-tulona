@@ -30,12 +30,33 @@ def wiki_name(name):
     return re.sub(r"^The\s+", "", n)
 
 
+def quick_get(u):
+    """সম্ভাব্য সাইট যাচাইয়ের জন্য দ্রুত আনা: robots.txt মেনে, ছোট সময়সীমা, বারবার চেষ্টা নয় (মৃত ডোমেইনে আটকে না থাকতে)।"""
+    import requests
+    import urllib.robotparser
+    from urllib.parse import urlparse
+    from scraper.common import USER_AGENT
+    h = {"User-Agent": USER_AGENT, "Accept-Language": "en,bn;q=0.8"}
+    host = urlparse(u).netloc
+    rp = urllib.robotparser.RobotFileParser()
+    try:
+        r = requests.get(f"https://{host}/robots.txt", headers=h, timeout=8)
+        rp.parse(r.text.splitlines() if r.ok and "html" not in r.headers.get("content-type", "") else [])
+    except requests.RequestException:
+        rp.parse([])
+    if not rp.can_fetch(USER_AGENT, u):
+        raise PermissionError("robots")
+    r = requests.get(u, headers=h, timeout=(8, 20))
+    r.raise_for_status()
+    return r.text
+
+
 def verified_home(inf):
     """config/med_company_sites.json-এর সম্ভাব্য সাইটগুলো খুলে দেখে: পাতার title/og:site_name-এ কোম্পানির key থাকলে সেটাই।"""
     from bs4 import BeautifulSoup
     for u in inf.get("try", []):
         try:
-            html = fetch(u.rstrip("/") + "/", 2, cache=False)
+            html = quick_get(u.rstrip("/") + "/")
         except Exception as e:
             print(f"   {u} খোলেনি ({type(e).__name__})", flush=True)
             continue
@@ -87,6 +108,10 @@ def main(argv):
     # ২) বাকি কোম্পানি: সম্ভাব্য সাইট খুলে নাম মিলিয়ে (ব্যাজ দেয় না, শুধু লোগো)
     sites = json.loads((ROOT / "config/med_company_sites.json").read_text()).get("sites", {})
     rep = {}
+    from concurrent.futures import ThreadPoolExecutor
+    todo = {n: i for n, i in sites.items() if i.get("try") and not (meta.get(n) and fb.check_file(slug(n), meta[n])[0])}
+    with ThreadPoolExecutor(12) as ex:
+        homes = dict(zip(todo, ex.map(verified_home, todo.values())))
     for name, inf in sites.items():
         if not inf.get("try"):
             continue
@@ -94,7 +119,7 @@ def main(argv):
         if meta.get(name) and fb.check_file(s, meta[name])[0]:
             rep[name] = "আগেই আছে"
             continue
-        home, html = verified_home(inf)
+        home, html = homes.get(name, (None, ""))
         fb.WIKI_TITLE[s] = inf.get("wiki") or wiki_name(name)
         logo, src = (None, None)
         if home or inf.get("wiki"):
