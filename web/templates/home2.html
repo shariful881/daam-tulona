@@ -124,6 +124,20 @@
     <p class="nh-trust">শুধু যাচাই করা, প্রতিষ্ঠিত দোকান। দাম দেখানোর জন্য কোনো দোকান টাকা দেয় না। <a href="{{ base }}/store/">দোকানের তালিকা দেখুন</a></p>
   </section>
 
+
+  {% set BR = H.brands %}
+  {% if BR.e or BR.m or BR.b %}
+  <section class="nh-sec nh-brands" aria-labelledby="nh-br-h">
+    <div class="nh-sec-head"><h2 id="nh-br-h">জনপ্রিয় কোম্পানি ও ব্র্যান্ড</h2><p>যাদের সবচেয়ে বেশি প্রোডাক্টের দাম আমরা দেখাই। নামে চাপলে তাদের সব প্রোডাক্ট।</p></div>
+    {% for k, title, all_href, all_lab in (("e", "ইলেকট্রনিক্স ব্র্যান্ড", "brand/", "সব " ~ (BR.e_total|bn) ~ "টি ব্র্যান্ড ›"), ("m", "ওষুধ কোম্পানি", "osudh/company/", "সব কোম্পানি ›"), ("b", "বিউটি ও স্বাস্থ্যপণ্যের ব্র্যান্ড", "osudh/company/", "সব ব্র্যান্ড ›")) if BR[k] %}
+    <div class="nh-brgrp mk-{{ k }}">
+      <div class="nh-brhead"><h3>{{ title }}</h3><a href="{{ base }}/{{ all_href }}">{{ all_lab }}</a></div>
+      <div class="nh-brgrid">{% for b in BR[k] %}<a class="nh-br" href="{{ base }}/{{ b.href }}"><span class="nh-brlogo">{% if b.logo %}<img src="{{ b.logo if b.logo.startswith('http') or b.logo.startswith('/') else base ~ '/' ~ b.logo }}" alt="" width="40" height="40" loading="lazy" onerror="this.parentNode.textContent='{{ b.init }}'">{% else %}{{ b.init }}{% endif %}</span><span class="nh-brtxt"><b>{{ b.name }}</b><small>{{ b.n | bn }}টি প্রোডাক্ট</small></span></a>{% endfor %}</div>
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
   <div class="nh-follow">{{ follow("home", "📉 দাম কমলেই জানুন", "প্রতিদিনের বাজার আপডেট ফেসবুকে পেতে দামতুলনার পেজ ফলো করুন।") }}</div>
 </div>
 {% endblock %}

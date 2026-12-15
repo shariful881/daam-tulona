@@ -1559,3 +1559,18 @@ details.mfaq>p{margin:0 0 12px;line-height:1.7}
   .nh-drops{grid-template-columns:1fr 1fr;column-gap:28px}.nh-drop:nth-child(2){border-top:0}
   .nh-scroll{grid-auto-columns:minmax(170px,1fr)}
 }
+/* নতুন হোম: জনপ্রিয় কোম্পানি ও ব্র্যান্ড */
+.nh-brands{gap:16px}
+.nh-brgrp{display:grid;gap:8px}
+.nh-brhead{display:flex;justify-content:space-between;align-items:baseline;gap:10px;border-bottom:2px solid var(--mk);padding-bottom:4px}
+.nh-brhead h3{margin:0;font-size:1rem;color:var(--mk)}
+.nh-brhead a{font-size:.84rem;font-weight:600;color:var(--mk);white-space:nowrap}
+.nh-brgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.nh-br{display:flex;gap:10px;align-items:center;padding:8px;border:1px solid var(--line);border-radius:10px;min-width:0}
+.nh-br:hover{border-color:var(--mk)}
+.nh-brlogo{flex:0 0 40px;width:40px;height:40px;border-radius:8px;display:grid;place-items:center;background:var(--mk-soft);color:var(--mk);font-weight:700;font-size:.9rem;overflow:hidden}
+.nh-brlogo img{width:100%;height:100%;object-fit:contain;background:#fff}
+.nh-brtxt{min-width:0;display:grid}.nh-brtxt b{font-size:.86rem;line-height:1.25;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}.nh-brtxt small{font-size:.74rem;color:var(--muted)}
+@media (min-width:700px){.nh-brgrid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+@media (min-width:1000px){.nh-brgrid{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media (max-width:699px){.nh-brgrid .nh-br:nth-child(n+7){display:none}}

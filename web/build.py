@@ -1411,7 +1411,7 @@ def main():
     (DIST / "static").mkdir(parents=True)
     for f in ("style.css", "home.js", "compare.js", "go.js", "admin.css", "admin.js", "gallery.js", "cat-icons.svg", "share.jpg", "filters.js", "search.js", "livesearch.js", "alert.js", "pcbuilder.js", "ig.css", "share.js", "embed.js", "ui.svg", "home2.js", "tk.js"):
         shutil.copy(ROOT / "web/static" / f, DIST / "static" / f)
-    for d in ("logos", "sponsors", "brands", "icons", "fonts"):
+    for d in ("logos", "sponsors", "brands", "icons", "fonts", "medlogos"):
         if (ROOT / "web/static" / d).exists():
             shutil.copytree(ROOT / "web/static" / d, DIST / "static" / d)
     # ফেভিকন: ব্রাউজার আর সার্চ ইঞ্জিন সাইটের গোড়ায় /favicon.ico খোঁজে; ফোনে "হোম স্ক্রিনে যোগ" করার জন্য manifest
@@ -2036,7 +2036,8 @@ def main():
     from web import home2 as H2
     _hcfg = H2.load_conf(ROOT)
     _h2ctx = dict(items=items, listed=listed_items, M=M, leaves=leaves, group_of=group_of, PRIORITY=PRIORITY, enabled=enabled,
-                  med_ix=_medh.index(ROOT), today=today, root=ROOT, med_stores=getattr(_medh, "STORES", {}))
+                  med_ix=_medh.index(ROOT), today=today, root=ROOT, med_stores=getattr(_medh, "STORES", {}),
+                  brand_pages=brand_pages, brand_logo=common["brand_logo"])
     _h2 = H2.build(_h2ctx)
     _tk_n = H2.write_ticker(DIST, _h2ctx, _h2)
     _new_kw = dict(h2=_h2, ticker=None, M=M, store_count=len(enabled), lds=_old_home["lds"], tk_key="all", tk_force=True,

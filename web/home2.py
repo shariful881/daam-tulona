@@ -129,7 +129,23 @@ def build(ctx):
                 break
         return out
     m_cmp, b_cmp = spread(m_cmp, 6, 1), spread(b_cmp, 8, 1)
-    return {"markets": markets, "drops": drops, "trending": trending, "e_chips": e_chips, "msum": msum, "m_cmp": m_cmp[:6],
+
+    # পাতার নিচে: বেশি প্রোডাক্টের কোম্পানি ও ব্র্যান্ড (লোগো থাকলে আগে)
+    cos = list((med_ix or {}).get("companies", {}).values())
+    def co_row(c):
+        return {"name": c["name"], "href": f"osudh/company/{c['slug']}/", "n": len(c["items"]),
+                "logo": f"static/medlogos/{c['logo']}" if c.get("logo") else "", "init": c["name"][:2]}
+    pharma = sorted((c for c in cos if c["pharma"]), key=lambda c: (not c.get("logo"), -len(c["items"])))[:12]
+    pharma.sort(key=lambda c: -len(c["items"]))
+    _skip = re.compile(r"^(no|non|without|generic|other|others)\s*brand|pharma|laborator|^unknown", re.I)  # "No Brand" আর ওষুধ কোম্পানি বিউটি তালিকায় নয়
+    health = sorted((c for c in cos if not c["pharma"] and not _skip.search(c["name"])), key=lambda c: -len(c["items"]))[:12]
+    blogo = ctx.get("brand_logo") or (lambda s_: "")
+    ebr = sorted((ctx.get("brand_pages") or [])[:40], key=lambda b: (not blogo(b["slug"]), -b["count"]))[:12]
+    ebr.sort(key=lambda b: -b["count"])
+    brands = {"e": [{"name": b["name"], "href": f"brand/{b['slug']}/", "n": b["count"], "logo": blogo(b["slug"]), "init": b["name"][:2]} for b in ebr],
+              "m": [co_row(c) for c in pharma], "b": [co_row(c) for c in health],
+              "e_total": len(ctx.get("brand_pages") or []), "co_total": len(cos)}
+    return {"brands": brands, "markets": markets, "drops": drops, "trending": trending, "e_chips": e_chips, "msum": msum, "m_cmp": m_cmp[:6],
             "b_cmp": b_cmp[:8], "b_chips": b_chips, "n_stores": n_stores,
             "n_total": len(listed) + len(live), "n_drops_today": (M.get("n_dn") or 0 if M.get("ready") else 0) + len(mdrops),
             "quick": ["iPhone 17 Pro Max", "Napa Extend", "1TB SSD", "CeraVe", "Redmi Note 15", "Sunscreen", "16GB RAM", "Seclo 20"]}
