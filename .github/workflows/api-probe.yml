@@ -1,0 +1,26 @@
+name: api-probe
+on:
+  push:
+    branches: [probe-api]
+permissions:
+  contents: write
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: python med/api_probe.py
+      - name: ফলাফল
+        if: always()
+        run: |
+          git config user.name "daam-tulona-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git checkout --orphan probe-api-data
+          git rm -rq --cached .
+          git add -f probe
+          git commit -qm "api probe"
+          git push -f origin probe-api-data
