@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=b9d7453ab5fa6ed256d9414d7bb43edf&nonce=8e9cb41580645b03d70fd79b90dd7161&code_challenge=KCtpFK7-TGvgKagHfpCUznF4b7gVXGxWko-TDGafEC4&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=a34cda31480d0f1e3d8de938d45837bb&nonce=40bca2756b2ed24c1060a01eed8c2e5e&code_challenge=5XtHQzONZ8RD9bpnskntK-MKcZCv1TqVh9PDEluMSEg&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -579,11 +579,6 @@
    "code": 200,
    "title": "Famotidine: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a687011.html"
-  },
-  "https://www.nhs.uk/medicines/famotidine/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/famotidine/"
   }
  },
  "calcium-carbonate": {
@@ -615,11 +610,6 @@
    "code": 200,
    "title": "Vitamin D - Consumer",
    "final": "https://ods.od.nih.gov/factsheets/VitaminD-Consumer/"
-  },
-  "https://www.nhs.uk/medicines/vitamin-d/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/vitamin-d/"
   }
  },
  "zinc-sulphate-monohydrate": {
@@ -630,10 +620,10 @@
   }
  },
  "erythromycin": {
-  "https://medlineplus.gov/druginfo/meds/a682396.html": {
+  "https://medlineplus.gov/druginfo/meds/a682381.html": {
    "code": 200,
-   "title": "Quinidine: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a682396.html"
+   "title": "Erythromycin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682381.html"
   }
  },
  "albendazole": {
@@ -648,18 +638,18 @@
    "code": 200,
    "title": "Co-trimoxazole: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a684026.html"
-  },
-  "https://www.nhs.uk/medicines/co-trimoxazole/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/co-trimoxazole/"
   }
  },
  "esomeprazole-plus-naproxen": {
-  "https://medlineplus.gov/druginfo/meds/a611004.html": {
+  "https://medlineplus.gov/druginfo/meds/a681029.html": {
    "code": 200,
-   "title": "Tocilizumab Injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a611004.html"
+   "title": "Naproxen: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a681029.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a699054.html": {
+   "code": 200,
+   "title": "Esomeprazole: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a699054.html"
   }
  },
  "lactulose": {
@@ -679,11 +669,6 @@
    "code": 200,
    "title": "Chlorpheniramine: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a682543.html"
-  },
-  "https://www.nhs.uk/medicines/chlorphenamine/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/chlorphenamine/"
   }
  },
  "tadalafil": {
@@ -798,11 +783,6 @@
    "code": 200,
    "title": "Theophylline: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a681006.html"
-  },
-  "https://www.nhs.uk/medicines/theophylline/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/theophylline/"
   }
  },
  "doxycycline": {
@@ -868,18 +848,13 @@
    "title": "Ketoconazole: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a682816.html"
   },
-  "https://www.nhs.uk/medicines/ketoconazole/": {
+  "https://www.nhs.uk/medicines/ketoconazole-cream-and-shampoo/": {
    "code": 200,
    "title": "Ketoconazole: cream and shampoo to treat fungal skin infections - NHS",
    "final": "https://www.nhs.uk/medicines/ketoconazole-cream-and-shampoo/"
   }
  },
  "terbinafine": {
-  "https://medlineplus.gov/druginfo/meds/a697051.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/meds/a697051.html"
-  },
   "https://www.nhs.uk/medicines/terbinafine/": {
    "code": 200,
    "title": "Terbinafine: medicine to treat fungal infections - NHS",
@@ -887,15 +862,10 @@
   }
  },
  "permethrin-5-topical": {
-  "https://medlineplus.gov/druginfo/meds/a688020.html": {
+  "https://medlineplus.gov/druginfo/meds/a698037.html": {
    "code": 200,
-   "title": "Naftifine Topical: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a688020.html"
-  },
-  "https://www.nhs.uk/medicines/permethrin/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/permethrin/"
+   "title": "Permethrin Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698037.html"
   }
  },
  "mupirocin-2-topical": {
@@ -971,7 +941,7 @@
    "title": "Clopidogrel: medicine used to prevent blood clots - NHS",
    "final": "https://www.nhs.uk/medicines/clopidogrel/"
   },
-  "https://www.nhs.uk/medicines/low-dose-aspirin/": {
+  "https://www.nhs.uk/medicines/aspirin/": {
    "code": 200,
    "title": "Aspirin: medicine for pain relief or preventing blood clots - NHS",
    "final": "https://www.nhs.uk/medicines/aspirin/"
@@ -994,11 +964,6 @@
    "code": 200,
    "title": "Valsartan and Sacubitril: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a615039.html"
-  },
-  "https://www.nhs.uk/medicines/sacubitril-valsartan/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/sacubitril-valsartan/"
   }
  },
  "loratadine": {
@@ -1021,10 +986,10 @@
   }
  },
  "palonosetron": {
-  "https://medlineplus.gov/druginfo/meds/a608018.html": {
+  "https://medlineplus.gov/druginfo/meds/a610002.html": {
    "code": 200,
-   "title": "Calcipotriene Topical: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a608018.html"
+   "title": "Palonosetron Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a610002.html"
   }
  },
  "sitagliptin": {
@@ -1124,10 +1089,10 @@
   }
  },
  "hyoscine-butyl-bromide": {
-  "https://www.nhs.uk/medicines/hyoscine-butylbromide/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/hyoscine-butylbromide/"
+  "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/": {
+   "code": 200,
+   "title": "Buscopan: medicine to treat stomach cramps and IBS - NHS",
+   "final": "https://www.nhs.uk/medicines/buscopan-hyoscine-butylbromide/"
   }
  },
  "paracetamol-plus-tramadol-hydrochloride": {
@@ -1238,52 +1203,57 @@
   }
  },
  "aluminium-hydroxide-plus-magnesium-hydroxide": {
-  "https://www.nhs.uk/conditions/antacids/": {
+  "https://www.nhs.uk/medicines/antacids/": {
    "code": 200,
    "title": "Antacids - NHS",
    "final": "https://www.nhs.uk/medicines/antacids/"
   }
  },
  "aluminium-hydroxide-plus-magnesium-hydroxide-plus-simethicon": {
-  "https://www.nhs.uk/conditions/antacids/": {
+  "https://www.nhs.uk/medicines/antacids/": {
    "code": 200,
    "title": "Antacids - NHS",
    "final": "https://www.nhs.uk/medicines/antacids/"
   }
  },
  "sodium-alginate-plus-sodium-bicarbonate-plus-calcium-carbonate": {
-  "https://www.nhs.uk/conditions/antacids/": {
+  "https://www.nhs.uk/medicines/antacids/": {
    "code": 200,
    "title": "Antacids - NHS",
    "final": "https://www.nhs.uk/medicines/antacids/"
   }
  },
  "potassium-bicarbonate-plus-sodium-alginate": {
-  "https://www.nhs.uk/conditions/antacids/": {
+  "https://www.nhs.uk/medicines/antacids/": {
    "code": 200,
    "title": "Antacids - NHS",
    "final": "https://www.nhs.uk/medicines/antacids/"
   }
  },
  "sodium-picosulfate": {
-  "https://www.nhs.uk/medicines/sodium-picosulfate/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/sodium-picosulfate/"
+  "https://medlineplus.gov/druginfo/meds/a613020.html": {
+   "code": 200,
+   "title": "Sodium Picosulfate, Magnesium Oxide, and Anhydrous Citric Acid: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a613020.html"
+  },
+  "https://www.nhs.uk/conditions/laxatives/": {
+   "code": 200,
+   "title": "Laxatives - NHS",
+   "final": "https://www.nhs.uk/medicines/laxatives/"
   }
  },
  "chlorhexidine-gluconate": {
-  "https://medlineplus.gov/druginfo/meds/a608019.html": {
+  "https://medlineplus.gov/druginfo/meds/a625015.html": {
    "code": 200,
-   "title": "Mitoxantrone Injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a608019.html"
+   "title": "Chlorhexidine mouth rinse: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a625015.html"
   }
  },
  "ferric-carboxymaltose": {
-  "https://medlineplus.gov/druginfo/meds/a613045.html": {
+  "https://medlineplus.gov/druginfo/meds/a614037.html": {
    "code": 200,
-   "title": "Doxylamine and Pyridoxine: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a613045.html"
+   "title": "Ferric Carboxymaltose Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614037.html"
   }
  },
  "aspirin": {
@@ -1292,7 +1262,7 @@
    "title": "Aspirin: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a682878.html"
   },
-  "https://www.nhs.uk/medicines/low-dose-aspirin/": {
+  "https://www.nhs.uk/medicines/aspirin/": {
    "code": 200,
    "title": "Aspirin: medicine for pain relief or preventing blood clots - NHS",
    "final": "https://www.nhs.uk/medicines/aspirin/"
@@ -1334,11 +1304,6 @@
    "code": 200,
    "title": "Mefenamic Acid: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a681028.html"
-  },
-  "https://www.nhs.uk/medicines/mefenamic-acid/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/mefenamic-acid/"
   }
  },
  "carbamazepine": {
@@ -1382,32 +1347,27 @@
    "code": 200,
    "title": "Pioglitazone: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a699016.html"
-  },
-  "https://www.nhs.uk/medicines/pioglitazone/": {
-   "code": 200,
-   "title": "Medicine page no longer available - NHS",
-   "final": "https://www.nhs.uk/medicine-page-no-longer-available/"
   }
  },
  "luliconazole": {
-  "https://medlineplus.gov/druginfo/meds/a614012.html": {
+  "https://medlineplus.gov/druginfo/meds/a614020.html": {
    "code": 200,
-   "title": "Obinutuzumab Injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a614012.html"
+   "title": "Luliconazole Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614020.html"
   }
  },
  "deflazacort": {
-  "https://medlineplus.gov/druginfo/meds/a617021.html": {
+  "https://medlineplus.gov/druginfo/meds/a617024.html": {
    "code": 200,
-   "title": "Dupilumab Injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a617021.html"
+   "title": "Deflazacort: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a617024.html"
   }
  },
  "vonoprazan": {
-  "https://medlineplus.gov/druginfo/meds/a623049.html": {
+  "https://medlineplus.gov/druginfo/meds/a624006.html": {
    "code": 200,
-   "title": "Bimekizumab-bkzx injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a623049.html"
+   "title": "Vonoprazan: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a624006.html"
   }
  },
  "midazolam": {
