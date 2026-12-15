@@ -2049,6 +2049,8 @@ def main():
     if _hcfg["version"] == "new":
         write("", "home2.html", **_new_kw, canonical=f"{SITE_URL}/" if SITE_URL else None)
         write("electronics", "home.html", **_hub_kw)
+        (DIST / "new-home").mkdir(parents=True, exist_ok=True)  # ডেমো ঠিকানা থেকে মূল পাতায়
+        (DIST / "new-home" / "index.html").write_text(redirect_stub(f"{SITE_URL or BASE}/", "নতুন হোম এখন মূল পাতায়।", "দামতুলনার মূল পাতা"))
     else:
         write("", "home.html", **_old_home)
         write("new-home", "home2.html", **_new_kw, noindex=True, canonical=f"{SITE_URL}/" if SITE_URL else None)
