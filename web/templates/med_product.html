@@ -8,7 +8,7 @@
         {% if m.img %}<a class="credit" href="{{ m.src_url or m.url }}" target="_blank" rel="nofollow noopener">ছবি: {{ med_stores[m.src_store or m.store].name }}</a>{% endif %}
       </div>
       <div style="min-width:0">
-        <div class="brand">{% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}</a>{% else %}{{ m.company }}{% endif %}</div>
+        <div class="brand">{% if m.co_logo %}<img class="mcl1" src="{{ base }}/static/medlogos/{{ m.co_logo }}" alt="" width="20" height="20" loading="lazy">{% endif %}{% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}</a>{% else %}{{ m.company }}{% endif %}</div>
         <h1>{{ m.name }}</h1>
         <div class="tags">{% if m.form %}<span class="tag">{{ m.form }}</span>{% endif %}{% if m.strength %}<span class="tag">{{ m.strength }}</span>{% endif %}{% if m.pack %}<span class="tag">{{ m.pack }}</span>{% endif %}{% if m.rx %}<span class="tag warr">প্রেসক্রিপশন লাগে</span>{% endif %}</div>
       </div>

@@ -20,6 +20,16 @@ def slug(name):
     return re.sub(r"[^a-z0-9]+", "-", s).strip("-")
 
 
+# সাইটের ছবিতে কোম্পানির নয়, পণ্যের লোগো আসে (যেমন ACI-তে Savlon) — এদের শুধু উইকিপিডিয়া থেকে
+WIKI_ONLY = {"ACI Limited"}
+
+
+def wiki_name(name):
+    """উইকিপিডিয়ার পাতার সম্ভাব্য নাম: "Square Pharmaceuticals PLC." → "Square Pharmaceuticals" """
+    n = re.sub(r"[\s,.]*\b(ltd|limited|plc|pvt|ind)\b\.?", "", name, flags=re.I).strip(" .,")
+    return re.sub(r"^The\s+", "", n)
+
+
 def main(argv):
     check = "--check" in argv
     fb.OUT = OUT  # ব্র্যান্ড-লোগোর ফাংশনগুলো এই ফোল্ডারে সেভ করবে
@@ -40,7 +50,8 @@ def main(argv):
             html = fetch(inf["website"].rstrip("/") + "/", 3, cache=False)
         except Exception as e:
             print(f"{s:20} হোমপেজ খোলেনি ({type(e).__name__})", flush=True)
-        logo, src = fb.find_logo(s, {"website": inf["website"], "name": inf.get("short") or name}, html)
+        fb.WIKI_TITLE[s] = {"ACI Limited": "ACI Limited"}.get(name) or wiki_name(name)
+        logo, src = fb.find_logo(s, {"website": inf["website"], "name": inf.get("short") or name}, "" if name in WIKI_ONLY else html)
         if logo:
             meta[name] = logo
             ok += 1

@@ -2,7 +2,7 @@
 {% block content %}
   <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a> › {% endfor %}{{ short }}</nav>
   <section class="card">
-    <div class="bhead"><span class="blogo lg">{{ short[:2] | upper }}</span><div style="min-width:0">
+    <div class="bhead"><span class="blogo lg{% if c.logo %} has-logo{% endif %}">{% if c.logo %}<img src="{{ base }}/static/medlogos/{{ c.logo }}" alt="{{ c.name }}-এর লোগো" width="64" height="64" loading="lazy" onerror="this.parentNode.classList.remove('has-logo');this.parentNode.textContent='{{ short[:2] | upper }}'">{% else %}{{ short[:2] | upper }}{% endif %}</span><div style="min-width:0">
       <h1>{{ c.name }}</h1>
       <p class="muted" style="margin:2px 0 0;font-size:.88rem">{{ kind }}{% if info.founded %} · প্রতিষ্ঠা {{ info.founded | bn_year }}{% endif %}</p>
       {% if info.website_verified %}<details class="vbadge"><summary>✓ অফিসিয়াল ওয়েবসাইট যাচাই করা</summary><p>দামতুলনা নিশ্চিত হয়েছে যে নিচের ওয়েবসাইট{% if links | length > 1 %} ও সোশ্যাল মিডিয়া পেজ{% endif %} এই কোম্পানির নিজের। এটা কোম্পানির ওষুধের মান বা কার্যকারিতার সনদ নয়।</p></details>{% endif %}

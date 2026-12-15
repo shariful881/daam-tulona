@@ -1400,3 +1400,10 @@ details.mfaq>p{margin:0 0 12px;line-height:1.7}
 .mref ol{margin:0 0 6px;padding-left:20px;font-size:.82rem}
 .mmono p{margin:0 0 6px;line-height:1.75;font-size:.94rem}
 @media (prefers-color-scheme:dark){.lv-a .mlv,.msev.sg{background:#4a1512;color:#fda29b}.lv-c .mlv,.msev.sm{background:#4a2f07;color:#fdd38a}.lv-q .mlv{background:#1d2c57;color:#a4bcfd}.lv-o .mlv{background:#0b3b25;color:#75e0a7}}
+
+/* ওষুধ কোম্পানির লোগো */
+.blogo.has-logo{background:#fff;padding:6px}.blogo.has-logo img{width:100%;height:100%;object-fit:contain}
+.row.wlogo{grid-template-columns:40px minmax(0,1fr) auto}
+.mclogo{width:40px;height:40px;border-radius:10px;background:#fff;border:1px solid var(--line);display:grid;place-items:center;overflow:hidden;padding:4px}
+.mclogo img{width:100%;height:100%;object-fit:contain}
+.mcl1{width:20px;height:20px;object-fit:contain;vertical-align:-5px;margin-right:6px;background:#fff;border-radius:4px}

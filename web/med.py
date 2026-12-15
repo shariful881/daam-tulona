@@ -327,6 +327,8 @@ def index(root):
     for it in items:
         it.setdefault("same", [])
         it.setdefault("cheaper", [])
+    _ml = root / "web/static/medlogos/meta.json"
+    mlogos = json.loads(_ml.read_text()) if _ml.exists() else {}
     cfg_f = root / "config/med_companies.json"
     prof = json.loads(cfg_f.read_text()).get("companies", {}) if cfg_f.exists() else {}
     cos = defaultdict(list)
@@ -336,7 +338,7 @@ def index(root):
     companies = {}
     for name, l in cos.items():
         if len(l) >= COMPANY_MIN and flags.get("company_pages", True):
-            companies[name] = {"name": name, "slug": co_slug(name), "items": l, "info": prof.get(name, {}),
+            companies[name] = {"name": name, "slug": co_slug(name), "items": l, "info": prof.get(name, {}), "logo": mlogos.get(name, ""),
                                "pharma": sum(i["cat"] == "Medicine" for i in l) * 2 >= len(l)}
     # একই slug দুই নামে হলে বেশি প্রোডাক্টেরটা থাকে
     seen = {}
@@ -347,6 +349,7 @@ def index(root):
             seen[c["slug"]] = c["name"]
     for it in items:
         it["co_slug"] = companies[it["company"]]["slug"] if it["company"] in companies else ""
+        it["co_logo"] = companies[it["company"]]["logo"] if it["company"] in companies else ""
     _IDX[root] = dict(flags=flags, items=items, live=[i for i in items if i["in"]], pages=[i for i in items if i["page"]], gen=gen, gname=gname, companies=companies, meta=meta)
     return _IDX[root]
 
@@ -840,7 +843,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         pmin = min((i["price"] for i in l if i["price"]), default=None)
         pmax = max((i["price"] for i in l if i["price"]), default=None)
         kind = "ওষুধ কোম্পানি" if c["pharma"] else "ব্র্যান্ড"
-        co_rows.append((c["name"], c["slug"], len(l), c["pharma"], bool(info.get("website_verified"))))
+        co_rows.append((c["name"], c["slug"], len(l), c["pharma"], bool(info.get("website_verified")), c["logo"]))
         stats = {"count": len(l), "gens": len(gens_c), "rx": sum(i["rx"] for i in l), "min": pmin, "max": pmax}
         facts = [(k, info[f]) for f, k in (("founded", "প্রতিষ্ঠা"), ("hq", "প্রধান কার্যালয়"), ("plants", "কারখানা"),
                                            ("listed", "শেয়ারবাজার"), ("exports", "রপ্তানি"), ("approvals", "বিদেশি অনুমোদন"),

@@ -37,10 +37,10 @@
 
   {% if kind == "companies" %}
   <section class="card"><h2>ওষুধ কোম্পানি</h2><div class="rows plist">
-    {% for n, s, c, ph, v in co_pharma %}<a class="row" href="{{ base }}/{{ med_path }}/company/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}{% if v %} <span class="vtick" title="অফিসিয়াল ওয়েবসাইট যাচাই করা">✓</span>{% endif %}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
+    {% for n, s, c, ph, v, lg in co_pharma %}<a class="row{% if lg %} wlogo{% endif %}" href="{{ base }}/{{ med_path }}/company/{{ s }}/">{% if lg %}<span class="mclogo"><img src="{{ base }}/static/medlogos/{{ lg }}" alt="" width="40" height="40" loading="lazy"></span>{% endif %}<div style="min-width:0"><div class="n">{{ n }}{% if v %} <span class="vtick" title="অফিসিয়াল ওয়েবসাইট যাচাই করা">✓</span>{% endif %}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
   </div></section>
   {% if co_other %}<section class="card"><h2>স্বাস্থ্য ও বিউটি ব্র্যান্ড (A–Z)</h2><div class="rows plist">
-    {% for n, s, c, ph, v in co_other %}<a class="row" href="{{ base }}/{{ med_path }}/company/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}{% if v %} <span class="vtick">✓</span>{% endif %}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
+    {% for n, s, c, ph, v, lg in co_other %}<a class="row" href="{{ base }}/{{ med_path }}/company/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}{% if v %} <span class="vtick">✓</span>{% endif %}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
   </div></section>{% endif %}
   {% endif %}
 
