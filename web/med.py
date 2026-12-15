@@ -19,6 +19,68 @@ CAT_BN = {
     "Supplement": "সাপ্লিমেন্ট", "Veterinary": "পশুর ওষুধ", "Homeopathy": "হোমিওপ্যাথি",
     "Pet Care": "পোষা প্রাণীর যত্ন", "Herbal": "হারবাল", "Sexual Wellness": "সেক্সুয়াল ওয়েলনেস",
 }
+CAT_ICON = {"Medicine": "pill", "Beauty": "sparkles", "Food and Nutrition": "apple", "Baby & Mom Care": "baby-bottle",
+            "Healthcare": "first-aid-kit", "Home Care": "home", "Supplement": "bottle", "Veterinary": "stethoscope",
+            "Homeopathy": "droplet", "Pet Care": "paw", "Herbal": "leaf", "Sexual Wellness": "heart"}
+SUB_BN = {
+    # ওষুধ
+    "Antimicrobial": "অ্যান্টিবায়োটিক ও জীবাণুনাশক", "Dermatological Preparations": "চর্মরোগের ওষুধ",
+    "Endocrine & Metabolic System": "ডায়াবেটিস, থাইরয়েড ও হরমোন", "Miscellaneous": "অন্যান্য ওষুধ",
+    "Central Nervous System": "স্নায়ু ও মানসিক স্বাস্থ্যের ওষুধ", "Gastrointestinal System": "গ্যাস্ট্রিক ও হজমের ওষুধ",
+    "Cardiovascular System": "হৃদরোগ ও রক্তচাপের ওষুধ", "Vitamin, Mineral & Nutritional Deficiency": "ভিটামিন ও মিনারেল",
+    "Musculoskeletal Systems": "হাড়, জোড়া ও মাংসপেশির ওষুধ", "Respiratory System": "শ্বাসতন্ত্র, কাশি ও হাঁপানির ওষুধ",
+    "Allergy & Immune System": "অ্যালার্জি ও রোগ প্রতিরোধ", "Eye Preparations": "চোখের ওষুধ",
+    "Bone Formation & Disorders": "হাড় গঠন ও ক্যালসিয়াম", "Cerebrovascular System": "মস্তিষ্কের রক্তসঞ্চালনের ওষুধ",
+    "Genitourinary System": "কিডনি, মূত্রনালি ও প্রজননতন্ত্র", "Anemia & Other Blood Disorders": "রক্তস্বল্পতা ও রক্তের রোগ",
+    "E.N.T Preparations": "নাক, কান ও গলার ওষুধ", "Chemotherapy & Immunosuppressants": "ক্যান্সার ও ইমিউনোসাপ্রেস্যান্ট",
+    "Anesthetics & Neuromuscular Blocking": "অ্যানেসথেটিক ও ব্যথানাশক", "Analgesic & Antipyretic": "ব্যথা ও জ্বরের ওষুধ",
+    # খাদ্য
+    "Snacks & Beverages": "স্ন্যাকস ও পানীয়", "Cooking & Baking": "রান্না ও বেকিং", "Breakfast, Diet & Nutrition": "নাশতা, ডায়েট ও পুষ্টি",
+    "Dairy & Desserts": "দুগ্ধজাত ও ডেজার্ট", "Sauces & Pickles": "সস ও আচার",
+    # হেলথকেয়ার
+    "Medical Devices": "মেডিকেল যন্ত্র", "Surgical & Mobility Aids": "সার্জিক্যাল ও চলাফেরার সহায়ক", "First Aid": "প্রাথমিক চিকিৎসা",
+    "Elderly Care": "বয়স্কদের যত্ন", "Health Hygiene Products": "স্বাস্থ্যবিধি পণ্য", "Sleep Aids & Wellness": "ঘুম ও সুস্থতা",
+    # সেক্সুয়াল ওয়েলনেস
+    "Condoms": "কনডম", "Lubricants & Gels": "লুব্রিকেন্ট ও জেল", "Wellness Supplements": "ওয়েলনেস সাপ্লিমেন্ট",
+    "Vitality Boosters": "শক্তিবর্ধক", "Contraceptive & Pregnancy Test Kits": "জন্মনিয়ন্ত্রণ ও প্রেগন্যান্সি টেস্ট",
+    "Combo Deals": "কম্বো অফার", "Accessories & Others": "অ্যাকসেসরিজ ও অন্যান্য", "Delay Sprays": "ডিলে স্প্রে",
+    # বিউটি
+    "Skincare": "ত্বকের যত্ন", "Personal Care": "পার্সোনাল কেয়ার", "Haircare": "চুলের যত্ন", "Makeup": "মেকআপ",
+    "Fragrance & Perfume": "সুগন্ধি ও পারফিউম", "Men's Grooming": "পুরুষের গ্রুমিং", "Beauty Tools & Device": "বিউটি টুলস ও ডিভাইস",
+    "Organic Beauty": "অর্গানিক বিউটি",
+    # হোম কেয়ার
+    "Household Cleaning & Laundry Essentials": "ঘর পরিষ্কার ও কাপড় ধোয়া", "Pest Control": "পোকামাকড় দমন",
+    "Home & Kitchen Accessories": "ঘর ও রান্নাঘরের জিনিস", "Electronic Accessories": "ইলেকট্রনিক অ্যাকসেসরিজ",
+    "Napkins & Paper Products": "ন্যাপকিন ও টিস্যু", "Cleaning Accessories": "পরিষ্কারের সরঞ্জাম", "Rain Coats & Trenches": "রেইনকোট",
+    "Religious Items": "ধর্মীয় সামগ্রী", "Iron & Garment Steamer": "ইস্ত্রি ও গার্মেন্ট স্টিমার", "Water Purifier Accessories": "পানি বিশুদ্ধকরণ সামগ্রী",
+    # সাপ্লিমেন্ট
+    "Vitamins and Mineral Supplements": "ভিটামিন ও মিনারেল সাপ্লিমেন্ট", "Multibiotin and Collagen": "বায়োটিন ও কোলাজেন",
+    "Fitness Supplements": "ফিটনেস সাপ্লিমেন্ট", "Digestive Probiotic": "হজমের প্রোবায়োটিক", "Gym Supplements": "জিম সাপ্লিমেন্ট",
+    "Personal Wellness": "ব্যক্তিগত সুস্থতা",
+    # মা ও শিশু
+    "Baby Personal Care": "শিশুর যত্ন", "Baby Feeding": "শিশুর খাবার ও ফিডিং", "Baby Diapers & Clothing": "ডায়াপার ও শিশুর পোশাক",
+    "Baby Healthcare": "শিশুর স্বাস্থ্যসেবা", "Mother Care": "মায়ের যত্ন", "Baby Gifts & Toys": "শিশুর উপহার ও খেলনা",
+    # হারবাল
+    "Natural Care & Wellness": "প্রাকৃতিক যত্ন", "Health & Immunity Boosters": "স্বাস্থ্য ও রোগ প্রতিরোধ",
+    "Digestive & Vitality Support": "হজম ও শক্তি", "Relaxation & Aromatherapy": "রিল্যাক্সেশন ও অ্যারোমাথেরাপি",
+    # হোমিওপ্যাথি
+    "Homeopathic Dilutions": "হোমিওপ্যাথিক ডাইলিউশন", "Ayurvedic": "আয়ুর্বেদিক", "Sexual & Reproductive Health": "যৌন ও প্রজনন স্বাস্থ্য",
+    "Digestive & Gut Health": "হজম ও পেটের স্বাস্থ্য", "Anemia & Blood Disorders": "রক্তস্বল্পতা ও রক্তের রোগ",
+    "Bone & Joint Health": "হাড় ও জোড়ার স্বাস্থ্য", "Diabetes & Blood Sugar Control": "ডায়াবেটিস ও রক্তে শর্করা",
+    "Chronic Gastrointestinal Disorders": "দীর্ঘমেয়াদি পেটের সমস্যা", "Mental Health & Neurology": "মানসিক ও স্নায়ুর স্বাস্থ্য",
+    "Heart & Blood Pressure Care": "হৃদরোগ ও রক্তচাপ", "General Health": "সাধারণ স্বাস্থ্য", "Fever & Flu": "জ্বর ও ফ্লু",
+    "Skin & Dermatology": "ত্বক ও চর্মরোগ", "Tumor and Glandular Affections": "টিউমার ও গ্রন্থির সমস্যা",
+    "Respiratory & Allergy Care": "শ্বাসতন্ত্র ও অ্যালার্জি", "Dental & Oral Care": "দাঁত ও মুখের যত্ন", "ENT & Eye Care": "নাক-কান-গলা ও চোখ",
+    # পশুর ওষুধ
+    "Nutritional Preparations": "পশুর পুষ্টি", "Anti-Infective Preparations": "পশুর অ্যান্টিবায়োটিক ও সংক্রমণরোধী",
+    "Probiotics & Immunomodulators Preparations": "প্রোবায়োটিক ও রোগ প্রতিরোধ", "Feed Additives & Premix Preparations": "ফিড অ্যাডিটিভ ও প্রিমিক্স",
+    "Anti-Inflammatory Preparations": "প্রদাহরোধী", "Anti-Allergy Preparations": "অ্যালার্জিরোধী",
+    "Disinfectant & Sanitizer": "জীবাণুনাশক ও স্যানিটাইজার", "Gastrointestinal Preparations": "পশুর হজমের ওষুধ",
+    "Antipyretic/Analgesic Preparations": "জ্বর ও ব্যথার ওষুধ",
+    # পোষা প্রাণী
+    "Pet Food": "পোষা প্রাণীর খাবার", "Pet Grooming & Hygiene": "গ্রুমিং ও পরিচ্ছন্নতা", "Pet Accessories": "পোষা প্রাণীর অ্যাকসেসরিজ",
+    "Pet Supplement & Nutrition": "সাপ্লিমেন্ট ও পুষ্টি", "Pet Toys": "পোষা প্রাণীর খেলনা",
+}
 STORES = {"arogga": {"name": "Arogga", "site": "https://www.arogga.com/"},
           "medeasy": {"name": "MedEasy", "site": "https://medeasy.health/"},
           "epharma": {"name": "ePharma", "site": "https://epharma.com.bd/"}}
@@ -430,7 +492,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
-              more_co=more_co, rel_g=rel_g, sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
+              more_co=more_co, rel_g=rel_g, sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
               title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
@@ -474,46 +536,104 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
           description=f"{len(gens_list)}টি জেনেরিকের প্রতিটির সব ব্র্যান্ডের দাম পাশাপাশি — কোন কোম্পানির ওষুধ কত টাকা, এক নজরে।",
           canonical=f"{SITE_URL}/{PATH}/generic/", crumbs=crumbs_ld((home[1], f"{PATH}/"), ("জেনেরিক", f"{PATH}/generic/")), noads=True)
 
-    # ---- ক্যাটাগরি পাতা
+    # ---- ক্যাটাগরি পাতা (ইলেকট্রনিক্সের মতো: কার্ড, সারাংশ, সাশ্রয়, দামের তালিকা)
+    from markupsafe import Markup
+    _sp = root / "web/static/cat-icons.svg"
+    import zlib
+    _icv = format(zlib.crc32(_sp.read_bytes()) if _sp.exists() else 0, "x")[:6]
+
+    def micon(name, k):
+        return Markup(f'<svg class="ci k{k % 12}" aria-hidden="true"><use href="{BASE}/static/cat-icons.svg?v={_icv}#i-{name}"/></svg>')
+
+    def poss(w):  # বাংলা ষষ্ঠী: ওষুধ → ওষুধের, হোমিওপ্যাথি → হোমিওপ্যাথির
+        return w + ("র" if w and w[-1] in "ািীুূৃেৈোৌআইঈউঊএঐওঔ" else ("ের" if w and "\u0980" <= w[-1] <= "\u09ff" else "-এর"))
+
+    def bnn(n):
+        return f"{n:,}".translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
+
+    def order(l):  # বেশি দোকানে আছে আগে, তারপর নাম
+        return sorted(l, key=lambda i: (-(i.get("n_in") or 1), i["name"].lower()))
+
+    def card(name_bn, name_en, href, l, icon, k):
+        pr = [i["price"] for i in l if i["price"]]
+        return {"bn": name_bn, "en": name_en if name_en != name_bn else "", "href": href, "count": len(l),
+                "min": min(pr) if pr else None, "multi": sum((i.get("n_in") or 1) > 1 for i in l), "icon": micon(icon, k)}
+
+    def deals_of(l, k=8):
+        d = [i for i in l if i.get("cmp") and i["cmp"]["diff"] > 0 and i["cmp"]["pct"] >= 3]
+        d.sort(key=lambda i: (-i["n_in"], -i["cmp"]["pct"], i["name"]))
+        return d[:k]
+
+    def summary(label, l):
+        pr = sorted(i["price"] for i in l if i["price"])
+        if not pr:
+            return ""
+        t = f"আজ {bn_date(date)} তারিখে {poss(label)} {bnn(len(l))}টি প্রোডাক্ট স্টকে আছে; দাম {taka2(pr[0])} থেকে {taka2(pr[-1])}"
+        if len(pr) >= 5:
+            t += f", মাঝামাঝি প্রায় {taka2(pr[len(pr) // 2])}"
+        t += "।"
+        top = [c for c, _ in Counter(i["company"] for i in l if i["company"]).most_common(3)]
+        if top:
+            t += f" সবচেয়ে বেশি প্রোডাক্ট {', '.join(top)}-এর।"
+        mc = sum((i.get("n_in") or 1) > 1 for i in l)
+        if mc:
+            t += f" {bnn(mc)}টির দাম একাধিক দোকানে মিলিয়ে দেখা যায়।"
+        return t
+
+    def item_ld(name, chunk, start):
+        return ldjson({"@context": "https://schema.org", "@type": "ItemList", "name": name, "itemListElement": [
+            {"@type": "ListItem", "position": start + k + 1, "name": i["name"], "url": f"{SITE_URL or BASE}/{PATH}/{i['slug']}/"}
+            for k, i in enumerate(chunk[:30])]})
+
     cats = defaultdict(lambda: defaultdict(list))
     for it in live:
         cats[it["cat"]][it["sub"]].append(it)
-    cat_rows = []
-    for c, subs in sorted(cats.items(), key=lambda x: -sum(len(v) for v in x[1].values())):
+    cat_cards = []
+    for ci, (c, subs) in enumerate(sorted(cats.items(), key=lambda x: -sum(len(v) for v in x[1].values()))):
         cs, cbn = slugify(c), CAT_BN.get(c, c)
-        n_c = sum(len(v) for v in subs.values())
-        cat_rows.append((cbn, cs, n_c))
-        sub_rows = []
-        for s, l in sorted(subs.items(), key=lambda x: -len(x[1])):
-            if not s:
+        icon = CAT_ICON.get(c, "pill")
+        all_c = [i for v in subs.values() for i in v]
+        n_c = len(all_c)
+        cat_cards.append(card(cbn, c, f"{PATH}/c/{cs}/", all_c, icon, ci))
+        sub_cards = []
+        for si, (sname, l) in enumerate(sorted(subs.items(), key=lambda x: -len(x[1]))):
+            if not sname:
                 continue
-            ss = slugify(s)
-            sub_rows.append((s, ss, len(l)))
-            l = sorted(l, key=lambda i: i["name"].lower())
+            ss, sbn = slugify(sname), SUB_BN.get(sname, sname)
+            sub_cards.append(card(sbn, sname, f"{PATH}/c/{cs}/{ss}/", l, icon, ci + si + 1))
+            l = order(l)
             pages = max(1, -(-len(l) // PER_PAGE))
+            ptab = sorted((i for i in l if i["price"]), key=lambda i: (-(i.get("n_in") or 1), -len(i["same"]), i["name"]))[:15]
             for pg in range(1, pages + 1):
                 chunk = l[(pg - 1) * PER_PAGE: pg * PER_PAGE]
                 path = f"{PATH}/c/{cs}/{ss}" + (f"/{pg}" if pg > 1 else "")
-                write(path, "med_list.html", **ctx, kind="products", heading=f"{s} — {cbn}", plist=chunk, page=pg, pages=pages,
-                      pager_base=f"{PATH}/c/{cs}/{ss}/",
-                      lead=f"{cbn} › {s}: {len(l)}টি প্রোডাক্ট এখন স্টকে আছে।",
+                write(path, "med_list.html", **ctx, kind="products", heading=f"{poss(sbn)} দাম", heading_en=sname if sbn != sname else "",
+                      hicon=micon(icon, ci + si + 1), plist=chunk, page=pg, pages=pages, pager_base=f"{PATH}/c/{cs}/{ss}/",
+                      lead=f"{bnn(len(l))}টি প্রোডাক্ট এখন স্টকে আছে, {len(STORES)}টি দোকানের দাম মিলিয়ে।".translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
+                           + (f" পাতা {bnn(pg)}/{bnn(pages)}।" if pages > 1 else ""),
+                      answer=summary(sbn, l) if pg == 1 else "", deals=deals_of(l, 6) if pg == 1 else [],
+                      ptab=ptab if pg == 1 else [], ptab_title=f"{poss(sbn)} দামের তালিকা",
                       crumbs_l=[("হোম", ""), (home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/")],
-                      title=f"{s} দাম বাংলাদেশে | {cbn}" + (f" (পাতা {pg})" if pg > 1 else ""),
-                      description=f"{s} ({cbn}) — {len(l)}টি প্রোডাক্টের আজকের দাম, MRP আর ছাড় এক জায়গায়।",
-                      canonical=f"{SITE_URL}/{path}/",
-                      crumbs=crumbs_ld((home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/"), (s, f"{PATH}/c/{cs}/{ss}/")), noads=True)
-        loose = sorted(subs.get("", []), key=lambda i: i["name"].lower())
-        write(f"{PATH}/c/{cs}", "med_list.html", **ctx, kind="cat", heading=f"{cbn}-এর দাম", subs=sub_rows, cslug=cs, plist=loose[:PER_PAGE],
-              lead=f"{n_c}টি প্রোডাক্ট এখন স্টকে আছে, {len(sub_rows)}টি ভাগে।",
-              crumbs_l=[("হোম", ""), (home[1], f"{PATH}/")], title=f"{cbn}-এর দাম বাংলাদেশে | {c} Price in BD",
-              description=f"{cbn}: {n_c}টি প্রোডাক্টের আজকের দাম, MRP আর ছাড় — ভাগ অনুযায়ী সাজানো।",
+                      title=f"{sbn} দাম বাংলাদেশে | {sname} Price in BD" + (f" (পাতা {pg})" if pg > 1 else ""),
+                      description=(summary(sbn, l) or f"{sbn}: {len(l)}টি প্রোডাক্টের আজকের দাম।") + (f" পাতা {bnn(pg)}/{bnn(pages)}।" if pg > 1 else ""),
+                      canonical=f"{SITE_URL}/{path}/", lds=[item_ld(f"{poss(sbn)} দাম", chunk, (pg - 1) * PER_PAGE)] if chunk else [],
+                      crumbs=crumbs_ld((home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/"), (sbn, f"{PATH}/c/{cs}/{ss}/")), noads=True)
+        loose = order(subs.get("", []))
+        write(f"{PATH}/c/{cs}", "med_list.html", **ctx, kind="cat", heading=f"{poss(cbn)} দাম", heading_en=c if cbn != c else "",
+              hicon=micon(icon, ci), subs=sub_cards, cslug=cs, plist=loose[:PER_PAGE],
+              lead=f"{bnn(n_c)}টি প্রোডাক্ট এখন স্টকে আছে, {bnn(len(sub_cards))}টি ভাগে।" if sub_cards else f"{bnn(n_c)}টি প্রোডাক্ট এখন স্টকে আছে।",
+              answer=summary(cbn, all_c), deals=deals_of(all_c),
+              crumbs_l=[("হোম", ""), (home[1], f"{PATH}/")], title=f"{poss(cbn)} দাম বাংলাদেশে | {c} Price in BD",
+              description=summary(cbn, all_c) or f"{cbn}: {n_c}টি প্রোডাক্টের আজকের দাম।",
               canonical=f"{SITE_URL}/{PATH}/c/{cs}/", crumbs=crumbs_ld((home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/")), noads=True)
     top_gen = sorted(gens_list, key=lambda x: -x[2])[:40]
-    write(PATH, "med_list.html", **ctx, kind="hub", heading="ওষুধ ও স্বাস্থ্যপণ্যের দাম", cats=cat_rows, top_gen=top_gen,
-          lead=(f"{len(live):,}টি ওষুধ ও স্বাস্থ্যপণ্যের দাম, MRP আর ছাড় এক জায়গায়। "
-                "একই জেনেরিকের কোন ব্র্যান্ড কম দামে, তাও দেখতে পাবেন।").translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")),
+    meds = [i for i in live if i["cat"] == "Medicine"]
+    write(PATH, "med_list.html", **ctx, kind="hub", heading="ওষুধ ও স্বাস্থ্যপণ্যের দাম", hicon=micon("pill", 1), cats=cat_cards, top_gen=top_gen[:20],
+          lead=(f"{bnn(len(live))}টি ওষুধ ও স্বাস্থ্যপণ্যের দাম, Arogga, MedEasy আর ePharma মিলিয়ে। "
+                "একই ওষুধ কোন দোকানে কম, আর একই জেনেরিকের কোন ব্র্যান্ড কম দামে, এক জায়গায়।"),
+          answer=summary("ওষুধ ও স্বাস্থ্যপণ্য", live), deals=deals_of(meds),
           crumbs_l=[("হোম", "")], title="ওষুধের দাম বাংলাদেশে | জেনেরিক অনুযায়ী সব ব্র্যান্ডের দাম",
-          description="বাংলাদেশে ওষুধ ও স্বাস্থ্যপণ্যের আজকের দাম, MRP আর ছাড়। একই জেনেরিকের সব ব্র্যান্ডের দাম পাশাপাশি দেখে কম দামেরটা বেছে নিন।",
+          description="বাংলাদেশে ওষুধ ও স্বাস্থ্যপণ্যের আজকের দাম, তিন অনলাইন ফার্মেসি মিলিয়ে। একই জেনেরিকের সব ব্র্যান্ডের দাম পাশাপাশি দেখে কম দামেরটা বেছে নিন।",
           canonical=f"{SITE_URL}/{PATH}/", crumbs=crumbs_ld((home[1], f"{PATH}/")), noads=True)
 
     # ---- কোম্পানির প্রোফাইল

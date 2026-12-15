@@ -1312,3 +1312,7 @@ main.col>.foot,main.col>.footnav{order:99}
 #mt-stores:checked~#stores,#mt-alt:checked~#alt,#mt-info:checked~#info,#mt-faq:checked~#faq{display:block}
 .malt .d.hi{color:var(--muted)}.malt .p small{font-size:.7rem;color:var(--muted)}
 .mwarn{margin:10px 0 0;font-size:.82rem;color:var(--muted)}
+
+/* ওষুধ: ক্যাটাগরি পাতা */
+.hen{display:block;font-size:.78rem;font-weight:500;color:var(--muted);margin-top:2px;font-family:var(--body)}
+.cat .cen{font-size:.72rem;color:var(--muted);margin:-1px 0 2px;line-height:1.3}

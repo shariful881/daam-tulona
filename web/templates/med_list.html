@@ -1,25 +1,32 @@
 {% extends "base.html" %}
 {% block content %}
   <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a>{% if not loop.last %} › {% endif %}{% endfor %}</nav>
-  <section class="card">
-    <h1>{{ heading }}</h1>
-    {% if lead %}<p class="tldr">{{ lead }}</p>{% endif %}
+  <section class="card chead">
+    <h1{% if hicon %} class="ihd"{% endif %}>{% if hicon %}<span class="cic">{{ hicon }}</span>{% endif %}<span>{{ heading }}{% if heading_en %}<small class="hen">{{ heading_en }}</small>{% endif %}</span></h1>
+    {% if answer %}<p class="muted" style="margin:0;font-size:.9rem">{{ lead }}</p><p class="tldr" id="summary">{{ answer }}</p>
+    {% elif lead %}<p class="tldr">{{ lead }}</p>{% endif %}
     {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}
   </section>
 
   {% if kind == "hub" %}
-  <section class="card"><h2>ক্যাটাগরি</h2><div class="rows plist">
-    {% for n, s, c in cats %}<a class="row" href="{{ base }}/{{ med_path }}/c/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
-  </div></section>
-  <section class="card"><h2>বেশি ব্র্যান্ডের জেনেরিক</h2><div class="rows plist">
-    {% for n, s, c, k in top_gen %}<a class="row" href="{{ base }}/{{ med_path }}/generic/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div><div class="w">{{ k | bn }}টি কোম্পানি</div></div><div><div class="p">{{ c | bn }}টি ব্র্যান্ড</div></div></a>{% endfor %}
-  </div><p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক দেখুন ›</a>{% if med_co_on %} · <a href="{{ base }}/{{ med_path }}/company/">সব কোম্পানি দেখুন ›</a>{% endif %}</p></section>
+  <div class="cats">{% for c in cats %}<a class="cat" href="{{ base }}/{{ c.href }}"><span class="cic">{{ c.icon }}</span><b>{{ c.bn }}</b>{% if c.en %}<small class="cen">{{ c.en }}</small>{% endif %}<span>{{ c.count|bn }}টি প্রোডাক্ট</span>{% if c.min %}<span>শুরু {{ c.min | taka2 }} থেকে</span>{% endif %}{% if c.multi %}<small>{{ c.multi|bn }}টির দাম একাধিক দোকানে</small>{% endif %}</a>{% endfor %}</div>
   {% endif %}
 
-  {% if kind == "cat" %}
-  <section class="card"><div class="rows plist">
-    {% for n, s, c in subs %}<a class="row" href="{{ base }}/{{ med_path }}/c/{{ cslug }}/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
-  </div></section>
+  {% if kind == "cat" and subs %}
+  <div class="cats">{% for c in subs %}<a class="cat" href="{{ base }}/{{ c.href }}"><span class="cic">{{ c.icon }}</span><b>{{ c.bn }}</b>{% if c.en %}<small class="cen">{{ c.en }}</small>{% endif %}<span>{{ c.count|bn }}টি প্রোডাক্ট</span>{% if c.min %}<span>শুরু {{ c.min | taka2 }} থেকে</span>{% endif %}{% if c.multi %}<small>{{ c.multi|bn }}টির দাম একাধিক দোকানে</small>{% endif %}</a>{% endfor %}</div>
+  {% endif %}
+
+  {% if deals %}
+  <section class="card">
+    <h2>দোকানভেদে দামের পার্থক্য বেশি <span class="sub">· একই ওষুধ, ভিন্ন দোকান</span></h2>
+    <div class="rows">{% for x in deals %}{% set dl = true %}{% include "_med_row.html" %}{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  {% if kind == "hub" %}
+  <section class="card"><h2>বেশি ব্র্যান্ডের জেনেরিক</h2>
+    <div class="mchips">{% for n, s, c, k in top_gen %}<a href="{{ base }}/{{ med_path }}/generic/{{ s }}/">{{ n }} <small>{{ c | bn }}টি ব্র্যান্ড</small></a>{% endfor %}</div>
+    <p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক দেখুন ›</a>{% if med_co_on %} · <a href="{{ base }}/{{ med_path }}/company/">সব কোম্পানি দেখুন ›</a>{% endif %}</p></section>
   {% endif %}
 
   {% if kind == "companies" %}
@@ -57,10 +64,20 @@
   {% endif %}
 
   {% if plist %}
-  <section class="card"><div class="rows plist">{% for x in plist %}{% include "_med_row.html" %}{% endfor %}</div>
+  <section class="card plwrap">{% if kind == "cat" %}<h2>অন্যান্য প্রোডাক্ট</h2>{% endif %}<div class="rows plist">{% for x in plist %}{% include "_med_row.html" %}{% endfor %}</div>
   {% if pages and pages > 1 %}
   <nav class="pager" aria-label="পাতা">{% for n in range(1, pages + 1) %}{% if n == page %}<span>{{ n|bn }}</span>{% elif n <= 3 or n > pages - 2 or (n - page)|abs <= 1 %}<a href="{{ base }}/{{ pager_base }}{% if n > 1 %}{{ n }}/{% endif %}">{{ n|bn }}</a>{% elif n == 4 or n == pages - 2 %}<span style="background:none;border:0;color:var(--muted)">…</span>{% endif %}{% endfor %}</nav>
   {% endif %}
+  </section>
+  {% endif %}
+  {% if ptab %}
+  <section class="card ptab">
+    <h2>{{ ptab_title }} <span class="sub">· {{ med_date }} হালনাগাদ</span></h2>
+    <div class="tw"><table>
+      <thead><tr><th scope="col">প্রোডাক্ট</th><th scope="col">সর্বনিম্ন দাম</th><th scope="col">দোকান</th></tr></thead>
+      <tbody>{% for x in ptab %}<tr><td><a href="{{ base }}/{{ med_path }}/{{ x.slug }}/">{{ x.name }}</a></td><td class="num">{{ x.price | taka2 }}</td><td>{{ med_stores[x.store].name }}{% if x.n_in and x.n_in > 1 %} <small>+আরও {{ (x.n_in - 1)|bn }}টি</small>{% endif %}</td></tr>{% endfor %}</tbody>
+    </table></div>
+    <p class="muted" style="font-size:.8rem;margin:8px 0 0">একাধিক দোকানে পাওয়া যায় এমন প্রোডাক্ট আগে। কেনার আগে দোকানে দাম মিলিয়ে নিন।</p>
   </section>
   {% endif %}
 {% endblock %}
