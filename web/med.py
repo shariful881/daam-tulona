@@ -683,7 +683,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             prod_ld["image"] = it["img"]
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
-        write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
+        write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, tk_key=f"osudh-{it['cslug']}", tk_key2="osudh", same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
               more_co=more_co, rel_g=rel_g, intro=intro, sibs=sibs, sib_brand=sib_brand, gd=gdesc.get(it["gslug"]) if it["cat"] == "Medicine" else None,
               sc=subinfo.get(it["sub"]), bg=guide_of.get(it["slug"]) if len(bg_items.get((guide_of.get(it["slug"]) or {}).get("slug"), [])) >= 5 else None, form_bn=FORM_BN.get((it["form"] or "").lower(), it["form"]), sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
@@ -921,7 +921,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
                       canonical=f"{SITE_URL}/{path}/", lds=[item_ld(f"{poss(sbn)} দাম", chunk, (pg - 1) * PER_PAGE)] if chunk else [],
                       crumbs=crumbs_ld((home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/"), (sbn, f"{PATH}/c/{cs}/{ss}/")), noads=True)
         loose = order(subs.get("", []))
-        write(f"{PATH}/c/{cs}", "med_list.html", **ctx, kind="cat", heading=f"{poss(cbn)} দাম", heading_en=c if cbn != c else "",
+        write(f"{PATH}/c/{cs}", "med_list.html", **ctx, kind="cat", tk_key=f"osudh-{cs}", tk_key2="osudh", heading=f"{poss(cbn)} দাম", heading_en=c if cbn != c else "",
               gchips=[g for g, _, _ in guide_cards] if c == "Beauty" else [],
               hicon=micon(icon, ci), subs=sub_cards, cslug=cs, plist=loose[:PER_PAGE],
               lead=f"{bnn(n_c)}টি প্রোডাক্ট এখন স্টকে আছে, {bnn(len(sub_cards))}টি ভাগে।" if sub_cards else f"{bnn(n_c)}টি প্রোডাক্ট এখন স্টকে আছে।",
@@ -931,7 +931,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
               canonical=f"{SITE_URL}/{PATH}/c/{cs}/", crumbs=crumbs_ld((home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/")), noads=True)
     top_gen = sorted(gens_list, key=lambda x: -x[2])[:40]
     meds = [i for i in live if i["cat"] == "Medicine"]
-    write(PATH, "med_list.html", **ctx, kind="hub", heading="ওষুধ ও স্বাস্থ্যপণ্যের দাম", hicon=micon("pill", 1), cats=cat_cards, top_gen=top_gen[:20],
+    write(PATH, "med_list.html", **ctx, kind="hub", tk_key="osudh", heading="ওষুধ ও স্বাস্থ্যপণ্যের দাম", hicon=micon("pill", 1), cats=cat_cards, top_gen=top_gen[:20],
           lead=(f"{bnn(len(live))}টি ওষুধ ও স্বাস্থ্যপণ্যের দাম, Arogga, MedEasy আর ePharma মিলিয়ে। "
                 "একই ওষুধ কোন দোকানে কম, আর একই জেনেরিকের কোন ব্র্যান্ড কম দামে, এক জায়গায়।"),
           answer=summary("ওষুধ ও স্বাস্থ্যপণ্য", live), deals=deals_of(meds),

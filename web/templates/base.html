@@ -62,6 +62,8 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 </div>
 {% if nav_groups %}<nav class="gnav" aria-label="ক্যাটাগরি"><div class="col">{% for slug, name in nav_groups %}<a href="{{ base }}/g/{{ slug }}/"{% if group is defined and group and group.slug == slug %} aria-current="true"{% endif %}>{{ cicon(slug, True) }}{{ name }}</a>{% endfor %}</div></nav>{% endif %}
 </header>
+{% set _tk = tk_key or (cat.slug if (cat is defined and cat and cat.slug is defined) else '') %}{% set _tk_on = _tk and (tk_pages or tk_force) %}
+{% if _tk_on %}<div id="tkslot" data-tk="{{ _tk }}"{% if tk_key2 %} data-tk2="{{ tk_key2 }}"{% endif %}></div>{% endif %}
 {% block top %}{% endblock %}
 <main class="col{% if buy %} has-buy{% endif %}">
 {% block content %}{% endblock %}
@@ -74,5 +76,6 @@ document.addEventListener("click",function(e){var a=e.target.closest&&e.target.c
 <script src="{{ base }}/static/compare.js?v={{ build_id }}" defer></script>
 <script src="{{ base }}/static/livesearch.js?v={{ build_id }}" defer></script>
 {% if going_note %}<script src="{{ base }}/static/go.js?v={{ build_id }}" defer></script>{% endif %}
+{% if _tk_on %}<script src="{{ base }}/static/tk.js?v={{ build_id }}" defer></script>{% endif %}
 </body>
 </html>
