@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=5c7e3d007c04352d16601a8b2e95edc7&nonce=14a6bf663034fa54e9177b9cbc5a669e&code_challenge=cW1S5ovZLSK5X11Tv43P58hzbYHqctmn3rmGDJbFSUw&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=af6e0ed9d0511f2caf3a1d2886986df1&nonce=523dc5241d1767fc913fda93ec4a7531&code_challenge=Z5EGjeoBlwxYmPTTExCutR4QUMcVabDq4Hd_lTHESvQ&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -1434,11 +1434,6 @@
    "code": 200,
    "title": "Ambroxol and bromhexine-containing medicines - referral | European Medicines Agency (EMA)",
    "final": "https://www.ema.europa.eu/en/medicines/human/referrals/ambroxol-bromhexine-containing-medicines"
-  },
-  "https://pubmed.ncbi.nlm.nih.gov/18680446/": {
-   "code": 203,
-   "title": "Checking your browser...",
-   "final": "https://pubmed.ncbi.nlm.nih.gov/18680446/"
   }
  },
  "bromhexine-hydrochloride": {
@@ -1461,11 +1456,6 @@
   }
  },
  "flunarizine": {
-  "https://www.ncbi.nlm.nih.gov/books/NBK525505/": {
-   "code": 200,
-   "title": "Checking your browser - reCAPTCHA",
-   "final": "https://www.ncbi.nlm.nih.gov/books/NBK525505/"
-  },
   "https://www.nice.org.uk/advice/esuom33": {
    "code": 200,
    "title": "Key points from the evidence | Migraine prophylaxis: flunarizine | Advice | NICE",
@@ -1494,10 +1484,10 @@
   }
  },
  "finerenone": {
-  "https://medlineplus.gov/druginfo/meds/a621045.html": {
+  "https://medlineplus.gov/druginfo/meds/a621038.html": {
    "code": 200,
-   "title": "Pegcetacoplan Injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a621045.html"
+   "title": "Finerenone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a621038.html"
   }
  },
  "trihexyphenidyl-hydrochloride": {
@@ -1618,11 +1608,6 @@
    "code": 200,
    "title": "Ticagrelor: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a611050.html"
-  },
-  "https://www.nhs.uk/medicines/ticagrelor/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/ticagrelor/"
   }
  },
  "febuxostat": {
@@ -1699,10 +1684,10 @@
   }
  },
  "simethicone": {
-  "https://medlineplus.gov/druginfo/meds/a618062.html": {
+  "https://medlineplus.gov/druginfo/meds/a682683.html": {
    "code": 200,
-   "title": "Baloxavir Marboxil: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a618062.html"
+   "title": "Simethicone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682683.html"
   }
  },
  "letrozole": {
@@ -1755,11 +1740,6 @@
    "code": 200,
    "title": "Clotrimazole Vaginal: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a682753.html"
-  },
-  "https://www.nhs.uk/medicines/clotrimazole-cream/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/clotrimazole-cream/"
   }
  },
  "amlodipine-plus-valsartan": {
@@ -1775,10 +1755,15 @@
   }
  },
  "miconazole-2-oral-gel": {
-  "https://www.nhs.uk/medicines/miconazole/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/miconazole/"
+  "https://www.medicines.org.uk/emc/product/14746/pil": {
+   "code": 200,
+   "title": "Daktarin Oral Gel - Patient Information Leaflet (PIL) - (emc) | 14746",
+   "final": "https://www.medicines.org.uk/emc/product/14746/pil"
+  },
+  "https://patient.info/medicine/miconazole-for-oral-thrush": {
+   "code": 200,
+   "title": "Miconazole for oral thrush info. Micanazole cream - Patient",
+   "final": "https://patient.info/medicine/miconazole-for-oral-thrush-daktarin"
   }
  },
  "olanzapine": {
@@ -1813,10 +1798,10 @@
   }
  },
  "beclomethasone-dipropionate": {
-  "https://medlineplus.gov/druginfo/meds/a601098.html": {
+  "https://medlineplus.gov/druginfo/meds/a681050.html": {
    "code": 200,
-   "title": "Neomycin, Polymyxin, and Bacitracin Topical: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601098.html"
+   "title": "Beclomethasone Oral Inhalation: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a681050.html"
   }
  },
  "eltrombopag-olamine": {
@@ -1879,17 +1864,17 @@
   }
  },
  "folinic-acid-calcium-folinate": {
-  "https://medlineplus.gov/druginfo/meds/a682736.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/meds/a682736.html"
+  "https://medlineplus.gov/druginfo/meds/a682336.html": {
+   "code": 200,
+   "title": "Leucovorin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682336.html"
   }
  },
  "vericiguat": {
-  "https://medlineplus.gov/druginfo/meds/a621021.html": {
+  "https://medlineplus.gov/druginfo/meds/a621014.html": {
    "code": 200,
-   "title": "Aspirin Rectal: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a621021.html"
+   "title": "Vericiguat: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a621014.html"
   }
  },
  "fenofibrate": {
@@ -1900,17 +1885,17 @@
   }
  },
  "ibandronic-acid": {
-  "https://medlineplus.gov/druginfo/meds/a605036.html": {
+  "https://medlineplus.gov/druginfo/meds/a605035.html": {
    "code": 200,
-   "title": "Isocarboxazid: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a605036.html"
+   "title": "Ibandronate: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605035.html"
   }
  },
  "gemifloxacin": {
-  "https://medlineplus.gov/druginfo/meds/a608021.html": {
+  "https://medlineplus.gov/druginfo/meds/a604014.html": {
    "code": 200,
-   "title": "Liotrix: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a608021.html"
+   "title": "Gemifloxacin: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604014.html"
   }
  },
  "tamsulosin-plus-dutasteride": {
@@ -1937,11 +1922,6 @@
    "code": 200,
    "title": "Hydroxyzine: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a682866.html"
-  },
-  "https://www.nhs.uk/medicines/hydroxyzine/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/hydroxyzine/"
   }
  },
  "silodosin": {
@@ -1983,10 +1963,10 @@
   }
  },
  "tobramycin": {
-  "https://medlineplus.gov/druginfo/meds/a601182.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/meds/a601182.html"
+  "https://medlineplus.gov/druginfo/meds/a682660.html": {
+   "code": 200,
+   "title": "Tobramycin Ophthalmic: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682660.html"
   }
  },
  "lamotrigine": {
@@ -2100,11 +2080,6 @@
    "code": 200,
    "title": "Norethindrone: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a604034.html"
-  },
-  "https://www.nhs.uk/medicines/norethisterone/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/norethisterone/"
   }
  },
  "methotrexate": {
@@ -2221,17 +2196,17 @@
   }
  },
  "pancreatin": {
-  "https://medlineplus.gov/druginfo/meds/a614038.html": {
+  "https://medlineplus.gov/druginfo/meds/a604035.html": {
    "code": 200,
-   "title": "Tedizolid: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a614038.html"
+   "title": "Pancrelipase: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604035.html"
   }
  },
  "tenofovir-alafenamide": {
-  "https://medlineplus.gov/druginfo/meds/a617001.html": {
+  "https://medlineplus.gov/druginfo/meds/a602018.html": {
    "code": 200,
-   "title": "Hydrocortisone Rectal: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a617001.html"
+   "title": "Tenofovir alafenamide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a602018.html"
   }
  },
  "ciclopirox-topical": {
@@ -2308,17 +2283,17 @@
   }
  },
  "diclofenac-sodium-plus-misoprostol": {
-  "https://medlineplus.gov/druginfo/meds/a601017.html": {
+  "https://medlineplus.gov/druginfo/meds/a699002.html": {
    "code": 200,
-   "title": "Amlexanox: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601017.html"
+   "title": "Diclofenac and Misoprostol: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a699002.html"
   }
  },
  "drospirenone-plus-ethinylestradiol": {
-  "https://medlineplus.gov/druginfo/meds/a601050.html": {
+  "https://medlineplus.gov/druginfo/meds/a621011.html": {
    "code": 200,
-   "title": "Ethinyl Estradiol and Norethindrone (Oral Contraceptives): MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601050.html"
+   "title": "Progestin-Only (drospirenone) Oral Contraceptives: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a621011.html"
   }
  },
  "orlistat": {
@@ -2348,17 +2323,17 @@
   }
  },
  "ulipristal-acetate": {
-  "https://www.medicines.org.uk/emc/product/6739/pil": {
-   "code": 404,
-   "title": "Not found",
-   "final": "https://www.medicines.org.uk/emc/product/6739/pil"
+  "https://medlineplus.gov/druginfo/meds/a610020.html": {
+   "code": 200,
+   "title": "Ulipristal: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a610020.html"
   }
  },
  "pirfenidone": {
-  "https://medlineplus.gov/druginfo/meds/a615011.html": {
+  "https://medlineplus.gov/druginfo/meds/a615008.html": {
    "code": 200,
-   "title": "Secukinumab Injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a615011.html"
+   "title": "Pirfenidone: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a615008.html"
   }
  },
  "ranolazine": {
@@ -2411,11 +2386,6 @@
   }
  },
  "levocarnitine": {
-  "https://medlineplus.gov/druginfo/meds/a603026.html": {
-   "code": 200,
-   "title": "Lidocaine Transdermal Patch: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a603026.html"
-  },
   "https://ods.od.nih.gov/factsheets/Carnitine-Consumer/": {
    "code": 200,
    "title": "Carnitine - Consumer",
@@ -2456,11 +2426,6 @@
   }
  },
  "omega-3-fatty-acids": {
-  "https://medlineplus.gov/druginfo/meds/a605032.html": {
-   "code": 200,
-   "title": "Sodium Oxybate: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a605032.html"
-  },
   "https://ods.od.nih.gov/factsheets/Omega3FattyAcids-Consumer/": {
    "code": 200,
    "title": "Omega-3 Fatty Acids - Consumer",
@@ -2517,11 +2482,6 @@
    "code": 200,
    "title": "Valacyclovir: MedlinePlus Drug Information",
    "final": "https://medlineplus.gov/druginfo/meds/a695010.html"
-  },
-  "https://www.nhs.uk/medicines/valaciclovir/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/valaciclovir/"
   }
  },
  "sorafenib": {
@@ -2544,10 +2504,10 @@
   }
  },
  "tenofovir-disoproxil-fumarate": {
-  "https://medlineplus.gov/druginfo/meds/a602018.html": {
+  "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7d72d6-bf80-49e0-921c-20169e87e62f": {
    "code": 200,
-   "title": "Tenofovir alafenamide: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a602018.html"
+   "title": "DailyMed - TENOFOVIR DISOPROXIL FUMARATE tablet, coated",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0c7d72d6-bf80-49e0-921c-20169e87e62f"
   }
  },
  "valsartan": {
