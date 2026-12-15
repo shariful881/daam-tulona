@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=5395715cba6de1f03e9bfb5ad952013f&nonce=11f7dd422735b7d68e8823f3f884fad7&code_challenge=JLkbT0encVkFfLjPJnxb9ujw7bBC3MU8mBWNjFjh3Js&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=d641d4809bc3f44a83d82a58646e01b3&nonce=914ec079e9a6ace27dbf75d7260550ca&code_challenge=pT3tQrtnzQO5OG-y15OYCCeKPxuxkxP_iojeo14ibJA&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -2708,5 +2708,42 @@
    "title": "Mercury",
    "final": "https://www.who.int/news-room/fact-sheets/detail/mercury-and-health"
   }
- }
+ },
+ "guide:baby-diaper": {},
+ "guide:baby-formula": {
+  "https://www.who.int/health-topics/breastfeeding": {
+   "code": 200,
+   "title": "Breastfeeding",
+   "final": "https://www.who.int/health-topics/breastfeeding"
+  }
+ },
+ "guide:baby-skin-care": {},
+ "guide:feeding-bottle": {},
+ "guide:cooking-oil": {},
+ "guide:tea-coffee": {},
+ "guide:spices": {},
+ "guide:bp-monitor": {
+  "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home": {
+   "code": 403,
+   "title": "Just a moment...",
+   "final": "https://www.heart.org/en/health-topics/high-blood-pressure/understanding-blood-pressure-readings/monitoring-your-blood-pressure-at-home"
+  }
+ },
+ "guide:glucometer": {},
+ "guide:thermometer-nebulizer": {},
+ "guide:orthopedic-support": {},
+ "guide:adult-care": {},
+ "guide:detergent": {},
+ "guide:cleaners": {},
+ "guide:air-freshener-pest": {},
+ "guide:multivitamin": {
+  "https://ods.od.nih.gov/factsheets/MVMS-Consumer/": {
+   "code": 200,
+   "title": "Multivitamin/mineral Supplements - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/MVMS-Consumer/"
+  }
+ },
+ "guide:protein-fitness": {},
+ "guide:pet-food": {},
+ "guide:pet-grooming": {}
 }
