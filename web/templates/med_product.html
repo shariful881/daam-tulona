@@ -67,6 +67,26 @@
   </section>
   {% endif %}
 
+  {% if m.gslug or m.co_slug or rel_g %}
+  <section class="card mlinks">
+    <h2>আরও দেখুন</h2>
+    <div class="mlk">
+      {% if m.gslug %}<a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/"><b>{{ gname or m.generic }}</b><small>সব ব্র্যান্ড ও শক্তির দাম পাশাপাশি</small></a>{% endif %}
+      {% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/"><b>{{ m.company }}</b><small>কোম্পানির পরিচিতি ও {{ co_n | bn }}টি প্রোডাক্টের দাম</small></a>{% endif %}
+      <a href="{{ base }}/{{ med_path }}/c/{{ m.cslug }}/{% if m.sslug and sub_ok %}{{ m.sslug }}/{% endif %}"><b>{{ m.sub if (m.sub and sub_ok) else m.cat }}</b><small>এই ভাগের সব প্রোডাক্ট</small></a>
+    </div>
+    {% if rel_g %}<p class="mrel">একই উপাদানের অন্য জেনেরিক: {% for n, s, c in rel_g %}<a href="{{ base }}/{{ med_path }}/generic/{{ s }}/">{{ n }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>{% endif %}
+  </section>
+  {% endif %}
+
+  {% if more_co %}
+  <section class="card">
+    <h2>{{ m.company }}-এর আরও ওষুধ</h2>
+    <div class="rows plist">{% for x in more_co %}{% include "_med_row.html" %}{% endfor %}</div>
+    <p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}-এর সব প্রোডাক্ট ›</a></p>
+  </section>
+  {% endif %}
+
   {% if m.offers %}
   <section class="card">
     <h2>দামের ওঠানামা <span class="sub">· {{ "প্রতি পিসের" if m.piece else "প্যাকের" }} সর্বনিম্ন দাম, প্রতিদিন</span></h2>

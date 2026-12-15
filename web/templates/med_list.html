@@ -43,6 +43,16 @@
   {% for label, lst in groups %}
   <section class="card"><h2>{{ label }}</h2><div class="rows plist">{% for x in lst %}{% include "_med_row.html" %}{% endfor %}</div></section>
   {% endfor %}
+  {% if g_cos %}
+  <section class="card"><h2>যেসব কোম্পানি {{ gname_cur }} বানায়</h2>
+    <div class="mchips">{% for n, s, c in g_cos %}{% if s %}<a href="{{ base }}/{{ med_path }}/company/{{ s }}/">{{ n }} <small>{{ c | bn }}</small></a>{% else %}<span>{{ n }} <small>{{ c | bn }}</small></span>{% endif %}{% endfor %}</div>
+  </section>
+  {% endif %}
+  {% if rel_g %}
+  <section class="card"><h2>একই উপাদানের অন্য জেনেরিক</h2>
+    <div class="mchips">{% for n, s, c in rel_g %}<a href="{{ base }}/{{ med_path }}/generic/{{ s }}/">{{ n }} <small>{{ c | bn }}টি</small></a>{% endfor %}</div>
+  </section>
+  {% endif %}
   <section class="card"><p class="muted" style="margin:0;font-size:.85rem">⚕️ একই জেনেরিক ও শক্তির ওষুধে মূল উপাদান এক, তবে কোন ব্র্যান্ড আপনার জন্য ঠিক তা ডাক্তার ঠিক করবেন। এখানে শুধু দাম দেওয়া হয়েছে, চিকিৎসা-পরামর্শ নয়।</p></section>
   {% endif %}
 

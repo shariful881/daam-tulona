@@ -359,8 +359,36 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             out = DIST / PATH / it["slug"] / "index.html"
             out.parent.mkdir(parents=True, exist_ok=True)
             out.write_text(redirect_stub(f"{SITE_URL or BASE}/{PATH}/c/{it['cslug']}/", f"{it['name']} এখন স্টকে নেই।", "একই ধরনের প্রোডাক্ট দেখুন"))
+    # ---- ভেতরের লিংকের জন্য: উপাদান → জেনেরিক, কোম্পানি → প্রোডাক্ট
+    n_live_g = {g: sum(i["in"] for i in l) for g, l in gen.items()}
+    ingr = defaultdict(set)
+    for g in gen:
+        for part in re.split(r"\s*\+\s*", gname[g].lower()):
+            part = re.sub(r"\s*\(.*?\)|\[.*?\]", "", part).strip()
+            if part:
+                ingr[part].add(g)
+
+    def related_gens(g, k=8):
+        rel = set()
+        for part in re.split(r"\s*\+\s*", gname[g].lower()):
+            rel |= ingr.get(re.sub(r"\s*\(.*?\)|\[.*?\]", "", part).strip(), set())
+        rel.discard(g)
+        return [(gname[x], x, n_live_g[x]) for x in sorted(rel, key=lambda x: (-n_live_g[x], gname[x]))[:k]]
+
+    live_subs = {(i["cslug"], i["sslug"]) for i in live}
+    co_live = defaultdict(list)
+    for i in live:
+        if i["co_slug"]:
+            co_live[i["company"]].append(i)
+
     for it in ix["pages"]:
         same, cheaper = it["same"], it["cheaper"]
+        more_co = []
+        if it["co_slug"]:
+            pool = [x for x in co_live[it["company"]] if x is not it and x["gslug"] != it["gslug"]]
+            pool.sort(key=lambda x: (x["sub"] != it["sub"], x["cat"] != it["cat"], x["name"].lower()))
+            more_co = pool[:6]
+        rel_g = related_gens(it["gslug"], 6) if it["gslug"] else []
         crumbs = [("হোম", ""), (home[1], f"{PATH}/"), (CAT_BN.get(it["cat"], it["cat"]), f"{PATH}/c/{it['cslug']}/")]
         if it["sub"]:
             crumbs.append((it["sub"], f"{PATH}/c/{it['cslug']}/{it['sslug']}/"))
@@ -402,6 +430,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], same_n=len(same), cheaper=cheaper,
+              more_co=more_co, rel_g=rel_g, sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
               title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
@@ -420,7 +449,13 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         lo = min((i["unit_price"] for i in l if i["in"] and i["unit_price"]), default=None)
         gens_list.append((gname[g], g, n_live, len({i["company"] for i in l})))
         name = gname[g]
+        cos_g = defaultdict(list)
+        for i in l:
+            if i["in"] and i["company"]:
+                cos_g[i["company"]].append(i)
+        g_cos = sorted(((c, li[0]["co_slug"], len(li)) for c, li in cos_g.items()), key=lambda x: (-x[2], x[0].lower()))
         write(f"{PATH}/generic/{g}", "med_list.html", **ctx, kind="generic", heading=f"{name} — সব ব্র্যান্ডের দাম",
+              g_cos=g_cos, rel_g=related_gens(g), gname_cur=name,
               groups=gl, lead=(f"{name} জেনেরিকের {n_live}টি ব্র্যান্ড এখন স্টকে আছে, {len({i['company'] for i in l})}টি কোম্পানির। "
                                "একই শক্তি ও ধরনের ওষুধ পাশাপাশি সাজানো, প্রতি পিস/প্যাকের দাম কম থেকে বেশি। "
                                "ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।"),
@@ -488,6 +523,8 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     for c in sorted(companies.values(), key=lambda c: -len(c["items"])):
         info, l = c["info"], sorted(c["items"], key=lambda i: i["name"].lower())
         gens_c = sorted({i["gslug"] for i in l if i["gslug"]})
+        gc = Counter(i["gslug"] for i in l if i["gslug"])
+        co_gens = [(gname[x], x, n) for x, n in sorted(gc.items(), key=lambda kv: (-kv[1], gname[kv[0]].lower()))[:60]]
         forms = Counter(i["form"] for i in l if i["form"]).most_common(8)
         alt = sorted((i for i in l if i["cheaper"] and i["per"]),
                      key=lambda i: -(i["unit_price"] - i["cheaper"][0]["unit_price"]) / i["unit_price"])[:8]
@@ -510,7 +547,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         short = info.get("short") or c["name"]
         for pg in range(1, pages + 1):
             path = f"{PATH}/company/{c['slug']}" + (f"/{pg}" if pg > 1 else "")
-            write(path, "med_company.html", **ctx, c=c, info=info, kind=kind, stats=stats, facts=facts, links=links, forms=forms,
+            write(path, "med_company.html", **ctx, c=c, info=info, kind=kind, co_gens=co_gens if pg == 1 else [], co_gens_n=len(gc), stats=stats, facts=facts, links=links, forms=forms,
                   alt=alt if pg == 1 else [], plist=l[(pg - 1) * PER_PAGE: pg * PER_PAGE], page=pg, pages=pages,
                   pager_base=f"{PATH}/company/{c['slug']}/", short=short,
                   crumbs_l=[("হোম", ""), (home[1], f"{PATH}/"), ("কোম্পানি", f"{PATH}/company/")],

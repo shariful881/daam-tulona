@@ -26,6 +26,14 @@
 
   {% if forms %}<section class="card"><h2>কী ধরনের প্রোডাক্ট</h2><div class="tags">{% for f, n in forms %}<span class="tag">{{ f }} · {{ n | bn }}টি</span>{% endfor %}</div></section>{% endif %}
 
+  {% if co_gens %}
+  <section class="card"><h2>{{ short }}-এর জেনেরিক <span class="sub">· {{ co_gens_n | bn }}টি</span></h2>
+    <p class="muted" style="margin:0 0 8px;font-size:.88rem">জেনেরিকে ক্লিক করলে সব কোম্পানির একই ওষুধের দাম পাশাপাশি দেখবেন।</p>
+    <div class="mchips">{% for n, s, c in co_gens %}<a href="{{ base }}/{{ med_path }}/generic/{{ s }}/">{{ n }} <small>{{ c | bn }}</small></a>{% endfor %}</div>
+    {% if co_gens_n > co_gens | length %}<p style="margin:10px 0 0;font-size:.88rem"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক ›</a></p>{% endif %}
+  </section>
+  {% endif %}
+
   {% if alt %}
   <section class="card"><h2>{{ short }}-এর যেসব ওষুধের কম দামের বিকল্প আছে</h2>
     <p class="muted" style="margin:0 0 8px;font-size:.9rem">একই জেনেরিক, শক্তি ও ধরনের অন্য কোম্পানির ব্র্যান্ড, প্রতি পিসে কম দামে। ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।</p>

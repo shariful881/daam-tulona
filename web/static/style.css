@@ -1292,3 +1292,12 @@ main.col>.foot,main.col>.footnav{order:99}
 .mcp b{font-size:1.08rem}.mcp b small{font-size:.72rem;font-weight:600;color:var(--muted)}
 .mcp small{font-size:.74rem;color:var(--muted)}.mcp .go{color:var(--accent);font-weight:600}
 .mcsave{margin:12px 0 0;font-size:.9rem}.mcnote{margin:6px 0 0;font-size:.8rem}
+
+/* ওষুধ: ভেতরের লিংক */
+.mlk{display:grid;gap:8px}
+.mlk a{display:flex;flex-direction:column;padding:10px 14px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none}
+.mlk a:hover{border-color:var(--accent)}.mlk b{font-size:.95rem}.mlk small{color:var(--muted);font-size:.8rem}
+.mrel{margin:10px 0 0;font-size:.86rem;line-height:1.7}
+.mchips{display:flex;flex-wrap:wrap;gap:6px}
+.mchips a,.mchips span{padding:5px 11px;border:1px solid var(--line);border-radius:99px;font-size:.84rem;color:var(--ink);text-decoration:none;background:var(--card)}
+.mchips a:hover{border-color:var(--accent)}.mchips small{color:var(--muted)}
