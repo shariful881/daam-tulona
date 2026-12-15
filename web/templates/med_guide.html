@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+{% block content %}
+  <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a> › {% endfor %}{{ heading }}</nav>
+{% if g %}
+  <section class="card chead"><h1>{{ heading }}</h1>
+    <p class="tldr"><b>সংক্ষেপে:</b> {{ g.short }}</p>
+    <p class="muted" style="font-size:.85rem;margin:6px 0 0">লিখেছে: দামতুলনা টিম · দামের হিসাব আজকের ({{ med_date }}) ডাটা থেকে</p></section>
+
+  <section class="card msec"><h2>{{ g.bn }} কী, কেন দরকার</h2><p>{{ g.intro }}</p></section>
+
+  <section class="card msec"><h2>কী দেখে কিনবেন</h2><ul class="mtips">{% for t in g.look %}<li>{{ t }}</li>{% endfor %}</ul></section>
+
+  <section class="card msec"><h2>বাজারে এখন দাম কত</h2>
+    <div class="gstat">
+      <div><b>{{ st.n | bn }}টি</b><span>পণ্য স্টকে</span></div>
+      <div><b>{{ st.lo | taka2 }}</b><span>সবচেয়ে কম</span></div>
+      <div><b>{{ st.q1 | taka2 }}–{{ st.q3 | taka2 }}</b><span>বেশিরভাগের দাম</span></div>
+      <div><b>{{ st.med | taka2 }}</b><span>মাঝামাঝি দাম</span></div>
+      {% if st.per100 %}<div><b>{{ st.per100 | taka2 }}</b><span>প্রতি {{ st.unit }} (মাঝামাঝি)</span></div>{% endif %}
+    </div>
+    <p class="muted" style="font-size:.82rem">দাম প্যাকের আকার অনুযায়ী আলাদা — বড় প্যাক বা বোতলে প্রতি {{ st.unit }} সাধারণত কম পড়ে।{% if st.per100 %} প্রতি {{ st.unit }}-এর হিসাব {{ st.n_sized | bn }}টি পণ্যের নামে লেখা আকার থেকে।{% endif %}</p>
+    {% if brands %}<h3 class="mttl">সবচেয়ে বেশি পাওয়া যায় এমন ব্র্যান্ড</h3><p class="gbr">{% for b, k in brands %}<span>{{ b }} <small>{{ k | bn }}</small></span>{% endfor %}</p>{% endif %}
+  </section>
+
+  {% if best_val %}
+  <section class="card msec"><h2>প্রতি {{ st.unit }}-এ সবচেয়ে সাশ্রয়ী</h2>
+    <div class="rows">{% for v, x in best_val %}{% include "_med_row.html" %}{% endfor %}</div>
+    <p class="muted" style="font-size:.8rem">আকার নাম থেকে পড়া; কেনার আগে দোকানে পরিমাণ মিলিয়ে নিন।</p></section>
+  {% endif %}
+
+  {% if deals %}
+  <section class="card msec"><h2>আজকের সবচেয়ে বড় ছাড়</h2>
+    <div class="rows">{% for x in deals %}{% set dl = true %}{% include "_med_row.html" %}{% endfor %}</div></section>
+  {% endif %}
+
+  <section class="card msec"><h2>সাধারণ ভুল</h2><ul class="mtips">{% for t in g.mistakes %}<li>{{ t }}</li>{% endfor %}</ul>
+    {% if g.care %}<h3 class="mttl">সতর্কতা</h3><p>{{ g.care }}</p>{% endif %}</section>
+
+  <section class="card msec"><h2>জনপ্রিয় {{ g.bn }} — আজকের দাম</h2>
+    <div class="rows plist">{% for x in top %}{% include "_med_row.html" %}{% endfor %}</div>
+    {% if sub_href %}<p style="margin-top:10px"><a href="{{ base }}/{{ sub_href }}">{{ sub_bn }} ভাগের সব পণ্য দেখুন →</a></p>{% endif %}</section>
+
+  {% if g.sources %}<section class="card msec"><h2>তথ্যসূত্র</h2><ol class="mref">{% for u in g.sources %}<li><a href="{{ u }}" rel="nofollow noopener" target="_blank">{{ u.split('/')[2] }}</a></li>{% endfor %}</ol></section>{% endif %}
+  <p class="mwarn">ℹ️ এই গাইড সাধারণ জানার জন্য, চিকিৎসা-পরামর্শ নয়। ত্বক বা চুলের সমস্যা দীর্ঘদিন থাকলে চর্মরোগ বিশেষজ্ঞ দেখান। <a href="{{ base }}/{{ med_path }}/guide/">সব ক্রেতা-গাইড</a></p>
+{% else %}
+  <section class="card chead"><h1>{{ heading }}</h1><p class="tldr">প্রতিটি পণ্য কেনার আগে কী দেখবেন, কোন ভুল এড়াবেন — আর আজকের দামের পরিসর আমাদের তিন দোকানের ডাটা থেকে।</p></section>
+  <section class="card"><div class="gchips big">{% for g, n, med in gcards %}<a href="{{ base }}/{{ g.href }}"><b>{{ g.bn }}</b><small>{{ n | bn }}টি পণ্য · মাঝামাঝি {{ med | taka2 }}</small></a>{% endfor %}</div></section>
+{% endif %}
+{% endblock %}

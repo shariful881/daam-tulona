@@ -17,6 +17,9 @@
   <div class="cats">{% for c in subs %}<a class="cat" href="{{ base }}/{{ c.href }}"><span class="cic">{{ c.icon }}</span><b>{{ c.bn }}</b>{% if c.en %}<small class="cen">{{ c.en }}</small>{% endif %}<span>{{ c.count|bn }}টি প্রোডাক্ট</span>{% if c.min %}<span>শুরু {{ c.min | taka2 }} থেকে</span>{% endif %}{% if c.multi %}<small>{{ c.multi|bn }}টির দাম একাধিক দোকানে</small>{% endif %}</a>{% endfor %}</div>
   {% endif %}
 
+  {% if gchips %}
+  <section class="card mgch"><h2>কেনার আগে পড়ুন — ক্রেতা-গাইড</h2><div class="gchips">{% for g in gchips %}<a href="{{ base }}/{{ g.href }}">{{ g.bn }}<small>{{ g.n | bn }}টি পণ্য</small></a>{% endfor %}</div></section>
+  {% endif %}
   {% if sc %}
   <section class="card mscl"><h2>{{ sc_name }} — এই ভাগ সম্পর্কে</h2><p>{{ sc.about }}</p>
     <h3>কেনার আগে জেনে নিন</h3><ul>{% for t in sc.tips %}<li>{{ t }}</li>{% endfor %}</ul></section>

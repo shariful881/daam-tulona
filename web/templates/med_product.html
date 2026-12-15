@@ -96,6 +96,11 @@
     {% if gd %}
     {% set collapse = true %}
     <div class="mmono">{% include "_med_mono.html" %}</div>
+    {% elif bg %}
+    <div class="mbg"><h3 class="mttl">{{ bg.bn }}: কেনার আগে দেখুন</h3>
+    <p>{{ bg.short }}</p>
+    <ul class="mtips">{% for t in bg.look[:3] %}<li>{{ t }}</li>{% endfor %}</ul>
+    <a class="mbgl" href="{{ base }}/{{ bg.href }}">পুরো {{ bg.bn }} কেনার গাইড ও দামের হিসাব →</a></div>
     {% elif sc %}
     <h3 class="mttl">এই ভাগ সম্পর্কে</h3>
     <p>{{ sc.about }}</p>

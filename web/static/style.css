@@ -1416,3 +1416,11 @@ details.mfaq>p{margin:0 0 12px;line-height:1.7}
 .pvar a.vch:hover{border-color:var(--best)}
 .pvar .vch.cur{border:2px solid var(--best);background:var(--best-soft);font-weight:600}
 .pvar .vch.oos{opacity:.65}
+/* বিউটি ক্রেতা-গাইড */
+.gchips{display:flex;flex-wrap:wrap;gap:8px}.gchips a{display:flex;flex-direction:column;padding:9px 13px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;font-size:.9rem;font-weight:600}
+.gchips a small{font-weight:400;font-size:.74rem;color:var(--muted)}.gchips a:hover{border-color:var(--best)}
+.gchips.big{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr))}
+.gstat{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:8px;margin:6px 0 8px}
+.gstat div{border:1px solid var(--line);border-radius:12px;padding:10px 12px;display:flex;flex-direction:column}.gstat b{font-size:1.02rem}.gstat span{font-size:.76rem;color:var(--muted)}
+.gbr{display:flex;flex-wrap:wrap;gap:6px}.gbr span{background:var(--soft,#f3f5f7);border-radius:99px;padding:3px 10px;font-size:.82rem}.gbr small{color:var(--muted)}
+.mbg{margin-top:12px;padding:12px 14px;border:1px dashed var(--line);border-radius:12px}.mbgl{font-weight:600}

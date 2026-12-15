@@ -556,6 +556,37 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     gdesc = {g: d for g, d in _gd_all.items() if g not in _bad and (d.get("status") in ("approved", "published") or _drafts)}
     home = (f"{PATH}", "ওষুধ ও স্বাস্থ্যপণ্য")
 
+    # ---- বিউটি পণ্যের ক্রেতা-গাইড (config/beauty_guides.json): নামের নিয়মে মিলিয়ে, দামের হিসাব আমাদের ডাটা থেকে
+    _bg_f = root / "config/beauty_guides.json"
+    bguides = json.loads(_bg_f.read_text()).get("guides", []) if _bg_f.exists() else []
+    _bg_rx = [(g, re.compile(g["rx"], re.I)) for g in bguides]
+    guide_of = {}
+    for it in items:
+        if it["cat"] == "Beauty":
+            for g_, rx_ in _bg_rx:
+                if rx_.search(it["name"]):
+                    guide_of[it["slug"]] = g_
+                    break
+    _SZ = re.compile(r"(\d+(?:\.\d+)?)\s*(ml|gm|grams?|g|ltr|l)\b", re.I)
+
+    def size_of(name):
+        m_ = _SZ.search(name)
+        if not m_:
+            return None, ""
+        v_, u_ = float(m_.group(1)), m_.group(2).lower()
+        if u_ in ("l", "ltr"):
+            v_, u_ = v_ * 1000, "ml"
+        u_ = "ml" if u_ == "ml" else "g"
+        return (v_ if v_ >= 5 else None), u_
+
+    for g_ in bguides:
+        g_["href"] = f"{PATH}/guide/{g_['slug']}/"
+    bg_items = defaultdict(list)
+    for it in live:
+        g_ = guide_of.get(it["slug"])
+        if g_ and it.get("price") and it.get("page"):
+            bg_items[g_["slug"]].append(it)
+
     def ldjson(o):
         return json.dumps(o, ensure_ascii=False, separators=(",", ":"))
 
@@ -654,7 +685,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
               more_co=more_co, rel_g=rel_g, intro=intro, sibs=sibs, sib_brand=sib_brand, gd=gdesc.get(it["gslug"]) if it["cat"] == "Medicine" else None,
-              sc=subinfo.get(it["sub"]), form_bn=FORM_BN.get((it["form"] or "").lower(), it["form"]), sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
+              sc=subinfo.get(it["sub"]), bg=guide_of.get(it["slug"]) if len(bg_items.get((guide_of.get(it["slug"]) or {}).get("slug"), [])) >= 5 else None, form_bn=FORM_BN.get((it["form"] or "").lower(), it["form"]), sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
               title=_ptitle(it), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
@@ -796,6 +827,65 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             {"@type": "ListItem", "position": start + k + 1, "name": i["name"], "url": f"{SITE_URL or BASE}/{PATH}/{i['slug']}/"}
             for k, i in enumerate(chunk[:30])]})
 
+    # ---- বিউটির ক্রেতা-গাইড পাতা (/osudh/guide/<slug>/)
+    bn_d = str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")
+    guide_cards = []
+    for g_ in bguides:
+        l_ = bg_items.get(g_["slug"], [])
+        if len(l_) < 5:
+            continue
+        prices = sorted(i["price"] for i in l_)
+        q_ = lambda f: prices[min(len(prices) - 1, int(f * (len(prices) - 1)))]
+        sized = []
+        _min_spf = g_.get("min_spf")
+        for i in l_:
+            v_, u_ = size_of(i["name"])
+            if re.search(r"combo|\+|buy \d|\bget \d|\bfree\b| & |\bx\s*\d|\d\s*x\b|pack of|\d+'?s\b", i["name"], re.I):
+                v_ = None  # কম্বো/একাধিক পিস — নাম থেকে আকার নির্ভরযোগ্য নয়
+            if v_ and _min_spf:
+                _sp = re.search(r"spf\s*(\d+)", i["name"], re.I)
+                if not _sp or int(_sp.group(1)) < _min_spf:
+                    v_ = None
+            if v_:
+                sized.append((i["price"] / v_ * 100, u_, i))
+        unit_ = Counter(u for _, u, _ in sized).most_common(1)[0][0] if sized else ""
+        su_ = sorted((x for x in sized if x[1] == unit_), key=lambda x: x[0])
+        per100 = su_[len(su_) // 2][0] if len(su_) >= 5 else None
+        best_val = [(round(v), i) for v, _, i in su_[:6]] if len(su_) >= 5 else []
+        brands = Counter(i["company"] for i in l_ if i["company"]).most_common(10)
+        top = sorted(l_, key=lambda i: (-(i.get("n_in") or 1), i["name"].lower()))[:24]
+        subs_ = Counter(i["sub"] for i in l_).most_common(1)
+        g_["n"], g_["href"] = len(l_), f"{PATH}/guide/{g_['slug']}/"
+        stats = {"n": len(l_), "lo": prices[0], "q1": q_(.25), "med": q_(.5), "q3": q_(.75), "hi": prices[-1],
+                 "per100": round(per100) if per100 else None, "unit": "১০০ মিলি" if unit_ == "ml" else "১০০ গ্রাম", "n_sized": len(su_)}
+        guide_cards.append((g_, len(l_), q_(.5)))
+        _gl = {"@context": "https://schema.org", "@type": "Article", "headline": f"{g_['bn']} কেনার গাইড",
+               "inLanguage": "bn", "dateModified": date or None, "author": {"@type": "Organization", "name": "দামতুলনা"},
+               "publisher": {"@type": "Organization", "name": "দামতুলনা"}, "url": f"{SITE_URL}/{g_['href']}"}
+        if g_.get("sources"):
+            _gl["citation"] = g_["sources"]
+        write(f"{PATH}/guide/{g_['slug']}", "med_guide.html", **ctx, g=g_, st=stats, best_val=best_val, brands=brands, top=top,
+              deals=deals_of(l_, 6), sub_bn=SUB_BN.get(subs_[0][0], "") if subs_ else "",
+              sub_href=f"{PATH}/c/{slugify('Beauty')}/{slugify(subs_[0][0])}/" if subs_ and subs_[0][0] else "",
+              heading=f"{g_['bn']} কেনার গাইড", lds=[ldjson(_gl)],
+              crumbs_l=[("হোম", ""), (home[1], f"{PATH}/"), ("ক্রেতা-গাইড", f"{PATH}/guide/")],
+              title=f"{g_['bn']} কেনার গাইড — কী দেখে কিনবেন ও দাম | {g_['en']}",
+              description=f"{g_['bn']} কেনার আগে কী দেখবেন: {g_['short']} এখন {len(l_)}টি পণ্যের দাম, মাঝামাঝি দাম ৳{q_(.5):,.0f}।".translate(bn_d),
+              canonical=f"{SITE_URL}/{g_['href']}",
+              crumbs=crumbs_ld((home[1], f"{PATH}/"), ("ক্রেতা-গাইড", f"{PATH}/guide/"), (g_["bn"], g_["href"])), noads=True)
+    if guide_cards:
+        write(f"{PATH}/guide", "med_guide.html", **ctx, g=None, gcards=guide_cards, heading="বিউটি পণ্যের ক্রেতা-গাইড",
+              crumbs_l=[("হোম", ""), (home[1], f"{PATH}/")],
+              title="বিউটি পণ্যের ক্রেতা-গাইড — সানস্ক্রিন, ফেস ওয়াশ, শ্যাম্পু কী দেখে কিনবেন | দামতুলনা",
+              description=f"{len(guide_cards)}টি বিউটি ও পার্সোনাল কেয়ার পণ্য কেনার গাইড — কী দেখে কিনবেন, সাধারণ ভুল আর আজকের দামের পরিসর।".translate(bn_d),
+              canonical=f"{SITE_URL}/{PATH}/guide/", crumbs=crumbs_ld((home[1], f"{PATH}/"), ("ক্রেতা-গাইড", f"{PATH}/guide/")), noads=True)
+    guides_by_sub = defaultdict(list)
+    for g_, n_, _ in guide_cards:
+        for sb_, k_ in Counter(i["sub"] for i in bg_items[g_["slug"]]).items():
+            if k_ >= 5:
+                guides_by_sub[sb_].append((k_, g_))
+    guides_by_sub = {k: [g for _, g in sorted(v, key=lambda x: -x[0])] for k, v in guides_by_sub.items()}
+
     cats = defaultdict(lambda: defaultdict(list))
     for it in live:
         cats[it["cat"]][it["sub"]].append(it)
@@ -823,7 +913,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
                       lead=f"{bnn(len(l))}টি প্রোডাক্ট এখন স্টকে আছে, {len(STORES)}টি দোকানের দাম মিলিয়ে।".translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
                            + (f" পাতা {bnn(pg)}/{bnn(pages)}।" if pages > 1 else ""),
                       answer=summary(sbn, l) if pg == 1 else "", deals=deals_of(l, 6) if pg == 1 else [],
-                      sc=subinfo.get(sname) if pg == 1 else None, sc_name=sbn,
+                      sc=subinfo.get(sname) if pg == 1 else None, sc_name=sbn, gchips=guides_by_sub.get(sname, []) if pg == 1 and c == "Beauty" else [],
                       ptab=ptab if pg == 1 else [], ptab_title=f"{poss(sbn)} দামের তালিকা",
                       crumbs_l=[("হোম", ""), (home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/")],
                       title=f"{sbn} দাম বাংলাদেশে | {sname} Price in BD" + (f" (পাতা {pg})" if pg > 1 else ""),
@@ -832,6 +922,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
                       crumbs=crumbs_ld((home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/"), (sbn, f"{PATH}/c/{cs}/{ss}/")), noads=True)
         loose = order(subs.get("", []))
         write(f"{PATH}/c/{cs}", "med_list.html", **ctx, kind="cat", heading=f"{poss(cbn)} দাম", heading_en=c if cbn != c else "",
+              gchips=[g for g, _, _ in guide_cards] if c == "Beauty" else [],
               hicon=micon(icon, ci), subs=sub_cards, cslug=cs, plist=loose[:PER_PAGE],
               lead=f"{bnn(n_c)}টি প্রোডাক্ট এখন স্টকে আছে, {bnn(len(sub_cards))}টি ভাগে।" if sub_cards else f"{bnn(n_c)}টি প্রোডাক্ট এখন স্টকে আছে।",
               answer=summary(cbn, all_c), deals=deals_of(all_c),
