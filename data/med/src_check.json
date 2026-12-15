@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=18939de75a6272f99d0aba3dfb7f000c&nonce=bb7b3ec32e48498bf0979de2aa179838&code_challenge=_tN2f3U7vmlGxuMgn4Hzoahy_xa3g8T0-SolGVwIb4s&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=bae6dadadc3af212730ae5a7b5dc9af7&nonce=cc1f11bd37195407f8ee3388e762672b&code_challenge=FDBsmlxMd_5oqdB87_NPSXLJ0OigXicShE9zNvVzeF8&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -2719,10 +2719,10 @@
   }
  },
  "vitamin-c-plus-vitamin-e-plus-zinc-plus-copper-plus-lutein-antioxidant-and-anti-cataract-preparations": {
-  "https://www.nccih.nih.gov/health/age-related-macular-degeneration": {
-   "code": 404,
-   "title": "Page not found | NCCIH",
-   "final": "https://www.nccih.nih.gov/health/age-related-macular-degeneration"
+  "https://www.nih.gov/news-events/news-releases/nih-study-confirms-benefit-supplements-slowing-age-related-macular-degeneration": {
+   "code": 200,
+   "title": "NIH study confirms benefit of supplements for slowing age-related macular degeneration | National Institutes of Health (",
+   "final": "https://www.nih.gov/news-events/news-releases/nih-study-confirms-benefit-supplements-slowing-age-related-macular-degeneration"
   },
   "https://ods.od.nih.gov/factsheets/Zinc-Consumer/": {
    "code": 200,
@@ -2886,10 +2886,10 @@
   }
  },
  "elemental-iron-iron-iii-hydroxide-sucrose-complex": {
-  "https://medlineplus.gov/druginfo/meds/a601026.html": {
+  "https://medlineplus.gov/druginfo/meds/a614017.html": {
    "code": 200,
-   "title": "Benzoyl Peroxide Topical: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601026.html"
+   "title": "Iron Sucrose Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614017.html"
   }
  },
  "carboxymethylcellulose-sodium": {
@@ -2939,18 +2939,13 @@
    "code": 200,
    "title": "Chloramphenicol: an antibiotic to treat bacterial infections - NHS",
    "final": "https://www.nhs.uk/medicines/chloramphenicol/"
-  },
-  "https://medlineplus.gov/druginfo/meds/a601225.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/meds/a601225.html"
   }
  },
  "dexamethasone-0-1-plus-tobramycin-0-3": {
-  "https://medlineplus.gov/druginfo/meds/a601225.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/meds/a601225.html"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tobramycin+dexamethasone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for tobramycin dexamethasone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tobramycin+dexamethasone"
   }
  },
  "olopatadine-0-1-eye-prep": {
@@ -2968,17 +2963,17 @@
   }
  },
  "ketotifen-eye-prep": {
-  "https://medlineplus.gov/druginfo/meds/a602004.html": {
+  "https://medlineplus.gov/druginfo/meds/a604033.html": {
    "code": 200,
-   "title": "Linezolid: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a602004.html"
+   "title": "Ketotifen Ophthalmic: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604033.html"
   }
  },
  "timolol-maleate-0-5-eye-prep": {
-  "https://medlineplus.gov/druginfo/meds/a602022.html": {
+  "https://medlineplus.gov/druginfo/meds/a682043.html": {
    "code": 200,
-   "title": "Dorzolamide and Timolol Ophthalmic: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a602022.html"
+   "title": "Timolol Ophthalmic: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682043.html"
   }
  },
  "oxymetazoline-hydrochloride-05-nasal-prep": {
@@ -2996,10 +2991,10 @@
   }
  },
  "clotrimazole-1-topical": {
-  "https://www.nhs.uk/medicines/clotrimazole-cream/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/clotrimazole-cream/"
+  "https://www.nhs.uk/medicines/clotrimazole/": {
+   "code": 200,
+   "title": "Clotrimazole: antifungal for fungal infections - NHS",
+   "final": "https://www.nhs.uk/medicines/clotrimazole/"
   }
  },
  "econazole-nitrate-1-plus-triamcinolone-acetonide-0-1-topical": {
@@ -3027,17 +3022,17 @@
   }
  },
  "betamethasone-0-1-plus-neomycin-sulphate-0-5-topical": {
-  "https://medlineplus.gov/druginfo/meds/a601118.html": {
+  "https://www.nhs.uk/medicines/betamethasone-skin/": {
    "code": 200,
-   "title": "Testosterone Transdermal Patch: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601118.html"
+   "title": "Betamethasone for skin: steroid treatment for skin conditions - NHS",
+   "final": "https://www.nhs.uk/medicines/betamethasone-skin/"
   }
  },
  "betamethasone-valerate-0-01-topical": {
-  "https://medlineplus.gov/druginfo/meds/a601118.html": {
+  "https://www.nhs.uk/medicines/betamethasone-skin/": {
    "code": 200,
-   "title": "Testosterone Transdermal Patch: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601118.html"
+   "title": "Betamethasone for skin: steroid treatment for skin conditions - NHS",
+   "final": "https://www.nhs.uk/medicines/betamethasone-skin/"
   }
  },
  "povidone-iodine-10-topical": {
@@ -3201,10 +3196,10 @@
   }
  },
  "moxifloxacin-0-5-eye-prep": {
-  "https://medlineplus.gov/druginfo/meds/a604040.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/meds/a604040.html"
+  "https://medlineplus.gov/druginfo/meds/a605016.html": {
+   "code": 200,
+   "title": "Moxifloxacin Ophthalmic: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a605016.html"
   }
  },
  "levofloxacin-0-5-eye-prep": {
@@ -3222,10 +3217,10 @@
   }
  },
  "ciprofloxacin-0-3-plus-dexamethasone-0-1-e-e-prep": {
-  "https://medlineplus.gov/druginfo/meds/a604017.html": {
+  "https://medlineplus.gov/druginfo/meds/a607010.html": {
    "code": 200,
-   "title": "Progesterone: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a604017.html"
+   "title": "Ciprofloxacin and Dexamethasone Otic: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a607010.html"
   }
  },
  "bromfenac-sodium-eye-prep": {
@@ -3278,10 +3273,10 @@
   }
  },
  "brimonidine-tartrate-0-2-plus-timolol-maleate-0-5-eye-prep": {
-  "https://www.ema.europa.eu/en/medicines/human/EPAR/combigan": {
-   "code": 404,
-   "title": "Page or document not found | European Medicines Agency (EMA)",
-   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/combigan"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=brimonidine+timolol": {
+   "code": 200,
+   "title": "DailyMed - Search Results for brimonidine timolol",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=brimonidine+timolol"
   }
  },
  "alcaftadine": {
@@ -3370,17 +3365,17 @@
   }
  },
  "tolperisone-hydrochloride": {
-  "https://www.ema.europa.eu/en/medicines/human/referrals/tolperisone-containing-medicinal-products": {
-   "code": 404,
-   "title": "Page or document not found | European Medicines Agency (EMA)",
-   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/tolperisone-containing-medicinal-products"
+  "https://www.ema.europa.eu/en/medicines/human/referrals/tolperisone": {
+   "code": 200,
+   "title": "Tolperisone - referral | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/tolperisone"
   }
  },
  "diacerein-plus-glucosamine-sulphate": {
-  "https://www.ema.europa.eu/en/medicines/human/referrals/diacerein": {
-   "code": 404,
-   "title": "Page or document not found | European Medicines Agency (EMA)",
-   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/diacerein"
+  "https://www.ema.europa.eu/en/medicines/human/referrals/diacerein-containing-medicines-oral-administration": {
+   "code": 200,
+   "title": "Diacerein-containing medicines for oral administration - referral | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/diacerein-containing-medicines-oral-administration"
   },
   "https://www.nccih.nih.gov/health/glucosamine-and-chondroitin-for-osteoarthritis": {
    "code": 200,
@@ -3396,24 +3391,24 @@
   }
  },
  "pizotifen": {
-  "https://patient.info/medicine/pizotifen-tablets-sanomigran": {
-   "code": 404,
-   "title": "",
-   "final": "https://patient.info/medicine/pizotifen-tablets-sanomigran"
+  "https://patient.info/medicine/pizotifen-tablets": {
+   "code": 200,
+   "title": "Pizotifen - Migraine Prevention, Side Effects and Patient Advice",
+   "final": "https://patient.info/medicine/pizotifen-tablets"
   }
  },
  "phenobarbitone-phenobarbital": {
-  "https://www.nhs.uk/medicines/phenobarbital/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/phenobarbital/"
+  "https://medlineplus.gov/druginfo/meds/a682007.html": {
+   "code": 200,
+   "title": "Phenobarbital: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a682007.html"
   }
  },
  "amitriptyline-hydrochloride": {
-  "https://www.nhs.uk/medicines/amitriptyline-for-pain-and-migraine/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/amitriptyline-for-pain-and-migraine/"
+  "https://www.nhs.uk/medicines/amitriptyline-for-pain/": {
+   "code": 200,
+   "title": "Amitriptyline: antidepressant medicine for pain and migraine - NHS",
+   "final": "https://www.nhs.uk/medicines/amitriptyline-for-pain/"
   }
  },
  "amitriptyline-plus-chlordiazepoxide": {
@@ -3431,10 +3426,10 @@
   }
  },
  "amlodipine-plus-benazepril-hydrochloride": {
-  "https://medlineplus.gov/druginfo/meds/a692026.html": {
+  "https://medlineplus.gov/druginfo/meds/a601018.html": {
    "code": 200,
-   "title": "Quinapril: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a692026.html"
+   "title": "Amlodipine and Benazepril: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a601018.html"
   }
  },
  "indapamide-plus-perindopril-erbumine": {
@@ -3450,10 +3445,10 @@
   }
  },
  "hydrochlorothiazide-plus-valsartan": {
-  "https://medlineplus.gov/druginfo/meds/a601129.html": {
+  "https://medlineplus.gov/druginfo/meds/a611032.html": {
    "code": 200,
-   "title": "Zolmitriptan: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601129.html"
+   "title": "Valsartan and Hydrochlorothiazide: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a611032.html"
   }
  },
  "bisoprolol-plus-amlodipine": {
@@ -3481,10 +3476,10 @@
   }
  },
  "isosorbide-mononitrate": {
-  "https://www.nhs.uk/medicines/isosorbide-mononitrate/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/isosorbide-mononitrate/"
+  "https://www.nhs.uk/medicines/isosorbide-mononitrate-dinitrate/": {
+   "code": 200,
+   "title": "Isosorbide mononitrate and isosorbide dinitrate: medicines for angina - NHS",
+   "final": "https://www.nhs.uk/medicines/isosorbide-mononitrate-and-isosorbide-dinitrate/"
   }
  },
  "baricitinib": {
@@ -3495,17 +3490,17 @@
   }
  },
  "brivaracetam": {
-  "https://www.nhs.uk/medicines/brivaracetam/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/brivaracetam/"
+  "https://medlineplus.gov/druginfo/meds/a616027.html": {
+   "code": 200,
+   "title": "Brivaracetam: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a616027.html"
   }
  },
  "mometasone-furoate-0-1-topical": {
-  "https://medlineplus.gov/druginfo/meds/a601087.html": {
+  "https://medlineplus.gov/druginfo/meds/a687014.html": {
    "code": 200,
-   "title": "Nystatin and Triamcinolone: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a601087.html"
+   "title": "Mometasone Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a687014.html"
   }
  },
  "triamcinolone-acetonide": {
@@ -3530,17 +3525,17 @@
   }
  },
  "hydroxyprogesterone-caproate": {
-  "https://medlineplus.gov/druginfo/meds/a611047.html": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=hydroxyprogesterone+caproate": {
    "code": 200,
-   "title": "Triptorelin Injection: MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a611047.html"
+   "title": "DailyMed - Search Results for hydroxyprogesterone caproate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=hydroxyprogesterone+caproate"
   }
  },
  "darbepoetin-alfa": {
-  "https://medlineplus.gov/druginfo/meds/a603020.html": {
+  "https://medlineplus.gov/druginfo/meds/a604022.html": {
    "code": 200,
-   "title": "Azelaic Acid Topical : MedlinePlus Drug Information",
-   "final": "https://medlineplus.gov/druginfo/meds/a603020.html"
+   "title": "Darbepoetin Alfa Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a604022.html"
   }
  },
  "methylprednisolone-sodium-succinate": {
@@ -3586,10 +3581,64 @@
   }
  },
  "olaparib": {
-  "https://medlineplus.gov/druginfo/meds/a614054.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/meds/a614054.html"
+  "https://medlineplus.gov/druginfo/meds/a614060.html": {
+   "code": 200,
+   "title": "Olaparib: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a614060.html"
+  }
+ },
+ "ebastine": {
+  "https://docetp.mpa.se/LMF/Ebastine%20Sandoz%20orodispersible%20tablet%20ENG%20PL_09001bee807a05f2.pdf": {
+   "code": 200,
+   "title": "",
+   "final": "https://docetp.mpa.se/LMF/Ebastine%20Sandoz%20orodispersible%20tablet%20ENG%20PL_09001bee807a05f2.pdf"
+  }
+ },
+ "butamirate-citrate": {
+  "https://www.krka.si/_assets/Panatus_sirup_PIL_PI_Text008696_3.pdf": {
+   "code": 200,
+   "title": "",
+   "final": "https://www.krka.si/_assets/Panatus_sirup_PIL_PI_Text008696_3.pdf"
+  }
+ },
+ "doxophylline": {
+  "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117": {
+   "code": 200,
+   "title": "Doxofylline is not just another theophylline! - PMC",
+   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117/"
+  }
+ },
+ "mirogabalin-besylate": {
+  "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_1190026F1028_1_14": {
+   "code": 200,
+   "title": "タリージェ錠2.5mg／タリージェ錠5mg／タリージェ錠10mg／タリージェ錠15mg／タリージェOD錠2.5mg／タリージェOD錠5mg／タリージェOD錠10mg／タリージェOD錠15mg",
+   "final": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_1190026F1028_1_14"
+  }
+ },
+ "cilnidipine": {
+  "https://verification.fda.gov.ph/files/DR-XY47575_PI_01.pdf": {
+   "code": 403,
+   "title": "403 Forbidden",
+   "final": "https://verification.fda.gov.ph/files/DR-XY47575_PI_01.pdf"
+  }
+ },
+ "flupenthixol-plus-melitracen": {
+  "https://www.ema.europa.eu/en/medicines/human/referrals/flupentixol-melitracen-containing-medicinal-products": {
+   "code": 200,
+   "title": "Flupentixol/melitracen-containing medicinal products - referral | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/flupentixol-melitracen-containing-medicinal-products"
+  },
+  "https://cima.aemps.es/cima/dochtml/p/50102/Prospecto_50102.html": {
+   "code": 200,
+   "title": ".:: CIMA ::. PROSPECTO DEANXIT COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "final": "https://cima.aemps.es/cima/dochtml/p/50102/Prospecto_50102.html"
+  }
+ },
+ "bromazepam": {
+  "https://www.healthdirect.gov.au/medicines/brand/snomed/3511011000036102/lexotan": {
+   "code": 200,
+   "title": "Lexotan | Healthdirect | healthdirect",
+   "final": "https://www.healthdirect.gov.au/medicines/brand/snomed/3511011000036102/lexotan"
   }
  },
  "guide:sunscreen": {
