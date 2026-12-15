@@ -1301,3 +1301,14 @@ main.col>.foot,main.col>.footnav{order:99}
 .mchips{display:flex;flex-wrap:wrap;gap:6px}
 .mchips a,.mchips span{padding:5px 11px;border:1px solid var(--line);border-radius:99px;font-size:.84rem;color:var(--ink);text-decoration:none;background:var(--card)}
 .mchips a:hover{border-color:var(--accent)}.mchips small{color:var(--muted)}
+
+/* ওষুধ: প্রোডাক্ট পাতার ট্যাব */
+.mtabs{display:flex;flex-wrap:wrap;gap:6px;align-items:flex-start}
+.mtabs>input{position:absolute;opacity:0;pointer-events:none}
+.mtabs>label{flex:1 1 auto;text-align:center;padding:9px 12px;border-radius:10px;background:var(--bg);border:1px solid var(--line);font-size:.86rem;font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}
+.mtabs>input:checked+label{background:var(--best);border-color:var(--best);color:#fff}
+.mtabs>input:focus-visible+label{outline:2px solid var(--accent);outline-offset:2px}
+.mtabs>.mtp{display:none;flex-basis:100%;margin-top:10px;scroll-margin-top:70px}
+#mt-stores:checked~#stores,#mt-alt:checked~#alt,#mt-info:checked~#info,#mt-faq:checked~#faq{display:block}
+.malt .d.hi{color:var(--muted)}.malt .p small{font-size:.7rem;color:var(--muted)}
+.mwarn{margin:10px 0 0;font-size:.82rem;color:var(--muted)}

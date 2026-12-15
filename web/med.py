@@ -429,7 +429,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             prod_ld["image"] = it["img"]
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
-        write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], same_n=len(same), cheaper=cheaper,
+        write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
               more_co=more_co, rel_g=rel_g, sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
               title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,

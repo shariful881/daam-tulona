@@ -21,17 +21,24 @@
     </div>
     {% else %}
     <div class="low"><div><div class="l">আজকের দাম</div><div class="price none">এখন স্টকে নেই</div></div></div>
-    <div class="oosbox"><b>শেষবার স্টকে ছিল {{ m.last_in | bn_date }}{% if m.price %}, দাম ছিল {{ m.price | taka2 }}{% endif %}।</b>{% if cheaper or same %}<span> এখন কেনা যায় এমন <a href="#same">একই ওষুধের অন্য ব্র্যান্ড নিচে ↓</a></span>{% endif %}</div>
+    <div class="oosbox"><b>শেষবার স্টকে ছিল {{ m.last_in | bn_date }}{% if m.price %}, দাম ছিল {{ m.price | taka2 }}{% endif %}।</b>{% if cheaper or same %}<span> এখন কেনা যায় এমন <a href="#alt">একই ওষুধের অন্য ব্র্যান্ড নিচে ↓</a></span>{% endif %}</div>
     {% endif %}
     {% if m.in and m.per and m.per > 1 %}<p class="muted" style="margin:8px 0 0">প্রতি পিস {{ m.unit_price | taka2 }} ({{ m.per | bn }}টির প্যাক)</p>{% endif %}
     {% if cheaper %}<div class="savebox" role="note"><div class="sv-amt"><small>একই জেনেরিক ও শক্তির কম দামের ব্র্যান্ড</small><b>{{ cheaper[0].unit_price | taka2 }}{% if m.per %}/পিস{% endif %}</b></div>
-      <p>{{ cheaper[0].name }} ({{ cheaper[0].company }}) — {{ cheaper | length | bn }}টি ব্র্যান্ড এর চেয়ে কম দামে আছে। <a href="#same">নিচে দেখুন ↓</a> ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।</p></div>{% endif %}
+      <p>{{ cheaper[0].name }} ({{ cheaper[0].company }}) — {{ cheaper | length | bn }}টি ব্র্যান্ড এর চেয়ে কম দামে আছে। <a href="#alt">নিচে দেখুন ↓</a> ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।</p></div>{% endif %}
     {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}
   </section>
 
-  {% if m.offers and m.offers | length > 1 %}
-  <section class="card mcmp" id="stores">
-    <h2>কোন দোকানে কত দাম <span class="sub">· {{ "প্রতি পিস" if m.piece else "প্যাক" }} অনুযায়ী কম থেকে বেশি</span></h2>
+  {% set tabs = [] %}
+  {% if m.offers and m.offers | length > 1 %}{% set _ = tabs.append(("stores", "দোকানের দাম")) %}{% endif %}
+  {% if same %}{% set _ = tabs.append(("alt", "বিকল্প ব্র্যান্ড · " ~ (same_n | bn))) %}{% endif %}
+  {% set _ = tabs.append(("info", "তথ্য")) %}
+  {% if faq %}{% set _ = tabs.append(("faq", "প্রশ্নোত্তর")) %}{% endif %}
+  <section class="card mtabs" id="tabs">
+    {% for k, lab in tabs %}<input type="radio" name="mt" id="mt-{{ k }}"{% if loop.first %} checked{% endif %}><label for="mt-{{ k }}">{{ lab }}</label>{% endfor %}
+    {% if m.offers and m.offers | length > 1 %}
+    <div class="mtp" id="stores">
+      <h2>কোন দোকানে কত দাম <span class="sub">· {{ "প্রতি পিস" if m.piece else "প্যাক" }} অনুযায়ী কম থেকে বেশি</span></h2>
     <div class="mcl">
     {% for o in m.offers %}
       <a class="mco{% if loop.first and o.in %} best{% endif %}{% if not o.in %} out{% endif %}" href="{{ go_url(o.store, o.url) }}" target="_blank" rel="sponsored nofollow noopener" data-go="{{ med_stores[o.store].name }}">
@@ -42,11 +49,22 @@
     </div>
     {% if m.cmp and m.cmp.diff > 0 %}<p class="mcsave">💰 {{ med_stores[m.cmp.lo.store].name }}-এ কিনলে {{ med_stores[m.cmp.hi.store].name }}-এর চেয়ে {{ "প্রতি পিসে" if m.piece else "" }} <b>{{ m.cmp.diff | taka2 }} ({{ m.cmp.pct | bn }}%) কম</b>।</p>{% endif %}
     <p class="muted mcnote">ডেলিভারি চার্জ ও ছাড় দোকানভেদে আলাদা; অর্ডারের আগে দোকানে মোট দাম দেখে নিন।</p>
-  </section>
-  {% endif %}
-
-  <section class="card">
-    <h2>এক নজরে</h2>
+    </div>
+    {% endif %}
+    {% if same %}
+    <div class="mtp" id="alt">
+      <h2>{{ m.name }}-এর বিকল্প ব্র্যান্ড</h2>
+      <p class="muted" style="margin:0 0 8px;font-size:.88rem">একই জেনেরিক ({{ m.generic }}), একই শক্তি{% if m.strength %} ({{ m.strength }}){% endif %} ও ধরনের {{ same_n | bn }}টি ব্র্যান্ড — {{ "প্রতি পিসের" if m.per else "প্যাকের" }} দাম কম থেকে বেশি{% if cheaper %}; {{ cheaper | length | bn }}টি এর চেয়ে কম দামে{% endif %}।</p>
+      <div class="rows plist malt">{% for x in alts %}{% set d = (x.unit_price - m.unit_price) if (x.unit_price is not none and m.unit_price) else none %}
+        {% if x.page %}<a class="row" href="{{ base }}/{{ med_path }}/{{ x.slug }}/">{% else %}<div class="row nolink">{% endif %}<div style="min-width:0"><div class="n">{{ x.name }}</div><div class="w">{{ x.company }}{% if x.in and x.store != (x.src_store or x.store) %} · {{ med_stores[x.store].name }}-এ{% endif %}{% if not x.in %} · এখন স্টকে নেই{% endif %}</div></div><div>{% if x.in %}<div class="p">{{ x.unit_price | taka2 }}{% if m.per %}<small>/পিস</small>{% endif %}</div>{% else %}<div class="p muted" style="font-size:.85rem">স্টকে নেই</div>{% endif %}{% if d is not none and x.in and (d | abs) >= 0.01 %}<div class="d {{ 'lo' if d < 0 else 'hi' }}">{{ (d | abs) | taka2 }} {{ "কম" if d < 0 else "বেশি" }}</div>{% elif d is not none and x.in %}<div class="d">একই দাম</div>{% endif %}</div>{% if x.page %}</a>{% else %}</div>{% endif %}
+      {% endfor %}</div>
+      {% if same_n > alts | length and m.gslug %}<p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">আরও {{ (same_n - alts | length) | bn }}টি ব্র্যান্ড দেখুন ›</a></p>{% endif %}
+      {% if m.gslug %}<p style="margin:8px 0 0;font-size:.88rem"><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ gname or m.generic }}-এর অন্য শক্তির দামও দেখুন ›</a></p>{% endif %}
+      <p class="mwarn">⚕️ ব্র্যান্ড বদলানোর আগে অবশ্যই ডাক্তার বা ফার্মাসিস্টের সাথে কথা বলুন।</p>
+    </div>
+    {% endif %}
+    <div class="mtp" id="info">
+      <h2>এক নজরে</h2>
     <dl>
       {% if m.generic %}<div><dt>জেনেরিক</dt><dd>{% if m.gslug %}<a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ m.generic }}</a>{% else %}{{ m.generic }}{% endif %}</dd></div>{% endif %}
       {% if m.strength %}<div><dt>শক্তি</dt><dd>{{ m.strength }}</dd></div>{% endif %}
@@ -56,16 +74,15 @@
       {% if m.mrp %}<div><dt>MRP</dt><dd>{{ m.mrp | taka2 }}</dd></div>{% endif %}
       <div><dt>ক্যাটাগরি</dt><dd>{{ m.path | join(" › ") }}</dd></div>
     </dl>
+    </div>
+    {% if faq %}
+    <div class="mtp" id="faq">
+      <h2>সাধারণ প্রশ্ন</h2>
+      {% for q, a in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
+    </div>
+    {% endif %}
   </section>
-
-  {% if same %}
-  <section class="card" id="same">
-    <h2>একই জেনেরিক ও শক্তির অন্য ব্র্যান্ড</h2>
-    <p class="muted" style="margin:0 0 8px;font-size:.9rem">{{ m.generic }} {{ m.strength }} {{ m.form }} — {{ same_n | bn }}টি ব্র্যান্ড, {{ "প্রতি পিসের" if m.per else "প্যাকের" }} দাম কম থেকে বেশি।{% if gname %} <a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ gname }}-এর সব শক্তি ›</a>{% endif %}</p>
-    <div class="rows plist">{% for x in same %}{% include "_med_row.html" %}{% endfor %}</div>
-    {% if same_n > same | length and gname %}<p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">আরও {{ (same_n - same | length) | bn }}টি ব্র্যান্ড দেখুন ›</a></p>{% endif %}
-  </section>
-  {% endif %}
+  <script>(function(){function t(){var h=location.hash.slice(1);if(h==="same")h="alt";var r=document.getElementById("mt-"+h);if(r){r.checked=true;var p=document.getElementById(h);if(p)p.scrollIntoView();}}t();addEventListener("hashchange",t);})();</script>
 
   {% if m.gslug or m.co_slug or rel_g %}
   <section class="card mlinks">
@@ -92,13 +109,6 @@
     <h2>দামের ওঠানামা <span class="sub">· {{ "প্রতি পিসের" if m.piece else "প্যাকের" }} সর্বনিম্ন দাম, প্রতিদিন</span></h2>
     {% if spark %}{{ spark | safe }}<p class="muted" style="font-size:.8rem;margin:6px 0 0">{{ hist_start }} থেকে</p>
     {% else %}<p class="hwait">⏳ এই ওষুধের দাম {% if hist_start %}{{ hist_start }} {% endif %}থেকে প্রতিদিন জমা হচ্ছে। কয়েক দিনের মধ্যে এখানে দামের ওঠানামার চার্ট দেখা যাবে।</p>{% endif %}
-  </section>
-  {% endif %}
-
-  {% if faq %}
-  <section class="card">
-    <h2>সাধারণ প্রশ্ন</h2>
-    {% for q, a in faq %}<details><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
   </section>
   {% endif %}
 
