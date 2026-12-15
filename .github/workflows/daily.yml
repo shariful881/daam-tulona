@@ -39,17 +39,26 @@ jobs:
             [ "${n:-0}" -gt 0 ] && go=0 && echo "আজকের রান আগেই সফল হয়েছে, এটা বাদ"
           fi
           echo "go=$go" >> "$GITHUB_OUTPUT"
-  # ওষুধের দাম: একই রাতের ধাক্কায় আলাদা রান (Arogga, MedEasy, ePharma) চালু — ইলেকট্রনিক্সের পাশাপাশি চলে
-  med:
+  # এক ধাক্কায় সব দাম তোলা (মালিকের স্থায়ী নিয়ম): config/nightly.json-এর প্রতিটা ওয়ার্কফ্লো (ওষুধ ইত্যাদি)
+  # এখানেই চালু হয়, ইলেকট্রনিক্সের পাশাপাশি চলে। নতুন দাম তোলার ব্যবস্থা = ওই তালিকায় নাম যোগ।
+  nightly:
     needs: gate
     if: needs.gate.outputs.go == '1' && (github.event_name != 'workflow_dispatch' || inputs.stores == '')
     runs-on: ubuntu-latest
     permissions:
       actions: write
+      contents: read
     steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          sparse-checkout: config
       - env:
           GH_TOKEN: ${{ github.token }}
-        run: gh workflow run med-daily.yml --ref main -R ${{ github.repository }} || echo "ওষুধের রান চালু করা যায়নি"
+        run: |
+          for w in $(python3 -c "import json;print(' '.join(json.load(open('config/nightly.json'))['workflows']))"); do
+            gh workflow run "$w" --ref main -R ${{ github.repository }} && echo "চালু: $w" || echo "চালু করা যায়নি: $w"
+          done
   run:
     needs: gate
     if: needs.gate.outputs.go == '1'
