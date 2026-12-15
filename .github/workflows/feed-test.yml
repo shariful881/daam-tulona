@@ -1,0 +1,19 @@
+name: feed-test
+on:
+  push:
+    branches: [feeds-test]
+permissions:
+  contents: write
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install requests
+      - run: python tools/feed_test.py
+      - run: |
+          git config user.name "daam-bot"; git config user.email "bot@users.noreply.github.com"
+          git add -f data/feed_test.json && git commit -qm "ফিড পরীক্ষার ফল" && git push -q origin HEAD:feeds-test

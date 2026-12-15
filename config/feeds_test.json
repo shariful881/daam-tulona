@@ -1,0 +1,408 @@
+{
+ "custommacbd": {
+  "name": "CustomMacBD",
+  "short": "C",
+  "home": "https://custommacbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://custommacbd.com/products.json"
+  ],
+  "platform": "Shopify"
+ },
+ "ohsogo": {
+  "name": "OHSOGO",
+  "short": "O",
+  "home": "https://ohsogo.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://ohsogo.com/products.json"
+  ],
+  "platform": "Shopify"
+ },
+ "istockbd": {
+  "name": "iStockBD",
+  "short": "I",
+  "home": "https://istockbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://istockbd.com/products.json"
+  ],
+  "platform": "Shopify"
+ },
+ "ragen": {
+  "name": "Ragen",
+  "short": "R",
+  "home": "https://ragenbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://ragenbd.com/products.json"
+  ],
+  "platform": "Shopify"
+ },
+ "sneakerzone": {
+  "name": "Sneaker Zone",
+  "short": "SZ",
+  "home": "https://sneakerzonebd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://sneakerzonebd.com/products.json"
+  ],
+  "platform": "Shopify"
+ },
+ "splayd": {
+  "name": "Splayd",
+  "short": "S",
+  "home": "https://splayd.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://splayd.com.bd/products.json"
+  ],
+  "platform": "Shopify"
+ },
+ "arafatelecom": {
+  "name": "Arafa Telecom",
+  "short": "AT",
+  "home": "https://arafatelecom.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://arafatelecom.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "sheitech": {
+  "name": "Shei Tech",
+  "short": "ST",
+  "home": "https://sheitech.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://sheitech.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "skincareshop": {
+  "name": "Skincare Shop",
+  "short": "SS",
+  "home": "https://skincareshop.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://skincareshop.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "gadgetbd": {
+  "name": "Gadget BD",
+  "short": "GB",
+  "home": "https://gadgetbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://gadgetbd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "ukdirectbd": {
+  "name": "UK Direct BD",
+  "short": "UD",
+  "home": "https://ukdirectbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://ukdirectbd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "glowella": {
+  "name": "Glowella",
+  "short": "G",
+  "home": "https://glowellabd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://glowellabd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "colorworld": {
+  "name": "Color World",
+  "short": "CW",
+  "home": "https://colorworld.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://colorworld.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "bdamajan": {
+  "name": "BD Amajan Shop",
+  "short": "BA",
+  "home": "https://bdamajanshop.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://bdamajanshop.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "alzak": {
+  "name": "ALZAK",
+  "short": "A",
+  "home": "https://alzakbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://alzakbd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "nexttech": {
+  "name": "Next Tech BD",
+  "short": "NT",
+  "home": "https://nexttech.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://nexttech.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "cosmeticscorner": {
+  "name": "Cosmetics Corner",
+  "short": "CC",
+  "home": "https://cosmeticscorner.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://cosmeticscorner.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "kcarebd": {
+  "name": "Korean Care BD",
+  "short": "KC",
+  "home": "https://kcarebd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://kcarebd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "executivemachines": {
+  "name": "Executive Machines",
+  "short": "EM",
+  "home": "https://executivemachines.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://executivemachines.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "skinrevive": {
+  "name": "Skin Revive BD",
+  "short": "SR",
+  "home": "https://skinrevivebd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://skinrevivebd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "techmarvels": {
+  "name": "Tech Marvels",
+  "short": "TM",
+  "home": "https://techmarvels.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://techmarvels.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "efamas": {
+  "name": "eFamas",
+  "short": "E",
+  "home": "https://efamas.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://efamas.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "koreanskincare": {
+  "name": "Korean Skincare BD",
+  "short": "KS",
+  "home": "https://koreanskincarebd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://koreanskincarebd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "dob": {
+  "name": "DOB Skateshop",
+  "short": "DS",
+  "home": "https://dob.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://dob.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "indianmart": {
+  "name": "IndianMartBD",
+  "short": "I",
+  "home": "https://indianmartbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://indianmartbd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "shavershop": {
+  "name": "Shaver Shop",
+  "short": "SS",
+  "home": "https://shavershop.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://shavershop.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "hashh": {
+  "name": "Hashh Sneaker",
+  "short": "HS",
+  "home": "https://hashh.store",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://hashh.store/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "trimmershop": {
+  "name": "Trimmer Shop BD",
+  "short": "TS",
+  "home": "https://trimmershopbd.com.bd",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://trimmershopbd.com.bd/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ },
+ "threes": {
+  "name": "Three's",
+  "short": "T",
+  "home": "https://threesbd.com",
+  "enabled": true,
+  "delay": 3,
+  "match_only": true,
+  "module": "feed",
+  "max_pages": 80,
+  "match_pages": [
+   "https://threesbd.com/wp-json/wc/store/v1/products"
+  ],
+  "platform": "WooCommerce"
+ }
+}
