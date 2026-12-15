@@ -1820,6 +1820,8 @@ def main():
 
     vals = list(items.values())
     size_pages = build_size_pages(listed_items, products, details, write, offers, crumbs_ld=crumbs_ld)
+    from web import med as _medc
+    common["med_co_on"] = bool(_medc.index(ROOT)["companies"])
     brand_pages = build_brand_pages(listed_items, leaves, group_of, BR, write, crumbs_ld=crumbs_ld)
     deals = sorted([i for i in vals if i["saving"] > 0], key=lambda i: (-i["live_count"], -i["saving"]))[:10]
     fresh_all = sorted([i for i in vals if i["created"] == today], key=lambda i: i["name"])

@@ -1,0 +1,106 @@
+name: med-daily
+# ওষুধের দাম (Arogga, MedEasy, ePharma) — প্রতিদিন স্টকে থাকা প্রোডাক্ট, শুক্রবার পুরো তালিকা।
+# বাংলাদেশ সময় সন্ধ্যা ৭:৩০-এ শুরু হয়ে রাত ২টার ইলেকট্রনিক্সের রানের আগেই শেষ হয়; ডাটা main-এ জমা হয়,
+# তারপর রাত ২টার daily রান একই সাইট বানানো আর প্রকাশের সাথে ওষুধের পাতাও হালনাগাদ করে।
+on:
+  schedule:
+    - cron: "30 13 * * *"
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "daily (স্টকে থাকা) বা full (পুরো তালিকা)"
+        default: daily
+
+permissions:
+  contents: write
+
+concurrency:
+  group: med-daily
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {store: arogga, part: 0, parts: 6}
+          - {store: arogga, part: 1, parts: 6}
+          - {store: arogga, part: 2, parts: 6}
+          - {store: arogga, part: 3, parts: 6}
+          - {store: arogga, part: 4, parts: 6}
+          - {store: arogga, part: 5, parts: 6}
+          - {store: medeasy, part: 0, parts: 3}
+          - {store: medeasy, part: 1, parts: 3}
+          - {store: medeasy, part: 2, parts: 3}
+          - {store: epharma, part: 0, parts: 5}
+          - {store: epharma, part: 1, parts: 5}
+          - {store: epharma, part: 2, parts: 5}
+          - {store: epharma, part: 3, parts: 5}
+          - {store: epharma, part: 4, parts: 5}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - name: আজ কোন রান
+        run: |
+          M="${{ inputs.mode }}"
+          if [ -z "$M" ]; then M=daily; [ "$(TZ=Asia/Dhaka date +%u)" = "5" ] && M=full; fi
+          echo "MODE=$M" >> $GITHUB_ENV
+      - name: দাম তোলা
+        run: python -m med.collect --store ${{ matrix.store }} --part ${{ matrix.part }} --parts ${{ matrix.parts }} --mode $MODE --out out/${{ matrix.store }}_${{ matrix.part }}.jsonl --max-minutes 320 --delay 1.0 || true
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: med-${{ matrix.store }}-${{ matrix.part }}
+          path: out/
+          retention-days: 3
+          if-no-files-found: ignore
+
+  merge:
+    needs: collect
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - uses: actions/download-artifact@v4
+        with:
+          path: parts
+          merge-multiple: true
+      - name: আগের তালিকার সাথে মেলানো ও সেভ
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_ALERT_CHAT: ${{ secrets.TELEGRAM_ALERT_CHAT }}
+        run: |
+          M="${{ inputs.mode }}"
+          if [ -z "$M" ]; then M=daily; [ "$(TZ=Asia/Dhaka date +%u)" = "5" ] && M=full; fi
+          D=$(TZ=Asia/Dhaka date +%F)
+          ls -la parts || true
+          git config user.name "daam-tulona-bot"
+          git config user.email "actions@users.noreply.github.com"
+          for s in arogga medeasy epharma; do
+            python -m med.merge --store $s --date $D --mode $M parts/${s}_*.jsonl || true
+            if [ "$(ls parts/${s}_*.jsonl 2>/dev/null | xargs -r cat | wc -l)" = "0" ]; then
+              python tools/tg_alert.py "ওষুধের দাম: আজ $s থেকে কোনো দাম আসেনি (আগের দাম দিয়ে সাইট চলবে)" || true
+            fi
+          done
+          git add data/med
+          git diff --cached --quiet && exit 0
+          git commit -qm "ওষুধের দাম $D ($M)"
+          for i in 1 2 3 4 5 6 7 8 9 10; do
+            git pull -q --rebase origin main && git push -q origin HEAD:main && exit 0
+            sleep $((i * 10))
+          done
+          exit 1

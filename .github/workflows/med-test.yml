@@ -1,0 +1,20 @@
+name: med-test
+on:
+  push:
+    branches: [med-test]
+jobs:
+  t:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install requests
+      - run: |
+          for s in arogga medeasy epharma; do
+            python -m med.collect --store $s --part 0 --parts 50 --mode daily --out parts/${s}_0.jsonl --limit 15 --delay 1
+            python -m med.merge --store $s --date 2026-12-15 --mode daily parts/${s}_0.jsonl
+          done
+          for s in medeasy epharma; do echo "== $s"; head -c 1500 parts/${s}_0.jsonl; echo; done
+          git diff --stat

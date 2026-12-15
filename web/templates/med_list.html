@@ -13,7 +13,7 @@
   </div></section>
   <section class="card"><h2>বেশি ব্র্যান্ডের জেনেরিক</h2><div class="rows plist">
     {% for n, s, c, k in top_gen %}<a class="row" href="{{ base }}/{{ med_path }}/generic/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div><div class="w">{{ k | bn }}টি কোম্পানি</div></div><div><div class="p">{{ c | bn }}টি ব্র্যান্ড</div></div></a>{% endfor %}
-  </div><p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক দেখুন ›</a> · <a href="{{ base }}/{{ med_path }}/company/">সব কোম্পানি দেখুন ›</a></p></section>
+  </div><p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক দেখুন ›</a>{% if med_co_on %} · <a href="{{ base }}/{{ med_path }}/company/">সব কোম্পানি দেখুন ›</a>{% endif %}</p></section>
   {% endif %}
 
   {% if kind == "cat" %}

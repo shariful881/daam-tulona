@@ -13,12 +13,17 @@
         <div class="tags">{% if m.form %}<span class="tag">{{ m.form }}</span>{% endif %}{% if m.strength %}<span class="tag">{{ m.strength }}</span>{% endif %}{% if m.pack %}<span class="tag">{{ m.pack }}</span>{% endif %}{% if m.rx %}<span class="tag warr">প্রেসক্রিপশন লাগে</span>{% endif %}</div>
       </div>
     </div>
+    {% if m.in %}
     <div class="low">
       <div><div class="l">আজকের দাম</div><div class="price">{{ m.price | taka2 }}</div></div>
       <div class="s">{% if m.mrp and m.mrp > m.price %}MRP <s>{{ m.mrp | taka2 }}</s><br>{{ save | taka2 }} কম{% if m.disc %} ({{ m.disc | int | bn }}% ছাড়){% endif %}{% else %}{{ med_stores[m.store].name }}-এ{% endif %}</div>
       <a class="btn dkbuy" href="{{ go_url(m.store, m.url) }}" target="_blank" rel="sponsored nofollow noopener" data-go="{{ med_stores[m.store].name }}">{{ med_stores[m.store].name }}-এ কিনুন ›</a>
     </div>
-    {% if m.per and m.per > 1 %}<p class="muted" style="margin:8px 0 0">প্রতি পিস {{ m.unit_price | taka2 }} ({{ m.per | bn }}টির প্যাক)</p>{% endif %}
+    {% else %}
+    <div class="low"><div><div class="l">আজকের দাম</div><div class="price none">এখন স্টকে নেই</div></div></div>
+    <div class="oosbox"><b>শেষবার স্টকে ছিল {{ m.last_in | bn_date }}{% if m.price %}, দাম ছিল {{ m.price | taka2 }}{% endif %}।</b>{% if cheaper or same %}<span> এখন কেনা যায় এমন <a href="#same">একই ওষুধের অন্য ব্র্যান্ড নিচে ↓</a></span>{% endif %}</div>
+    {% endif %}
+    {% if m.in and m.per and m.per > 1 %}<p class="muted" style="margin:8px 0 0">প্রতি পিস {{ m.unit_price | taka2 }} ({{ m.per | bn }}টির প্যাক)</p>{% endif %}
     {% if cheaper %}<div class="savebox" role="note"><div class="sv-amt"><small>একই জেনেরিক ও শক্তির কম দামের ব্র্যান্ড</small><b>{{ cheaper[0].unit_price | taka2 }}{% if m.per %}/পিস{% endif %}</b></div>
       <p>{{ cheaper[0].name }} ({{ cheaper[0].company }}) — {{ cheaper | length | bn }}টি ব্র্যান্ড এর চেয়ে কম দামে আছে। <a href="#same">নিচে দেখুন ↓</a> ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।</p></div>{% endif %}
     {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}

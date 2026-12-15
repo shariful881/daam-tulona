@@ -36,17 +36,33 @@ def taka2(n):
     return "৳" + (f"{int(n):,}" if n == int(n) else f"{n:,.2f}")
 
 
+DISPLAY_STORE = "arogga"  # দোকান মেলানো (তুলনা) তৈরি না হওয়া পর্যন্ত পাতা এই দোকানের তালিকা থেকে
+STALE_DAYS = 3    # এত দিন পড়া না গেলে "স্টকে আছে" ধরা হয় না
+OUT_KEEP = 7      # সদ্য স্টক শেষ: শেষবার স্টকে থাকার পর এত দিন পুরো পাতা ("স্টকে নেই" লেখা) — সাইটের নিয়ম
+
+
 def load(root):
+    d = root / "data/med" / DISPLAY_STORE
     rows = []
-    for f in sorted((root / "data/med/arogga").glob("part_*.jsonl.gz")):
+    f = d / "current.jsonl.gz"
+    if f.exists():
         with gzip.open(f, "rt") as fh:
-            rows += [json.loads(l) for l in fh if l.strip()]
-    meta_f = root / "data/med/arogga/meta.json"
-    meta = json.loads(meta_f.read_text()) if meta_f.exists() else {}
+            rows = [json.loads(l) for l in fh if l.strip()]
+    meta = json.loads((d / "meta.json").read_text()) if (d / "meta.json").exists() else {}
+    if rows and not meta.get("date"):
+        meta["date"] = max(r.get("last_seen") or "" for r in rows)
     return rows, meta
 
 
-def prep(rows):
+def _days(a, b):
+    from datetime import date as _d
+    try:
+        return (_d.fromisoformat(a) - _d.fromisoformat(b)).days
+    except Exception:
+        return 9999
+
+
+def prep(rows, today=""):
     """দোকানের রেকর্ড → আমাদের প্রোডাক্ট (slug ধরে এক পাতা)।"""
     by_slug = defaultdict(list)
     for r in rows:
@@ -55,22 +71,28 @@ def prep(rows):
         by_slug[r["url"].rstrip("/").rsplit("/", 1)[-1]].append(r)
     items = []
     for slug, rs in by_slug.items():
-        rs.sort(key=lambda r: (not r.get("in_stock"), not (r.get("price") or 0) > 0, r.get("price") or 1e12, int(r["id"])))
+        rs.sort(key=lambda r: (not r.get("in_stock"), not (r.get("price") or 0) > 0, r.get("price") or 1e12, str(r["id"])))
         r = rs[0]
         cp = r.get("category_path") or ["Other"]
         price = r.get("price") if (r.get("price") or 0) > 0 else None
-        m = _PACK_RX.match(r.get("pack") or "")
-        n = int(m.group(1)) if m else 1
+        n = r.get("per") or 1
         unit = (r.get("form") or "").strip()
+        mrp = r.get("mrp") if (r.get("mrp") or 0) > 0 else None
+        fresh = _days(today, r.get("last_seen") or "") <= STALE_DAYS if today else True
+        last_in = max((x.get("last_in") or "" for x in rs), default="") or None
+        inn = bool(r.get("in_stock")) and price is not None and fresh
         items.append({
             "slug": slug, "name": r["name"].strip(), "company": (r.get("company") or "").strip(),
             "generic": (r.get("generic") or "").strip(), "strength": (r.get("strength") or "").strip(),
             "form": unit[:1].upper() + unit[1:] if unit else "", "pack": (r.get("pack") or "").strip(),
-            "mrp": r.get("mrp") if (r.get("mrp") or 0) > 0 else None, "price": price,
-            "disc": r.get("discount_pct") or 0, "rx": bool(r.get("rx")), "img": r.get("image") or "",
-            "in": bool(r.get("in_stock")) and price is not None, "url": r["url"], "store": "arogga",
+            "mrp": mrp, "price": price, "disc": round((mrp - price) / mrp * 100) if mrp and price and mrp > price else 0,
+            "rx": bool(r.get("rx")), "img": r.get("image") or "",
+            "in": inn, "url": r["url"], "store": r.get("store") or DISPLAY_STORE,
             "cat": cp[0], "sub": cp[1] if len(cp) > 1 else "", "path": cp,
-            "per": n if m else None, "unit_price": round(price / n, 2) if price and n > 1 else price,
+            "per": n if n >= 1 and r.get("per") else None, "unit_price": round(price / n, 2) if price and n > 1 else price,
+            "last_in": last_in,
+            "recent_out": (not inn) and bool(last_in) and today and _days(today, last_in) <= OUT_KEEP,
+            "stub": (not inn) and bool(last_in) and not (today and _days(today, last_in) <= OUT_KEEP),
         })
     return items
 
@@ -89,7 +111,7 @@ def gkey(i):
 
 
 def by_unit(l):
-    return sorted(l, key=lambda i: (not i["page"], i["unit_price"] if i["unit_price"] is not None else 1e12, i["name"]))
+    return sorted(l, key=lambda i: (not i["in"], i["unit_price"] if i["unit_price"] is not None else 1e12, i["name"]))
 
 
 def index(root):
@@ -97,16 +119,16 @@ def index(root):
     if root in _IDX:
         return _IDX[root]
     rows, meta = load(root)
-    items = prep(rows) if rows else []
+    items = prep(rows, meta.get("date") or "") if rows else []
     for it in items:
-        it["page"] = it["in"]
+        it["page"] = it["in"] or bool(it["recent_out"])
         it["cslug"], it["sslug"] = slugify(it["cat"]), slugify(it["sub"]) if it["sub"] else ""
         it["gslug"] = slugify(it["generic"]) if it["generic"] else ""
     gen = defaultdict(list)
     for it in items:
         if it["generic"]:
             gen[it["gslug"]].append(it)
-    gen = {g: l for g, l in gen.items() if any(i["page"] for i in l)}
+    gen = {g: l for g, l in gen.items() if any(i["in"] for i in l)}
     gname = {g: Counter(i["generic"] for i in l).most_common(1)[0][0] for g, l in gen.items()}
     for it in items:
         if it["gslug"] not in gen:
@@ -119,13 +141,13 @@ def index(root):
         for v in grp.values():
             v = by_unit(v)
             # অস্বাভাবিক কম দাম (গ্রুপের মাঝারি দামের ৩০%-এর নিচে) সম্ভবত দোকানের ভুল তথ্য — "কম দামের বিকল্প" হিসেবে দেখানো হয় না
-            ups = sorted(x["unit_price"] for x in v if x["page"] and x["unit_price"])
+            ups = sorted(x["unit_price"] for x in v if x["in"] and x["unit_price"])
             med_up = ups[len(ups) // 2] if ups else None
             for i in v:
                 i["odd"] = bool(med_up and i["unit_price"] and i["unit_price"] < 0.3 * med_up)
             for i in v:
                 i["same"] = [x for x in v if x is not i]
-                i["cheaper"] = [x for x in i["same"] if x["page"] and not x["odd"] and x["unit_price"] is not None and i["unit_price"] is not None
+                i["cheaper"] = [x for x in i["same"] if x["in"] and not x["odd"] and x["unit_price"] is not None and i["unit_price"] is not None
                                 and x["unit_price"] < i["unit_price"] - 0.004]
     for it in items:
         it.setdefault("same", [])
@@ -134,11 +156,12 @@ def index(root):
     prof = json.loads(cfg_f.read_text()).get("companies", {}) if cfg_f.exists() else {}
     cos = defaultdict(list)
     for it in items:
-        if it["page"] and it["company"]:
+        if it["in"] and it["company"]:
             cos[it["company"]].append(it)
     companies = {}
+    flags = json.loads((root / "config/med.json").read_text()) if (root / "config/med.json").exists() else {}
     for name, l in cos.items():
-        if len(l) >= COMPANY_MIN:
+        if len(l) >= COMPANY_MIN and flags.get("company_pages", True):
             companies[name] = {"name": name, "slug": co_slug(name), "items": l, "info": prof.get(name, {}),
                                "pharma": sum(i["cat"] == "Medicine" for i in l) * 2 >= len(l)}
     # একই slug দুই নামে হলে বেশি প্রোডাক্টেরটা থাকে
@@ -150,7 +173,7 @@ def index(root):
             seen[c["slug"]] = c["name"]
     for it in items:
         it["co_slug"] = companies[it["company"]]["slug"] if it["company"] in companies else ""
-    _IDX[root] = dict(items=items, live=[i for i in items if i["page"]], gen=gen, gname=gname, companies=companies, meta=meta)
+    _IDX[root] = dict(flags=flags, items=items, live=[i for i in items if i["in"]], pages=[i for i in items if i["page"]], gen=gen, gname=gname, companies=companies, meta=meta)
     return _IDX[root]
 
 
@@ -161,7 +184,7 @@ HOME_BRANDS = ["napa-extend-tablet-665mg", "seclo-20-capsule-20mg", "sergel-20-c
 
 def home_summary(root):
     ix = index(root)
-    if not ix["live"]:
+    if not ix["live"] or not ix["flags"].get("home_section", True):
         return None
     by = {i["slug"]: i for i in ix["live"]}
     ex = []
@@ -171,7 +194,7 @@ def home_summary(root):
             ex.append((i, i["cheaper"][0]))
         if len(ex) == 3:
             break
-    gens = sorted(((ix["gname"][g], g, sum(x["page"] for x in l)) for g, l in ix["gen"].items()), key=lambda x: -x[2])[:10]
+    gens = sorted(((ix["gname"][g], g, sum(x["in"] for x in l)) for g, l in ix["gen"].items()), key=lambda x: -x[2])[:10]
     return {"count": len(ix["live"]), "gens": gens, "ex": ex, "companies": sum(c["pharma"] for c in ix["companies"].values()),
             "generics": len(ix["gen"])}
 
@@ -191,8 +214,14 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     def ldjson(o):
         return json.dumps(o, ensure_ascii=False, separators=(",", ":"))
 
-    # ---- প্রোডাক্ট পাতা
-    for it in live:
+    # ---- প্রোডাক্ট পাতা (স্টকে আছে, বা ৭ দিনের মধ্যে স্টক শেষ হয়েছে)
+    from web.build import redirect_stub
+    for it in items:
+        if it["stub"] and not it["page"]:  # আগে পাতা ছিল, ৭ দিনের বেশি স্টকে নেই → ক্যাটাগরিতে পাঠানো
+            out = DIST / PATH / it["slug"] / "index.html"
+            out.parent.mkdir(parents=True, exist_ok=True)
+            out.write_text(redirect_stub(f"{SITE_URL or BASE}/{PATH}/c/{it['cslug']}/", f"{it['name']} এখন স্টকে নেই।", "একই ধরনের প্রোডাক্ট দেখুন"))
+    for it in ix["pages"]:
         same, cheaper = it["same"], it["cheaper"]
         crumbs = [("হোম", ""), (home[1], f"{PATH}/"), (CAT_BN.get(it["cat"], it["cat"]), f"{PATH}/c/{it['cslug']}/")]
         if it["sub"]:
@@ -201,16 +230,18 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         desc = f"{it['name']}"
         if it["company"]:
             desc += f" ({it['company']})"
-        desc += f" — আজকের দাম {taka2(it['price'])}"
-        if save:
+        desc += f" — আজকের দাম {taka2(it['price'])}" if it["in"] else " — এখন স্টকে নেই"
+        if save and it["in"]:
             desc += f", MRP {taka2(it['mrp'])} থেকে {taka2(save)} কম"
         desc += "।"
         if same:
             desc += f" একই জেনেরিক ও শক্তির আরও {len(same)}টি ব্র্যান্ডের দাম মিলিয়ে দেখুন।"
+        if it["price"] is None:
+            it["price"] = 0
         prod_ld = {"@context": "https://schema.org", "@type": "Product", "name": it["name"],
                    "url": f"{SITE_URL}/{PATH}/{it['slug']}/",
                    "offers": {"@type": "Offer", "price": f"{it['price']:.2f}", "priceCurrency": "BDT",
-                              "availability": "https://schema.org/InStock", "url": f"{SITE_URL}/{PATH}/{it['slug']}/",
+                              "availability": "https://schema.org/" + ("InStock" if it["in"] else "OutOfStock"), "url": f"{SITE_URL}/{PATH}/{it['slug']}/",
                               "seller": {"@type": "Organization", "name": STORES[it["store"]]["name"]}}}
         if it["img"]:
             prod_ld["image"] = it["img"]
@@ -218,7 +249,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], same_n=len(same), cheaper=cheaper,
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
-              title=f"{it['name'][:60]} দাম | {taka2(it['price'])}", description=desc,
+              title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
               crumbs=crumbs_ld(*[(n, p) for n, p in crumbs[1:]] + [(it["name"], f"{PATH}/{it['slug']}/")]),
               lds=[ldjson(prod_ld)], noads=True)
@@ -229,10 +260,10 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         groups = defaultdict(list)
         for i in l:
             groups[gkey(i)].append(i)
-        gl = sorted(((by_unit(v), v[0]) for v in groups.values()), key=lambda x: (-sum(i["page"] for i in x[0]), x[1]["strength"]))
+        gl = sorted(((by_unit(v), v[0]) for v in groups.values()), key=lambda x: (-sum(i["in"] for i in x[0]), x[1]["strength"]))
         gl = [(f"{v0['strength']} {v0['form']}".strip() or "অন্যান্য", v) for v, v0 in gl]
-        n_live = sum(i["page"] for i in l)
-        lo = min((i["unit_price"] for i in l if i["page"] and i["unit_price"]), default=None)
+        n_live = sum(i["in"] for i in l)
+        lo = min((i["unit_price"] for i in l if i["in"] and i["unit_price"]), default=None)
         gens_list.append((gname[g], g, n_live, len({i["company"] for i in l})))
         name = gname[g]
         write(f"{PATH}/generic/{g}", "med_list.html", **ctx, kind="generic", heading=f"{name} — সব ব্র্যান্ডের দাম",
@@ -336,7 +367,8 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
                   canonical=f"{SITE_URL}/{path}/",
                   crumbs=crumbs_ld((home[1], f"{PATH}/"), ("কোম্পানি", f"{PATH}/company/"), (c["name"], f"{PATH}/company/{c['slug']}/")),
                   lds=[ldjson(org)] if pg == 1 else [], noads=True)
-    write(f"{PATH}/company", "med_list.html", **ctx, kind="companies", heading="ওষুধ কোম্পানি ও ব্র্যান্ড",
+    if companies:
+      write(f"{PATH}/company", "med_list.html", **ctx, kind="companies", heading="ওষুধ কোম্পানি ও ব্র্যান্ড",
           co_pharma=[r for r in co_rows if r[3]], co_other=sorted((r for r in co_rows if not r[3]), key=lambda r: r[0].lower()),
           lead=f"{sum(r[3] for r in co_rows)}টি ওষুধ কোম্পানি আর {sum(not r[3] for r in co_rows)}টি স্বাস্থ্য ও বিউটি ব্র্যান্ড। ✓ চিহ্ন মানে কোম্পানির অফিসিয়াল ওয়েবসাইট আমরা যাচাই করেছি।".translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯")),
           crumbs_l=[("হোম", ""), (home[1], f"{PATH}/")], title="ওষুধ কোম্পানির তালিকা বাংলাদেশ | প্রোফাইল ও ওষুধের দাম",
