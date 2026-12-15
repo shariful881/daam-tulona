@@ -19,7 +19,9 @@ CAT_BN = {
     "Supplement": "সাপ্লিমেন্ট", "Veterinary": "পশুর ওষুধ", "Homeopathy": "হোমিওপ্যাথি",
     "Pet Care": "পোষা প্রাণীর যত্ন", "Herbal": "হারবাল", "Sexual Wellness": "সেক্সুয়াল ওয়েলনেস",
 }
-STORES = {"arogga": {"name": "Arogga", "site": "https://www.arogga.com/"}}
+STORES = {"arogga": {"name": "Arogga", "site": "https://www.arogga.com/"},
+          "medeasy": {"name": "MedEasy", "site": "https://medeasy.health/"},
+          "epharma": {"name": "ePharma", "site": "https://epharma.com.bd/"}}
 _PACK_RX = re.compile(r"^\s*(\d+)\s*(tablets?|capsules?)\b", re.I)
 
 
@@ -90,11 +92,65 @@ def prep(rows, today=""):
             "in": inn, "url": r["url"], "store": r.get("store") or DISPLAY_STORE,
             "cat": cp[0], "sub": cp[1] if len(cp) > 1 else "", "path": cp,
             "per": n if n >= 1 and r.get("per") else None, "unit_price": round(price / n, 2) if price and n > 1 else price,
-            "last_in": last_in,
+            "last_in": last_in, "aid": str(r["id"]), "_r": r, "src_store": r.get("store") or DISPLAY_STORE, "src_url": r["url"],
             "recent_out": (not inn) and bool(last_in) and today and _days(today, last_in) <= OUT_KEEP,
             "stub": (not inn) and bool(last_in) and not (today and _days(today, last_in) <= OUT_KEEP),
         })
     return items
+
+
+HIST_MIN_DAYS = 14  # এর কম দিনের দামের রেকর্ড থাকলে চার্ট দেখানো হয় না
+
+
+def _compare(root, items, today):
+    """তিন দোকান মেলানো: প্রতিটা প্রোডাক্টে দোকানভেদে দাম (offers), সবচেয়ে কম দামের দোকান, দামের ধারা।"""
+    from web import medmatch as MM
+    m = MM.match(root, [it["_r"] for it in items])
+    hist = {s: MM.history(root, s) for s in ("arogga",) + MM.OTHER}
+    for it in items:
+        recs = [(it["src_store"], it["_r"])] + list(m.get(it["aid"], {}).items())
+        offs = []
+        for s, r in recs:
+            nm = MM.norm(r, s)
+            price = r.get("price") if (r.get("price") or 0) > 0 else None
+            fresh = _days(today, r.get("last_seen") or "") <= STALE_DAYS if today else True
+            offs.append({"store": s, "price": price, "mrp": r.get("mrp") if (r.get("mrp") or 0) > 0 else None,
+                         "n": nm["n"], "pack": (r.get("pack") or "").replace("Not Available", "").strip(),
+                         "in": bool(r.get("in_stock")) and price is not None and fresh, "url": r["url"], "id": str(r["id"]),
+                         "first": r.get("first_seen") or ""})
+        # মেলানোর সময় প্রতি পিসের MRP মিলেছে (প্যাকের সংখ্যা অজানা হলে ১ ধরে), তাই তুলনাও একই হিসাবে
+        piece = MM._form(it["form"], it["name"]) in ("tablet", "capsule", "powder", "suppository") or any((o["n"] or 1) > 1 for o in offs)
+        for o in offs:
+            o["k"] = (o["n"] or 1) if piece else 1
+            o["unit"] = round(o["price"] / o["k"], 2) if o["price"] else None
+        # নিজের দোকানের দামের চেয়ে ৩০%-এর বেশি ফারাক হলে সম্ভবত প্যাক বা পণ্য আলাদা — তুলনায় দেখানো হয় না
+        ref = offs[0]["unit"]
+        if ref:
+            offs = offs[:1] + [o for o in offs[1:] if not o["unit"] or abs(o["unit"] - ref) <= 0.30 * ref]
+        offs.sort(key=lambda o: (not o["in"], o["unit"] if o["unit"] is not None else 1e12, o["store"] != it["src_store"]))
+        live = [o for o in offs if o["in"]]
+        it["offers"], it["piece"], it["n_in"] = offs, piece, len(live)
+        it["cmp"] = None
+        if live:
+            b = live[0]
+            it.update(price=b["price"], store=b["store"], url=b["url"], mrp=b["mrp"],
+                      per=b["k"] if piece and b["k"] > 1 else None, unit_price=b["unit"],
+                      disc=round((b["mrp"] - b["price"]) / b["mrp"] * 100) if b["mrp"] and b["mrp"] > b["price"] else 0)
+            it["in"], it["recent_out"], it["stub"] = True, False, False
+            if len(live) > 1:
+                hi = live[-1]
+                it["cmp"] = {"lo": b, "hi": hi, "diff": round(hi["unit"] - b["unit"], 2),
+                             "pct": round((hi["unit"] - b["unit"]) / hi["unit"] * 100) if hi["unit"] else 0}
+        # দামের ধারা: প্রতিদিন স্টকে থাকা দোকানগুলোর সবচেয়ে কম দাম (প্রতি পিস বা প্যাক)
+        per_store = {}
+        for o in offs:
+            h = hist[o["store"]].get(o["id"], [])
+            ch = [(d, (p / o["k"]) if (p and inn) else 0) for d, p, inn in h]
+            if not ch and o["in"] and o["first"]:
+                ch = [(o["first"], o["unit"])]
+            if ch:
+                per_store[o["store"]] = ch
+        it["hist"] = per_store
 
 
 COMPANY_MIN = 5  # এর কম স্টকে থাকা প্রোডাক্টের কোম্পানির পাতা হয় না (পাতলা পাতা এড়াতে)
@@ -120,6 +176,9 @@ def index(root):
         return _IDX[root]
     rows, meta = load(root)
     items = prep(rows, meta.get("date") or "") if rows else []
+    flags = json.loads((root / "config/med.json").read_text()) if (root / "config/med.json").exists() else {}
+    if flags.get("compare") and items:
+        _compare(root, items, meta.get("date") or "")
     for it in items:
         it["page"] = it["in"] or bool(it["recent_out"])
         it["cslug"], it["sslug"] = slugify(it["cat"]), slugify(it["sub"]) if it["sub"] else ""
@@ -159,7 +218,6 @@ def index(root):
         if it["in"] and it["company"]:
             cos[it["company"]].append(it)
     companies = {}
-    flags = json.loads((root / "config/med.json").read_text()) if (root / "config/med.json").exists() else {}
     for name, l in cos.items():
         if len(l) >= COMPANY_MIN and flags.get("company_pages", True):
             companies[name] = {"name": name, "slug": co_slug(name), "items": l, "info": prof.get(name, {}),
@@ -199,6 +257,86 @@ def home_summary(root):
             "generics": len(ix["gen"])}
 
 
+def _spark(it, today):
+    """দামের ধারার ছোট চার্ট — অন্তত HIST_MIN_DAYS দিনের রেকর্ড থাকলে।"""
+    from web.build import daily_min
+    from datetime import date as _d
+    if not it.get("hist") or not today:
+        return "", ""
+    ser = daily_min(it["hist"], today)
+    if len(ser) < 1 or _days(today, ser[0][0]) < HIST_MIN_DAYS:
+        return "", bn_d(ser[0][0]) if ser else ""
+    pts, cur, d = [], None, _d.fromisoformat(ser[0][0])
+    ch = dict(ser)
+    end = _d.fromisoformat(today)
+    while d <= end:
+        cur = ch.get(d.isoformat(), cur)
+        pts.append(cur)
+        d = d.fromordinal(d.toordinal() + 1)
+    w, h, pad = 320, 90, 18
+    lo, hi = min(pts), max(pts)
+    if hi == lo:
+        lo, hi = lo - 1, hi + 1
+    xs = [pad + i * (w - 2 * pad) / max(1, len(pts) - 1) for i in range(len(pts))]
+    ys = [h - pad - (v - lo) * (h - 2 * pad) / (hi - lo) for v in pts]
+    f = lambda v: f"{round(v, 1):g}"
+    line = " ".join(f"{f(x)},{f(y)}" for x, y in zip(xs, ys))
+    svg = (f'<svg class="spark" viewBox="0 0 {w} {h}" role="img" aria-label="দামের ইতিহাস">'
+           f'<polygon points="{f(xs[0])},{h - pad} {line} {f(xs[-1])},{h - pad}" fill="var(--best-soft)"/>'
+           f'<polyline points="{line}" fill="none" stroke="var(--best)" stroke-width="2"/>'
+           f'<text x="{pad}" y="12">{taka2(max(pts))}</text><text x="{pad}" y="{h - 3}">{taka2(min(pts))}</text></svg>')
+    return svg, bn_d(ser[0][0])
+
+
+def bn_d(ds):
+    from web.build import bn_date
+    return bn_date(ds)
+
+
+def _bn(n):
+    return str(n).translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
+
+
+def _faq(it, same, cheaper):
+    """প্রশ্নোত্তর — শুধু দাম, দোকান আর সাধারণ তথ্য; ডোজ বা চিকিৎসা-পরামর্শ নয়।"""
+    nm, q = it["name"], []
+    live = [o for o in it.get("offers", []) if o["in"]]
+    unit = "প্রতি পিস" if it.get("per") else "প্যাক"
+    if live:
+        b = live[0]
+        a = f"আজ সবচেয়ে কম দাম {taka2(b['price'])}, {STORES[b['store']]['name']}-এ"
+        if it.get("per"):
+            a += f" (প্রতি পিস {taka2(b['unit'])}, {_bn(b['k'])}টির প্যাক)"
+        if b["mrp"] and b["mrp"] > b["price"]:
+            a += f"; MRP {taka2(b['mrp'])}"
+        a += f"। আমরা {_bn(len(it['offers']))}টি দোকানের দাম মিলিয়েছি, এখন {_bn(len(live))}টিতে স্টকে আছে।"
+        q.append((f"{nm}-এর দাম কত?", a))
+    if len(live) > 1:
+        parts = [f"{STORES[o['store']]['name']} {taka2(o['unit'])}" for o in live]
+        c = it["cmp"]
+        a = f"{unit} দাম কম থেকে বেশি: " + ", ".join(parts) + "।"
+        if c and c["diff"] > 0:
+            a += f" সবচেয়ে কম আর সবচেয়ে বেশির পার্থক্য {taka2(c['diff'])} ({_bn(c['pct'])}%)।"
+        a += " ডেলিভারি চার্জ দোকানভেদে আলাদা, কেনার আগে মিলিয়ে নিন।"
+        q.append(("কোন দোকানে সবচেয়ে কম দামে পাওয়া যায়?", a))
+    if it["generic"]:
+        a = f"{nm}-এর জেনেরিক (মূল উপাদান) {it['generic']}"
+        if it["strength"]:
+            a += f", শক্তি {it['strength']}"
+        a += f"; তৈরি করে {it['company']}।" if it["company"] else "।"
+        if same:
+            a += f" একই জেনেরিক, শক্তি ও ধরনের আরও {_bn(len(same))}টি ব্র্যান্ড আছে"
+            a += f", যার {_bn(len(cheaper))}টি এর চেয়ে কম দামে।" if cheaper else "।"
+            a += " ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।"
+        q.append((f"{nm}-এর জেনেরিক কী?", a))
+    if it["cat"] == "Medicine":
+        q.append(("প্রেসক্রিপশন লাগে কি?",
+                  ("হ্যাঁ, দোকানের তালিকায় এটি প্রেসক্রিপশনের ওষুধ হিসেবে চিহ্নিত। অনলাইনে কিনতে সাধারণত প্রেসক্রিপশনের ছবি দিতে হয়।"
+                   if it["rx"] else "দোকানের তালিকায় এটি প্রেসক্রিপশনের ওষুধ হিসেবে চিহ্নিত নয়।")
+                  + " তবুও ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ খাবেন না।"))
+    return q
+
+
 def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     ix = index(root)
     if not ix["items"]:
@@ -230,9 +368,14 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         desc = f"{it['name']}"
         if it["company"]:
             desc += f" ({it['company']})"
-        desc += f" — আজকের দাম {taka2(it['price'])}" if it["in"] else " — এখন স্টকে নেই"
-        if save and it["in"]:
-            desc += f", MRP {taka2(it['mrp'])} থেকে {taka2(save)} কম"
+        if it.get("n_in", 0) > 1:
+            desc += f" — {it['n_in']}টি দোকানে দাম মিলিয়ে সবচেয়ে কম {taka2(it['price'])}, {STORES[it['store']]['name']}-এ"
+            if it["cmp"] and it["cmp"]["diff"] > 0:
+                desc += f"; সবচেয়ে বেশির চেয়ে {it['cmp']['pct']}% কম"
+        else:
+            desc += f" — আজকের দাম {taka2(it['price'])}" if it["in"] else " — এখন স্টকে নেই"
+            if save and it["in"]:
+                desc += f", MRP {taka2(it['mrp'])} থেকে {taka2(save)} কম"
         desc += "।"
         if same:
             desc += f" একই জেনেরিক ও শক্তির আরও {len(same)}টি ব্র্যান্ডের দাম মিলিয়ে দেখুন।"
@@ -243,6 +386,17 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
                    "offers": {"@type": "Offer", "price": f"{it['price']:.2f}", "priceCurrency": "BDT",
                               "availability": "https://schema.org/" + ("InStock" if it["in"] else "OutOfStock"), "url": f"{SITE_URL}/{PATH}/{it['slug']}/",
                               "seller": {"@type": "Organization", "name": STORES[it["store"]]["name"]}}}
+        live_o = [o for o in it.get("offers", []) if o["in"]]
+        if len(live_o) > 1:
+            prod_ld["offers"] = [{"@type": "Offer", "price": f"{o['price']:.2f}", "priceCurrency": "BDT",
+                                  "availability": "https://schema.org/InStock", "url": o["url"],
+                                  "seller": {"@type": "Organization", "name": STORES[o["store"]]["name"]}} for o in live_o]
+        faq = _faq(it, same, cheaper) if it.get("offers") else []
+        spark, hist_start = _spark(it, date) if it.get("offers") else ("", "")
+        lds = []
+        if faq:
+            lds.append(ldjson({"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [
+                {"@type": "Question", "name": q_, "acceptedAnswer": {"@type": "Answer", "text": a_}} for q_, a_ in faq]}))
         if it["img"]:
             prod_ld["image"] = it["img"]
         if it["company"]:
@@ -252,7 +406,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
               title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
               crumbs=crumbs_ld(*[(n, p) for n, p in crumbs[1:]] + [(it["name"], f"{PATH}/{it['slug']}/")]),
-              lds=[ldjson(prod_ld)], noads=True)
+              lds=[ldjson(prod_ld)] + lds, faq=faq, spark=spark, hist_start=hist_start, noads=True)
 
     # ---- জেনেরিক পাতা
     gens_list = []

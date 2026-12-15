@@ -1279,3 +1279,16 @@ main.col>.foot,main.col>.footnav{order:99}
 .pgcheck h2{margin:0 0 4px}
 .pcheck .pct{flex:1 1 auto;min-width:0}
 .pgcheck .pgf{font-size:.8rem;color:var(--muted);margin:10px 0 0}
+
+/* ওষুধ: দোকানভেদে দাম */
+.mcl{display:flex;flex-direction:column;gap:8px}
+.mco{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 14px;border:1px solid var(--line);border-radius:12px;color:var(--ink);text-decoration:none;background:var(--card)}
+.mco:hover{border-color:var(--best)}
+.mco.best{border:1.5px solid var(--best);background:linear-gradient(135deg,var(--best-soft),transparent 140%)}
+.mco.out{opacity:.62}
+.mcn{min-width:0;line-height:1.35}.mcn small{color:var(--muted);font-size:.78rem}
+.mcb{display:inline-block;margin-left:6px;padding:1px 7px;border-radius:99px;background:var(--best);color:#fff;font-size:.7rem;font-weight:700;vertical-align:1px}
+.mcp{flex:none;text-align:right;display:flex;flex-direction:column;line-height:1.25}
+.mcp b{font-size:1.08rem}.mcp b small{font-size:.72rem;font-weight:600;color:var(--muted)}
+.mcp small{font-size:.74rem;color:var(--muted)}.mcp .go{color:var(--accent);font-weight:600}
+.mcsave{margin:12px 0 0;font-size:.9rem}.mcnote{margin:6px 0 0;font-size:.8rem}
