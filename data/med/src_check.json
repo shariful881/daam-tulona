@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=bae6dadadc3af212730ae5a7b5dc9af7&nonce=cc1f11bd37195407f8ee3388e762672b&code_challenge=FDBsmlxMd_5oqdB87_NPSXLJ0OigXicShE9zNvVzeF8&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=5c8faf5ced5d074f9f3c3121878ce7b5&nonce=d2c5dce6c0a75ab41d84f809f02330fb&code_challenge=ZVK28SFRoeCAURZDJjyXjA5yRbka1gs6dcaVMCB8-Dg&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -3616,10 +3616,10 @@
   }
  },
  "cilnidipine": {
-  "https://verification.fda.gov.ph/files/DR-XY47575_PI_01.pdf": {
-   "code": 403,
-   "title": "403 Forbidden",
-   "final": "https://verification.fda.gov.ph/files/DR-XY47575_PI_01.pdf"
+  "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/581120_2149037F1113_1_04": {
+   "code": 200,
+   "title": "シルニジピン錠5mg「NIG」／シルニジピン錠10mg「NIG」／シルニジピン錠20mg「NIG」",
+   "final": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/581120_2149037F1113_1_04"
   }
  },
  "flupenthixol-plus-melitracen": {
@@ -3768,5 +3768,62 @@
  },
  "guide:protein-fitness": {},
  "guide:pet-food": {},
- "guide:pet-grooming": {}
+ "guide:pet-grooming": {},
+ "guide:condom-lubricant": {
+  "https://www.nhs.uk/contraception/methods-of-contraception/condoms/": {
+   "code": 200,
+   "title": "Condoms - NHS",
+   "final": "https://www.nhs.uk/contraception/methods-of-contraception/condoms/"
+  }
+ },
+ "guide:sexual-enhancement-supplements": {
+  "https://www.fda.gov/drugs/medication-health-fraud/tainted-sexual-enhancement-products": {
+   "code": 200,
+   "title": "Sexual Enhancement and Energy Product Notifications | FDA",
+   "final": "https://www.fda.gov/drugs/medication-health-fraud-notifications/sexual-enhancement-and-energy-product-notifications"
+  },
+  "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/": {
+   "code": 200,
+   "title": "Erectile dysfunction (impotence) - NHS",
+   "final": "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/"
+  }
+ },
+ "guide:homeopathic-medicine": {
+  "https://www.nccih.nih.gov/health/homeopathy": {
+   "code": 200,
+   "title": "Homeopathy | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/homeopathy"
+  },
+  "https://www.nhs.uk/conditions/homeopathy/": {
+   "code": 200,
+   "title": "Herbal medicines and complementary therapies - NHS",
+   "final": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/"
+  }
+ },
+ "guide:honey": {
+  "https://www.nhs.uk/conditions/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/": {
+   "code": 200,
+   "title": "Foods to avoid giving babies and young children - NHS",
+   "final": "https://www.nhs.uk/baby/weaning-and-feeding/foods-to-avoid-giving-babies-and-young-children/"
+  }
+ },
+ "guide:herbal-powders-remedies": {
+  "https://www.nccih.nih.gov/health/using-dietary-supplements-wisely": {
+   "code": 200,
+   "title": "Using Dietary Supplements Wisely | NCCIH",
+   "final": "https://www.nccih.nih.gov/health/using-dietary-supplements-wisely"
+  },
+  "https://www.nhs.uk/conditions/herbal-medicines/": {
+   "code": 200,
+   "title": "Herbal medicines and complementary therapies - NHS",
+   "final": "https://www.nhs.uk/tests-and-treatments/herbal-medicines-and-complementary-therapies/"
+  }
+ },
+ "guide:veterinary-medicine": {
+  "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance": {
+   "code": 200,
+   "title": "Antimicrobial resistance",
+   "final": "https://www.who.int/news-room/fact-sheets/detail/antimicrobial-resistance"
+  }
+ }
 }
