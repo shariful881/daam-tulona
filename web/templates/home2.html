@@ -1,0 +1,131 @@
+{% extends "base.html" %}
+{% from "_ad.html" import slot with context %}
+{% from "_follow.html" import follow with context %}
+{# নতুন হোম: তিন বাজার (ইলেকট্রনিক্স, ওষুধ, বিউটি)। পুরনো হোম home.html অক্ষত — config/home.json দিয়ে বদলায়। #}
+{% macro img(src, alt="", size=56, icon="") %}<span class="nh-img" data-img>{% if icon %}<svg class="ci" aria-hidden="true"><use href="{{ base }}/static/cat-icons.svg#i-{{ icon }}"/></svg>{% endif %}{% if src %}<img src="{{ src }}" alt="{{ alt }}" width="{{ size }}" height="{{ size }}" loading="lazy" decoding="async" onerror="dtImgErr(this)">{% endif %}</span>{% endmacro %}
+{% macro pct(v) %}{{ v | bn }}%{% endmacro %}
+{% set mkname = {"e": "ইলেকট্রনিক্স", "m": "ওষুধ", "b": "বিউটি"} %}
+{% set H = h2 %}
+{% set e0 = H.drops.e[0] if H.drops.e else None %}
+{% set m0 = H.msum.ex[0] if H.msum and H.msum.ex else None %}
+{% set b0 = H.b_cmp[0] if H.b_cmp else None %}
+
+{% block content %}
+<div class="nh">
+
+  <section class="nh-hero" aria-labelledby="nh-h1">
+    <div class="nh-hero-txt">
+      <h1 id="nh-h1">একই জিনিস, আলাদা দোকানে আলাদা দাম। কোথায় কম, দেখে নিন।</h1>
+      <p class="nh-lede">মোবাইল-ল্যাপটপ থেকে ওষুধ আর স্কিনকেয়ার: {{ H.n_total | bn }}টি প্রোডাক্টের দাম {{ H.n_stores | bn }}টি যাচাই করা দোকান থেকে প্রতিদিন মিলিয়ে রাখি।</p>
+      <form class="nh-search" action="{{ base }}/search/" method="get" role="search">
+        <label class="sr" for="nh-q">প্রোডাক্ট, ওষুধ বা ব্র্যান্ড খুঁজুন</label>
+        <input id="nh-q" type="search" name="q" placeholder="যেমন: iPhone 17, Napa Extend, CeraVe" autocomplete="off" data-rot="iPhone 17 Pro Max|Napa Extend|1TB SSD|CeraVe Moisturizing Cream|Seclo 20|Redmi Note 15|সানস্ক্রিন|16GB RAM">
+        <button type="submit">খুঁজুন</button>
+      </form>
+      <div class="nh-quick" aria-label="লোকে যা খোঁজে">{% for q in H.quick %}<a href="{{ base }}/search/?q={{ q | urlencode }}">{{ q }}</a>{% endfor %}</div>
+    </div>
+
+    {% if e0 or m0 or b0 %}
+    <div class="nh-board" aria-label="আজকের দামের বোর্ড">
+      <div class="nh-board-head"><span>আজকের দামের বোর্ড</span><time>{{ today_bn }}</time></div>
+      {% if e0 %}<a class="nh-bline mk-e" href="{{ base }}/{{ e0.href }}"><span class="nh-bk">💻</span><span class="nh-bt"><b>{{ e0.name | truncate(46, True, "…") }}</b><small>{{ stores[e0.store].name }}-এ আজ কমেছে</small></span><span class="nh-bp"><s>{{ e0.old | taka }}</s><b>{{ e0.new | taka }}</b><i>▼ {{ pct(e0.pct) }}</i></span></a>{% endif %}
+      {% if m0 %}{% set a, b = m0 %}<a class="nh-bline mk-m" href="{{ base }}/osudh/{{ a.slug }}/#same"><span class="nh-bk">💊</span><span class="nh-bt"><b>{{ a.name | truncate(40, True, "…") }}</b><small>একই ওষুধ {{ b.name | truncate(30, True, "…") }}-তে কম</small></span><span class="nh-bp"><s>{{ a.unit_price | taka2 }}</s><b>{{ b.unit_price | taka2 }}</b><i>প্রতি পিস</i></span></a>{% endif %}
+      {% if b0 and b0.cmp %}<a class="nh-bline mk-b" href="{{ base }}/osudh/{{ b0.slug }}/"><span class="nh-bk">🧴</span><span class="nh-bt"><b>{{ b0.name | truncate(46, True, "…") }}</b><small>{{ b0.nst | bn }}টি দোকানে দাম আলাদা</small></span><span class="nh-bp"><b>{{ b0.price | taka2 }}</b><i>{{ pct(b0.cmp.pct) }} পর্যন্ত কম</i></span></a>{% endif %}
+      <p class="nh-board-foot">দোকানের দাম যেকোনো সময় বদলাতে পারে। কেনার আগে দোকানের পাতায় মিলিয়ে নিন।</p>
+    </div>
+    {% endif %}
+  </section>
+
+  <nav class="nh-markets" aria-label="তিনটি বাজার">
+    {% for mk in H.markets %}
+    <a class="nh-mk mk-{{ mk.k }}" href="{{ base }}/{{ mk.href }}">
+      <span class="nh-mk-ic" aria-hidden="true">{{ mk.icon }}</span>
+      <span class="nh-mk-body">
+        <b class="nh-mk-name">{{ mk.name }}</b>
+        <span class="nh-mk-line">{{ mk.line }}</span>
+        <span class="nh-mk-stat"><span><b>{{ mk.count | bn }}</b>টি প্রোডাক্ট</span>{% if mk.drops %}<span class="nh-mk-dn">আজ {{ mk.drops | bn }}টির দাম কমেছে</span>{% endif %}</span>
+        <span class="nh-mk-promise">{{ mk.promise }}</span>
+      </span>
+      <span class="nh-mk-go" aria-hidden="true">›</span>
+    </a>
+    {% endfor %}
+  </nav>
+
+  {% if H.drops.all %}
+  <section class="nh-sec" aria-labelledby="nh-dn-h">
+    <div class="nh-sec-head"><h2 id="nh-dn-h">আজ যেগুলোর দাম কমেছে</h2><p>গতকালের তুলনায়, একই দোকানে। বড় পতন আগে।</p></div>
+    <div class="nh-tabs" role="tablist" aria-label="বাজার বাছুন">
+      {% for k, lab in (("all", "সব"), ("e", "ইলেকট্রনিক্স"), ("m", "ওষুধ"), ("b", "বিউটি")) if H.drops[k] %}<button type="button" role="tab" aria-selected="{{ 'true' if k == 'all' else 'false' }}" data-t="{{ k }}">{{ lab }}<span>{{ H.drops[k] | length | bn }}</span></button>{% endfor %}
+    </div>
+    {% for k in ("all", "e", "m", "b") if H.drops[k] %}
+    <div class="nh-drops" data-p="{{ k }}"{% if k != "all" %} hidden{% endif %}>
+      {% for d in H.drops[k][:10] %}
+      <a class="nh-drop mk-{{ d.mk }}" href="{{ base }}/{{ d.href }}">
+        {{ img(d.img, "", 52, "pill" if d.med else "") }}
+        <span class="nh-drop-t"><b>{{ d.name }}</b><small>{% if k == "all" %}<em>{{ mkname[d.mk] }}</em>{% endif %}{{ (stores[d.store].name if d.store in stores else (med_stores[d.store].name if med_stores and d.store in med_stores else d.store)) }}-এ{% if d.n > 1 %}, মোট {{ d.n | bn }}টি দোকানে আছে{% endif %}</small></span>
+        <span class="nh-drop-p"><b>{{ (d.new | taka2) if d.med else (d.new | taka) }}</b><s>{{ (d.old | taka2) if d.med else (d.old | taka) }}</s><i>▼ {{ pct(d.pct) }}</i></span>
+      </a>
+      {% endfor %}
+    </div>
+    {% endfor %}
+  </section>
+  {% endif %}
+
+  <section class="nh-sec nh-mksec mk-e" aria-labelledby="nh-e-h">
+    <div class="nh-sec-head"><h2 id="nh-e-h"><span aria-hidden="true">💻</span> ইলেকট্রনিক্স</h2><p>সবচেয়ে বেশি খোঁজা প্রোডাক্টের আজকের সর্বনিম্ন দাম।</p><a class="nh-all" href="{{ base }}/electronics/">ইলেকট্রনিক্সের পুরো বাজার ›</a></div>
+    <div class="nh-scroll">
+      {% for i in H.trending %}<a class="nh-card" href="{{ base }}/p/{{ i.id }}/">{{ img(i.imgs[0][0] if i.imgs else "", "", 96, "") }}<span class="nh-card-n">{{ i.name }}</span><span class="nh-card-w">{{ i.cat_name }}</span><span class="nh-card-p"><b>{{ i.best.price | taka }}</b>{% if i.live_count > 1 %}<small>{{ i.live_count | bn }}টি দোকানে</small>{% endif %}</span></a>{% endfor %}
+    </div>
+    <div class="nh-chips">{% for n, h in H.e_chips %}<a href="{{ base }}/{{ h }}">{{ n }}</a>{% endfor %}</div>
+  </section>
+
+  {{ slot("home", None, "home") }}
+
+  {% if H.msum %}
+  <section class="nh-sec nh-mksec mk-m" aria-labelledby="nh-m-h">
+    <div class="nh-sec-head"><h2 id="nh-m-h"><span aria-hidden="true">💊</span> ওষুধ: একই ওষুধ, কম দামের ব্র্যান্ড</h2><p>একই জেনেরিক, একই শক্তি আর একই ধরনের ওষুধ অন্য কোম্পানির ব্র্যান্ডে কম দামে পাওয়া যায়।</p><a class="nh-all" href="{{ base }}/osudh/">সব ওষুধ ›</a></div>
+    {% if H.msum.ex %}
+    <div class="nh-pairs">
+      {% for a, b in H.msum.ex %}
+      <a class="nh-pair" href="{{ base }}/osudh/{{ a.slug }}/#same">
+        <span class="nh-pair-a"><small>পরিচিত ব্র্যান্ড</small><b>{{ a.name }}</b><span>{{ a.company }}</span><em>{{ a.unit_price | taka2 }}<i>/পিস</i></em></span>
+        <span class="nh-pair-eq" aria-hidden="true">=</span>
+        <span class="nh-pair-b"><small>একই ওষুধ, কম দাম</small><b>{{ b.name }}</b><span>{{ b.company }}</span><em>{{ b.unit_price | taka2 }}<i>/পিস</i></em></span>
+      </a>
+      {% endfor %}
+    </div>
+    {% endif %}
+    {% if H.m_cmp %}
+    <h3 class="nh-h3">দোকানভেদে দামের ফারাক</h3>
+    <div class="nh-rows">{% for x in H.m_cmp %}<a class="nh-row" href="{{ base }}/osudh/{{ x.slug }}/"><span class="nh-row-t"><b>{{ x.name }}</b><small>{{ x.company }}</small></span><span class="nh-row-p"><b>{{ x.price | taka2 }}</b><i>{{ x.nst | bn }} দোকানে, {{ pct(x.cmp.pct) }} কম</i></span></a>{% endfor %}</div>
+    {% endif %}
+    <div class="nh-chips">{% for n, s, c in H.msum.gens %}<a href="{{ base }}/osudh/generic/{{ s }}/">{{ n }}</a>{% endfor %}</div>
+    <p class="nh-warn" role="note">ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ শুরু, বন্ধ বা ব্র্যান্ড বদল করবেন না। আমরা শুধু দাম দেখাই, চিকিৎসা-পরামর্শ দিই না।</p>
+  </section>
+  {% endif %}
+
+  {% if H.b_cmp %}
+  <section class="nh-sec nh-mksec mk-b" aria-labelledby="nh-b-h">
+    <div class="nh-sec-head"><h2 id="nh-b-h"><span aria-hidden="true">🧴</span> বিউটি ও পার্সোনাল কেয়ার</h2><p>স্কিনকেয়ার, মেকআপ আর হেয়ার কেয়ারের দাম, কোন দোকানে কম।</p><a class="nh-all" href="{{ base }}/osudh/c/beauty/">সব বিউটি পণ্য ›</a></div>
+    <div class="nh-grid">
+      {% for x in H.b_cmp %}<a class="nh-card nh-card-b" href="{{ base }}/osudh/{{ x.slug }}/">{{ img(x.img, "", 120, "") }}<span class="nh-card-n">{{ x.name }}</span><span class="nh-card-p"><b>{{ x.price | taka2 }}</b>{% if x.cmp and x.cmp.pct %}<small class="g">{{ x.nst | bn }} দোকানে, {{ pct(x.cmp.pct) }} কম</small>{% elif x.nst > 1 %}<small>{{ x.nst | bn }}টি দোকানে</small>{% endif %}</span></a>{% endfor %}
+    </div>
+    <div class="nh-chips">{% for n, h in H.b_chips %}<a href="{{ base }}/{{ h }}">{{ n }}</a>{% endfor %}</div>
+  </section>
+  {% endif %}
+
+  <section class="nh-sec nh-how" aria-labelledby="nh-how-h">
+    <h2 id="nh-how-h">দামতুলনা যেভাবে কাজ করে</h2>
+    <ol>
+      <li><b>খুঁজুন</b><span>প্রোডাক্ট, ওষুধ বা ব্র্যান্ডের নাম লিখুন, অথবা বাজার থেকে বেছে নিন।</span></li>
+      <li><b>দোকানগুলোর দাম পাশাপাশি দেখুন</b><span>প্রতিদিন হালনাগাদ। কোনটা স্টকে আছে, কোথায় সবচেয়ে কম, এক পাতায়।</span></li>
+      <li><b>যেখানে কম, সেখান থেকে কিনুন</b><span>কেনা হয় দোকানের নিজের সাইটে। আমরা কোনো টাকা নিই না, দামও বাড়াই না।</span></li>
+    </ol>
+    <p class="nh-trust">শুধু যাচাই করা, প্রতিষ্ঠিত দোকান। দাম দেখানোর জন্য কোনো দোকান টাকা দেয় না। <a href="{{ base }}/store/">দোকানের তালিকা দেখুন</a></p>
+  </section>
+
+  <div class="nh-follow">{{ follow("home", "📉 দাম কমলেই জানুন", "প্রতিদিনের বাজার আপডেট ফেসবুকে পেতে দামতুলনার পেজ ফলো করুন।") }}</div>
+</div>
+{% endblock %}
+
+{% block after %}<script src="{{ base }}/static/home2.js?v={{ build_id }}" defer></script>{% endblock %}

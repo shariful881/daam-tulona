@@ -1409,7 +1409,7 @@ def main():
     if DIST.exists():
         shutil.rmtree(DIST)
     (DIST / "static").mkdir(parents=True)
-    for f in ("style.css", "home.js", "compare.js", "go.js", "admin.css", "admin.js", "gallery.js", "cat-icons.svg", "share.jpg", "filters.js", "search.js", "livesearch.js", "alert.js", "pcbuilder.js", "ig.css", "share.js", "embed.js", "ui.svg"):
+    for f in ("style.css", "home.js", "compare.js", "go.js", "admin.css", "admin.js", "gallery.js", "cat-icons.svg", "share.jpg", "filters.js", "search.js", "livesearch.js", "alert.js", "pcbuilder.js", "ig.css", "share.js", "embed.js", "ui.svg", "home2.js", "tk.js"):
         shutil.copy(ROOT / "web/static" / f, DIST / "static" / f)
     for d in ("logos", "sponsors", "brands", "icons", "fonts"):
         if (ROOT / "web/static" / d).exists():
@@ -1447,6 +1447,8 @@ def main():
 
     # SEO: শেয়ার-ছবি (ফেসবুকে লিংকের সাথে ছবি) আর ব্রেডক্রাম্ব স্কিমা
     common["og_default"] = f"{SITE_URL or BASE}/static/share.jpg"
+    from web import home2 as _H2c
+    common["tk_pages"] = _H2c.load_conf(ROOT)["ticker_pages"]  # ক্যাটাগরি অনুযায়ী চলমান দামের লাইন (static/tk.js)
     _si = ROOT / "config/store_info.json"
     common["store_info"] = json.loads(_si.read_text()).get("stores", {}) if _si.exists() else {}
     # ভিজিটর ট্র্যাকিং আর গুগল/বিং ওয়েবমাস্টার যাচাই (অ্যাডমিন → সেটিং থেকে বসানো)
@@ -2013,7 +2015,7 @@ def main():
     budget_popular = [(c_, a_, f"{c_}-under-{a_}", leaves[c_]) for c_, a_ in _pop if (a_, f"{c_}-under-{a_}") in budget_links.get(c_, [])][:8]
     from web import med as _medh
     _medh_sum = _medh.home_summary(ROOT)
-    write("", "home.html", med_home=_medh_sum, bz_daily=BZ["daily"], save_stat=save_stat, budget_popular=budget_popular, pc_builds=pc_builds, groups=group_cards, **home_ctx, size_pages=size_pages, top_brands=brand_pages[:12], brand_total=len(brand_pages), deals=deals, drops=drops_top, total=len(listed_items), budget_hub=budget_hub,
+    _old_home = dict(med_home=_medh_sum, bz_daily=BZ["daily"], save_stat=save_stat, budget_popular=budget_popular, pc_builds=pc_builds, groups=group_cards, **home_ctx, size_pages=size_pages, top_brands=brand_pages[:12], brand_total=len(brand_pages), deals=deals, drops=drops_top, total=len(listed_items), budget_hub=budget_hub,
           popular=[] if drops_top else sorted([i for i in vals if i["best"] and i["live_count"] > 2 and not i["sus"]],
                                              key=lambda i: (-i["live_count"], -i["best"]["price"]))[:10],
           multi=sum(1 for i in vals if i["live_count"] > 1),
@@ -2030,6 +2032,27 @@ def main():
           title="দামতুলনা | কম্পিউটার, মোবাইল ও ইলেকট্রনিক্সের দাম তুলনা বাংলাদেশে",
           description=f"{len(listed_items)}টি প্রোডাক্টের আজকের দাম {len(enabled)}টি স্টোরে মিলিয়ে দেখুন: " + ", ".join(stores[s]["name"] for s in enabled) + "।",
           canonical=f"{SITE_URL}/" if SITE_URL else None)
+    # নতুন হোম (তিন বাজার) — config/home.json-এর "version"; পুরনো হোম কখনো মোছা হয় না
+    from web import home2 as H2
+    _hcfg = H2.load_conf(ROOT)
+    _h2ctx = dict(items=items, listed=listed_items, M=M, leaves=leaves, group_of=group_of, PRIORITY=PRIORITY, enabled=enabled,
+                  med_ix=_medh.index(ROOT), today=today, root=ROOT, med_stores=getattr(_medh, "STORES", {}))
+    _h2 = H2.build(_h2ctx)
+    _tk_n = H2.write_ticker(DIST, _h2ctx, _h2)
+    _new_kw = dict(h2=_h2, ticker=None, M=M, store_count=len(enabled), lds=_old_home["lds"], tk_key="all", tk_force=True,
+                   today_bn=bn_date(today), med_stores=_medh.STORES,
+                   title="দামতুলনা | ইলেকট্রনিক্স, ওষুধ ও প্রসাধনীর দাম তুলনা বাংলাদেশে",
+                   description=f"ইলেকট্রনিক্স, ওষুধ আর বিউটি পণ্যের আজকের দাম বিভিন্ন দোকানে মিলিয়ে দেখুন। {bn_num(_h2['n_total'])}টি প্রোডাক্ট, প্রতিদিন হালনাগাদ।")
+    _hub_kw = dict(_old_home, hub=True, title="ইলেকট্রনিক্সের দাম বাংলাদেশে আজ | মোবাইল, ল্যাপটপ, পিসি পার্টস | দামতুলনা",
+                   canonical=f"{SITE_URL}/electronics/" if SITE_URL else None)
+    if _hcfg["version"] == "new":
+        write("", "home2.html", **_new_kw, canonical=f"{SITE_URL}/" if SITE_URL else None)
+        write("electronics", "home.html", **_hub_kw)
+    else:
+        write("", "home.html", **_old_home)
+        write("new-home", "home2.html", **_new_kw, noindex=True, canonical=f"{SITE_URL}/" if SITE_URL else None)
+        write("electronics", "home.html", **dict(_hub_kw, noindex=True))
+    print(f"হোম: {_hcfg['version']} | চলমান লাইনের ফাইল: {_tk_n}টি")
     write("compare", "compare.html", title="তুলনা করুন | দামতুলনা", description="প্রোডাক্ট পাশাপাশি তুলনা", noindex=True,
           section_bn=SECTION_BN)
     write("search", "search.html", title="খুঁজুন | দামতুলনা", description="প্রোডাক্ট খুঁজুন", noindex=True)
