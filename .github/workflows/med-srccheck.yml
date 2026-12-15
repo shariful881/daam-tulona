@@ -1,0 +1,24 @@
+name: med-srccheck
+# ওষুধের বিবরণের সূত্র-লিংক যাচাই (হাতে চালানো)। রিপোর্ট data/med/src_check.json-এ।
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m tools.med_src_check
+      - name: সেভ
+        run: |
+          git config user.name "daam-tulona-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add data/med/src_check.json
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m "ওষুধের সূত্র-লিংক যাচাই"
+          for i in 1 2 3; do git pull --rebase -q && git push && break; sleep 10; done
