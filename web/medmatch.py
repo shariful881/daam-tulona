@@ -107,15 +107,15 @@ def load_store(root, store):
         return [json.loads(l) for l in fh if l.strip()]
 
 
-def match(root, arogga_rows):
-    """Arogga-র প্রতিটা রেকর্ডের id → {দোকান: অন্য দোকানের রেকর্ড}।"""
-    A = [norm(r, "arogga") for r in arogga_rows if r.get("name")]
+def match(root, arogga_rows, base="arogga", others=OTHER):
+    """মূল দোকানের (সাধারণত Arogga) প্রতিটা রেকর্ডের id → {দোকান: অন্য দোকানের রেকর্ড}।"""
+    A = [norm(r, base) for r in arogga_rows if r.get("name")]
     byk = defaultdict(list)
     for a in A:
         if a["key"][1]:
             byk[a["key"]].append(a)
     out = defaultdict(dict)
-    for store in OTHER:
+    for store in others:
         pairs = defaultdict(list)  # arogga id → [(score, other)]
         for r in load_store(root, store):
             o = norm(r, store)

@@ -17,6 +17,11 @@
   <div class="cats">{% for c in subs %}<a class="cat" href="{{ base }}/{{ c.href }}"><span class="cic">{{ c.icon }}</span><b>{{ c.bn }}</b>{% if c.en %}<small class="cen">{{ c.en }}</small>{% endif %}<span>{{ c.count|bn }}টি প্রোডাক্ট</span>{% if c.min %}<span>শুরু {{ c.min | taka2 }} থেকে</span>{% endif %}{% if c.multi %}<small>{{ c.multi|bn }}টির দাম একাধিক দোকানে</small>{% endif %}</a>{% endfor %}</div>
   {% endif %}
 
+  {% if sc %}
+  <section class="card mscl"><h2>{{ sc_name }} — এই ভাগ সম্পর্কে</h2><p>{{ sc.about }}</p>
+    <h3>কেনার আগে জেনে নিন</h3><ul>{% for t in sc.tips %}<li>{{ t }}</li>{% endfor %}</ul></section>
+  {% endif %}
+
   {% if deals %}
   <section class="card">
     <h2>দোকানভেদে দামের পার্থক্য বেশি <span class="sub">· একই ওষুধ, ভিন্ন দোকান</span></h2>
@@ -52,14 +57,14 @@
   {% if gd %}
   <section class="card gdesc" id="about">
     <h2>{{ gdname }} সম্পর্কে</h2>
-    {% if gd.status != "approved" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায় (শুধু ডেমোতে দেখা যায়)</p>{% endif %}
+    {% if gd.status == "draft" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায় (শুধু ডেমোতে দেখা যায়)</p>{% endif %}
     <h3>কী কাজে ব্যবহার হয়</h3><p>{{ gd.uses }}</p>
     <h3>কীভাবে কাজ করে</h3><p>{{ gd.how }}</p>
     <h3>সাধারণ পার্শ্বপ্রতিক্রিয়া</h3><p>{{ gd.side }}</p>
     <h3>সতর্কতা — যা আগে ডাক্তারকে জানাবেন</h3><p>{{ gd.caution }}</p>
     {% if gd.storage %}<h3>সংরক্ষণ</h3><p>{{ gd.storage }}</p>{% endif %}
     <p class="gwarn">⚕️ এখানে ডোজ বা চিকিৎসা-পরামর্শ দেওয়া হয়নি। কোন ওষুধ, কতটা, কতদিন — ডাক্তার ঠিক করবেন। ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ খাবেন না।</p>
-    <p class="gmeta">লিখেছে: দামতুলনা টিম{% if gd.reviewed_by %} · যাচাই করেছেন: {{ gd.reviewed_by }}{% endif %}{% if gd.reviewed_on %} · হালনাগাদ: {{ gd.reviewed_on | bn_date }}{% endif %}<br>সূত্র: {% for u in gd.sources %}<a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ "MedlinePlus (NIH)" if "medlineplus" in u else u.split('/')[2] | replace('www.', '') }}{% if gd.sources | length > 1 %} {{ loop.index | bn }}{% endif %}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+    <p class="gmeta">লিখেছে: দামতুলনা টিম, আন্তর্জাতিক নির্ভরযোগ্য সূত্র থেকে নিজের ভাষায়{% if gd.reviewed_by %} · যাচাই করেছেন: {{ gd.reviewed_by }}{% else %} · ফার্মাসিস্টের যাচাই চলছে{% endif %}{% if gd.reviewed_on %} · হালনাগাদ: {{ gd.reviewed_on | bn_date }}{% endif %}<br>সূত্র: {% for u in gd.sources %}<a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ "MedlinePlus (NIH)" if "medlineplus" in u else u.split('/')[2] | replace('www.', '') }}{% if gd.sources | length > 1 %} {{ loop.index | bn }}{% endif %}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
   </section>
   {% endif %}
   {% for label, lst in groups %}

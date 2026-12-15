@@ -29,14 +29,45 @@
     {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}
   </section>
 
-  {% if intro %}<section class="card"><h2>{{ m.name }} — পরিচিতি</h2><p class="pintro" style="margin:0">{{ intro }}</p></section>{% endif %}
-  {% if gd %}<section class="card gdesc"><h2>{{ m.generic }} কী কাজে ব্যবহার হয়</h2>{% if gd.status != "approved" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায়</p>{% endif %}<p>{{ gd.uses }}</p><p>{{ gd.how }}</p>
-    <p style="margin:6px 0 0"><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/#about">পার্শ্বপ্রতিক্রিয়া, সতর্কতা ও সংরক্ষণ — বিস্তারিত পড়ুন ›</a></p></section>{% endif %}
+  <section class="card mdesc" id="desc">
+    <h2>{{ m.name }} — বিবরণ</h2>
+    {% if intro %}<p class="pintro">{{ intro }}</p>{% endif %}
+    <dl class="mfacts">
+      {% if m.generic %}<div><dt>জেনেরিক</dt><dd>{% if m.gslug %}<a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ m.generic }}</a>{% else %}{{ m.generic }}{% endif %}</dd></div>{% endif %}
+      {% if m.strength %}<div><dt>শক্তি</dt><dd>{{ m.strength }}</dd></div>{% endif %}
+      {% if form_bn %}<div><dt>ধরন</dt><dd>{{ form_bn }}</dd></div>{% endif %}
+      {% if m.pack %}<div><dt>প্যাক</dt><dd>{{ m.pack }}</dd></div>{% endif %}
+      {% if m.company %}<div><dt>কোম্পানি</dt><dd>{% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}</a>{% else %}{{ m.company }}{% endif %}</dd></div>{% endif %}
+      {% if m.cat == "Medicine" %}<div><dt>প্রেসক্রিপশন</dt><dd>{{ "লাগে" if m.rx else "দোকানের তালিকায় লাগে না" }}</dd></div>{% endif %}
+      {% if m.mrp %}<div><dt>MRP</dt><dd>{{ m.mrp | taka2 }}</dd></div>{% endif %}
+      {% if m.in and m.per and m.per > 1 %}<div><dt>প্রতি পিস (সর্বনিম্ন)</dt><dd>{{ m.unit_price | taka2 }}</dd></div>{% endif %}
+      <div><dt>ভাগ</dt><dd>{{ sub_bn or cat_bn }}</dd></div>
+    </dl>
+    {% if gd %}
+    <div class="mgd">
+      <h3>{{ m.generic }} কী কাজে ব্যবহার হয়</h3>{% if gd.status == "draft" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায়</p>{% endif %}
+      <p>{{ gd.uses }}</p>
+      <h3>কীভাবে কাজ করে</h3>
+      <p>{{ gd.how }}</p>
+      <p class="mgo"><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/#about">পার্শ্বপ্রতিক্রিয়া, সতর্কতা ও সংরক্ষণ — বিস্তারিত পড়ুন ›</a></p>
+      <p class="gmeta">সূত্র: {% for u in gd.sources %}<a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ "MedlinePlus (NIH)" if "medlineplus" in u else ("NHS" if "nhs.uk" in u else u.split('/')[2]) }}{% if gd.sources | length > 1 %} {{ loop.index | bn }}{% endif %}</a>{% if not loop.last %}, {% endif %}{% endfor %}</p>
+    </div>
+    {% endif %}
+    {% if sc %}
+    <div class="msc">
+      <h3>{{ sub_bn or cat_bn }}: কেনার আগে জেনে নিন</h3>
+      {% if not gd %}<p>{{ sc.about }}</p>{% endif %}
+      <ul>{% for t in sc.tips %}<li>{{ t }}</li>{% endfor %}</ul>
+    </div>
+    {% endif %}
+    {% if m.cat == "Medicine" %}<p class="mwarn">⚕️ ডোজ বা চিকিৎসা-পরামর্শ এখানে দেওয়া হয়নি। ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ খাবেন না বা ব্র্যান্ড বদলাবেন না।</p>{% endif %}
+  </section>
+
   {% set tabs = [] %}
   {% if m.offers and m.offers | length > 1 %}{% set _ = tabs.append(("stores", "দোকানের দাম")) %}{% endif %}
   {% if same %}{% set _ = tabs.append(("alt", "বিকল্প ব্র্যান্ড · " ~ (same_n | bn))) %}{% endif %}
-  {% set _ = tabs.append(("info", "তথ্য")) %}
   {% if faq %}{% set _ = tabs.append(("faq", "প্রশ্নোত্তর")) %}{% endif %}
+  {% if tabs %}
   <section class="card mtabs" id="tabs">
     {% for k, lab in tabs %}<input type="radio" name="mt" id="mt-{{ k }}"{% if loop.first %} checked{% endif %}><label for="mt-{{ k }}">{{ lab }}</label>{% endfor %}
     {% if m.offers and m.offers | length > 1 %}
@@ -66,18 +97,6 @@
       <p class="mwarn">⚕️ ব্র্যান্ড বদলানোর আগে অবশ্যই ডাক্তার বা ফার্মাসিস্টের সাথে কথা বলুন।</p>
     </div>
     {% endif %}
-    <div class="mtp" id="info">
-      <h2>এক নজরে</h2>
-    <dl>
-      {% if m.generic %}<div><dt>জেনেরিক</dt><dd>{% if m.gslug %}<a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ m.generic }}</a>{% else %}{{ m.generic }}{% endif %}</dd></div>{% endif %}
-      {% if m.strength %}<div><dt>শক্তি</dt><dd>{{ m.strength }}</dd></div>{% endif %}
-      {% if m.form %}<div><dt>ধরন</dt><dd>{{ m.form }}</dd></div>{% endif %}
-      {% if m.company %}<div><dt>কোম্পানি</dt><dd>{% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}</a>{% else %}{{ m.company }}{% endif %}</dd></div>{% endif %}
-      {% if m.pack %}<div><dt>প্যাক</dt><dd>{{ m.pack }}</dd></div>{% endif %}
-      {% if m.mrp %}<div><dt>MRP</dt><dd>{{ m.mrp | taka2 }}</dd></div>{% endif %}
-      <div><dt>ক্যাটাগরি</dt><dd>{{ m.path | join(" › ") }}</dd></div>
-    </dl>
-    </div>
     {% if faq %}
     <div class="mtp" id="faq">
       <h2>সাধারণ প্রশ্ন</h2>
@@ -85,6 +104,7 @@
     </div>
     {% endif %}
   </section>
+  {% endif %}
   <script>(function(){function t(){var h=location.hash.slice(1);if(h==="same")h="alt";var r=document.getElementById("mt-"+h);if(r){r.checked=true;var p=document.getElementById(h);if(p)p.scrollIntoView();}}t();addEventListener("hashchange",t);})();</script>
 
   {% if m.gslug or m.co_slug or rel_g %}

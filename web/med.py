@@ -161,13 +161,60 @@ def prep(rows, today=""):
     return items
 
 
+def _store_only(root, items, today):
+    """শুধু MedEasy বা ePharma-য় আছে, Arogga-য় একেবারেই নেই — এমন ওষুধের পাতা।
+    শুধু ওষুধ (জেনেরিক জানা, আমাদের তালিকায় সেই জেনেরিক আছে), স্টকে আছে; Arogga-য় একই কোম্পানি+ব্র্যান্ড+ধরন
+    থাকলে (মেলেনি এমন হলেও) নতুন পাতা নয় — একই প্রোডাক্টের দুই পাতা যাতে না হয়।"""
+    from web import medmatch as MM
+    matched = {(o["store"], o["id"]) for it in items for o in it.get("offers", [])}
+    akeys = {MM.norm(it["_r"], "arogga")["key"] for it in items}
+    slugs = {it["slug"] for it in items}
+    gcat = defaultdict(Counter)
+    gname_of = {}
+    for it in items:
+        if it["generic"] and it["cat"] == "Medicine":
+            g = it["generic"].lower()
+            gcat[g][(it["cat"], it["sub"], tuple(it["path"]))] += 1
+            gname_of[g] = it["generic"]
+    groups = {}
+    for s in MM.OTHER:
+        out = []
+        for r in MM.load_store(root, s):
+            g = (r.get("generic") or "").strip().lower()
+            price = r.get("price") if (r.get("price") or 0) > 0 else None
+            fresh = _days(today, r.get("last_seen") or "") <= STALE_DAYS if today else True
+            if (s, str(r["id"])) in matched or not r.get("in_stock") or not price or not fresh or g not in gcat:
+                continue
+            nm = MM.norm(r, s)
+            if not nm["key"][1] or nm["key"] in akeys:
+                continue
+            name = " ".join((r.get("name") or "").replace("|", " ").split())
+            slug = slugify(name)
+            if not name or slug in slugs:
+                continue
+            slugs.add(slug)
+            akeys.add(nm["key"])  # MedEasy-র পরে ePharma-র একই প্রোডাক্ট আবার নতুন পাতা নয়
+            cat, sub, path = gcat[g].most_common(1)[0][0]
+            mrp = r.get("mrp") if (r.get("mrp") or 0) > 0 else None
+            form = (r.get("form") or "").strip()
+            out.append({"slug": slug, "name": name, "company": (r.get("company") or "").strip(), "generic": gname_of[g],
+                        "strength": (r.get("strength") or "").strip(), "form": form[:1].upper() + form[1:] if form else "",
+                        "pack": (r.get("pack") or "").replace("Not Available", "").strip(), "mrp": mrp, "price": price,
+                        "disc": round((mrp - price) / mrp * 100) if mrp and mrp > price else 0, "rx": bool(r.get("rx")),
+                        "img": r.get("image") or "", "in": True, "url": r["url"], "store": s, "cat": cat, "sub": sub,
+                        "path": list(path), "per": None, "unit_price": price, "last_in": r.get("last_in") or today,
+                        "aid": str(r["id"]), "_r": r, "src_store": s, "src_url": r["url"], "recent_out": False, "stub": False})
+        groups[s] = out
+    return groups
+
+
 HIST_MIN_DAYS = 14  # এর কম দিনের দামের রেকর্ড থাকলে চার্ট দেখানো হয় না
 
 
-def _compare(root, items, today):
+def _compare(root, items, today, base="arogga", others=None):
     """তিন দোকান মেলানো: প্রতিটা প্রোডাক্টে দোকানভেদে দাম (offers), সবচেয়ে কম দামের দোকান, দামের ধারা।"""
     from web import medmatch as MM
-    m = MM.match(root, [it["_r"] for it in items])
+    m = MM.match(root, [it["_r"] for it in items], base, MM.OTHER if others is None else others)
     hist = {s: MM.history(root, s) for s in ("arogga",) + MM.OTHER}
     for it in items:
         recs = [(it["src_store"], it["_r"])] + list(m.get(it["aid"], {}).items())
@@ -240,7 +287,14 @@ def index(root):
     items = prep(rows, meta.get("date") or "") if rows else []
     flags = json.loads((root / "config/med.json").read_text()) if (root / "config/med.json").exists() else {}
     if flags.get("compare") and items:
-        _compare(root, items, meta.get("date") or "")
+        today = meta.get("date") or ""
+        _compare(root, items, today)
+        if flags.get("store_only", True):
+            extra = _store_only(root, items, today)
+            _compare(root, extra.get("medeasy", []), today, "medeasy", ("epharma",))
+            _compare(root, extra.get("epharma", []), today, "epharma", ())
+            for l in extra.values():
+                items.extend(l)
     for it in items:
         it["page"] = it["in"] or bool(it["recent_out"])
         it["cslug"], it["sslug"] = slugify(it["cat"]), slugify(it["sub"]) if it["sub"] else ""
@@ -478,7 +532,9 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     _gd_f = root / "config/med_generics.json"
     _gd_all = json.loads(_gd_f.read_text()).get("generics", {}) if _gd_f.exists() else {}
     _drafts = os.environ.get("MED_SHOW_DRAFTS") == "1"  # শুধু ডেমো বিল্ডে খসড়া দেখানোর জন্য
-    gdesc = {g: d for g, d in _gd_all.items() if d.get("status") == "approved" or _drafts}
+    _sc_f = root / "config/med_subcats.json"
+    subinfo = json.loads(_sc_f.read_text()).get("subcats", {}) if _sc_f.exists() else {}
+    gdesc = {g: d for g, d in _gd_all.items() if d.get("status") in ("approved", "published") or _drafts}
     home = (f"{PATH}", "ওষুধ ও স্বাস্থ্যপণ্য")
 
     def ldjson(o):
@@ -522,8 +578,8 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             more_co = pool[:6]
         rel_g = related_gens(it["gslug"], 6) if it["gslug"] else []
         crumbs = [("হোম", ""), (home[1], f"{PATH}/"), (CAT_BN.get(it["cat"], it["cat"]), f"{PATH}/c/{it['cslug']}/")]
-        if it["sub"]:
-            crumbs.append((it["sub"], f"{PATH}/c/{it['cslug']}/{it['sslug']}/"))
+        if it["sub"] and (it["cslug"], it["sslug"]) in live_subs:
+            crumbs.append((SUB_BN.get(it["sub"], it["sub"]), f"{PATH}/c/{it['cslug']}/{it['sslug']}/"))
         save = round(it["mrp"] - it["price"], 2) if it["mrp"] and it["price"] and it["mrp"] > it["price"] else 0
         desc = f"{it['name']}"
         if it["company"]:
@@ -563,7 +619,8 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
-              more_co=more_co, rel_g=rel_g, intro=intro, gd=gdesc.get(it["gslug"]) if it["cat"] == "Medicine" else None, sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
+              more_co=more_co, rel_g=rel_g, intro=intro, gd=gdesc.get(it["gslug"]) if it["cat"] == "Medicine" else None,
+              sc=subinfo.get(it["sub"]), form_bn=FORM_BN.get((it["form"] or "").lower(), it["form"]), sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
               title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
@@ -683,6 +740,7 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
                       lead=f"{bnn(len(l))}টি প্রোডাক্ট এখন স্টকে আছে, {len(STORES)}টি দোকানের দাম মিলিয়ে।".translate(str.maketrans("0123456789", "০১২৩৪৫৬৭৮৯"))
                            + (f" পাতা {bnn(pg)}/{bnn(pages)}।" if pages > 1 else ""),
                       answer=summary(sbn, l) if pg == 1 else "", deals=deals_of(l, 6) if pg == 1 else [],
+                      sc=subinfo.get(sname) if pg == 1 else None, sc_name=sbn,
                       ptab=ptab if pg == 1 else [], ptab_title=f"{poss(sbn)} দামের তালিকা",
                       crumbs_l=[("হোম", ""), (home[1], f"{PATH}/"), (cbn, f"{PATH}/c/{cs}/")],
                       title=f"{sbn} দাম বাংলাদেশে | {sname} Price in BD" + (f" (পাতা {pg})" if pg > 1 else ""),
