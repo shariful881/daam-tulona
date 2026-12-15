@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block content %}
+  <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a>{% if not loop.last %} › {% endif %}{% endfor %}</nav>
+  <section class="card">
+    <h1>{{ heading }}</h1>
+    {% if lead %}<p class="tldr">{{ lead }}</p>{% endif %}
+    {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}
+  </section>
+
+  {% if kind == "hub" %}
+  <section class="card"><h2>ক্যাটাগরি</h2><div class="rows plist">
+    {% for n, s, c in cats %}<a class="row" href="{{ base }}/{{ med_path }}/c/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
+  </div></section>
+  <section class="card"><h2>বেশি ব্র্যান্ডের জেনেরিক</h2><div class="rows plist">
+    {% for n, s, c, k in top_gen %}<a class="row" href="{{ base }}/{{ med_path }}/generic/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div><div class="w">{{ k | bn }}টি কোম্পানি</div></div><div><div class="p">{{ c | bn }}টি ব্র্যান্ড</div></div></a>{% endfor %}
+  </div><p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/">সব জেনেরিক দেখুন ›</a></p></section>
+  {% endif %}
+
+  {% if kind == "cat" %}
+  <section class="card"><div class="rows plist">
+    {% for n, s, c in subs %}<a class="row" href="{{ base }}/{{ med_path }}/c/{{ cslug }}/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
+  </div></section>
+  {% endif %}
+
+  {% if kind == "generics" %}
+  {% for L, lst in letters %}
+  <section class="card"><h2>{{ L }}</h2><div class="rows plist">
+    {% for n, s, c, k in lst %}<a class="row" href="{{ base }}/{{ med_path }}/generic/{{ s }}/"><div style="min-width:0"><div class="n">{{ n }}</div></div><div><div class="p">{{ c | bn }}টি</div></div></a>{% endfor %}
+  </div></section>
+  {% endfor %}
+  {% endif %}
+
+  {% if kind == "generic" %}
+  {% for label, lst in groups %}
+  <section class="card"><h2>{{ label }}</h2><div class="rows plist">{% for x in lst %}{% include "_med_row.html" %}{% endfor %}</div></section>
+  {% endfor %}
+  <section class="card"><p class="muted" style="margin:0;font-size:.85rem">⚕️ একই জেনেরিক ও শক্তির ওষুধে মূল উপাদান এক, তবে কোন ব্র্যান্ড আপনার জন্য ঠিক তা ডাক্তার ঠিক করবেন। এখানে শুধু দাম দেওয়া হয়েছে, চিকিৎসা-পরামর্শ নয়।</p></section>
+  {% endif %}
+
+  {% if plist %}
+  <section class="card"><div class="rows plist">{% for x in plist %}{% include "_med_row.html" %}{% endfor %}</div>
+  {% if pages and pages > 1 %}
+  <nav class="pager" aria-label="পাতা">{% for n in range(1, pages + 1) %}{% if n == page %}<span>{{ n|bn }}</span>{% elif n <= 3 or n > pages - 2 or (n - page)|abs <= 1 %}<a href="{{ base }}/{{ pager_base }}{% if n > 1 %}{{ n }}/{% endif %}">{{ n|bn }}</a>{% elif n == 4 or n == pages - 2 %}<span style="background:none;border:0;color:var(--muted)">…</span>{% endif %}{% endfor %}</nav>
+  {% endif %}
+  </section>
+  {% endif %}
+{% endblock %}

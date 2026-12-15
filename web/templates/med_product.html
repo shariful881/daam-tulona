@@ -1,0 +1,50 @@
+{% extends "base.html" %}
+{% block content %}
+  <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a>{% if not loop.last %} › {% endif %}{% endfor %}</nav>
+  <section class="card phead">
+    <div class="head">
+      <div class="thumbcol">
+        <div class="thumb{% if m.img %} has-img{% endif %}" data-img>{% if m.img %}<img src="{{ m.img }}" alt="{{ m.name }}" width="96" height="96" decoding="async" onerror="dtImgErr(this)">{% endif %}</div>
+        {% if m.img %}<a class="credit" href="{{ m.url }}" target="_blank" rel="nofollow noopener">ছবি: {{ med_stores[m.store].name }}</a>{% endif %}
+      </div>
+      <div style="min-width:0">
+        <div class="brand">{{ m.company }}</div>
+        <h1>{{ m.name }}</h1>
+        <div class="tags">{% if m.form %}<span class="tag">{{ m.form }}</span>{% endif %}{% if m.strength %}<span class="tag">{{ m.strength }}</span>{% endif %}{% if m.pack %}<span class="tag">{{ m.pack }}</span>{% endif %}{% if m.rx %}<span class="tag warr">প্রেসক্রিপশন লাগে</span>{% endif %}</div>
+      </div>
+    </div>
+    <div class="low">
+      <div><div class="l">আজকের দাম</div><div class="price">{{ m.price | taka2 }}</div></div>
+      <div class="s">{% if m.mrp and m.mrp > m.price %}MRP <s>{{ m.mrp | taka2 }}</s><br>{{ save | taka2 }} কম{% if m.disc %} ({{ m.disc | int | bn }}% ছাড়){% endif %}{% else %}{{ med_stores[m.store].name }}-এ{% endif %}</div>
+      <a class="btn dkbuy" href="{{ go_url(m.store, m.url) }}" target="_blank" rel="sponsored nofollow noopener" data-go="{{ med_stores[m.store].name }}">{{ med_stores[m.store].name }}-এ কিনুন ›</a>
+    </div>
+    {% if m.per and m.per > 1 %}<p class="muted" style="margin:8px 0 0">প্রতি পিস {{ m.unit_price | taka2 }} ({{ m.per | bn }}টির প্যাক)</p>{% endif %}
+    {% if cheaper %}<div class="savebox" role="note"><div class="sv-amt"><small>একই জেনেরিক ও শক্তির কম দামের ব্র্যান্ড</small><b>{{ cheaper[0].unit_price | taka2 }}{% if m.per %}/পিস{% endif %}</b></div>
+      <p>{{ cheaper[0].name }} ({{ cheaper[0].company }}) — {{ cheaper | length | bn }}টি ব্র্যান্ড এর চেয়ে কম দামে আছে। <a href="#same">নিচে দেখুন ↓</a> ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।</p></div>{% endif %}
+    {% if med_date %}<div class="upd">দামের তারিখ: {{ med_date }}</div>{% endif %}
+  </section>
+
+  <section class="card">
+    <h2>এক নজরে</h2>
+    <dl>
+      {% if m.generic %}<div><dt>জেনেরিক</dt><dd>{% if m.gslug %}<a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ m.generic }}</a>{% else %}{{ m.generic }}{% endif %}</dd></div>{% endif %}
+      {% if m.strength %}<div><dt>শক্তি</dt><dd>{{ m.strength }}</dd></div>{% endif %}
+      {% if m.form %}<div><dt>ধরন</dt><dd>{{ m.form }}</dd></div>{% endif %}
+      {% if m.company %}<div><dt>কোম্পানি</dt><dd>{{ m.company }}</dd></div>{% endif %}
+      {% if m.pack %}<div><dt>প্যাক</dt><dd>{{ m.pack }}</dd></div>{% endif %}
+      {% if m.mrp %}<div><dt>MRP</dt><dd>{{ m.mrp | taka2 }}</dd></div>{% endif %}
+      <div><dt>ক্যাটাগরি</dt><dd>{{ m.path | join(" › ") }}</dd></div>
+    </dl>
+  </section>
+
+  {% if same %}
+  <section class="card" id="same">
+    <h2>একই জেনেরিক ও শক্তির অন্য ব্র্যান্ড</h2>
+    <p class="muted" style="margin:0 0 8px;font-size:.9rem">{{ m.generic }} {{ m.strength }} {{ m.form }} — {{ same_n | bn }}টি ব্র্যান্ড, {{ "প্রতি পিসের" if m.per else "প্যাকের" }} দাম কম থেকে বেশি।{% if gname %} <a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">{{ gname }}-এর সব শক্তি ›</a>{% endif %}</p>
+    <div class="rows plist">{% for x in same %}{% include "_med_row.html" %}{% endfor %}</div>
+    {% if same_n > same | length and gname %}<p style="margin:10px 0 0"><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">আরও {{ (same_n - same | length) | bn }}টি ব্র্যান্ড দেখুন ›</a></p>{% endif %}
+  </section>
+  {% endif %}
+
+  <section class="card"><p class="muted" style="margin:0;font-size:.85rem">⚕️ এখানে শুধু দাম আর সাধারণ তথ্য দেওয়া হয়েছে, চিকিৎসা-পরামর্শ নয়। কোন ওষুধ কতটা খাবেন তা ডাক্তার ঠিক করবেন; প্রেসক্রিপশন ছাড়া ওষুধ খাবেন না বা ব্র্যান্ড বদলাবেন না।</p></section>
+{% endblock %}

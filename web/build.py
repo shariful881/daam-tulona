@@ -2073,6 +2073,10 @@ def main():
     write("admin", "admin.html", title="অ্যাডমিন প্যানেল | দামতুলনা", description="", noindex=True, noads=True, is_admin=True,
           repo=os.environ.get("GITHUB_REPOSITORY", "shariful881/daam-tulona"))
 
+    # ওষুধ ও স্বাস্থ্যপণ্য (/osudh/) — আলাদা হালকা পাতা, ডাটা data/med/ থেকে
+    from web import med as _med
+    med_search, _med_live = _med.build(env, common, write, DIST, SITE_URL, BASE, ROOT, crumbs_ld, bn_date)
+    print(f"ওষুধ অংশ: {len(_med_live)}টি প্রোডাক্ট পাতা")
     search = [{"id": i["id"], "n": i["name"], "c": i["cat_name"], "g": i["category"], "p": (i["best"] or {}).get("price"), "k": i["store_count"]}
               for i in vals]
     (DIST / "search.json").write_text(json.dumps(search, ensure_ascii=False, separators=(",", ":")))
@@ -2085,13 +2089,16 @@ def main():
     sdir = DIST / "s"
     (sdir / "d").mkdir(parents=True, exist_ok=True)
     (sdir / "p").mkdir(parents=True, exist_ok=True)
-    for k in range(0, len(ranked), 200):
+    _sdocs = [[i["id"], i["name"], i["cat_name"], i["category"], (i["best"] or {}).get("price"), i["store_count"], rank[i["id"]],
+               f"{i['name']} {i['cat_name']} {i['brand']}"] for i in ranked]
+    # ওষুধ অংশ: id-র জায়গায় পাতার ঠিকানা ("/osudh/<slug>/"), ইলেকট্রনিক্সের পরে র‍্যাঙ্ক
+    _sdocs += [[u, n, c, "osudh", pr, 1, len(rank) + k_, txt] for k_, (u, n, c, pr, txt) in enumerate(med_search)]
+    for k in range(0, len(_sdocs), 200):
         (sdir / f"d/{k // 200}.json").write_text(json.dumps(
-            [[i["id"], i["name"], i["cat_name"], i["category"], (i["best"] or {}).get("price"), i["store_count"], rank[i["id"]]]
-             for i in ranked[k:k + 200]], ensure_ascii=False, separators=(",", ":")))
+            [d_[:7] for d_ in _sdocs[k:k + 200]], ensure_ascii=False, separators=(",", ":")))
     post = defaultdict(lambda: defaultdict(list))
-    for n_, i in enumerate(ranked):
-        for tok in set(search_tokens(f"{i['name']} {i['cat_name']} {i['brand']}")):
+    for n_, i in enumerate(_sdocs):
+        for tok in set(search_tokens(i[7])):
             if len(tok) >= 2:
                 post[shard_key(tok)][tok].append(n_)
     for key, toks in post.items():
@@ -2100,9 +2107,11 @@ def main():
     # প্রতিটা লিংকে শেষ দাম বদলের তারিখ (lastmod), যাতে Google বদলানো পাতা আগে দেখে
     head = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     prod_urls = [u for u in urls if "/p/" in u]
-    page_urls = [u for u in urls if "/p/" not in u]
+    med_urls = [u for u in urls if "/osudh/" in u]
+    page_urls = [u for u in urls if "/p/" not in u and "/osudh/" not in u]
     parts = [("sitemap-pages.xml", page_urls)] + [(f"sitemap-products-{i // 20000 + 1}.xml", prod_urls[i:i + 20000])
-                                                  for i in range(0, len(prod_urls), 20000)]
+                                                  for i in range(0, len(prod_urls), 20000)] + \
+            [(f"sitemap-osudh-{i // 20000 + 1}.xml", med_urls[i:i + 20000]) for i in range(0, len(med_urls), 20000)]
     for fn, lst in parts:
         (DIST / fn).write_text(head + "".join(f"<url><loc>{u}</loc><lastmod>{lastmod.get(u, today)}</lastmod></url>\n" for u in lst) + "</urlset>\n")
     (DIST / "sitemap.xml").write_text('<?xml version="1.0" encoding="UTF-8"?>\n<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'

@@ -38,7 +38,7 @@
         active = -1;
         var all = BASE + "/search/?q=" + encodeURIComponent(v);
         box.innerHTML = hits.length ? hits.map(function (d) {
-          return '<a class="sd-row" role="option" href="' + BASE + "/p/" + encodeURIComponent(d.id) + '/"><span class="sd-n"><span class="sd-t">' + hl(d.n, v) + "</span>" +
+          return '<a class="sd-row" role="option" href="' + (String(d.id).charAt(0) === "/" ? BASE + d.id : BASE + "/p/" + encodeURIComponent(d.id) + "/") + '"><span class="sd-n"><span class="sd-t">' + hl(d.n, v) + "</span>" +
             '<small>' + esc(d.c) + (d.k > 1 ? ' · <i>' + bn(d.k) + " দোকানে</i>" : "") + "</small></span>" +
             '<span class="sd-p">' + (d.p ? taka(d.p) : "—") + "</span></a>";
         }).join("") + '<a class="sd-all" href="' + all + '">সব ফল দেখুন' + (hits.total > 8 ? " (" + bn(hits.total) + "টা)" : "") + " ›</a>"
