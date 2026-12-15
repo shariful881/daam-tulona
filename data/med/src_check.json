@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=a36f688e30191d34a83c18843eab9ef6&nonce=cdde1e8e108192aed5ba42a0c37ffc74&code_challenge=SVHl3oX0nj5vPGffdHFKDM44mUju5T3ntOhDhAtOXKA&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=e309c341d3a9f2700b83ebadfc308aed&nonce=6f12818178b10736140e16b4e0764df9&code_challenge=Y7YlWciCmnA-abmZzyk2A9dJf-bPVn39nB1dklvpSnc&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -3604,8 +3604,8 @@
  "doxophylline": {
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117": {
    "code": 200,
-   "title": "Doxofylline is not just another theophylline! - PMC",
-   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117/"
+   "title": "Checking your browser - reCAPTCHA",
+   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117"
   }
  },
  "mirogabalin-besylate": {
@@ -3935,8 +3935,8 @@
  },
  "tibolone": {
   "https://www.medicines.org.uk/emc/search?q=tibolone": {
-   "code": 429,
-   "title": "emc - are you human?",
+   "code": 200,
+   "title": "Search Results - (emc)",
    "final": "https://www.medicines.org.uk/emc/search?q=tibolone"
   }
  },
@@ -4535,10 +4535,10 @@
   }
  },
  "itopride-hydrochloride": {
-  "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/671450_2399008F1020_7_03": {
+  "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480235_2399008F1144_1_07": {
    "code": 200,
    "title": "エラー | 独立行政法人 医薬品医療機器総合機構",
-   "final": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/671450_2399008F1020_7_03"
+   "final": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/ResultDataSetPDF/480235_2399008F1144_1_07"
   }
  },
  "faropenem": {
