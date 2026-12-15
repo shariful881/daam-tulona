@@ -54,6 +54,13 @@
   </section>
   {% endif %}
 
+  {% if sibs %}
+  <section class="card msec" id="forms">
+    <div class="msh"><h2>{{ sib_brand }}-এর অন্য রূপ</h2><span>শক্তি ও ধরন অনুযায়ী</span></div>
+    <div class="rows plist">{% for x in sibs %}{% include "_med_row.html" %}{% endfor %}</div>
+  </section>
+  {% endif %}
+
   {% if same %}
   <section class="card msec" id="alt">
     <div class="msh"><h2>বিকল্প ব্র্যান্ড</h2>{% if m.gslug %}<a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/">সব {{ same_n | bn }}টি ›</a>{% endif %}</div>
@@ -80,23 +87,15 @@
       {% if form_bn %}<tr><th scope="row">ধরন</th><td>{{ form_bn }}</td></tr>{% endif %}
       {% if m.pack %}<tr><th scope="row">প্যাক</th><td>{{ m.pack }}</td></tr>{% endif %}
       {% if m.company %}<tr><th scope="row">কোম্পানি</th><td>{% if m.co_slug %}<a href="{{ base }}/{{ med_path }}/company/{{ m.co_slug }}/">{{ m.company }}</a>{% else %}{{ m.company }}{% endif %}</td></tr>{% endif %}
+      {% if gd and gd.cls %}<tr><th scope="row">থেরাপিউটিক ভাগ</th><td>{{ gd.cls }}</td></tr>{% endif %}
       {% if m.cat == "Medicine" %}<tr><th scope="row">প্রেসক্রিপশন</th><td>{{ "লাগে" if m.rx else "দোকানের তালিকায় লাগে না" }}</td></tr>{% endif %}
       {% if m.mrp %}<tr><th scope="row">MRP</th><td>{{ m.mrp | taka2 }}</td></tr>{% endif %}
       {% if m.in and m.per and m.per > 1 %}<tr><th scope="row">প্রতি পিস (সর্বনিম্ন)</th><td>{{ m.unit_price | taka2 }}</td></tr>{% endif %}
       <tr><th scope="row">ভাগ</th><td>{{ sub_bn or cat_bn }}</td></tr>
     </tbody></table></div>
     {% if gd %}
-    <h3 class="mttl">{{ m.generic }} কী কাজে ব্যবহার হয়</h3>{% if gd.status == "draft" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায়</p>{% endif %}
-    <p>{{ gd.uses }}</p>
-    <h3 class="mttl">কীভাবে কাজ করে</h3>
-    <p>{{ gd.how }}</p>
-    <details class="macc"><summary>পার্শ্বপ্রতিক্রিয়া ও সতর্কতা</summary>
-      <p><b>সাধারণ পার্শ্বপ্রতিক্রিয়া:</b> {{ gd.side }}</p>
-      <p><b>যা আগে ডাক্তারকে জানাবেন:</b> {{ gd.caution }}</p>
-      {% if gd.storage %}<p><b>সংরক্ষণ:</b> {{ gd.storage }}</p>{% endif %}
-      <p><a href="{{ base }}/{{ med_path }}/generic/{{ m.gslug }}/#about">{{ m.generic }} সম্পর্কে বিস্তারিত ›</a></p>
-    </details>
-    <p class="gmeta">সূত্র: {% for u in gd.sources %}<a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ "MedlinePlus (NIH)" if "medlineplus" in u else ("NHS" if "nhs.uk" in u else u.split('/')[2]) }}{% if gd.sources | length > 1 %} {{ loop.index | bn }}{% endif %}</a>{% if not loop.last %}, {% endif %}{% endfor %}{% if gd.reviewed_by %} · যাচাই করেছেন: {{ gd.reviewed_by }}{% else %} · ফার্মাসিস্টের যাচাই চলছে{% endif %}</p>
+    {% set collapse = true %}
+    <div class="mmono">{% include "_med_mono.html" %}</div>
     {% elif sc %}
     <h3 class="mttl">এই ভাগ সম্পর্কে</h3>
     <p>{{ sc.about }}</p>

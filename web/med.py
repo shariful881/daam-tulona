@@ -421,6 +421,16 @@ FORM_BN = {"tablet": "ট্যাবলেট", "capsule": "ক্যাপস�
            "shampoo": "শ্যাম্পু", "soap": "সাবান", "mouthwash": "মাউথওয়াশ", "emulsion": "ইমালশন", "elixir": "ইলিক্সির"}
 
 
+def _ptitle(it):
+    """প্রোডাক্ট পাতার শিরোনাম ৬০ অক্ষরের মধ্যে (Google-এ কাটা না পড়ে)।"""
+    tail = f" দাম | {taka2(it['price'])}" if it["in"] else " দাম"
+    nm = it["name"]
+    room = 60 - len(tail)
+    if len(nm) > room:
+        nm = nm[:room].rsplit(" ", 1)[0]
+    return nm + tail
+
+
 def _intro(it, same, cheaper, co_n):
     """পাতার পরিচিতি — শুধু আমাদের ডাটা থেকে (চিকিৎসা-দাবি বা ডোজ নয়)। বাক্যের গঠন প্রোডাক্টভেদে বদলায়।"""
     import zlib
@@ -534,7 +544,13 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
     _drafts = os.environ.get("MED_SHOW_DRAFTS") == "1"  # শুধু ডেমো বিল্ডে খসড়া দেখানোর জন্য
     _sc_f = root / "config/med_subcats.json"
     subinfo = json.loads(_sc_f.read_text()).get("subcats", {}) if _sc_f.exists() else {}
-    gdesc = {g: d for g, d in _gd_all.items() if d.get("status") in ("approved", "published") or _drafts}
+    import sys as _sys
+    _sys.path.insert(0, str(root / "tools"))
+    import med_check as _mc
+    _bad = {g: e for g, d in _gd_all.items() if (e := _mc.check(d))}
+    for g, e in _bad.items():
+        print(f"ওষুধের লেখা বাদ ({g}): {'; '.join(e)}")
+    gdesc = {g: d for g, d in _gd_all.items() if g not in _bad and (d.get("status") in ("approved", "published") or _drafts)}
     home = (f"{PATH}", "ওষুধ ও স্বাস্থ্যপণ্য")
 
     def ldjson(o):
@@ -564,6 +580,14 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         return [(gname[x], x, n_live_g[x]) for x in sorted(rel, key=lambda x: (-n_live_g[x], gname[x]))[:k]]
 
     live_subs = {(i["cslug"], i["sslug"]) for i in live}
+    # একই ব্র্যান্ডের অন্য রূপ: একই কোম্পানি + নামের প্রথম শব্দ (শুধু ওষুধ)
+    fam = defaultdict(list)
+    for i in live:
+        if i["cat"] == "Medicine" and i["co_slug"]:
+            w = re.findall(r"[a-z]+", i["name"].lower())
+            if w and len(w[0]) >= 3:
+                fam[(i["co_slug"], w[0])].append(i)
+    fam = {k: v for k, v in fam.items() if 2 <= len(v) <= 16}
     co_live = defaultdict(list)
     for i in live:
         if i["co_slug"]:
@@ -577,6 +601,13 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             pool.sort(key=lambda x: (x["sub"] != it["sub"], x["cat"] != it["cat"], x["name"].lower()))
             more_co = pool[:6]
         rel_g = related_gens(it["gslug"], 6) if it["gslug"] else []
+        sibs, sib_brand = [], ""
+        if it["cat"] == "Medicine" and it["co_slug"]:
+            w = re.findall(r"[a-z]+", it["name"].lower())
+            fk = (it["co_slug"], w[0]) if w else None
+            if fk in fam:
+                sibs = sorted((x for x in fam[fk] if x is not it), key=lambda x: (x["form"], x["name"].lower()))[:10]
+                sib_brand = it["name"].split()[0]
         crumbs = [("হোম", ""), (home[1], f"{PATH}/"), (CAT_BN.get(it["cat"], it["cat"]), f"{PATH}/c/{it['cslug']}/")]
         if it["sub"] and (it["cslug"], it["sslug"]) in live_subs:
             crumbs.append((SUB_BN.get(it["sub"], it["sub"]), f"{PATH}/c/{it['cslug']}/{it['sslug']}/"))
@@ -619,10 +650,10 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
         if it["company"]:
             prod_ld["brand"] = {"@type": "Brand", "name": it["company"]}
         write(f"{PATH}/{it['slug']}", "med_product.html", **ctx, m=it, same=same[:12], alts=same[:40], same_n=len(same), cheaper=cheaper,
-              more_co=more_co, rel_g=rel_g, intro=intro, gd=gdesc.get(it["gslug"]) if it["cat"] == "Medicine" else None,
+              more_co=more_co, rel_g=rel_g, intro=intro, sibs=sibs, sib_brand=sib_brand, gd=gdesc.get(it["gslug"]) if it["cat"] == "Medicine" else None,
               sc=subinfo.get(it["sub"]), form_bn=FORM_BN.get((it["form"] or "").lower(), it["form"]), sub_bn=SUB_BN.get(it["sub"], it["sub"]), cat_bn=CAT_BN.get(it["cat"], it["cat"]), sub_ok=(it["cslug"], it["sslug"]) in live_subs, co_n=len(co_live.get(it["company"], [])),
               save=save, gname=gname.get(it["gslug"], ""), crumbs_l=crumbs,
-              title=f"{it['name'][:60]} দাম" + (f" | {taka2(it['price'])}" if it["in"] else ""), description=desc,
+              title=_ptitle(it), description=desc,
               canonical=f"{SITE_URL}/{PATH}/{it['slug']}/", og_type="product",
               crumbs=crumbs_ld(*[(n, p) for n, p in crumbs[1:]] + [(it["name"], f"{PATH}/{it['slug']}/")]),
               lds=[ldjson(prod_ld)] + lds, faq=faq, spark=spark, hist_start=hist_start, noads=True)
@@ -644,13 +675,26 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
             if i["in"] and i["company"]:
                 cos_g[i["company"]].append(i)
         g_cos = sorted(((c, li[0]["co_slug"], len(li)) for c, li in cos_g.items()), key=lambda x: (-x[2], x[0].lower()))
-        write(f"{PATH}/generic/{g}", "med_list.html", **ctx, kind="generic", heading=f"{name} — সব ব্র্যান্ডের দাম", gd=gdesc.get(g),
+        _gd = gdesc.get(g)
+        _glds = []
+        if _gd:
+            _mw = {"@context": "https://schema.org", "@type": "MedicalWebPage", "name": f"{name} — ব্যবহার, পার্শ্বপ্রতিক্রিয়া ও সব ব্র্যান্ডের দাম",
+                   "url": f"{SITE_URL}/{PATH}/generic/{g}/", "inLanguage": "bn", "audience": {"@type": "PeopleAudience", "audienceType": "রোগী ও সাধারণ ক্রেতা"},
+                   "about": {"@type": "Drug", "name": name, **({"drugClass": {"@type": "DrugClass", "name": _gd["cls"]}} if _gd.get("cls") else {})},
+                   "citation": _gd.get("sources", []), "publisher": {"@type": "Organization", "name": "দামতুলনা"}}
+            if _gd.get("updated"):
+                _mw["dateModified"] = _gd["updated"]
+            if _gd.get("reviewed_by"):
+                _mw["reviewedBy"] = {"@type": "Person", "name": _gd["reviewed_by"]}
+                _mw["lastReviewed"] = _gd.get("reviewed_on") or _gd.get("updated")
+            _glds.append(ldjson(_mw))
+        write(f"{PATH}/generic/{g}", "med_list.html", **ctx, kind="generic", heading=f"{name} — সব ব্র্যান্ডের দাম", gd=_gd, lds=_glds,
               g_cos=g_cos, rel_g=related_gens(g), gname_cur=name,
               groups=gl, lead=(f"{name} জেনেরিকের {n_live}টি ব্র্যান্ড এখন স্টকে আছে, {len({i['company'] for i in l})}টি কোম্পানির। "
                                "একই শক্তি ও ধরনের ওষুধ পাশাপাশি সাজানো, প্রতি পিস/প্যাকের দাম কম থেকে বেশি। "
                                "ব্র্যান্ড বদলানোর আগে ডাক্তারের সাথে কথা বলুন।"),
               crumbs_l=[("হোম", ""), (home[1], f"{PATH}/"), ("জেনেরিক", f"{PATH}/generic/")],
-              title=f"{name[:50]} — সব ব্র্যান্ডের দাম বাংলাদেশে",
+              title=(f"{name[:40]} এর কাজ, পার্শ্বপ্রতিক্রিয়া ও দাম" if _gd else f"{name[:50]} — সব ব্র্যান্ডের দাম বাংলাদেশে"),
               description=f"{name} জেনেরিকের {n_live}টি ব্র্যান্ডের আজকের দাম পাশাপাশি" + (f", শুরু {taka2(lo)} থেকে" if lo else "") + "। কোন কোম্পানির কোনটা কম দামে, এক নজরে দেখুন।",
               canonical=f"{SITE_URL}/{PATH}/generic/{g}/",
               crumbs=crumbs_ld((home[1], f"{PATH}/"), ("জেনেরিক", f"{PATH}/generic/"), (name, f"{PATH}/generic/{g}/")), noads=True)
@@ -663,6 +707,22 @@ def build(env, common, write, DIST, SITE_URL, BASE, root, crumbs_ld, bn_date):
           crumbs_l=[("হোম", ""), (home[1], f"{PATH}/")], title="জেনেরিক অনুযায়ী ওষুধের দাম বাংলাদেশে | সব ব্র্যান্ড এক জায়গায়",
           description=f"{len(gens_list)}টি জেনেরিকের প্রতিটির সব ব্র্যান্ডের দাম পাশাপাশি — কোন কোম্পানির ওষুধ কত টাকা, এক নজরে।",
           canonical=f"{SITE_URL}/{PATH}/generic/", crumbs=crumbs_ld((home[1], f"{PATH}/"), ("জেনেরিক", f"{PATH}/generic/")), noads=True)
+
+    # ---- ওষুধ তথ্যের নীতিমালা
+    _ng = sum(1 for _ in gdesc)
+    parts = [
+        ("আমরা কী দিই", "<p>দামতুলনা বাংলাদেশের অনলাইন ফার্মেসিগুলোর (এখন Arogga, MedEasy ও ePharma) ওয়েবসাইটে দেখানো ওষুধ ও স্বাস্থ্যপণ্যের দাম পাশাপাশি দেখায়, যাতে আপনি একই ওষুধ কোথায় কম দামে পাওয়া যায় আর একই জেনেরিকের কোন ব্র্যান্ড সস্তা — তা জানতে পারেন। আমরা নিজেরা ওষুধ বিক্রি করি না।</p>"),
+        ("ওষুধের তথ্য কোথা থেকে আসে", f"<p>জেনেরিকের বিবরণ (এখন {_ng}টি জেনেরিক) আমরা নিজের ভাষায় বাংলায় লিখি আন্তর্জাতিকভাবে নির্ভরযোগ্য সূত্র থেকে — যেমন যুক্তরাষ্ট্রের জাতীয় স্বাস্থ্য গ্রন্থাগারের MedlinePlus, যুক্তরাজ্যের NHS, ওষুধের অনুমোদিত লেবেল ও প্রস্তুতকারকের লিফলেট। প্রতিটি বিবরণের নিচে সূত্রের লিংক ও হালনাগাদের তারিখ থাকে। অন্য কোনো ওয়েবসাইটের লেখা আমরা কপি করি না।</p>"),
+        ("আমরা কেন ডোজ লিখি না", "<p>কোন ওষুধ কতটা ও কতদিন খাবেন — তা রোগীর বয়স, ওজন, রোগ, কিডনি-লিভারের অবস্থা আর অন্য ওষুধের ওপর নির্ভর করে। ভুল মাত্রা বিপজ্জনক হতে পারে, তাই আমরা ইচ্ছা করে ডোজ লিখি না। মাত্রা ঠিক করবেন আপনার ডাক্তার। ডাক্তারের পরামর্শ ছাড়া কোনো ওষুধ খাবেন না বা ব্র্যান্ড বদলাবেন না।</p>"),
+        ("যাচাই ও মান নিয়ন্ত্রণ", "<p>প্রতিটি বিবরণ প্রকাশের আগে স্বয়ংক্রিয়ভাবে পরীক্ষা করা হয় — লেখায় ভুল করে ডোজের সংখ্যা এলে বা এক অংশের সাথে আরেক অংশের কথা না মিললে সেই লেখা সাইটে যায় না। নিবন্ধিত ফার্মাসিস্টের যাচাই চলছে; যাচাই হলে প্রতিটি বিবরণে যাচাইকারীর নাম ও তারিখ দেখাবে। এখানকার তথ্য সাধারণ জানার জন্য — চিকিৎসা-পরামর্শের বিকল্প নয়।</p>"),
+        ("দাম ও স্টক", "<p>দাম ও স্টক দোকানগুলোর ওয়েবসাইটে দেখানো তথ্য অনুযায়ী নিয়মিত হালনাগাদ হয়। ডেলিভারি চার্জ, কুপন ও ছাড় দোকানভেদে আলাদা, তাই অর্ডারের আগে দোকানে মোট দাম দেখে নিন। একই ওষুধ মেলানোর সময় কোম্পানি, ব্র্যান্ড, ধরন, শক্তি ও MRP মিলিয়ে দেখা হয়; নিশ্চিত না হলে তুলনা দেখানো হয় না।</p>"),
+        ("ভুল পেলে জানান", f"<p>কোনো তথ্য বা দাম ভুল মনে হলে আমাদের <a href=\"{BASE}/about/\">যোগাযোগ পাতা</a> বা ফেসবুক পেজে জানান — যাচাই করে দ্রুত ঠিক করা হবে।</p>"),
+    ]
+    write(f"{PATH}/niti", "med_page.html", **ctx, heading="ওষুধ তথ্যের নীতিমালা",
+          lead="দামতুলনায় ওষুধের দাম ও তথ্য কীভাবে আসে, কীভাবে লেখা ও যাচাই হয়, আর কেন আমরা ডোজ লিখি না।", parts=parts,
+          crumbs_l=[("হোম", ""), (home[1], f"{PATH}/")], title="ওষুধ তথ্যের নীতিমালা | দামতুলনা",
+          description="দামতুলনায় ওষুধের তথ্য কোথা থেকে আসে, কীভাবে নিজের ভাষায় লেখা ও যাচাই হয়, কেন ডোজ লেখা হয় না, আর ভুল পেলে কীভাবে জানাবেন।",
+          canonical=f"{SITE_URL}/{PATH}/niti/", crumbs=crumbs_ld((home[1], f"{PATH}/"), ("ওষুধ তথ্যের নীতিমালা", f"{PATH}/niti/")), noads=True)
 
     # ---- ক্যাটাগরি পাতা (ইলেকট্রনিক্সের মতো: কার্ড, সারাংশ, সাশ্রয়, দামের তালিকা)
     from markupsafe import Markup

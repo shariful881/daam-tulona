@@ -1,0 +1,39 @@
+{# জেনেরিকের বিবরণ (দামতুলনা মডেল) — gd, gname_x, collapse (প্রোডাক্ট পাতায় লম্বা অংশ ভাঁজ করা) #}
+{% set LV = {"a": ("এড়িয়ে চলুন", "lv-a"), "c": ("সতর্ক থাকুন", "lv-c"), "q": ("ডাক্তারকে জিজ্ঞেস করুন", "lv-q"), "o": ("সাধারণত সমস্যা নেই", "lv-o")} %}
+{% set SF = [("alcohol", "অ্যালকোহল", "🍷"), ("pregnancy", "গর্ভাবস্থা", "🤰"), ("breastfeeding", "বুকের দুধ খাওয়ানো", "🍼"), ("driving", "গাড়ি চালানো", "🚗"), ("kidney", "কিডনির রোগ", "💧"), ("liver", "লিভারের রোগ", "🩺")] %}
+{% if gd.status == "draft" %}<p class="gdraft">খসড়া — ফার্মাসিস্টের যাচাইয়ের অপেক্ষায়</p>{% endif %}
+<h3 class="mttl">কী কাজে ব্যবহার হয়</h3>
+<p>{{ gd.uses }}</p>
+{% if gd.take %}<h3 class="mttl">কীভাবে খাবেন</h3>
+<p>{{ gd.take }} কতটা ও কতদিন খাবেন — ডাক্তার ঠিক করবেন।</p>{% endif %}
+<h3 class="mttl">কীভাবে কাজ করে</h3>
+<p>{{ gd.how }}</p>
+{% if gd.safety %}
+<h3 class="mttl">নিরাপত্তা নির্দেশিকা</h3>
+<div class="msafe">{% for k, lab, ic in SF if gd.safety[k] %}{% set v = gd.safety[k] %}
+  <div class="msf {{ LV[v[0]][1] }}"><span class="msi" aria-hidden="true">{{ ic }}</span><div><b>{{ lab }}</b><span class="mlv">{{ LV[v[0]][0] }}</span><small>{{ v[1] }}</small></div></div>{% endfor %}
+</div>
+{% endif %}
+{% macro part(title, coll) %}{% if coll %}<details class="macc"><summary>{{ title }}</summary>{{ caller() }}</details>{% else %}<h3 class="mttl">{{ title }}</h3>{{ caller() }}{% endif %}{% endmacro %}
+{% if gd.contra or gd.caution %}{% call part("কারা খাবেন না ও সতর্কতা", collapse) %}
+  {% if gd.contra %}<p><b>কারা খাবেন না:</b> {{ gd.contra }}</p>{% endif %}
+  {% if gd.caution %}<p><b>আগে ডাক্তারকে জানাবেন:</b> {{ gd.caution }}</p>{% endif %}
+{% endcall %}{% endif %}
+{% if gd.inter %}{% call part("অন্য ওষুধ ও খাবারের সাথে প্রতিক্রিয়া", collapse) %}
+  <ul class="mint">{% for sev, t in gd.inter %}<li><span class="msev {{ 'sg' if sev == 'g' else 'sm' }}">{{ "গুরুতর" if sev == "g" else "মাঝারি" }}</span>{{ t }}</li>{% endfor %}</ul>
+  <p class="msmall">যত ওষুধ, ভিটামিন বা হারবাল খান — সব ডাক্তার ও ফার্মাসিস্টকে জানান।</p>
+{% endcall %}{% endif %}
+{% call part("পার্শ্বপ্রতিক্রিয়া", collapse) %}
+  <p><b>সাধারণ:</b> {{ gd.side }}</p>
+  {% if gd.serious %}<p class="mser"><b>বিরল কিন্তু গুরুতর — দেরি না করে চিকিৎসা নিন:</b></p><ul class="mserl">{% for t in gd.serious %}<li>{{ t }}</li>{% endfor %}</ul>{% endif %}
+{% endcall %}
+{% if gd.tips %}{% call part("জরুরি টিপস", collapse) %}<ul class="mtips">{% for t in gd.tips %}<li>{{ t }}</li>{% endfor %}</ul>{% endcall %}{% endif %}
+{% call part("বেশি খেয়ে ফেললে ও সংরক্ষণ", collapse) %}
+  <p><b>বেশি খেয়ে ফেললে:</b> {{ gd.overdose or "ভুল করে বেশি খেয়ে ফেললে বা শিশু খেয়ে ফেললে দেরি না করে নিকটস্থ হাসপাতালে যান; ওষুধের প্যাকেট সাথে নিন।" }}</p>
+  {% if gd.storage %}<p><b>সংরক্ষণ:</b> {{ gd.storage }}</p>{% endif %}
+{% endcall %}
+<div class="mref">
+  <p class="mrt">তথ্যসূত্র</p>
+  <ol>{% for u in gd.sources %}<li><a href="{{ u }}" target="_blank" rel="nofollow noopener">{{ "MedlinePlus (যুক্তরাষ্ট্রের জাতীয় স্বাস্থ্য গ্রন্থাগার)" if "medlineplus" in u else ("NHS (যুক্তরাজ্য)" if "nhs.uk" in u else u.split('/')[2]) }}</a></li>{% endfor %}</ol>
+  <p class="gmeta">লিখেছে: দামতুলনা টিম, সূত্র থেকে নিজের ভাষায়{% if gd.reviewed_by %} · যাচাই করেছেন: {{ gd.reviewed_by }}{% else %} · ফার্মাসিস্টের যাচাই চলছে{% endif %}{% if gd.updated %} · হালনাগাদ: {{ gd.updated | bn_date }}{% endif %} · <a href="{{ base }}/{{ med_path }}/niti/">আমাদের ওষুধ তথ্যের নীতিমালা</a></p>
+</div>

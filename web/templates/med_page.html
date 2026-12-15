@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block content %}
+  <nav class="crumb">{% for n, p in crumbs_l %}<a href="{{ base }}/{{ p }}">{{ n }}</a> › {% endfor %}{{ heading }}</nav>
+  <section class="card chead"><h1>{{ heading }}</h1><p class="tldr">{{ lead }}</p></section>
+  {% for h, body in parts %}<section class="card mpol"><h2>{{ h }}</h2>{{ body | safe }}</section>{% endfor %}
+{% endblock %}

@@ -1381,3 +1381,22 @@ details.mfaq>p{margin:0 0 12px;line-height:1.7}
 .mcta div{flex:1;min-width:0;line-height:1.2}.mcta small{display:block;font-size:.74rem;color:var(--muted)}.mcta b{font-size:1.15rem}
 .mcta a{flex:none;display:grid;place-items:center;min-height:46px;padding:0 16px;border-radius:12px;background:var(--best);color:#fff;font-weight:700;text-decoration:none}
 @media (min-width:900px){.mcta{display:none}}
+
+/* ওষুধ: নিরাপত্তা নির্দেশিকা ও বিবরণ */
+.msafe{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:8px}
+.msf{display:flex;gap:8px;align-items:flex-start;padding:10px;border-radius:12px;border:1px solid var(--line);background:var(--surface)}
+.msf .msi{font-size:1.15rem;line-height:1.3}
+.msf b{display:block;font-size:.84rem}.msf .mlv{display:inline-block;margin:2px 0;font-size:.72rem;font-weight:700;padding:1px 8px;border-radius:99px}
+.msf small{display:block;font-size:.76rem;color:var(--muted);line-height:1.45}
+.lv-a .mlv{background:#fde2e1;color:#b42318}.lv-c .mlv{background:#fef0c7;color:#93370d}.lv-q .mlv{background:#e0eaff;color:#2d4aa8}.lv-o .mlv{background:#dcfae6;color:#067647}
+.lv-a{border-color:#f5b3ae}.lv-c{border-color:#f6d58c}
+.mint{margin:0 0 6px;padding-left:0;list-style:none}.mint li{margin:6px 0;line-height:1.6;font-size:.92rem}
+.msev{display:inline-block;margin-right:6px;font-size:.7rem;font-weight:700;padding:1px 8px;border-radius:99px;vertical-align:1px}
+.msev.sg{background:#fde2e1;color:#b42318}.msev.sm{background:#fef0c7;color:#93370d}
+.msmall{font-size:.8rem;color:var(--muted)}
+.mser{margin-top:8px!important;color:#b42318}.mserl{margin:2px 0 8px;padding-left:20px;line-height:1.65;font-size:.92rem}
+.mref{margin-top:14px;padding-top:10px;border-top:1px dashed var(--line)}
+.mref .mrt{font-size:.8rem;font-weight:700;color:var(--muted);margin:0 0 2px}
+.mref ol{margin:0 0 6px;padding-left:20px;font-size:.82rem}
+.mmono p{margin:0 0 6px;line-height:1.75;font-size:.94rem}
+@media (prefers-color-scheme:dark){.lv-a .mlv,.msev.sg{background:#4a1512;color:#fda29b}.lv-c .mlv,.msev.sm{background:#4a2f07;color:#fdd38a}.lv-q .mlv{background:#1d2c57;color:#a4bcfd}.lv-o .mlv{background:#0b3b25;color:#75e0a7}}
