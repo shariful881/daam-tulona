@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=e309c341d3a9f2700b83ebadfc308aed&nonce=6f12818178b10736140e16b4e0764df9&code_challenge=Y7YlWciCmnA-abmZzyk2A9dJf-bPVn39nB1dklvpSnc&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=93cf514a7ea8e2641db30a1fc0e60bbe&nonce=a3768d0e0d322a280c71b10528fef914&code_challenge=l1aUPIYF2LZrGrYZJZ1Xh_cf2jHTFlBPBUH-QtnuIt8&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -3604,8 +3604,8 @@
  "doxophylline": {
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117": {
    "code": 200,
-   "title": "Checking your browser - reCAPTCHA",
-   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117"
+   "title": "Doxofylline is not just another theophylline! - PMC",
+   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117/"
   }
  },
  "mirogabalin-besylate": {
@@ -4595,6 +4595,403 @@
    "code": 200,
    "title": "Search Results - (emc)",
    "final": "https://www.medicines.org.uk/emc/search?q=dienogest"
+  }
+ },
+ "diclofenac-plus-lidocaine-hydrochloride": {
+  "https://www.nhs.uk/medicines/diclofenac/": {
+   "code": 200,
+   "title": "Diclofenac: a medicine to treat pain and swelling - NHS",
+   "final": "https://www.nhs.uk/medicines/diclofenac/"
+  }
+ },
+ "etodolac": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=etodolac": {
+   "code": 200,
+   "title": "DailyMed - Search Results for etodolac",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=etodolac"
+  }
+ },
+ "naproxen-10-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=naproxen+gel": {
+   "code": 200,
+   "title": "DailyMed - Search Results for naproxen gel",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=naproxen+gel"
+  }
+ },
+ "menthol-10-plus-methyl-salicylate-15-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=menthol+methyl+salicylate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for menthol methyl salicylate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=menthol+methyl+salicylate"
+  }
+ },
+ "apremilast": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=apremilast": {
+   "code": 200,
+   "title": "DailyMed - OTEZLA- apremilast tablet, film coated OTEZLA- apremilast kit",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=f6b1f516-4972-4d82-bced-113e47b41cc5"
+  }
+ },
+ "hydrochlorothiazide-plus-ramipril": {
+  "https://www.nhs.uk/medicines/ramipril/": {
+   "code": 200,
+   "title": "Ramipril: medicine to treat high blood pressure - NHS",
+   "final": "https://www.nhs.uk/medicines/ramipril/"
+  }
+ },
+ "lacidipine": {
+  "https://www.medicines.org.uk/emc/search?q=lacidipine": {
+   "code": 200,
+   "title": "Search Results - (emc)",
+   "final": "https://www.medicines.org.uk/emc/search?q=lacidipine"
+  }
+ },
+ "s-amlodipine-besilate-levamlodipine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=levamlodipine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for levamlodipine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=levamlodipine"
+  }
+ },
+ "digoxin": {
+  "https://www.nhs.uk/medicines/digoxin/": {
+   "code": 200,
+   "title": "Digoxin: medicine for heart rhythm problems and heart failure - NHS",
+   "final": "https://www.nhs.uk/medicines/digoxin/"
+  }
+ },
+ "warfarin-sodium": {
+  "https://www.nhs.uk/medicines/warfarin/": {
+   "code": 200,
+   "title": "Warfarin: medicine used to prevent and treat blood clots - NHS",
+   "final": "https://www.nhs.uk/medicines/warfarin/"
+  }
+ },
+ "terazosin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=terazosin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for terazosin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=terazosin"
+  }
+ },
+ "ertugliflozin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ertugliflozin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ertugliflozin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ertugliflozin"
+  }
+ },
+ "glipizide-plus-metformin-hydrochloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glipizide+metformin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for glipizide metformin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glipizide+metformin"
+  }
+ },
+ "metformin-hydrochloride-plus-rosiglitazone": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rosiglitazone+metformin": {
+   "code": 200,
+   "title": "DailyMed - AVANDAMET- rosiglitazone maleate and metformin hydrochloride tablet, film coated",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0789dc6b-db34-44a6-8a5d-fdcc8e4ce8fd"
+  }
+ },
+ "insulin-lispro": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=insulin+lispro": {
+   "code": 200,
+   "title": "DailyMed - Search Results for insulin lispro",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=insulin+lispro"
+  }
+ },
+ "paliperidone": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=paliperidone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for paliperidone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=paliperidone"
+  }
+ },
+ "amisulpride": {
+  "https://www.medicines.org.uk/emc/search?q=amisulpride": {
+   "code": 200,
+   "title": "Search Results - (emc)",
+   "final": "https://www.medicines.org.uk/emc/search?q=amisulpride"
+  }
+ },
+ "haloperidol": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=haloperidol": {
+   "code": 200,
+   "title": "DailyMed - Search Results for haloperidol",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=haloperidol"
+  }
+ },
+ "chlorpromazine-hydrochloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=chlorpromazine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for chlorpromazine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=chlorpromazine"
+  }
+ },
+ "fluvoxamine-maleate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluvoxamine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for fluvoxamine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluvoxamine"
+  }
+ },
+ "rasagiline": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rasagiline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for rasagiline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rasagiline"
+  }
+ },
+ "lasmiditan-hemisuccinate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lasmiditan": {
+   "code": 200,
+   "title": "DailyMed - REYVOW- lasmiditan tablet",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=aea3358c-ff41-4490-9e6d-c7bf7b3de13f"
+  }
+ },
+ "secnidazole": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=secnidazole": {
+   "code": 200,
+   "title": "DailyMed - Search Results for secnidazole",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=secnidazole"
+  }
+ },
+ "pivmecillinam": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=pivmecillinam": {
+   "code": 200,
+   "title": "DailyMed - PIVYA- pivmecillinam tablet, coated",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=440a5f17-ab11-0fc8-e063-6394a90a58e9"
+  }
+ },
+ "oxytetracycline": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=oxytetracycline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for oxytetracycline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=oxytetracycline"
+  }
+ },
+ "teicoplanin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=teicoplanin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for teicoplanin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=teicoplanin"
+  }
+ },
+ "colistimethate-sodium": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=colistimethate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for colistimethate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=colistimethate"
+  }
+ },
+ "cefpodoxime-plus-clavulanic-acid": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cefpodoxime": {
+   "code": 200,
+   "title": "DailyMed - Search Results for cefpodoxime",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cefpodoxime"
+  }
+ },
+ "dapsone": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dapsone+tablet": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dapsone tablet",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dapsone+tablet"
+  }
+ },
+ "ribavirin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ribavirin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ribavirin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ribavirin"
+  }
+ },
+ "ledipasvir-plus-sofosbuvir": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ledipasvir+sofosbuvir": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ledipasvir sofosbuvir",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ledipasvir+sofosbuvir"
+  }
+ },
+ "peginterferon-alfa-2a": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=peginterferon+alfa-2a": {
+   "code": 200,
+   "title": "DailyMed - PEGASYS- peginterferon alfa-2a injection, solution",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d9290e5b-6d40-2318-e053-2995a90a9916"
+  }
+ },
+ "travoprost-0-004-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=travoprost": {
+   "code": 200,
+   "title": "DailyMed - Search Results for travoprost",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=travoprost"
+  }
+ },
+ "brinzolamide-1-plus-brimonidine-tartrate-0-2-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=brinzolamide+brimonidine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for brinzolamide brimonidine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=brinzolamide+brimonidine"
+  }
+ },
+ "brimonidine-tartrate-0-2-0-15-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=brimonidine+tartrate+ophthalmic": {
+   "code": 200,
+   "title": "DailyMed - Search Results for brimonidine tartrate ophthalmic",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=brimonidine+tartrate+ophthalmic"
+  }
+ },
+ "tropicamide-1-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tropicamide": {
+   "code": 200,
+   "title": "DailyMed - Search Results for tropicamide",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tropicamide"
+  }
+ },
+ "phenylephrine-hydrochloride-5-plus-tropicamide-0-8-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tropicamide+phenylephrine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for tropicamide phenylephrine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tropicamide+phenylephrine"
+  }
+ },
+ "dexamethasone-0-1-plus-gatifloxacin-0-3": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=gatifloxacin+ophthalmic": {
+   "code": 200,
+   "title": "DailyMed - GATIFLOXACIN OPHTHALMIC SOLUTION 0.5% solution",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=2dc44fc5-b7fc-40ec-8e9b-d86fae1fc523"
+  }
+ },
+ "dexamethasone-0-1-e-e-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dexamethasone+ophthalmic": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dexamethasone ophthalmic",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dexamethasone+ophthalmic"
+  }
+ },
+ "halobetasol-propionate-0-05-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=halobetasol": {
+   "code": 200,
+   "title": "DailyMed - Search Results for halobetasol",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=halobetasol"
+  }
+ },
+ "fluocinolone-acetonide-0-025-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluocinolone+acetonide+cream": {
+   "code": 200,
+   "title": "DailyMed - Search Results for fluocinolone acetonide cream",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluocinolone+acetonide+cream"
+  }
+ },
+ "clobetasone-butyrate-0-05-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clobetasone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for clobetasone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clobetasone"
+  }
+ },
+ "fluticasone-propionate-0-005-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluticasone+propionate+ointment": {
+   "code": 200,
+   "title": "DailyMed - Search Results for fluticasone propionate ointment",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluticasone+propionate+ointment"
+  }
+ },
+ "acyclovir-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=acyclovir+cream": {
+   "code": 200,
+   "title": "DailyMed - Search Results for acyclovir cream",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=acyclovir+cream"
+  }
+ },
+ "crotamiton-plus-permethrin": {
+  "https://medlineplus.gov/druginfo/meds/a698037.html": {
+   "code": 200,
+   "title": "Permethrin Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698037.html"
+  }
+ },
+ "hydroquinone-plus-tretinoin-plus-mometasone-furoate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=hydroquinone+cream": {
+   "code": 200,
+   "title": "DailyMed - Search Results for hydroquinone cream",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=hydroquinone+cream"
+  },
+  "https://medlineplus.gov/druginfo/meds/a687014.html": {
+   "code": 200,
+   "title": "Mometasone Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a687014.html"
+  }
+ },
+ "chlorhexidine-gluconate-plus-isopropyl-alcohol": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=chlorhexidine+gluconate+isopropyl+alcohol": {
+   "code": 200,
+   "title": "DailyMed - Search Results for chlorhexidine gluconate isopropyl alcohol",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=chlorhexidine+gluconate+isopropyl+alcohol"
+  }
+ },
+ "povidone-iodine-1-mouth-wash-gargle": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=povidone-iodine+gargle": {
+   "code": 200,
+   "title": "DailyMed - Search Results for povidone-iodine gargle",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=povidone-iodine+gargle"
+  }
+ },
+ "palbociclib": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=palbociclib": {
+   "code": 200,
+   "title": "DailyMed - Search Results for palbociclib",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=palbociclib"
+  }
+ },
+ "pemetrexed": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=pemetrexed": {
+   "code": 200,
+   "title": "DailyMed - Search Results for pemetrexed",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=pemetrexed"
+  }
+ },
+ "cytarabine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cytarabine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for cytarabine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cytarabine"
+  }
+ },
+ "irinotecan-hydrochloride-trihydrate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=irinotecan": {
+   "code": 200,
+   "title": "DailyMed - Search Results for irinotecan",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=irinotecan"
+  }
+ },
+ "ibrutinib": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ibrutinib": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ibrutinib",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ibrutinib"
+  }
+ },
+ "nintedanib": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nintedanib": {
+   "code": 200,
+   "title": "DailyMed - Search Results for nintedanib",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nintedanib"
+  }
+ },
+ "rituximab": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rituximab": {
+   "code": 200,
+   "title": "DailyMed - Search Results for rituximab",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=rituximab"
+  }
+ },
+ "bevacizumab": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bevacizumab": {
+   "code": 200,
+   "title": "DailyMed - Search Results for bevacizumab",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bevacizumab"
   }
  },
  "guide:sunscreen": {
