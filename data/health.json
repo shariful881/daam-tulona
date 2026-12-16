@@ -1,40 +1,40 @@
 {
- "date": "2026-12-16",
- "scraped_at": "2026-12-16T02:00+06:00",
+ "date": "2026-12-17",
+ "scraped_at": "2026-12-17T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32252,
+   "items": 32251,
    "errors": [],
-   "seconds": 1892,
+   "seconds": 1784,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1519,
+   "seconds": 1434,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 298,
+   "seconds": 321,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
    "items": 4030,
    "errors": [],
-   "seconds": 1269,
+   "seconds": 1270,
    "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 682,
+   "seconds": 671,
    "failed_cats": []
   },
   "fourstar": {
@@ -59,7 +59,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 719,
+   "seconds": 699,
    "failed_cats": []
   },
   "ryans": {
@@ -336,14 +336,14 @@
    "enabled": true,
    "items": 1846,
    "errors": [],
-   "seconds": 579,
+   "seconds": 526,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 140,
+   "seconds": 133,
    "failed_cats": []
   },
   "computervision": {
@@ -352,34 +352,34 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3215,
+   "seconds": 3217,
    "failed_cats": [],
-   "matched": 6910,
+   "matched": 6911,
    "scraped": 9737
   },
   "eerna": {
    "enabled": true,
-   "items": 3750,
+   "items": 3696,
    "errors": [],
-   "seconds": 1873,
+   "seconds": 1542,
    "failed_cats": [],
-   "matched": 2597,
-   "scraped": 3687
+   "matched": 2619,
+   "scraped": 3681
   },
   "pqs": {
    "enabled": true,
    "items": 11586,
    "errors": [],
-   "seconds": 1437,
+   "seconds": 1434,
    "failed_cats": [],
-   "matched": 7536,
+   "matched": 7534,
    "scraped": 11496
   },
   "bme": {
    "enabled": true,
    "items": 9440,
    "errors": [],
-   "seconds": 2464,
+   "seconds": 2386,
    "failed_cats": [],
    "matched": 4096,
    "scraped": 9440
@@ -388,165 +388,177 @@
    "enabled": true,
    "items": 1211,
    "errors": [],
-   "seconds": 441,
+   "seconds": 419,
    "failed_cats": [],
-   "matched": 800,
+   "matched": 798,
    "scraped": 1209
   },
   "arafatelecom": {
    "enabled": true,
-   "items": 4674,
+   "items": 4678,
    "errors": [],
-   "seconds": 391,
+   "seconds": 429,
    "failed_cats": [],
-   "matched": 784,
-   "scraped": 4670,
-   "price_mismatch": 26
+   "matched": 774,
+   "scraped": 4674,
+   "price_mismatch": 37,
+   "own_products": 399
   },
   "sheitech": {
    "enabled": true,
    "items": 5782,
    "errors": [],
-   "seconds": 794,
+   "seconds": 759,
    "failed_cats": [],
    "matched": 854,
    "scraped": 5767,
-   "price_mismatch": 29
+   "price_mismatch": 30,
+   "own_products": 506
   },
   "gadgetbd": {
    "enabled": true,
    "items": 3779,
    "errors": [],
-   "seconds": 243,
+   "seconds": 222,
    "failed_cats": [],
    "matched": 263,
    "scraped": 3736,
-   "price_mismatch": 13
+   "price_mismatch": 13,
+   "own_products": 129
   },
   "custommacbd": {
    "enabled": true,
    "items": 4102,
    "errors": [],
-   "seconds": 14,
+   "seconds": 13,
    "failed_cats": [],
-   "matched": 475,
+   "matched": 477,
    "scraped": 4102,
-   "price_mismatch": 34
+   "price_mismatch": 32,
+   "own_products": 214
   },
   "istockbd": {
    "enabled": true,
-   "items": 2942,
+   "items": 3059,
    "errors": [],
-   "seconds": 5,
+   "seconds": 1,
    "failed_cats": [],
-   "matched": 373,
-   "scraped": 2942
+   "matched": 377,
+   "scraped": 3059,
+   "own_products": 81
   },
   "nexttech": {
    "enabled": true,
    "items": 844,
    "errors": [],
-   "seconds": 61,
+   "seconds": 56,
    "failed_cats": [],
    "matched": 139,
    "scraped": 844,
-   "price_mismatch": 2
+   "price_mismatch": 4,
+   "own_products": 21
   },
   "trimmershop": {
    "enabled": true,
    "items": 100,
    "errors": [],
-   "seconds": 9,
+   "seconds": 11,
    "failed_cats": [],
    "matched": 35,
-   "scraped": 100
+   "scraped": 100,
+   "own_products": 25
   },
   "executivemachines": {
    "enabled": true,
-   "items": 502,
-   "errors": [],
-   "seconds": 31,
-   "failed_cats": [],
-   "matched": 65,
-   "scraped": 502
+   "items": 0,
+   "errors": [
+    "https://executivemachines.com/wp-json/wc/store/v1/products: ConnectionError: HTTPSConnectionPool(host='executivemachines.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?per_page=100&page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='executivemachines.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+   ],
+   "seconds": 225,
+   "failed_cats": []
   },
   "bdamajan": {
    "enabled": true,
-   "items": 515,
-   "errors": [],
-   "seconds": 35,
-   "failed_cats": [],
-   "matched": 4,
-   "scraped": 515
+   "items": 0,
+   "errors": [
+    "https://bdamajanshop.com/wp-json/wc/store/v1/products: ConnectionError: HTTPSConnectionPool(host='bdamajanshop.com', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?per_page=100&page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='bdamajanshop.com', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+   ],
+   "seconds": 135,
+   "failed_cats": []
   },
   "techmarvels": {
    "enabled": true,
    "items": 314,
    "errors": [],
-   "seconds": 41,
+   "seconds": 27,
    "failed_cats": [],
    "matched": 3,
-   "scraped": 314
+   "scraped": 314,
+   "own_products": 31
   },
   "onix": {
    "enabled": true,
    "items": 3626,
    "errors": [],
-   "seconds": 1680,
+   "seconds": 1683,
    "failed_cats": [],
    "matched": 1774,
    "scraped": 3525,
-   "price_mismatch": 37
+   "price_mismatch": 38,
+   "own_products": 160
   },
   "globalbrand": {
    "enabled": true,
    "items": 4297,
    "errors": [],
-   "seconds": 1658,
+   "seconds": 1357,
    "failed_cats": [],
-   "matched": 1885,
+   "matched": 1886,
    "scraped": 4297,
-   "price_mismatch": 31
+   "price_mismatch": 32,
+   "own_products": 240
   },
   "pcbstore": {
    "enabled": true,
-   "items": 3096,
+   "items": 3101,
    "errors": [],
-   "seconds": 2021,
+   "seconds": 1779,
    "failed_cats": [],
-   "matched": 1608,
-   "scraped": 3001,
-   "price_mismatch": 77
+   "matched": 1616,
+   "scraped": 3006,
+   "price_mismatch": 72,
+   "own_products": 28
   },
   "motionview": {
    "enabled": true,
    "items": 900,
    "errors": [],
-   "seconds": 435,
+   "seconds": 444,
    "failed_cats": [],
    "matched": 187,
    "scraped": 673,
-   "price_mismatch": 18
+   "price_mismatch": 18,
+   "own_products": 21
   },
   "rio": {
    "enabled": true,
-   "items": 1457,
+   "items": 1463,
    "errors": [],
-   "seconds": 698,
+   "seconds": 662,
    "failed_cats": [],
-   "matched": 303,
-   "scraped": 1229,
-   "price_mismatch": 8
+   "matched": 304,
+   "scraped": 1235,
+   "price_mismatch": 11,
+   "own_products": 155
   },
   "mcsolution": {
    "enabled": true,
-   "items": 3612,
-   "errors": [],
-   "seconds": 221,
-   "failed_cats": [],
-   "matched": 250,
-   "scraped": 3597,
-   "price_mismatch": 12
+   "items": 0,
+   "errors": [
+    "https://mcsolution.com.bd/wp-json/wc/store/v1/products: ConnectionError: HTTPSConnectionPool(host='mcsolution.com.bd', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?per_page=100&page=1 (Caused by NewConnectionError(\"HTTPSConnection(host='mcsolution.com.bd', port=443): Failed to establish a new connection: [Errno 101] Network is unreachable\"))"
+   ],
+   "seconds": 226,
+   "failed_cats": []
   }
  }
 }
