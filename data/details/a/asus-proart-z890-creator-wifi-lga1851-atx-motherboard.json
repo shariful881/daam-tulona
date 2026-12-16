@@ -1,0 +1,65 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "Support Intel Core Ultra Processors (Series 2), LGA1851\nSupports Intel Turbo Boost Technology 2.0 and Intel® Turbo Boost Max Technology 3.0",
+   "Chipset": "Intel Z890 Chipset",
+   "BIOS": "256 Mb Flash ROM, UEFI AMI BIOS",
+   "Form Factor": "ATX Form Factor\n12 inch x 9.6 inch ( 30.5 cm x 24.4 cm )",
+   "Audio": "Realtek ALC1220P 7.1 Surround Sound High Definition Audio CODEC\n- Impedance sense for front and rear headphone outputs\n- Internal audio Amplifier to enhance the highest quality sound for headphone and speakers\n- Supports: Jack-detection, Multi-streaming, Front Panel Jack-retasking\n- High quality 120 dB SNR stereo playback output and 113 dB SNR recording input (Line-in)\n- Supports up to 32-Bit/192 kHz playback*Audio Features\n- Gold-plated audio jacks\n- Premium audio capacitors\n- Dedicated audio PCB layers\n* Due to limitations in HDA bandwidth, 32-Bit/192 kHz is not supported for 7.1 Surround Sound audio."
+  },
+  "Expansion Slots": {
+   "PCI": "Intel Core Ultra Processors (Series 2)\n2 x PCIe 5.0 x16 slots (supports x16 or x8/x8 modes)\nIntel Z890 Chipset\n*1 x PCIe 4.0 x16 slot (supports x4 mode)",
+   "M.2 Socket": "Total supports 5 x M.2 slots\nIntel Core Ultra Processors (Series 2)\nM.2_1 slot (Key M), type 2242/2260/2280/22110  (supports PCIe 5.0 x4 mode)\nM.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)\nIntel® Z890 Chipset\nM.2_3 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)\nM.2_4 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 modes)\nM.2_5 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 & SATA modes)"
+  },
+  "Memory": {
+   "Type": "DDR5",
+   "Slots": "4 x DIMM slots",
+   "Supported Memory": "Support up to 9066+MT/s (OC), Non-ECC, Un-buffered and Clocked Unbuffered DIMM (CUDIMM)\nDual channel memory architecture\nSupports Intel® Extreme Memory Profile (XMP) memory module\nASUS Enhanced Memory Profile III (AEMP III)\nSupport DIMM Fit\nSupport DIMM Flex",
+   "Maximum Memory": "256GB"
+  },
+  "Graphics": {
+   "Graphics": "1 x HDMI™ port**\n2 x Intel® Thunderbolt™ 5 ports (USB Type-C®) support DisplayPort and Thunderbolt™ video outputs***\n1 x Intel® Thunderbolt™ 4 ports (USB Type-C®) support DisplayPort and Thunderbolt™ video outputs****\n* Graphics specifications may vary between CPU types. Please refer to www.intel.com for any updates.\n** Supports 4K@60Hz as specified in HDMI 2.1\n*** Supports up to 2 x 8K@60HZ (DSC mode) + 1 x 4K@60HZ monitors with DP in.\n*** Supports up to 1 x 8K@60HZ (DSC mode) + 1 x 4K@60HZ monitors without DP in.\n*** For resolution support please check DisplayPort 2.1 specs. ThunderboltTM 5 bandwidth is limited by DisplayPort™ 2.1 with up to 77.4 Gbit/s. We recommend chain-connecting the monitors using verified Thunderbolt cables.\nIn ThunderboltTM 4 mode, supports up to 8K@60Hz x1 with DSC, maximum total bandwidth up to 23.8Gbps, for resolution support please check DisplayPort 2.1 specs. In DP alt mode, supports up to UHBR20.\nWhile installing the operating system, please ensure that your monitor is connected to the HDMI port on the back I/O panel or to a discrete graphics card."
+  },
+  "Connector & Ports": {
+   "HDMI": "1 x HDMI",
+   "Display Port (s)": "2 x Intel Thunderbolt 5 ports (USB Type-C) support DisplayPort and Thunderbolt video outputs\n1 x Intel Thunderbolt 4 ports (USB Type-C) support DisplayPort and Thunderbolt video outputs",
+   "USB (s)": "Rear USB (Total 10 ports)\n2 x Thunderbolt™ 5 ports (2 x USB Type-C®)\n1 x Thunderbolt™ 4 port (1 x USB Type-C®)\n6 x USB 10Gbps ports (6 x Type-A )\n1 x USB 2.0 port (1 x Type-A )\nFront USB (Total 5 ports)\n1 x USB 20Gbps (supports USB Type-C®)\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n1 x USB 2.0 header supports 2 additional USB 2.0 ports\nUSB Type-C® power delivery output: max. 5V/3A",
+   "LAN Port (s)": "1 x Marvell AQtion 10Gb Ethernet\n1 x Intel 2.5Gb Ethernet\nASUS LANGuard",
+   "Wireless Communication module": "Wi-Fi 7\n2x2 Wi-Fi 7 (802.11be)\nSupports 2.4/5/6GHz frequency band\nSupport Wi-Fi 7 320MHz bandwidth, up to 5.8Gbps transfer rate.\nBluetooth® v5.4***\n*Wi-Fi features may vary depending on the operating system\nFor Windows 11, Wi-Fi 7 will require 24H2 or later version for full functions, Windows 11 21H2/22H2/23H2 only supports Wi-Fi 6E.\nFor Windows 10, only Wi-Fi 6 is supported.\n** Wi-Fi 6GHz frequency band and bandwidth regulatory may vary between countries.\n*** The Bluetooth® version may vary, please refer to the Wi-Fi module manufacturer's website for the latest specifications.",
+   "Supported Storage": "Total supports 5 x M.2 slots and 4 x SATA 6Gb/s ports*\nIntel® Core™ Ultra Processors (Series 2) *\nM.2_1 slot (Key M), type 2242/2260/2280/22110  (supports PCIe 5.0 x4 mode)\nM.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)\nIntel® Z890 Chipset\nM.2_3 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)\nM.2_4 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 modes)\nM.2_5 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 & SATA modes)**\n4 x SATA 6Gb/s ports\n* Intel® Rapid Storage Technology supports PCIe RAID 0/1/5/10, SATA RAID 0/1/5/10, M.2 slot from CPU only supports RAID 0/1/5.\n** M.2_5 slot shares bandwidth with PCIe 4.0 x16 slot. When M.2_5 slot is operating, PCIe 4.0 x16 slot will be disabled.",
+   "RAID": "Intel® Rapid Storage Technology supports PCIe RAID 0/1/5/10, SATA RAID 0/1/5/10, M.2 slot from CPU only supports RAID 0/1/5.",
+   "Audio": "2 x Gold-plated audio jacks",
+   "Internal I/O Ports": "Fan and Cooling Related\n1 x 4-pin CPU Fan header\n1 x 4-pin CPU OPT Fan header\n1 x 4-pin AIO Pump header\n5 x 4-pin Chassis Fan headers\nPower Related\n1 x 24-pin Main Power connector\n2 x 8-pin +12V CPU Power connector\nStorage Related\n5 x M.2 slots (Key M)\n4 x SATA 6Gb/s ports\nUSB\n1 x USB 20Gbps connector (supports USB Type-C® )\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n1 x USB 2.0 header supports 2 additional USB 2.0 ports\nMiscellaneous\n3 x Addressable Gen2 headers\n1 x Clear CMOS button\n1 x COM Port header\n1 x CPU Over voltage jumper\n1 x Chassis Intrusion header\n1 x Front Panel Audio header (F_AUDIO)\n1 x SPI TPM header (14-1 pin)\n1 x 10-1 pin Front System Panel header\n1 x Thermal Sensor header"
+  },
+  "Others": {
+   "Special Features": "ASUS 5X PROTECTION III /\n- DIGI+ VRM (- Digital power design with DrMOS)\n- ESD Guards\n- LANGuard\n- Overvoltage protection\n- SafeSlot\n- Stainless-steel back I/O\nASUS Q-Design\n- M.2 Q-Latch\n- M.2 Q-Release\n- M.2 Q-Slide\n- Q-Release Slim (with PCIe SafeSlot)\n- Q-Antenna\n- Q-Connector\n- Q-Dashboard\n- Q-DIMM\n- Q-LED (CPU [red], DRAM [yellow], VGA [white], Boot Device [yellow green])\nASUS Thermal Solution\n- M.2 heatsink backplate\n- M.2 heatsink\n- VRM heatsink design\nASUS EZ DIY\n- BIOS FlashBack™ button\n- BIOS FlashBack™ LED\n- Box headers\n- Clear CMOS button\n- CPU Socket lever protector\n- ProCool II\n- Pre-mounted I/O shield\n- SafeDIMM\nAura Sync\n- Addressable Gen2 headers\nBespoke Motherboard Design & Business Focused Features\n- 24/7 reliability- Overcurrent protection",
+   "Bundled Software": "ASUS Exclusive Software\nArmoury Crate\n- Aura Creator\n- Aura Sync\n- Fan Xpert 4\n- Power Saving\nASUS Driver Hub\nASUS GlideX\nASUS CPU-Z\nCreatonFirst\nProArt Creator Hub\nTurboV Core\nThunderbolt™ Share\nUSB Wattage Watcher\nAdobe Creative Cloud (Free Trial)\nNorton 360 Deluxe (60 Days Free Trial)\nWinRAR (40 Days Free Trial)\nUEFI BIOS\nAI Overclocking Guide\nASUS EZ DIY\n- ASUS CrashFree BIOS 3\n- ASUS EZ Flash\n- ASUS UEFI BIOS EZ Mode\n- ASUS MyHotkey\nNPU Boost"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 Years"
+  }
+ },
+ "key_features": [
+  "Supported CPU: Intel Core Ultra Processors (Series 2), LGA 1851",
+  "Supported RAM: 4x DDR5, Max 256GB, up to 9066+MT/s (OC)",
+  "Graphics Output: 1x HDMI, 3x Intel Thunderbolt ports (USB Type-C)",
+  "Features: 5x M.2, 1x 10Gb LAN, 1x 2.5Gb LAN, Wi-Fi 7, Bluetooth v5.4"
+ ],
+ "price": 7999983000,
+ "regular": 90820,
+ "status": "In Stock",
+ "code": "39701",
+ "brand": "Asus",
+ "model": "ProArt Z890-CREATOR WIFI",
+ "warranty": "3 Years",
+ "name": "ASUS ProArt Z890-CREATOR WIFI LGA1851 ATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASUS (Intel)",
+  "ASUS ProArt Z890-CREATOR WIFI LGA1851 ATX Motherboard"
+ ],
+ "fetched": "2026-12-16T05:52+06:00",
+ "source": "https://www.startech.com.bd/asus-proart-z890-creator-wifi-motherboard",
+ "store": "startech"
+}

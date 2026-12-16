@@ -1,0 +1,60 @@
+{
+ "specs": {
+  "Video Memory Specifications": {
+   "Type": "GDDR7",
+   "Size": "16GB",
+   "Resolution": "Digital Max Resolution: 7680 x 4320",
+   "Core Clock": "OC mode: 2730 MHz\nDefault mode: 2700 MHz (Boost Clock)",
+   "Memory Clock": "30 Gbps",
+   "BUS Type": "PCI Express 5.0",
+   "Memory Interface": "256-bit",
+   "CUDA Cores": "10752",
+   "Others": "AI Performance: 1801 TOPs"
+  },
+  "Interface": {
+   "Display Port": "2x Native DisplayPort 2.1b",
+   "HDMI": "1x Native HDMI 2.1b",
+   "HDCP": "HDCP  2.3",
+   "USB": "1x USB Type-C"
+  },
+  "Power Specifications": {
+   "Connectors": "1 x 16-pin",
+   "Recommended PSU": "850W"
+  },
+  "Display Option": {
+   "Multi Display": "4"
+  },
+  "Application Programming Interfaces": {
+   "OpenGL": "4.6"
+  },
+  "Physical Specifications": {
+   "Dimensions": "304 x 126 x 50 mm\n12 x 5 x 2 inch",
+   "Others": "2.5 Slot"
+  },
+  "Warranty": {
+   "Manufacturing Warranty": "3 years warranty"
+  }
+ },
+ "key_features": [
+  "Engine Clock: 2700 MHz (Boost Clock), 2730 MHz (OC Mode)",
+  "Memory: 16GB GDDR7; Memory Speed: 30 Gbps",
+  "CUDA Core: 10752, AI Performance: 1801 TOPs",
+  "Output: 1x HDMI 2.1b, 2x DisplayPort 2.1b, 1x Type-C"
+ ],
+ "status": "Out Of Stock",
+ "code": "47789",
+ "brand": "Asus",
+ "mpn": "PROART-RTX5080-O16G",
+ "model": "ProArt GeForce RTX 5080 16GB GDDR7 OC Edition",
+ "warranty": "3 years warranty",
+ "name": "ASUS ProArt GeForce RTX 5080 16GB GDDR7 OC Edition Graphics Card",
+ "breadcrumb": [
+  "Component",
+  "Graphics Card",
+  "ASUS",
+  "ASUS ProArt GeForce RTX 5080 16GB GDDR7 OC Edition Graphics Card"
+ ],
+ "fetched": "2026-12-16T05:51+06:00",
+ "source": "https://www.startech.com.bd/asus-proart-geforce-rtx-5080-16gb-gddr7-oc-graphics-card",
+ "store": "startech"
+}

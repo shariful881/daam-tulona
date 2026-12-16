@@ -1,0 +1,65 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "- Supports AMD Socket AM5 Ryzem 9000, 8000 and 7000 Series Processors",
+   "Chipset": "AMD B650",
+   "BIOS": "- 256Mb AMI UEFI Legal BIOS with GUI support",
+   "Form Factor": "- Micro ATX Form Factor: 9.6-in x 9.6-in, 24.4 cm x 24.4 cm",
+   "Audio": "- 7.1 CH HD Audio (Realtek ALC897 Audio Codec)\n- Nahimic Audio"
+  },
+  "Expansion Slots": {
+   "PCI": "CPU:\n- 1 x PCIe 4.0 x16 Slot (PCIE1), supports x16 mode\n- 1 x PCIe 3.0 x16 Slot (PCIE2), supports x4 mode\nChipset:\n- 1 x M.2 Socket (Key E), supports type 2230 WiFi/BT PCIe WiFi module\n- Supports AMD CrossFire\n- 15μ Gold Contact in VGA PCIe Slot (PCIE1)"
+  },
+  "Memory": {
+   "Type": "DDR5",
+   "Slots": "4x DIMMs",
+   "Supported Memory": "- Dual Channel DDR5 Memory Technology\n- Supports DDR5 ECC/non-ECC, un-buffered memory up to 7200+(OC)\n- Max. capacity of system memory: 256GB\n- Supports Extreme Memory Profile (XMP) and EXTended Profiles for Overclocking (EXPO) memory modules",
+   "Maximum Memory": "256GB"
+  },
+  "Graphics": {
+   "Graphics": "Integrated AMD RDNA graphics (Actual support may vary by CPU)\n- 1 x HDMI 2.1 TMDS/FRL 8G Compatible, supports HDR, HDCP 2.3 and max. resolution up to 4K 120Hz\n- 1 x DisplayPort 1.4 with DSC (compressed), supports HDCP 2.3 and max. resolution up to 4K 120Hz"
+  },
+  "Connector & Ports": {
+   "HDMI": "1 x HDMI Port",
+   "Display Port (s)": "1 x DisplayPort 1.4",
+   "USB (s)": "- 1 x USB 3.2 Gen2 Type-C (Rear)\n- 1 x USB 3.2 Gen2 Type-A (Rear)\n- 1 x USB 3.2 Gen1 Type-C (Front)\n- 6 x USB 3.2 Gen1 Type-A (2 Rear, 4 Front)\n- 8 x USB 2.0 (4 Rear, 4 Front)",
+   "LAN Port (s)": "- 2.5 Gigabit LAN 10/100/1000/2500 Mb/s\n- Dragon RTL8125BG\n- Supports Phantom Gaming LAN Software\n- Smart Auto Adjust Bandwidth Control\n- Visual User-Friendly UI\n- Visual Network Usage Statistics\n- Optimized Default Settings for Game, Browser, and Streaming Modes\n- User Customized Priority Control",
+   "Wireless Communication module": "- 802.11ax Wi-Fi 6E Module\n- Supports IEEE 802.11a/b/g/n/ac/ax\n- Supports Dual-Band 2x2 with extended 6GHz band* support\n- 2 antennas to support 2 (Transmit) x 2 (Receive) diversity technology\n- Supports Bluetooth 5.2 + High speed class II\n- Supports MU-MIMO",
+   "Supported Storage": "CPU:\n- 1 x Blazing M.2 Socket (M2_1, Key M), supports type 2260/2280 PCIe Gen5x4 (128 Gb/s) mode*\nChipset:\n- 1 x Hyper M.2 Socket (M2_2, Key M), supports type 2260/2280 PCIe Gen4x4 (64 Gb/s) mode*\n- 1 x M.2 Socket (M2_3, Key M), supports type 2260/2280 PCIe Gen4x2 (32 Gb/s) mode*\n- 4 x SATA3 6.0 Gb/s Connectors",
+   "RAID": "- Supports RAID 0, RAID 1 and RAID 10 for SATA storage devices\n- Supports RAID 0, RAID 1 and RAID 10 for M.2 NVMe storage devices",
+   "Audio": "HD Audio Jacks: Line in / Front Speaker / Microphone",
+   "Internal I/O Ports": "Rear Panel I/O\n- 2 x Antenna Mounting Points\n- 1 x HDMI Port\n- 1 x DisplayPort 1.4\n- 1 x USB 3.2 Gen2 Type-A Port (10 Gb/s)\n- 1 x USB 3.2 Gen2 Type-C Port (10 Gb/s)\n- 2 x USB 3.2 Gen1 Type-A Ports\n- 4 x USB 2.0 Ports\n- 1 x RJ-45 LAN Port\n- 1 x BIOS Flashback Button\n- HD Audio Jacks: Line in / Front Speaker / Microphone\nConnector\n- 1 x Power LED and Speaker Header\n- 1 x RGB LED Header*\n- 3 x Addressable LED Headers**\n- 1 x CPU Fan Connector (4-pin)***\n- 1 x CPU/Water Pump Fan Connector (4-pin) (Smart Fan Speed Control)****\n- 3 x Chassis/Water Pump Fan Connectors (4-pin) (Smart Fan Speed Control)*****\n- 1 x 24 pin ATX Power Connector\n- 1 x 8 pin 12V Power Connector (Hi-Density Power Connector)\n- 1 x Front Panel Audio Connector\n- 1 x Thunderbolt™ AIC Connector (5-pin) (Supports ASRock Thunderbolt™ 4 AIC Card)\n- 2 x USB 2.0 Headers (Support 4 USB 2.0 ports)\n- 2 x USB 3.2 Gen1 Headers (Support 4 USB 3.2 Gen1 ports)\n- 1 x Front Panel Type C USB 3.2 Gen1 Header",
+   "TPM (Trusted Platform Module )": "- 1 x SPI TPM Header"
+  },
+  "Others": {
+   "Special Features": "Superb Productivity\n- PCIe Gen5 (M.2)\n- Dual Channel DDR5\nRock-Solid Durability\n- 6+2+1 Power Phase, 50A Dr.MOS\nUltrafast Connectivity\n- 2.5G LAN\nEZ Update\n- BIOS Flashback Button\n- ASRock Auto Driver Installer",
+   "Bundled Software": "Software\n- ASRock Motherboard Utility (Phantom Gaming Tuning)\n- ASRock Phantom Gaming LAN Software\n- ASRock Polychrome SYNC*\nUEFI\n- ASRock Full HD UEFI\n- ASRock Auto Driver Installer\n- ASRock Instant Flash"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 Years"
+  }
+ },
+ "key_features": [
+  "Supported CPU: Ryzen 9000/8000/ 7000 Series Processors for Socket AM5",
+  "Supported RAM: 4x DDR5, 7200 +(OC), Max 256GB",
+  "Graphics Output: 1x HDMI, 1x DisplayPort",
+  "Features: 2.5 Gigabit LAN 10/100/1000/2500 Mb/s, Wi-Fi 6E"
+ ],
+ "price": 24300,
+ "regular": 26102,
+ "status": "In Stock",
+ "code": "37431",
+ "brand": "ASRock",
+ "model": "B650M PG Lightning",
+ "warranty": "3 Years",
+ "name": "ASRock B650M PG Lightning WiFi AM5 Micro ATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASRock (AMD)",
+  "ASRock B650M PG Lightning WiFi AM5 Micro ATX Motherboard"
+ ],
+ "fetched": "2026-12-16T05:50+06:00",
+ "source": "https://www.startech.com.bd/asrock-b650m-pg-lightning-wifi-am5-motherboard",
+ "store": "startech"
+}

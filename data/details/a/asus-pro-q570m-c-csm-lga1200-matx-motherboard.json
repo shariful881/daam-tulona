@@ -1,0 +1,64 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "Intel Socket LGA1200 for 11th Gen Intel Core Processors & 10th Gen Intel Core, Pentium Gold and Celeron Processors\nSupports Intel 14 nm CPU\nSupports Intel Turbo Boost Technology 2.0 and Intel Turbo Boost Max Technology 3.0\nIntel Turbo Boost Max Technology 3.0 support depends on the CPU types.",
+   "Chipset": "Intel Q570 Chipset",
+   "BIOS": "128+64 Mb Flash ROM",
+   "Form Factor": "mATX Form Factor",
+   "Audio": "Realtek ALC897 7.1 Surround Sound High Definition Audio CODEC\nSupports: Jack-detection, Multi-streaming, Front Panel Jack-retasking\nSupports up to 24-Bit/192 kHz playback"
+  },
+  "Expansion Slots": {
+   "PCI": "Intel 11th & 10th Gen Processors\n1 x PCIe 4.0/3.0 x16 slot\nIntel 11th processors support PCIe 4.0 x16 mode\nIntel 10th processors support PCIe 3.0 x16 mode\nIntel Q570 Chipset\n2 x PCIe 3.0 x1 slots",
+   "M.2 Socket": "Intel 11th & 10th Gen Processors\nM.2_1 slot (Key M), type 2242/2260/2280\n- Only Intel 11th Core processors support PCIe 4.0 x4 mode, this slot will be disabled for other CPUs\nIntel Q570 Chipset\nM.2_2 slot (Key M), type 2242/2260/2280(supports PCIe 3.0 x4 & SATA modes)"
+  },
+  "Memory": {
+   "Type": "DDR4",
+   "Slots": "4x DIMM",
+   "Supported Memory": "DDR4 3200(OC)/2933/2800/2666/2400/2133 MHz Non-ECC, Un-buffered Memory\nDual Channel Memory Architecture\nSupports Intel Extreme Memory Profile (XMP)\nOptimem\n10th Gen Intel Core i7/i9 processors support 2933/2800/2666/2400/2133 natively, others will run at the maximum transfer rate of DDR4 2666MHz.\n11th Gen Intel processors support 2933/2800/2666/2400/2133 natively.",
+   "Maximum Memory": "Max. 128GB"
+  },
+  "Graphics": {
+   "Graphics": "Graphics specifications may vary between CPU types.\nIntel 11th & 10th processors support DisplayPort 1.4 with max. resolution of 4096 x 2304 @60Hz.\nOnly Intel 11th processors support HDMI 2.0 with max. resolution of 4K@60Hz, others will only support HDMI 1.4 with max. resolution of 4K@30Hz"
+  },
+  "Connector & Ports": {
+   "HDMI": "1x HDMI",
+   "Display Port (s)": "2 x DisplayPort",
+   "USB (s)": "4 x USB 3.2 Gen 2 ports (4 x Type-A)\n2x USB 2.0 ports (2 x Type-A)",
+   "LAN Port (s)": "1 x Intel I219-LM 1Gb Ethernet",
+   "Supported Storage": "Intel 11th & 10th Gen Processors\nM.2_1 slot (Key M), type 2242/2260/2280\nOnly Intel 11th Core processors support PCIe 4.0 x4 mode, this slot will be disabled for other CPUs\nIntel Q570 Chipset\nM.2_2 slot (Key M), type 2242/2260/2280(supports PCIe 3.0 x4 & SATA modes)\n6 x SATA 6Gb/s ports\nWhen a device in SATA mode is installed on the M.2_2 socket, SATA6G_2 port cannot be used.\nRAID function for PCIe mode SSD in Intel Rapid Storage Technology is available with either 1. Intel SSDs installed in both CPU-attached and PCH-attached slots, or 2. any other 3rd party SSDs installed in PCH-attached slots.\nTo enable Intel Optane Memory (Hybrid Storage device), it must be installed in PCH-attached slots with Intel® Rapid Storage Technology.",
+   "Audio": "Realtek ALC897 7.1 Surround Sound High Definition Audio CODEC\nSupports: Jack-detection, Multi-streaming, Front Panel Jack-retasking\nSupports up to 24-Bit/192 kHz playback\nA chassis with an HD audio module in the front panel is required to support 7.1 Surround Sound audio output.",
+   "Internal I/O Ports": "Fan and cooling related\n1 x 4-pin CPU Fan header\n2 x 4-pin Chassis Fan headers\nPower related\n1 x 24-pin Main Power connector\n1 x 8-pin +12V Power connector\nStorage related\n2 x M.2 slots (Key M)\n6 x SATA 6Gb/s ports\nUSB\n1 x USB 3.2 Gen 1 Front Panel connector (suppports USB Type-C)\n1 x USB 3.2 Gen 1 header supports additional 2 USB 3.2 Gen 1 ports\n2 x USB 2.0 headers support additional 4 USB 2.0 ports\nMiscellaneous\n1 x Clear CMOS header\n1 x Chassis Intrude header\n2 x COM Port headers\n1 x Front Panel Audio header (AAFP)\n1 x COM debug header\n1 x DIS ME jumper\n1 x LPT header\n1 x Mono-out header(with Amp IC)\n1 x M.2 slot (Key E)\n1 x SMBUS header\n1 x Speaker header\n1 x 10-1 System Panel header\nBack Panel I/O Ports\n4 x USB 3.2 Gen 2 ports (4 x Type-A)\n2x USB 2.0 ports (2 x Type-A)\n2 x DisplayPort\n1 x HDMITM\n3 x Audio jacks\n1 x Intel® I219-LM 1Gb Ethernet\n1 x PS/2 keyboard (purple) port\n1 x PS/2 mouse (green) port",
+   "TPM (Trusted Platform Module )": "TPM 2.0 IC onboard"
+  },
+  "Others": {
+   "Special Features": "ASUS EZ DIY\n- Box Headers\nBespoke Motherboard Design & Business Focused Features\n- ASUS Self Recovering BIOS\n- ASUS Event Log\n- ASUS Commercial BIOS kit\n- Anti-Moisture\n- 24/7 Reliability\n- Overcurrent Protection",
+   "Bundled Software": "ASUS Exclusive Software\nIT Management software supported\n- ASUS Control Center Express(ACCE)"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 years"
+  }
+ },
+ "key_features": [
+  "Supported CPU: 11th and 10th Gen Intel Processors (LGA1200)",
+  "Supported RAM: 4x DDR4, Max 128GB 3200(O.C.)",
+  "Graphics Output: 1x DisplayPort 1.4, 1x HDMI 2.0",
+  "Features: 1x M.2, Intel I219-LM 1Gb Ethernet"
+ ],
+ "price": 12999,
+ "regular": 13890,
+ "status": "In Stock",
+ "code": "45808",
+ "brand": "Asus",
+ "model": "Pro Q570M-C/CSM",
+ "warranty": "3 years",
+ "name": "ASUS Pro Q570M-C/CSM LGA1200 mATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASUS (Intel)",
+  "ASUS Pro Q570M-C/CSM LGA1200 mATX Motherboard"
+ ],
+ "fetched": "2026-12-16T05:51+06:00",
+ "source": "https://www.startech.com.bd/asus-pro-q570m-c-csm-motherboard",
+ "store": "startech"
+}

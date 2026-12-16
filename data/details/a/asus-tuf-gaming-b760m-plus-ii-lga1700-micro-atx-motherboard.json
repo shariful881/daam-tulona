@@ -1,0 +1,64 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "Intel Socket LGA1700 for Intel Core 14th & 13th Gen Processors, Intel Core 12th Gen, Pentium® Gold and Celeron Processors\nSupports Intel Turbo Boost Technology 2.0 and Intel® Turbo Boost Max Technology 3.0\nIntel Turbo Boost Max Technology 3.0 support depends on the CPU types.",
+   "Chipset": "Intel B760 Chipset",
+   "BIOS": "128 Mb Flash ROM, UEFI AMI BIOS",
+   "Form Factor": "micro-ATX Form Factor\n9.6 inch x 9.6 inch (24.4 cm x 24.4 cm)",
+   "Audio": "Realtek 7.1 Surround Sound High Definition Audio CODEC\n- Supports: Jack-detection, Multi-streaming, Front Panel Jack-retasking\n- Supports up to 24-Bit/192 kHz playback\nAudio Features\n- Audio Shielding\n- Rear optical S/PDIF out port\n- Premium audio capacitors\n- Dedicated audio PCB layers"
+  },
+  "Expansion Slots": {
+   "PCI": "Intel Core Processors (14th& 13th& 12th Gen)\n1 x PCIe 5.0 x16 slot\nIntel B760 Chipset\n1 x PCIe 4.0 x4 slot\n1 x PCIe 3.0 x1 slot",
+   "M.2 Socket": "Supports 3 x M.2 slots and 4 x SATA 6Gb/s ports\nIntel Core Processors (14th& 13th& 12th Gen)\nM.2_1 slot (Key M), type 2242/2260/2280(supports PCIe 4.0 x4 mode)\nIntel B760 Chipset\nM.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)\nM.2_3 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x2 mode)"
+  },
+  "Memory": {
+   "Type": "DDR5",
+   "Slots": "4 x DIMM",
+   "Supported Memory": "7800+ OC)/7600(OC)/7400(OC)/7200(OC)/7000(OC)/6800(OC)/6600(OC)/6400(OC)/ 6200(OC)/ 6000(OC)/ 5800(OC)/ 5600/ 5400/ 5200/ 5000/ 4800 Non-ECC, Un-buffered Memory*\nDual channel memory architecture\nSupports Intel® Extreme Memory Profile (XMP)\nASUS Enhanced Memory Profile II (AEMP II)",
+   "Maximum Memory": "192GB"
+  },
+  "Graphics": {
+   "Graphics": "1 x DisplayPort\n1 x HDMI port\nSupports max. 4K@60Hz as specified in DisplayPort 1.4.\nSupports 4K@60Hz as specified in HDMI 2.1.\nVGA resolution support depends on processors' or graphic cards' resolution."
+  },
+  "Connector & Ports": {
+   "HDMI": "1 x HDMI port",
+   "Display Port (s)": "1 x DisplayPort",
+   "USB (s)": "Rear USB (Total 8 ports)\n1 x USB 20Gbps port (1 x USB Type-C®)\n1 x USB 10Gbps port (1 x Type-A)\n2 x USB 5Gbps ports (2 x Type-A)\n4 x USB 2.0 ports (4 x Type-A)\nFront USB (Total 8 ports)\n1 x USB 10Gbps connector (supports USB Type-C®)*\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n3 x USB 2.0 headers support 5 additional USB 2.0 ports",
+   "LAN Port (s)": "1 x Realtek 2.5Gb Ethernet\nTUF LANGuard",
+   "Supported Storage": "Supports 3 x M.2 slots and 4 x SATA 6Gb/s ports*\nIntel®Core™Processors (14th& 13th& 12th Gen)\nM.2_1 slot (Key M), type 2242/2260/2280(supports PCIe 4.0 x4 mode)\nIntel®B760 Chipset**\nM.2_2 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 mode)\nM.2_3 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x2 mode)\n4 x SATA 6Gb/s ports",
+   "RAID": "Intel Rapid Storage Technology supportsSATA RAID 0/1/5/10.",
+   "Audio": "5 x Audio jacks",
+   "Internal I/O Ports": "Back Panel I/O Ports\n1 x USB 20Gbps port (1 x USB Type-C®)\n1 x USB 10Gbps port (1 x Type-A)\n2 x USB 5Gbps ports (2 x Type-A)\n4 x USB 2.0 ports (4 x Type-A)\n1 x DisplayPort\n1 x HDMI™ port\n1 x Realtek 2.5Gb Ethernet port\n5 x Audio jacks\n1 x Optical S/PDIF out port\nInternal I/O Connectors\nFan and Cooling Related\n1 x 4-pin CPU Fan header\n1 x 4-pin CPU OPT Fan header\n1 x 4-pin AIO Pump header\n3 x 4-pin Chassis Fan headers\nPower Related\n1 x 24-pin Main Power connector\n2 x 8-pin +12V Power connectors\nStorage Related\n3 x M.2 slots (Key M)\n4 x SATA 6Gb/s ports\nUSB\n1 x USB 10Gbps connector (supports USB Type-C®)\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n3 x USB 2.0 headers support 5 additional USB 2.0 ports\nMiscellaneous\n3 x Addressable Gen 2 headers\n1 x Clear CMOS header\n1 x Front Panel Audio header (F-AUDIO)\n1 x20-3 pin System Panel header with chassis intrusion function\n1 x Thunderbolt™ (USB4®) header"
+  },
+  "Others": {
+   "Special Features": "ASUS TUF PROTECTION\n- DIGI+ VRM (- Digital power design with DrMOS)\n- ESD Guards\n- TUF LANGuard\n- Overvoltage Protection\n- SafeSlot Core+\n- Stainless-steel back I/O\nASUS Q-Design\n- M.2 Q-Latch\n- PCIe Slot Q-Release\n- Q-DIMM\n- Q-LED (CPU [red], DRAM [yellow], VGA [white], Boot Device [yellow green])\nASUS Thermal Solution\n- M.2 heatsinks\n- VRM heatsink design\nASUS EZ DIY\n- CPU Socket lever protector\n- ProCool\n- Pre-mounted I/O shield\n- SafeDIMM\nAura Sync\n- Addressable Gen 2 headers",
+   "Bundled Software": "ASUS Exclusive Software\nArmoury Crate\n- AURA Creator\n- AURA Sync\n- Fan Xpert 2+\n- Power Saving\n- Two-Way AI Noise Cancelation\nAI Suite 3\n- DIGI+ VRM\n- PC CleanerTUF GAMING CPU-Z\nDTS Audio Processing\nNorton 360 for Gamers (60 Days Free Trial)\nWinRAR (40 Days Free Trial)\nUEFI BIOS\nASUS EZ DIY\n- ASUS CrashFree BIOS 3\n- ASUS EZ Flash 3\n- ASUS UEFI BIOS EZ Mode"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 years warranty"
+  }
+ },
+ "key_features": [
+  "Supported CPU: 14th, 13th Gen & 12th Gen Processors (LGA1700)",
+  "Supported RAM: 4x DDR5, Max 192GB, Support up to 7800+(OC)",
+  "Graphics Output: 1 x DisplayPort, 1 x HDMI port",
+  "Features: 3x M.2 Slot, 1x Realtek 2.5Gb Ethernet"
+ ],
+ "price": 2350023900,
+ "regular": 25500,
+ "status": "In Stock",
+ "code": "41413",
+ "brand": "Asus",
+ "model": "TUF GAMING B760M-PLUS II",
+ "warranty": "3 years warranty",
+ "name": "ASUS TUF GAMING B760M-PLUS II LGA1700 Micro-ATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASUS (Intel)",
+  "ASUS TUF GAMING B760M-PLUS II LGA1700 Micro-ATX Motherboard"
+ ],
+ "fetched": "2026-12-16T05:54+06:00",
+ "source": "https://www.startech.com.bd/asus-tuf-gaming-b760m-plus-ii-motherboard",
+ "store": "startech"
+}

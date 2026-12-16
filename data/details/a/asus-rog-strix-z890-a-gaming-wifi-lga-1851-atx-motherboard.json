@@ -1,0 +1,65 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "Support Intel Core Ultra Processors (Series 2)\nSupports Intel Turbo Boost Technology 2.0 and Intel Turbo Boost Max Technology 3.0",
+   "Chipset": "Intel Z890 Chipset",
+   "BIOS": "256 Mb UEFI AMI BIOS",
+   "Form Factor": "ATX Form Factor\n12 inch x 9.6 inch ( 30.5 cm x 24.4 cm )",
+   "Audio": "ROG SupremeFX 7.1 Surround Sound High Definition Audio CODEC ALC4080\n- Impedance sense for front and rear headphone outputs\n- Supports: Jack-detection, Multi-streaming, Front Panel MIC Jack-retasking\n- High quality 120 dB SNR stereo playback output and 110 dB SNR recording input\n- Supports up to 32-Bit/384 kHz playback on front panel\nAudio Features\n- SupremeFX Shielding Technology\n- Savitech SV3H712 AMP\n- Rear optical S/PDIF out port\n- Premium audio capacitors\n- Audio cover"
+  },
+  "Expansion Slots": {
+   "PCI": "Intel Core Ultra Processors (Series 2)\n1 x PCIe 5.0 x16 slot\nIntel Z890 Chipset\n1 x PCIe 4.0 x16 slot (supports x4 mode)",
+   "M.2 Socket": "Total Supports 5 x M.2 slots\nIntel Core Ultra Processors (Series 2)\nM.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 5.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nIntel Z890 Chipset\nM.2_3 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nM.2_4 slot (Key M), type 2280/22110 (supports PCIe 4.0 x4 mode)\nM.2_5 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 & SATA modes)"
+  },
+  "Memory": {
+   "Type": "DDR5",
+   "Slots": "4 x DIMM slots",
+   "Supported Memory": "Support up to 9066+MT/s (OC), Non-ECC, Un-buffered ,Clocked Unbuffered DIMM (CUDIMM)*\nDual channel memory architecture\nSupports Intel® Extreme Memory Profile (XMP) memory module\nSupports DIMM Flex\nSupports DIMM FIT\nASUS Enhanced Memory Profile III (AEMPIII)",
+   "Maximum Memory": "256GB"
+  },
+  "Graphics": {
+   "Graphics": "1 x DisplayPort\n1 x HDMI port\n2 x Intel Thunderbolt 4 support DisplayPort and Thunderbolt video outputs\n* Supports max. 8K@60Hz as specified in DisplayPort 1.4.\n** Supports 4K@60Hz as specified in HDMI 2.1.\n*** In Thunderbolt™ 4 mode, supports up to 8K@60Hz x1 with DSC or 4K@60Hz x 2, maximum total bandwidth up to 23.8Gbps or 16Gbps/16Gbps, for resolution support please check DisplayPort 2.1 specs. In DP alt mode, supports up to UHBR20."
+  },
+  "Connector & Ports": {
+   "HDMI": "1 x HDMI",
+   "Display Port (s)": "1 x DisplayPort\n2 x Intel Thunderbolt 4 support DisplayPort and Thunderbolt™ video outputs",
+   "USB (s)": "Rear USB (Total 10 ports)\n2 x Thunderbolt 4 ports (2 x USB Type-C®)\n6 x USB 10Gbps ports (5 x Type-A + 1 x USB Type-C®with up to 30W PD/PPS Fast-charge)\n2 x USB 5Gbps ports (2 x Type-A)\nFront USB (Total 7 ports)\n1 x USB 20Gbps connector (supports USB Type-C)\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n2 x USB 2.0 headers support 4 additional USB 2.0 ports\nUSB Type-C power delivery output: max. 5V/3A\nUSB Type-C power delivery output: 5V/9V max. 3A, 12V max 2.5A, 15V max. 2.0A",
+   "LAN Port (s)": "1 x Intel 2.5Gb Ethernet\nASUS LANGuard",
+   "Wireless Communication module": "Wi-Fi 7\n2x2 Wi-Fi 7 (802.11be)\nSupports 2.4/5/6GHz frequency band**\nSupports Wi-Fi 7 320MHz bandwidth, up to 5.8Gbps transfer rate.\nBluetooth® v5.4***\n*Wi-Fi features may vary depending on the operating system\nFor Windows 11, Wi-Fi 7 will require 24H2 or later version for full functions, Windows 11 21H2/22H2/23H2 only supports Wi-Fi 6E.\nFor Windows 10, only Wi-Fi 6 is supported.\n** Wi-Fi 6GHz frequency band and bandwidth regulatory may vary between countries.\n*** The Bluetooth® version may vary, please refer to the Wi-Fi module manufacturer's website for the latest specifications.",
+   "Supported Storage": "Total Supports 5 x M.2 slots and 4 x SATA 6Gb/s ports\nIntel® Core™ Ultra Processors (Series 2)*\nM.2_1 slot (Key M), type 2242/2260/2280/22110 (supports PCIe 5.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nIntel® Z890 Chipset\nM.2_3 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nM.2_4 slot (Key M), type 2280/22110 (supports PCIe 4.0 x4 mode)\nM.2_5 slot (Key M), type 2242/2260/2280 (supports PCIe 4.0 x4 & SATA modes)\n4 x SATA 6Gb/s ports",
+   "RAID": "Intel Rapid Storage Technology supports PCIe RAID 0/1/5/10, SATA RAID 0/1/5/10, M.2 slot from CPU only supports RAID 0/1/5.",
+   "Audio": "2 x Audio jacks",
+   "Internal I/O Ports": "Back Panel I/O Ports\n2 x Thunderbolt 4 ports (2 x USB Type-C®)\n6 x USB 10Gbps ports (5 x Type-A + 1 x USB Type-C®with up to 30W PD/PPD Fast-charge)\n2 x USB 5Gbps ports (2 x Type-A)\n1 x DisplayPort\n1 x HDMI™ port\n1 x Wi-Fi module\n1 x Intel® 2.5Gb Ethernet port\n2 x Audio jacks\n1 x Optical S/PDIF out port\n1 x BIOS FlashBack™ button\n1 x Clear CMOS button\nInternal I/O Connectors\nFan and Cooling Related\n1 x 4-pin CPU Fan header\n1 x 4-pin CPU OPT Fan header\n1 x 4-pin AIO Pump header\n5 x 4-pin Chassis Fan headers\nPower Related\n1 x 24-pin Main Power connector\n2 x 8-pin +12V CPU Power connectors\nStorage Related\n5 x M.2 slots (Key M)\n4 x SATA 6Gb/s ports\nUSB\n1 x USB 20Gbps connector (supports USB Type-C® )\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n2 x USB 2.0 headers support 4 additional USB 2.0 ports\nMiscellaneous\n3 x Addressable Gen 2 headers\n1 x Chassis Intrusion header\n1 x CPU Over voltage jumper\n1 x Front Panel Audio header (F_AUDIO)\n1 x Start button\n1 x 10-1 pin Front System Panel header\n1 x Thermal Sensor header\n1 x Thunderbolt™ (USB4®) header"
+  },
+  "Others": {
+   "Special Features": "Extreme Engine Digi+\n- 5K Black metallic capacitors\nASUS Q-Design\n- M.2 Q-Latch\n- M.2 Q-Release\n- M.2 Q-Slide\n- PCIe Slot Q-Release Slim (with PCIe SafeSlot)\n- Q-Antenna\n- Q-Dashboard\n- Q-DIMM- Q-LED (CPU [red], DRAM [yellow], VGA [white], Boot Device [yellow green])\n- Q-SlotASUS\nThermal Solution\n- M.2 heatsink backplate\n- M.2 heatsink\nASUS EZ DIY\n- BIOS FlashBack™ button\n- BIOS FlashBack™ LED\n- Clear CMOS button\n- CPU Socket lever protector\n- ProCool II\n- Pre-mounted I/O shield\n- SafeSlot\n- SafeDIMM\nAura Sync\n- Addressable Gen 2 headers",
+   "Bundled Software": "ROG Exclusive Software\n- ROG CPU-Z\n- Dolby Atmos\nASUS Exclusive Software\nArmoury Crate\n- Aura Creator\n- Aura Sync\n- Fan Xpert 4 (with AI Cooling II)\n- GameFirst\n- Power Saving\nAIDA64 Extreme (60 days free trial)\nHWiNFO\nASUS AI Advisor\nASUS DriverHub\nASUS GlideX\nUSB Wattage Watcher\nTurboV Core\nAdobe Creative Cloud (30 Days Free Trial)\nNorton 360 for Gamers (60 Days Free Trial)\nWinRAR (40 Days Free Trial)\nUEFI BIOS\nAI Overclocking Guide\nNPU Boost\nASUS EZ DIY\n- ASUS CrashFree BIOS 3\n- ASUS EZ Flash\n- ASUS UEFI BIOS EZ Mode\n- ASUS MyHotkey\nFlexKey"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 Years"
+  }
+ },
+ "key_features": [
+  "Supported CPU: Intel Core Ultra Processors (Series 2), LGA 1851",
+  "Supported RAM: 4x DDR5, Max 256GB, Support up to 9066+MT/s (OC)",
+  "Graphics Output: 1x HDMI, 1x DisplayPort, 2x Intel Thunderbolt 4",
+  "Features: 5x M.2 Slot, 1 x 2.5Gb LAN, Wi-Fi 7, Bluetooth 5.4"
+ ],
+ "price": 6400064900,
+ "regular": 68680,
+ "status": "In Stock",
+ "code": "40015",
+ "brand": "Asus",
+ "model": "ROG STRIX Z890-A GAMING WIFI",
+ "warranty": "3 Years",
+ "name": "ASUS ROG STRIX Z890-A GAMING WIFI LGA 1851 ATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASUS (Intel)",
+  "ASUS ROG STRIX Z890-A GAMING WIFI LGA 1851 ATX Motherboard"
+ ],
+ "fetched": "2026-12-16T05:53+06:00",
+ "source": "https://www.startech.com.bd/asus-rog-strix-z890-a-gaming-wifi-motherboard",
+ "store": "startech"
+}

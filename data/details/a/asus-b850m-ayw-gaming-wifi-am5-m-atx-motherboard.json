@@ -1,0 +1,65 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "AMD Socket AM5 for AMD Ryzen 9000 & 8000 & 7000 Series Desktop Processors",
+   "Chipset": "AMD B850 Chipset",
+   "BIOS": "256 Mb Flash ROM, UEFI AMI BIOS",
+   "Form Factor": "micro-ATX Form Factor\n9.6 inch x 8.7 inch ( 24.4 cm x 22.1 cm )",
+   "Audio": "Realtek 7.1 Surround Sound High Definition Audio CODEC\n- Supports: Jack-detection, Multi-streaming, Front Panel Jack-retasking\n- Supports up to 24-Bit/192 kHz playback\nAudio Features\n- Audio Shielding\n- Premium audio capacitors\n- Dedicated audio PCB layers\n- Audio cover\nA chassis with an HD audio module in the front panel is required to support 7.1 Surround Sound audio output."
+  },
+  "Expansion Slots": {
+   "PCI": "AMD Ryzen 9000 & 7000 Series Desktop Processors\n1 x PCIe 5.0 x16 slot (supports x16 mode)\nAMD Ryzen 8000 Series Desktop Processors\n1 x PCIe 4.0 x16 slot (supports x8/x4 mode)\nAMD B850 Chipset\n1 x PCIe 4.0 x16 slot (support x4 mode)",
+   "M.2 Socket": "AMD Ryzen 9000 & 7000 Series Desktop Processors\nM.2_1 slot (Key M), type 2280 (supports PCIe 5.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nAMD Ryzen 8000 Series Desktop Processors\nM.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)\nAMD B850 Chipset\n4 x SATA 6Gb/s ports\n* Specifications vary by CPU types.\nAMD RAIDXpert2 Technology\nRyzen 9000 Series Processors: RAID 0/1/5/10\nRyzen 8000 Series Processors: RAID 0/1\nRyzen 7000 Series Processors: RAID 0/1/10"
+  },
+  "Memory": {
+   "Type": "DDR5",
+   "Slots": "2 x DIMM",
+   "Supported Memory": "Supports up to\n8200+MT/s(OC) with Ryzen™ 9000 Series Processors,\n8400+MT/s(OC) with Ryzen™ 8000 Series Processors,\n8000+MT/s(OC) with Ryzen™ 7000 Series Processors,\nECC and Non-ECC Un-buffered DIMM*\nDual channel memory architecture\nSupports AMD Extended Profiles for Overclocking (EXPO™)\nASUS Enhanced Memory Profile (AEMP)",
+   "Maximum Memory": "128GB"
+  },
+  "Graphics": {
+   "Graphics": "1 x HDMI port\n* Graphics specifications may vary between CPU types. Please refer to AMD CPU specifications.\nSupports 4K@60Hz as specified in HDMI 2.1."
+  },
+  "Connector & Ports": {
+   "HDMI": "1x HDMI 2.1",
+   "USB (s)": "Rear USB (Total 8 ports)\n2 x USB 10Gbps ports (2 x Type-A)\n2 x USB 5Gbps ports (2 x Type-A)\n4 x USB 2.0 ports (4 x Type-A)\nFront USB (Total 7 ports)\n1 x USB 5Gbps connector (supports USB Type-C®)\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n2 x USB 2.0 headers support 4 additional USB 2.0 ports\n* USB Type-C® power delivery output: max. 5V/3A",
+   "LAN Port (s)": "1 x Realtek 2.5Gb Ethernet\nASUS LANGuard",
+   "Wireless Communication module": "Wi-Fi 6\n1x1 Wi-Fi 6 (802.11ax)\nSupports 2.4/5GHz frequency band\nBluetooth® v5.3\nThe Bluetooth® version may vary, please refer to the Wi-Fi module manufacturer's website for the latest specifications.",
+   "Supported Storage": "Supports 2 x M.2 slots and 4 x SATA 6Gb/s ports\nAMD Ryzen 9000 & 7000 Series Desktop Processors\nM.2_1 slot (Key M), type 2280 (supports PCIe 5.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nAMD Ryzen 8000 Series Desktop Processors\nM.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)*\nAMD B850 Chipset\n4 x SATA 6Gb/s ports\n* Specifications vary by CPU types.\nAMD RAIDXpert2 Technology\nRyzen 9000 Series Processors: RAID 0/1/5/10\nRyzen 8000 Series Processors: RAID 0/1\nRyzen 7000 Series Processors: RAID 0/1/10",
+   "RAID": "AMD RAIDXpert2 Technology\nRyzen 9000 Series Processors: RAID 0/1/5/10\nRyzen 8000 Series Processors: RAID 0/1\nRyzen 7000 Series Processors: RAID 0/1/10",
+   "Audio": "Realtek 7.1 Surround Sound High Definition Audio CODEC\n- Supports: Jack-detection, Multi-streaming, Front Panel Jack-retasking\n- Supports up to 24-Bit/192 kHz playback",
+   "Internal I/O Ports": "Fan and Cooling Related\n1 x 4-pin CPU Fan header\n3 x 4-pin Chassis Fan headers\nPower Related\n1 x 24-pin Main Power connector\n1 x 8-pin +12V CPU Power connector\nStorage Related\n2 x M.2 slots (Key M)\n4 x SATA 6Gb/s ports\nUSB\n1 x USB 5Gbps connector (supports USB Type-C® )\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n2 x USB 2.0 headers support 4 additional USB 2.0 ports\nMiscellaneous\n3 x Addressable RGB Gen 2 headers\n1 x Clear CMOS header\n1 x COM Port header\n1 x Front Panel Audio header (F_AUDIO)\n1 x S/PDIF Out header\n1 x SPI TPM header (14-1 pin)\n1 x 10-1 pin System Panel header\nBack Panel I/O Ports:\n2 x USB 10Gbps ports (2 x Type-A)\n2 x USB 5Gbps ports (2 x Type-A)\n4 x USB 2.0 ports (4 x Type-A)\n1 x HDMI™ port\n1 x Wi-Fi module\n1 x Realtek 2.5Gb Ethernet port\n3 x Audio jacks\n1 x BIOS FlashBack™ button",
+   "TPM (Trusted Platform Module )": "1 x SPI TPM header (14-1 pin)"
+  },
+  "Others": {
+   "Special Features": "ASUS 5X PROTECTION III\n- DIGI+ VRM\n- LANGuard\n- Overvoltage protection\n- SafeSlot\n- Stainless-steel back I/O\nASUS Q-Design\n- M.2 Q-Latch\n- Q-Dashboard\n- Q-DIMM\n- Q-LED (CPU [red], DRAM [yellow], VGA [white], Boot Device [yellow green])\n- Q-Slot\nASUS Thermal Solution\n- M.2 heatsink\n- VRM heatsink design\nASUS EZ DIY\n- Pre-mounted I/O shield\n- BIOS FlashBack™ button\n- BIOS FlashBack™ LED\n- SafeSlot\nAura Sync\n- Addressable RGB Gen 2 headers",
+   "Bundled Software": "ASUS Exclusive Software\nArmoury Crate\n- Aura Creator\n- Aura Sync\n- Fan Xpert 2+\nASUS AI Advisor\nASUS DriverHub\nTurboV Core\nASUS GlideX\nASUS CPU-Z\nNorton 360 Deluxe (60 Days Free Trial)\nWinRAR (40 Days Free Trial)\nUEFI BIOS\nASUS EZ DIY\n- ASUS CrashFree BIOS 3\n- ASUS EZ Flash 3\n- ASUS UEFI BIOS EZ Mode\n- ASUS MyHotkey"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 Years"
+  }
+ },
+ "key_features": [
+  "Supported CPU: Ryzen 9000/8000 & 7000 Series Processors for AM5 Socket",
+  "Supported Memory: 2 x DIMM, Max. 128GB, Up to  8200+MT/s(OC)",
+  "Graphics Output: 1 x HDMI port Supports 4K@60Hz",
+  "Features: Realtek 2.5Gb Ethernet, Wi-Fi 6, Realtek 7.1 Surround Sound"
+ ],
+ "price": 27300,
+ "regular": 29080,
+ "status": "In Stock",
+ "code": "43871",
+ "brand": "Asus",
+ "model": "B850M AYW GAMING WIFI",
+ "warranty": "3 Years",
+ "name": "Asus B850M AYW GAMING WIFI AM5 m-ATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASUS (AMD)",
+  "Asus B850M AYW GAMING WIFI AM5 m-ATX Motherboard"
+ ],
+ "fetched": "2026-12-16T05:50+06:00",
+ "source": "https://www.startech.com.bd/asus-b850m-ayw-gaming-wifi-motherboard",
+ "store": "startech"
+}
