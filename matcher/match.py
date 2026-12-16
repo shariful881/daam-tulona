@@ -266,19 +266,50 @@ def main():
 
     stores_conf = load(ROOT / "config/stores.json", {}).get("stores", {})
     match_only = {k for k, v in stores_conf.items() if v.get("match_only")}
-    mo = MatchOnly(products, [pid for pid, st in old_offers.items() if set(st) - match_only]) if match_only else None
-    mo_stats = defaultdict(lambda: [0, 0, 0])  # দোকান: [মোট, মিলেছে, দামে অমিল বলে বাদ]
+    # "add_new": শুধু-মিল দোকানের যে প্রোডাক্ট আমাদের তালিকায় নেই, ক্যাটাগরি নিশ্চিত হলে নতুন প্রোডাক্ট হয়
+    add_new = {k for k in match_only if stores_conf[k].get("add_new")}
+    strict_mo = match_only - add_new  # এদের প্রোডাক্ট কখনো নিজে নিজে নতুন পাতা নয়
+    mo = MatchOnly(products, [pid for pid, st in old_offers.items() if set(st) - strict_mo]) if match_only else None
+    mo_stats = defaultdict(lambda: [0, 0, 0, 0])  # দোকান: [মোট, মিলেছে, দামে অমিল বলে বাদ, নতুন প্রোডাক্ট]
+    cz = None
+    if add_new:
+        from matcher.categorize import Categorizer, clean_name
+        from matcher.categorize import DupGuard
+        cz = Categorizer([(products[pid]["name"], products[pid]["category"]) for pid, st in old_offers.items()
+                          if pid in products and set(st) - match_only and products[pid].get("category")])
+        dg = DupGuard(products, [pid for pid in old_offers if pid in products])
+    cz_cache = {}
 
     offers: dict[str, dict] = defaultdict(dict)
     for o in raw["offers"]:
-        if o["store"] in match_only:  # শুধু-মিল দোকান: নতুন প্রোডাক্ট নয়
+        if o["store"] in match_only:  # শুধু-মিল দোকান: নতুন প্রোডাক্ট নয় (add_new দোকান ছাড়া)
             mo_stats[o["store"]][0] += 1
             pid = url_to_id.get(o["url"])
-            if pid and pid in old_offers and not (set(old_offers[pid]) - match_only):
+            if pid and pid in old_offers and not (set(old_offers[pid]) - strict_mo):
                 pid = None  # আগে ভুল করে শুধু এই দোকানেই থাকা প্রোডাক্ট
             pid = pid or mo.find(o["name"], o.get("brand") or o["name"].split()[0])
-            if not pid:
+            if not pid and o["store"] in add_new:
+                # আমাদের তালিকায় নেই: আগেই এই দোকান থেকে তৈরি হয়ে থাকলে সেটাই, নইলে ক্যাটাগরি নিশ্চিত হলে নতুন প্রোডাক্ট
+                pid0 = url_to_id.get(o["url"])
+                cat = products[pid0]["category"] if pid0 in products else None
+                if not cat and o.get("price") and o.get("in_stock"):
+                    nm = clean_name(o["name"])
+                    if nm not in cz_cache:
+                        c_ = cz.classify(nm)[0]
+                        # আমাদের আগের কোনো প্রোডাক্টের কাছাকাছি নাম: ডুপ্লিকেট পাতার ঝুঁকি — যোগ নয়
+                        cz_cache[nm] = None if c_ and dg.near(nm, c_, o.get("brand")) else c_
+                    cat = cz_cache[nm]
+                    o["name"] = nm
+                if cat:
+                    o["category"] = cat
+                    o["_key"] = cat + "|" + " ".join(sorted(set(tokens(o["name"]))))
+                    mo_stats[o["store"]][3] += 1
+                    o["_new"] = True
+            if not pid and not o.get("_new"):
                 continue
+        if o.get("_new"):
+            pass  # নিচের সাধারণ পথে (পুরো দোকানের মতো) নতুন প্রোডাক্ট/অফার
+        elif o["store"] in match_only:
             pid = redirect.get(pid, pid)
             if pid in ignored:
                 continue
@@ -397,12 +428,14 @@ def main():
             sstate[pid] = [today, min(live)]
     sstate = {k: v for k, v in sstate.items() if k in offers}
     _sp.write_text(json.dumps(sstate, separators=(",", ":"), sort_keys=True))
-    for st, (n_all, n_hit, n_odd) in mo_stats.items():  # শুধু-মিল দোকান: কতগুলো তোলা হলো, কতগুলো মিলল
+    for st, (n_all, n_hit, n_odd, n_new) in mo_stats.items():  # শুধু-মিল দোকান: কতগুলো তোলা হলো, কতগুলো মিলল
         if st in raw["health"]:
             raw["health"][st]["matched"] = n_hit
             raw["health"][st]["scraped"] = n_all
             if n_odd:
                 raw["health"][st]["price_mismatch"] = n_odd
+            if n_new:
+                raw["health"][st]["own_products"] = n_new  # আমাদের তালিকায় ছিল না, নিজের ক্যাটাগরিতে যোগ
     (DATA / "health.json").write_text(json.dumps({"date": today, "scraped_at": raw["scraped_at"], "stores": raw["health"]}, ensure_ascii=False, indent=1))
     multi = sum(1 for s in offers.values() if len([o for o in s.values() if o.get("price")]) > 1)
     print(f"প্রোডাক্ট: {len(offers)} | একাধিক স্টোরে দাম আছে: {multi} | আজ নতুন: {sum(1 for p in products.values() if p['created'] == today)} | সম্ভাব্য মিল: {len(sugg)}")

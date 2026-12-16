@@ -233,7 +233,8 @@
         "https://arafatelecom.com/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "sheitech": {
       "name": "Shei Tech",
@@ -248,7 +249,8 @@
         "https://sheitech.com.bd/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "gadgetbd": {
       "name": "Gadget BD",
@@ -263,7 +265,8 @@
         "https://gadgetbd.com/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "custommacbd": {
       "name": "CustomMacBD",
@@ -278,7 +281,8 @@
         "https://custommacbd.com/products.json"
       ],
       "platform": "Shopify",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "istockbd": {
       "name": "iStockBD",
@@ -293,7 +297,8 @@
         "https://istockbd.com/products.json"
       ],
       "platform": "Shopify",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "nexttech": {
       "name": "Next Tech BD",
@@ -308,7 +313,8 @@
         "https://nexttech.com.bd/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "trimmershop": {
       "name": "Trimmer Shop BD",
@@ -323,7 +329,8 @@
         "https://trimmershopbd.com.bd/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "executivemachines": {
       "name": "Executive Machines",
@@ -338,7 +345,8 @@
         "https://executivemachines.com/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "bdamajan": {
       "name": "BD Amajan Shop",
@@ -353,7 +361,8 @@
         "https://bdamajanshop.com/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "techmarvels": {
       "name": "Tech Marvels",
@@ -368,7 +377,8 @@
         "https://techmarvels.com.bd/wp-json/wc/store/v1/products"
       ],
       "platform": "WooCommerce",
-      "price_guard": true
+      "price_guard": true,
+      "add_new": true
     },
     "onix": {
       "name": "Onix Computer",
@@ -393,7 +403,8 @@
         "https://www.onixbd.com/networking",
         "https://www.onixbd.com/office-equipment",
         "https://www.onixbd.com/appliance"
-      ]
+      ],
+      "add_new": true
     },
     "globalbrand": {
       "name": "Global Brand",
@@ -417,7 +428,8 @@
         "https://www.globalbrand.com.bd/printers",
         "https://www.globalbrand.com.bd/server-and-storage",
         "https://www.globalbrand.com.bd/tv"
-      ]
+      ],
+      "add_new": true
     },
     "pcbstore": {
       "name": "PCB Store",
@@ -451,7 +463,8 @@
         "https://pcbstore.com.bd/pc-components/power-supply",
         "https://pcbstore.com.bd/pc-components/casing",
         "https://pcbstore.com.bd/pc-components/casing-fan"
-      ]
+      ],
+      "add_new": true
     },
     "motionview": {
       "name": "Motion View",
@@ -482,7 +495,8 @@
         "https://motionview.com.bd/categories/smart-tv-accessories",
         "https://motionview.com.bd/categories/fans",
         "https://motionview.com.bd/categories/health-outdoors"
-      ]
+      ],
+      "add_new": true
     },
     "rio": {
       "name": "Rio International",
@@ -507,7 +521,8 @@
         "https://riointernational.com.bd/category/gadget",
         "https://riointernational.com.bd/category/smart-electronics",
         "https://riointernational.com.bd/category/power-essentials"
-      ]
+      ],
+      "add_new": true
     },
     "mcsolution": {
       "name": "MC Solution",
@@ -522,7 +537,8 @@
       "platform": "WooCommerce",
       "match_pages": [
         "https://mcsolution.com.bd/wp-json/wc/store/v1/products"
-      ]
+      ],
+      "add_new": true
     }
   }
 }
