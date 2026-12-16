@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 200,
    "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=4be0e55cc7ba40d0643e38d46f186891&nonce=52af00d3c9f5bf472eed873d19faea07&code_challenge=1RnqBQh0SU4bT_NYU4T1vt-RqcIJ7Bz-gKBCy-5HUBg&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=280d83d7ed83182854c2b01783dbb359&nonce=9ca75d68aaee72d0942577406ba14139&code_challenge=XGP_o3dDd056zjHdcZyYefTyLKDKYVF34DL808pcEQM&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -5086,17 +5086,17 @@
   }
  },
  "xylometazoline-hydrochloride-0-1-nasal-prep": {
-  "https://www.nhs.uk/medicines/xylometazoline/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/xylometazoline/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=xylometazoline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for xylometazoline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=xylometazoline"
   }
  },
  "xylometazoline-hydrochloride-0-05-nasal-prep": {
-  "https://www.nhs.uk/medicines/xylometazoline/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/xylometazoline/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=xylometazoline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for xylometazoline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=xylometazoline"
   }
  },
  "fluticasone-furoate-nasal-prep": {
@@ -5261,10 +5261,10 @@
   }
  },
  "amiodarone-hydrochloride": {
-  "https://www.nhs.uk/medicines/amiodarone/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/amiodarone/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=amiodarone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for amiodarone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=amiodarone"
   }
  },
  "nebivolol-plus-hydrochlorothiazide": {
@@ -5282,10 +5282,10 @@
   }
  },
  "methyldopa": {
-  "https://www.nhs.uk/medicines/methyldopa/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/methyldopa/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=methyldopa": {
+   "code": 200,
+   "title": "DailyMed - Search Results for methyldopa",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=methyldopa"
   }
  },
  "bumetanide": {
@@ -5303,10 +5303,10 @@
   }
  },
  "dabigatran": {
-  "https://www.nhs.uk/medicines/dabigatran/": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dabigatran": {
    "code": 200,
-   "title": "Medicine page no longer available - NHS",
-   "final": "https://www.nhs.uk/medicine-page-no-longer-available/"
+   "title": "DailyMed - Search Results for dabigatran",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dabigatran"
   }
  },
  "heparin-sodium": {
@@ -5324,10 +5324,10 @@
   }
  },
  "sodium-feredetate-trihydrate": {
-  "https://www.nhs.uk/medicines/sodium-feredetate/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/sodium-feredetate/"
+  "https://www.medicines.org.uk/emc/search?q=sodium+feredetate": {
+   "code": 429,
+   "title": "emc - are you human?",
+   "final": "https://www.medicines.org.uk/emc/search?q=sodium+feredetate"
   }
  },
  "paroxetine-hydrochloride": {
@@ -5366,10 +5366,10 @@
   }
  },
  "phenytoin-sodium": {
-  "https://www.nhs.uk/medicines/phenytoin/": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=phenytoin": {
    "code": 200,
-   "title": "Medicine page no longer available - NHS",
-   "final": "https://www.nhs.uk/medicine-page-no-longer-available/"
+   "title": "DailyMed - Search Results for phenytoin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=phenytoin"
   }
  },
  "ropinirole": {
@@ -5408,10 +5408,10 @@
   }
  },
  "propantheline-bromide": {
-  "https://www.medicines.org.uk/emc/search?q=propantheline": {
-   "code": 429,
-   "title": "emc - are you human?",
-   "final": "https://www.medicines.org.uk/emc/search?q=propantheline"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=propantheline": {
+   "code": 200,
+   "title": "DailyMed - PROPANTHELINE BROMIDE powder",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=de0fb712-9635-4dd9-b602-b940ca54f0ef"
   }
  },
  "darifenacin": {
@@ -5422,10 +5422,10 @@
   }
  },
  "desmopressin": {
-  "https://www.nhs.uk/medicines/desmopressin/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/desmopressin/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=desmopressin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for desmopressin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=desmopressin"
   }
  },
  "carbimazole": {
@@ -5464,10 +5464,10 @@
   }
  },
  "levonorgestrel": {
-  "https://www.nhs.uk/medicines/levonorgestrel/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/levonorgestrel/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=levonorgestrel+1.5": {
+   "code": 200,
+   "title": "DailyMed - Search Results for levonorgestrel 1.5",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=levonorgestrel+1.5"
   }
  },
  "human-menopausal-gonadotrophin": {
@@ -5485,10 +5485,10 @@
   }
  },
  "mycophenolate-mofetil": {
-  "https://www.nhs.uk/medicines/mycophenolate-mofetil/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/mycophenolate-mofetil/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mycophenolate+mofetil": {
+   "code": 200,
+   "title": "DailyMed - Search Results for mycophenolate mofetil",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mycophenolate+mofetil"
   }
  },
  "cyclosporine": {
@@ -5569,10 +5569,10 @@
   }
  },
  "oseltamivir": {
-  "https://www.nhs.uk/medicines/oseltamivir/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/oseltamivir/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=oseltamivir": {
+   "code": 200,
+   "title": "DailyMed - Search Results for oseltamivir",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=oseltamivir"
   }
  },
  "tinidazole": {
@@ -5625,10 +5625,10 @@
   }
  },
  "glycerine": {
-  "https://www.nhs.uk/medicines/glycerol-suppositories/": {
-   "code": 404,
-   "title": "Page not found - NHS",
-   "final": "https://www.nhs.uk/medicines/glycerol-suppositories/"
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glycerin+suppository": {
+   "code": 200,
+   "title": "DailyMed - Search Results for glycerin suppository",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glycerin+suppository"
   }
  },
  "docusate-sodium": {
@@ -5745,10 +5745,15 @@
   }
  },
  "nigella-sativa-black-seed-oil": {
-  "https://medlineplus.gov/druginfo/natural/1166.html": {
-   "code": 404,
-   "title": "We're sorry, we can't find the page you requested",
-   "final": "https://medlineplus.gov/druginfo/natural/1166.html"
+  "https://medlineplus.gov/druginfo/natural/901.html": {
+   "code": 200,
+   "title": "Black Seed: MedlinePlus Supplements",
+   "final": "https://medlineplus.gov/druginfo/natural/901.html"
+  },
+  "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/nigella-sativa": {
+   "code": 200,
+   "title": "Nigella sativa | Memorial Sloan Kettering Cancer Center",
+   "final": "https://www.mskcc.org/cancer-care/integrative-medicine/herbs/nigella-sativa"
   }
  },
  "lutein-plus-zeaxanthin": {
@@ -5953,7 +5958,7 @@
   "https://www.fda.gov/drugs/medication-health-fraud/tainted-sexual-enhancement-products": {
    "code": 200,
    "title": "Sexual Enhancement and Energy Product Notifications | FDA",
-   "final": "https://www.fda.gov/drugs/medication-health-fraud-notifications/sexual-enhancement-and-energy-product-notifications"
+   "final": "https://www.fda.gov/drugs/medication-health-fraud-notifications/sexual-enhancement-and-energy-product-notifications?hsa_acc=4901033310&hsa_src=s&hsa_ver=3"
   },
   "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/": {
    "code": 200,
