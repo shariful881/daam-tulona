@@ -1,0 +1,321 @@
+{
+ "id": "ssd-2026-12-18",
+ "kind": "week",
+ "cat": "ssd",
+ "cat_name": "এসএসডি",
+ "path": "bazar/ssd/2026-12-18",
+ "title": "এই সপ্তাহে এসএসডির দাম: ২৪টির কমেছে, ৫টির বেড়েছে (১২–১৮ ডিসেম্বর ২০২৬)",
+ "h1": "এই সপ্তাহে এসএসডির দাম: ২৪টির কমেছে, ৫টির বেড়েছে (১২–১৮ ডিসেম্বর ২০২৬)",
+ "date": "2026-12-18",
+ "start": "2026-12-11",
+ "span": "১২–১৮ ডিসেম্বর ২০২৬",
+ "desc": "১২–১৮ ডিসেম্বর ২০২৬ সপ্তাহে ২৯টি এসএসডির দাম বদলেছে: ২৪টির কমেছে, ৫টির বেড়েছে। দুই সপ্তাহেই স্টকে থাকা ৮০৯টি এসএসডির গড় দাম প্রায় একই আছে।",
+ "key": [
+  "১২–১৮ ডিসেম্বর ২০২৬ সপ্তাহে ২৯টি এসএসডির দাম বদলেছে: ২৪টির কমেছে, ৫টির বেড়েছে।",
+  "দুই সপ্তাহেই স্টকে থাকা ৮০৯টি এসএসডির গড় দাম প্রায় একই আছে।",
+  "সবচেয়ে বেশি কমেছে Kingston NV3 500GB M.2 PCIe Gen 4.0 NVMe SSD: ৳১,৩০০ (৯.৮%)।",
+  "সবচেয়ে বেশি বেড়েছে MSI SPATIUM M571 DLP 2TB PCIe 5.0 NVMe M.2 SSD: ৳৩,০০০ (৪.৮%)।",
+  "সপ্তাহে ৪টি নতুন এসএসডি দোকানে এসেছে।"
+ ],
+ "idx": -0.03256438765072333,
+ "n_cmp": 809,
+ "tabs": [
+  {
+   "key": "ssd",
+   "name": "এসএসডি",
+   "dn": [
+    {
+     "id": "kingston-nv3-500gb-m-2-pcie-gen-4-0-nvme-ssd",
+     "name": "Kingston NV3 500GB M.2 PCIe Gen 4.0 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 13299,
+     "new": 11999,
+     "diff": -1300,
+     "pct": -9.775171065493646
+    },
+    {
+     "id": "netac-nv3000-q-512gb-m-2-2280-pcie-gen-3x4-ssd",
+     "name": "Netac NV3000-Q 512GB M.2 2280 PCIe Gen 3x4 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 9990,
+     "new": 8990,
+     "diff": -1000,
+     "pct": -10.01001001001001
+    },
+    {
+     "id": "oscoo-os002-256gb-2-5-inch-sata-iii-ssd",
+     "name": "OSCOO OS002 256GB 2.5 Inch SATA III SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 5500,
+     "new": 4800,
+     "diff": -700,
+     "pct": -12.727272727272727
+    },
+    {
+     "id": "ocpc-mbl-401-512gb-gen4-m-2-nvme-ssd",
+     "name": "OCPC MBL-401 512GB GEN4 M.2 NVME SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "ultratech",
+     "old": 13000,
+     "new": 12500,
+     "diff": -500,
+     "pct": -3.8461538461538463
+    },
+    {
+     "id": "netac-n535s-480gb-2-5-inch-sataiii-ssd",
+     "name": "Netac N535S 480GB 2.5-inch SATAIII SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "ultratech",
+     "old": 8600,
+     "new": 8200,
+     "diff": -400,
+     "pct": -4.651162790697675
+    },
+    {
+     "id": "ocpc-mbl-401-2tb-m-2-nvme-ssd",
+     "name": "OCPC MBL-401 2TB M.2 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 41900,
+     "new": 41500,
+     "diff": -400,
+     "pct": -0.9546539379474941
+    },
+    {
+     "id": "ocpc-xtl-200-256gb-sata-iii-ssd",
+     "name": "OCPC XTL-200 256GB SATA III SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 5600,
+     "new": 5200,
+     "diff": -400,
+     "pct": -7.142857142857142
+    },
+    {
+     "id": "team-mp44l-500gb-m-2-pcie-gen4-nvme-ssd",
+     "name": "Team MP44L 500GB M.2 PCIe Gen4 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 12999,
+     "new": 12599,
+     "diff": -400,
+     "pct": -3.0771597815216554
+    },
+    {
+     "id": "ocpc-xtl-200-128gb-sata-iii-ssd",
+     "name": "OCPC XTL-200 128GB SATA III SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 3600,
+     "new": 3300,
+     "diff": -300,
+     "pct": -8.333333333333332
+    },
+    {
+     "id": "oscoo-on900-1tb-pcie-gen3-m-2-nvme-ssd",
+     "name": "OSCOO ON900 1TB PCIe Gen3 M.2 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 18300,
+     "new": 18000,
+     "diff": -300,
+     "pct": -1.639344262295082
+    },
+    {
+     "id": "oscoo-on900-512gb-gen3-m-2-nvme-pcie-ssd",
+     "name": "OSCOO ON900 512GB Gen3 M.2 NVME PCIE SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 11500,
+     "new": 11200,
+     "diff": -300,
+     "pct": -2.608695652173913
+    },
+    {
+     "id": "ocpc-mbl-401-1tb-m-2-nvme-ssd",
+     "name": "OCPC MBL-401 1TB M.2 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 23999,
+     "new": 23700,
+     "diff": -299,
+     "pct": -1.2458852452185507
+    }
+   ],
+   "up": [
+    {
+     "id": "msi-spatium-m571-dlp-2tb-pcie-5-0-nvme-m-2-ssd",
+     "name": "MSI SPATIUM M571 DLP 2TB PCIe 5.0 NVMe M.2 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 62000,
+     "new": 65000,
+     "diff": 3000,
+     "pct": 4.838709677419355
+    },
+    {
+     "id": "oscoo-on901-512gb-m-2-2280-pcie-gen3x4-internal-ssd",
+     "name": "Oscoo ON901 512GB M.2 2280 PCIe Gen3x4 Internal SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 9800,
+     "new": 11200,
+     "diff": 1400,
+     "pct": 14.285714285714285
+    },
+    {
+     "id": "kingston-nv3-1tb-m-2-pcie-gen-4-0-nvme-ssd",
+     "name": "Kingston NV3 1TB M.2 PCIe Gen 4.0 NVMe SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "startech",
+     "old": 21800,
+     "new": 22900,
+     "diff": 1100,
+     "pct": 5.045871559633028
+    },
+    {
+     "id": "oscoo-on901-256gb-m-2-2280-nvme-pcie-gen3x4-ssd",
+     "name": "Oscoo ON901 256GB M.2 2280 NVMe PCIe Gen3x4 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 6300,
+     "new": 6700,
+     "diff": 400,
+     "pct": 6.349206349206349
+    },
+    {
+     "id": "msi-spatium-m470-pro-500gb-pcie-4-0-nvme-m-2-ssd",
+     "name": "MSI SPATIUM M470 PRO 500GB PCIe 4.0 NVMe M.2 SSD",
+     "category": "ssd",
+     "cat_name": "এসএসডি",
+     "store": "pqs",
+     "old": 13500,
+     "new": 13899,
+     "diff": 399,
+     "pct": 2.9555555555555557
+    }
+   ],
+   "n_dn": 24,
+   "n_up": 5,
+   "new": [
+    {
+     "id": "sandisk-4tb-extreme-portable-ssd",
+     "name": "SanDisk 4TB Extreme Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "price": 39000,
+     "store": "arafatelecom",
+     "n": 1
+    },
+    {
+     "id": "adata-sc740-500-gb-type-c-external-solid-state-drive",
+     "name": "ADATA SC740 500 GB Type-C External Solid State Drive",
+     "cat_name": "এসএসডি",
+     "price": 15600,
+     "store": "globalbrand",
+     "n": 1
+    },
+    {
+     "id": "gdl-g400-black",
+     "name": "GDL G400 Black",
+     "cat_name": "এসএসডি",
+     "price": 1350,
+     "store": "arafatelecom",
+     "n": 1
+    },
+    {
+     "id": "gdl-g400-violate",
+     "name": "GDL G400 Violate",
+     "cat_name": "এসএসডি",
+     "price": 1350,
+     "store": "arafatelecom",
+     "n": 1
+    }
+   ],
+   "n_new": 4,
+   "gaps": [
+    {
+     "id": "adata-td5s30-7-68tb-2-5-inch-sataiii-enterprise-grade-ssd",
+     "name": "ADATA TD5S30 7.68TB 2.5 Inch SATAIII Enterprise Grade SSD",
+     "cat_name": "এসএসডি",
+     "lo": 595000,
+     "los": "pqs",
+     "hi": 684400,
+     "his": "globalbrand",
+     "diff": 89400,
+     "n": 4
+    },
+    {
+     "id": "adata-td5s30-3-84tb-2-5-inch-sataiii-enterprise-grade-ssd",
+     "name": "ADATA TD5S30 3.84TB 2.5 Inch SATAIII Enterprise Grade SSD",
+     "cat_name": "এসএসডি",
+     "lo": 325000,
+     "los": "pqs",
+     "hi": 377000,
+     "his": "globalbrand",
+     "diff": 52000,
+     "n": 4
+    },
+    {
+     "id": "adata-xpg-mars-970-plus-2tb-pcie-gen5-x4-m-2-2280-ssd",
+     "name": "ADATA XPG MARS 970 PLUS 2TB PCIe Gen5 x4 M.2 2280 SSD",
+     "cat_name": "এসএসডি",
+     "lo": 50500,
+     "los": "pqs",
+     "hi": 60000,
+     "his": "globalbrand",
+     "diff": 9500,
+     "n": 3
+    },
+    {
+     "id": "apacer-as350x-2-5-sataiii-2tb-ssd",
+     "name": "Apacer AS350X 2.5″ SATAIII 2TB SSD",
+     "cat_name": "এসএসডি",
+     "lo": 28499,
+     "los": "applegadgets",
+     "hi": 37000,
+     "his": "smartbd",
+     "diff": 8501,
+     "n": 4
+    },
+    {
+     "id": "transcend-esd360c-2tb-usb-3-2-gen-2-type-c-portable-ssd",
+     "name": "Transcend ESD360C 2TB USB 3.2 Gen 2 Type-C Portable SSD",
+     "cat_name": "পোর্টেবল এসএসডি",
+     "lo": 37000,
+     "los": "bme",
+     "hi": 45500,
+     "his": "startech",
+     "diff": 8500,
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"এই সপ্তাহে এসএসডি · ১২–১৮ ডিসেম্বর ২০২৬\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">এই সপ্তাহে এসএসডি · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">৮০৯টি এসএসডির হিসাব</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#c97a12\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#c97a12\">−০%</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">গড় দাম</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের সপ্তাহের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"24\">২৪</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"5\">৫</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">Kingston NV3 500GB M.2 PCIe Gen 4.0 NVMe SSD</text><text x=\"70\" y=\"536\" class=\"sm\">এসএসডি · Star Tech · ৳১৩,২৯৯ → ৳১১,৯৯৯</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳১,৩০০ (৯.৮%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">Netac NV3000-Q 512GB M.2 2280 PCIe Gen 3x4…</text><text x=\"70\" y=\"624\" class=\"sm\">এসএসডি · Star Tech · ৳৯,৯৯০ → ৳৮,৯৯০</text><rect x=\"70\" y=\"636\" width=\"431\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"515\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳১,০০০ (১০%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">OSCOO OS002 256GB 2.5 Inch SATA III SSD</text><text x=\"70\" y=\"712\" class=\"sm\">এসএসডি · PQS · ৳৫,৫০০ → ৳৪,৮০০</text><rect x=\"70\" y=\"724\" width=\"302\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"386\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳৭০০ (১৩%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">MSI SPATIUM M571 DLP 2TB PCIe 5.0 NVMe M.2…</text><text x=\"70\" y=\"880\" class=\"sm\">এসএসডি · PQS · ৳৬২,০০০ → ৳৬৫,০০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳৩,০০০ (৪.৮%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">Oscoo ON901 512GB M.2 2280 PCIe Gen3x4 Inte…</text><text x=\"70\" y=\"968\" class=\"sm\">এসএসডি · PQS · ৳৯,৮০০ → ৳১১,২০০</text><rect x=\"70\" y=\"980\" width=\"261\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"345\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳১,৪০০ (১৪%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">Kingston NV3 1TB M.2 PCIe Gen 4.0 NVMe SSD</text><text x=\"70\" y=\"1056\" class=\"sm\">এসএসডি · Star Tech · ৳২১,৮০০ → ৳২২,৯০০</text><rect x=\"70\" y=\"1068\" width=\"205\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"289\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳১,১০০ (৫%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">নতুন এসেছে ৪টি এসএসডি</text><text x=\"110\" y=\"1220\" class=\"sm\">সবচেয়ে দামি নতুন মডেল: SanDisk 4TB Extreme Portable SSD</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">এসএসডি · সাপ্তাহিক রিপোর্ট · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">এই সপ্তাহে এসএসডির গড় দাম −০%</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">২৪টির দাম কমেছে, ৫টির বেড়েছে</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#c97a12\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">−০%</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">গড় দাম</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">২৪</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৫</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "এসএসডি কেনার পরিকল্পনা থাকলে সময়টা ভালো: দাম কমার দিকে। তবু কেনার আগে প্রোডাক্ট পাতায় সব দোকানের দাম মিলিয়ে নিন।",
+  "যে মডেল চান তার দাম আরও কমবে কিনা দেখতে প্রোডাক্ট পাতায় \"দাম কমলে জানান\" চালু রাখুন।"
+ ],
+ "label": "এসএসডি · সাপ্তাহিক",
+ "created": "2026-12-18"
+}

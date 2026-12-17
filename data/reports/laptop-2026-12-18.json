@@ -1,0 +1,430 @@
+{
+ "id": "laptop-2026-12-18",
+ "kind": "week",
+ "cat": "laptop",
+ "cat_name": "ল্যাপটপ",
+ "path": "bazar/laptop/2026-12-18",
+ "title": "এই সপ্তাহে ল্যাপটপের দাম: ৮০টির কমেছে, ৫৪টির বেড়েছে (১২–১৮ ডিসেম্বর ২০২৬)",
+ "h1": "এই সপ্তাহে ল্যাপটপের দাম: ৮০টির কমেছে, ৫৪টির বেড়েছে (১২–১৮ ডিসেম্বর ২০২৬)",
+ "date": "2026-12-18",
+ "start": "2026-12-11",
+ "span": "১২–১৮ ডিসেম্বর ২০২৬",
+ "desc": "১২–১৮ ডিসেম্বর ২০২৬ সপ্তাহে ১৩৪টি ল্যাপটপের দাম বদলেছে: ৮০টির কমেছে, ৫৪টির বেড়েছে। দুই সপ্তাহেই স্টকে থাকা ৯৩২টি ল্যাপটপের গড় দাম প্রায় একই আছে।",
+ "key": [
+  "১২–১৮ ডিসেম্বর ২০২৬ সপ্তাহে ১৩৪টি ল্যাপটপের দাম বদলেছে: ৮০টির কমেছে, ৫৪টির বেড়েছে।",
+  "দুই সপ্তাহেই স্টকে থাকা ৯৩২টি ল্যাপটপের গড় দাম প্রায় একই আছে।",
+  "সবচেয়ে বেশি কমেছে Lenovo ThinkPad X1 2-in-1 Gen 10 Aura Edition Core Ultra 7…: ৳৩০,০০০ (৬.৯%)।",
+  "সবচেয়ে বেশি বেড়েছে Acer Predator Helios 16 PH16-73 Core Ultra 9 275HX RTX 5090…: ৳৯০,০০০ (১৫%)।",
+  "সপ্তাহে ১৭১টি নতুন ল্যাপটপ দোকানে এসেছে।"
+ ],
+ "idx": 0.008159495099581126,
+ "n_cmp": 932,
+ "tabs": [
+  {
+   "key": "laptop",
+   "name": "ল্যাপটপ",
+   "dn": [
+    {
+     "id": "lenovo-thinkpad-x1-2-in-1-gen-10-aura-edition-core-ultra-7-265u-14-wuxga-touch-l",
+     "name": "Lenovo ThinkPad X1 2-in-1 Gen 10 Aura Edition Core Ultra 7 265U 14\" WUXGA Touch Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "startech",
+     "old": 435000,
+     "new": 405000,
+     "diff": -30000,
+     "pct": -6.896551724137931
+    },
+    {
+     "id": "msi-stealth-a16-ai-a3xwjg-ryzen-ai-9-hx-370-rtx-5090-24gb-graphics-qhd-240hz-ole",
+     "name": "MSI Stealth A16 AI+ A3XWJG Ryzen AI 9 HX 370 RTX 5090 24GB Graphics QHD+ 240Hz OLED Gaming Laptop Copilot+PC",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 670000,
+     "new": 640000,
+     "diff": -30000,
+     "pct": -4.477611940298507
+    },
+    {
+     "id": "lenovo-ideapad-1-15amn7-ryzen-5-7520u-15-6-fhd-laptop",
+     "name": "Lenovo IdeaPad 1 15AMN7 Ryzen 5 7520U 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "startech",
+     "old": 95000,
+     "new": 79999,
+     "diff": -15001,
+     "pct": -15.790526315789474
+    },
+    {
+     "id": "hp-victus-gaming-15-fb3180ax-ryzen-7-7445h-rtx-3050-4gb-graphics-15-6-fhd-gaming",
+     "name": "HP Victus Gaming 15-fb3180AX Ryzen 7 7445H RTX 3050 4GB Graphics 15.6\" FHD Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "startech",
+     "old": 145000,
+     "new": 130000,
+     "diff": -15000,
+     "pct": -10.344827586206897
+    },
+    {
+     "id": "asus-vivobook-15-a1504ma-intel-core-5-320-8gb-ram-512gb-ssd-15-6-inch-ips-laptop",
+     "name": "ASUS Vivobook 15 A1504MA Intel Core 5 320 8GB RAM 512GB SSD 15.6 Inch IPS Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "ryans",
+     "old": 105000,
+     "new": 94500,
+     "diff": -10500,
+     "pct": -10.0
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-7-255hx-rtx-5070-8gb-graphi",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 7 255HX RTX 5070 8GB Graphics 16 Inch OLED Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "startech",
+     "old": 310000,
+     "new": 300000,
+     "diff": -10000,
+     "pct": -3.225806451612903
+    },
+    {
+     "id": "macbook-pro-m5-max-chip-16-inch-40-core-gpu",
+     "name": "MacBook Pro M5 Max Chip 16-inch (40 core GPU)",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "startech",
+     "old": 565000,
+     "new": 555000,
+     "diff": -10000,
+     "pct": -1.7699115044247788
+    },
+    {
+     "id": "lenovo-ideapad-1-15amn7-ryzen-5-7520u-16gb-ram-512gb-ssd-15-6-inch-fhd-ips-lapto",
+     "name": "Lenovo IdeaPad 1 15AMN7 Ryzen 5 7520U 16GB RAM 512GB SSD 15.6-inch FHD IPS Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "ryans",
+     "old": 105000,
+     "new": 95000,
+     "diff": -10000,
+     "pct": -9.523809523809524
+    },
+    {
+     "id": "hp-probook-460-g11-core-ultra-5-16-wuxga-laptop",
+     "name": "HP ProBook 460 G11 Core Ultra 5 16\" WUXGA Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "startech",
+     "old": 124900,
+     "new": 116000,
+     "diff": -8900,
+     "pct": -7.125700560448359
+    },
+    {
+     "id": "asus-vivobook-15-a1504ma-series-3-intel-core-5-315-8gb-ram-512gb-ssd-15-6-inch-f",
+     "name": "Asus VivoBook 15 A1504MA Series 3 Intel Core 5 315 8GB RAM 512GB SSD 15.6 Inch FHD Display Copilot & AI Optimized Quiet Blue Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "ryans",
+     "old": 103000,
+     "new": 94500,
+     "diff": -8500,
+     "pct": -8.25242718446602
+    },
+    {
+     "id": "asus-vivobook-go-15-e1504fa-ryzen-5-40-15-6-fhd-laptop-cool-silver",
+     "name": "ASUS Vivobook Go 15 E1504FA Ryzen 5 40 15.6\" FHD Laptop Cool Silver",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "startech",
+     "old": 97000,
+     "new": 89000,
+     "diff": -8000,
+     "pct": -8.24742268041237
+    },
+    {
+     "id": "gigabyte-aero-x16-1vh-amd-ryzen-ai-7-350-rtx-5050-8gb-graphics-16-inches-fhd-gam",
+     "name": "Gigabyte AERO X16 1VH AMD Ryzen AI 7 350 RTX 5050 8GB Graphics 16 inches FHD+ Gaming Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "startech",
+     "old": 180000,
+     "new": 172000,
+     "diff": -8000,
+     "pct": -4.444444444444445
+    }
+   ],
+   "up": [
+    {
+     "id": "acer-predator-helios-16-ph16-73-core-ultra-9-275hx-rtx-5090-24gb-gddr7-16-inch-o",
+     "name": "Acer Predator Helios 16 PH16-73 Core Ultra 9 275HX RTX 5090 24GB GDDR7 16 Inch OLED Display Gaming Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 610000,
+     "new": 700000,
+     "diff": 90000,
+     "pct": 14.754098360655737
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-7-255hx-rtx-5050-8gb-gddr7",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 7 255HX RTX 5050 8GB GDDR7 Graphics 16 Inch Gaming Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 284500,
+     "new": 320000,
+     "diff": 35500,
+     "pct": 12.478031634446397
+    },
+    {
+     "id": "hp-probook-440-g11-core-ultra-5-16gb-ram-14-wuxga-laptop",
+     "name": "HP ProBook 440 G11 Core Ultra 5 16GB RAM 14\" WUXGA Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 112000,
+     "new": 137000,
+     "diff": 25000,
+     "pct": 22.321428571428573
+    },
+    {
+     "id": "lenovo-ideapad-slim-3-14irh10-core-i5-13th-gen-1tb-ssd-14-wuxga-laptop-with-free",
+     "name": "Lenovo IdeaPad Slim 3 14IRH10 Core i5 13th Gen 1TB SSD 14\" WUXGA Laptop With FreeDOS",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "computervision",
+     "old": 81500,
+     "new": 105500,
+     "diff": 24000,
+     "pct": 29.447852760736197
+    },
+    {
+     "id": "dell-pro-15-essential-pv15250-core-i5-13th-gen-15-6-fhd-laptop",
+     "name": "Dell Pro 15 Essential PV15250 Core i5 13th Gen 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 85900,
+     "new": 105000,
+     "diff": 19100,
+     "pct": 22.235157159487777
+    },
+    {
+     "id": "acer-aspire-14-as14h-53-intel-core-5-210h-16gb-ram-512gb-ssd-14-inch-fhd-silver",
+     "name": "Acer Aspire 14 AS14H-53 Intel Core 5 210H 16GB RAM 512GB SSD 14 Inch FHD Silver Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 111000,
+     "new": 123000,
+     "diff": 12000,
+     "pct": 10.81081081081081
+    },
+    {
+     "id": "dell-pro-14-pc14250-core-ultra-5-225u-14-fhd-laptop",
+     "name": "Dell PRO 14 PC14250 Core Ultra 5 225U 14\" FHD+ Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 113500,
+     "new": 123500,
+     "diff": 10000,
+     "pct": 8.81057268722467
+    },
+    {
+     "id": "hp-15-fd0808tu-intel-core-i3-13th-gen-15-6-fhd-laptop-copilot-pc",
+     "name": "HP 15-fd0808TU Intel Core i3 13th Gen 15.6\" FHD Laptop Copilot+PC",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "eerna",
+     "old": 82000,
+     "new": 90000,
+     "diff": 8000,
+     "pct": 9.75609756097561
+    },
+    {
+     "id": "hp-victus-gaming-15-fa2276tx-core-i5-13th-gen-rtx-3050-6gb-graphics-15-6-fhd-lap",
+     "name": "HP Victus Gaming 15-fa2276TX Core i5 13th Gen RTX 3050 6GB Graphics 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 121999,
+     "new": 128800,
+     "diff": 6801,
+     "pct": 5.574635857670965
+    },
+    {
+     "id": "hp-15-fc0623au-ryzen-3-7320u-15-6-fhd-laptop",
+     "name": "HP 15-fc0623AU Ryzen 3 7320U 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 72000,
+     "new": 78000,
+     "diff": 6000,
+     "pct": 8.333333333333332
+    },
+    {
+     "id": "hp-15-fc0626au-ryzen-3-7320u-15-6-fhd-copilot-pc-laptop",
+     "name": "HP 15-fc0626AU Ryzen 3 7320U 15.6\" FHD Copilot+PC Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "creatus",
+     "old": 72000,
+     "new": 78000,
+     "diff": 6000,
+     "pct": 8.333333333333332
+    },
+    {
+     "id": "hp-15-fc0625au-ryzen-3-7320u-8gb-ram-512gb-ssd-15-6-inch-laptop",
+     "name": "HP 15-fc0625AU Ryzen 3 7320U 8GB RAM 512GB SSD 15.6 Inch Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 72000,
+     "new": 78000,
+     "diff": 6000,
+     "pct": 8.333333333333332
+    }
+   ],
+   "n_dn": 80,
+   "n_up": 54,
+   "new": [
+    {
+     "id": "macbook-pro-16-m4-max-m4-max-14-core-cpu-32-core-gpu-36gb-1tb",
+     "name": "MacBook Pro 16\" M4 Max M4 Max 14-core CPU/ 32-core GPU 36GB 1TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 387999,
+     "store": "istockbd",
+     "n": 2
+    },
+    {
+     "id": "macbook-pro-14-m5-max-18c-cpu-40c-gpu-128gb-2tb",
+     "name": "MacBook Pro 14\" M5 Max 18C CPU/ 40C GPU 128GB 2TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 915000,
+     "store": "custommacbd",
+     "n": 1
+    },
+    {
+     "id": "macbook-pro-16-m5-max-18c-cpu-40c-gpu-64gb-2tb",
+     "name": "MacBook Pro 16\" M5 Max 18C CPU/ 40C GPU 64GB 2TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 760000,
+     "store": "custommacbd",
+     "n": 1
+    },
+    {
+     "id": "macbook-pro-16-m5-pro-with-proled-xdr-display-64gb-4tb",
+     "name": "MacBook Pro 16\" M5 Pro With PROLED XDR Display 64GB 4TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 730000,
+     "store": "custommacbd",
+     "n": 1
+    },
+    {
+     "id": "macbook-pro-16-m5-max-18c-cpu-40c-gpu-48gb-2tb",
+     "name": "MacBook Pro 16\" M5 Max 18C CPU/ 40C GPU 48GB 2TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 700000,
+     "store": "custommacbd",
+     "n": 1
+    },
+    {
+     "id": "macbook-pro-16-m5-max-with-proled-xdr-display-silver-m5-max-18c-cpu-40c-gpu-48gb",
+     "name": "MacBook Pro 16\" M5 Max With PROLED XDR Display Silver M5 Max, 18c CPU, 40c GPU 48GB & 2TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 700000,
+     "store": "custommacbd",
+     "n": 1
+    },
+    {
+     "id": "macbook-pro-16-m5-max-with-proled-xdr-display-space-black-m5-max-18c-cpu-40c-gpu",
+     "name": "MacBook Pro 16\" M5 Max With PROLED XDR Display Space Black M5 Max, 18c CPU, 40c GPU 48GB & 2TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 700000,
+     "store": "custommacbd",
+     "n": 1
+    },
+    {
+     "id": "macbook-pro-16-inch-m4-m4-max-16-core-cpu-40-core-gpu-128gb-2tb",
+     "name": "MacBook Pro 16 inch M4 M4 Max 16 Core CPU 40 Core GPU 128GB 2TB",
+     "cat_name": "ল্যাপটপ",
+     "price": 697999,
+     "store": "istockbd",
+     "n": 1
+    }
+   ],
+   "n_new": 171,
+   "gaps": [
+    {
+     "id": "asus-rog-zephyrus-g16-gu605cr-core-ultra-9-285h-rtx-5070-ti-graphics-16-2-5k-wqx",
+     "name": "Asus ROG Zephyrus G16 GU605CR Core Ultra 9 285H RTX 5070 Ti Graphics 16\" 2.5K WQXGA Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 385000,
+     "los": "computervision",
+     "hi": 499000,
+     "his": "startech",
+     "diff": 114000,
+     "n": 2
+    },
+    {
+     "id": "macbook-pro-16-m4-max-m4-max-14-core-cpu-32-core-gpu-36gb-1tb",
+     "name": "MacBook Pro 16\" M4 Max M4 Max 14-core CPU/ 32-core GPU 36GB 1TB",
+     "cat_name": "ল্যাপটপ",
+     "lo": 387999,
+     "los": "istockbd",
+     "hi": 440000,
+     "his": "custommacbd",
+     "diff": 52001,
+     "n": 2
+    },
+    {
+     "id": "acer-predator-helios-neo-16-ai-ph16-73-core-ultra-9-275hx-rtx-5090-24gb-graphics",
+     "name": "Acer Predator Helios Neo 16 AI-PH16-73 Core Ultra 9 275HX RTX 5090 24GB Graphics 32GB DDR5 RAM 16 Inch OLED Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 610000,
+     "los": "startech",
+     "hi": 660000,
+     "his": "bme",
+     "diff": 50000,
+     "n": 2
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-7-255hx-rtx-5050-8gb-gddr7",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 7 255HX RTX 5050 8GB GDDR7 Graphics 16 Inch Gaming Laptop",
+     "cat_name": "ল্যাপটপ",
+     "lo": 278000,
+     "los": "smartbd",
+     "hi": 320000,
+     "his": "pqs",
+     "diff": 42000,
+     "n": 4
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-9-275hx-rtx-5070-8gb-graphi",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 9 275HX RTX 5070 8GB Graphics 16 Inch OLED Gaming Laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "lo": 305000,
+     "los": "startech",
+     "hi": 340000,
+     "his": "bme",
+     "diff": 35000,
+     "n": 3
+    }
+   ]
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"এই সপ্তাহে ল্যাপটপ · ১২–১৮ ডিসেম্বর ২০২৬\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">এই সপ্তাহে ল্যাপটপ · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">৯৩২টি ল্যাপটপের হিসাব</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#c97a12\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#c97a12\">+০%</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">গড় দাম</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের সপ্তাহের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"80\">৮০</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"54\">৫৪</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">Lenovo ThinkPad X1 2-in-1 Gen 10 Aura Editi…</text><text x=\"70\" y=\"536\" class=\"sm\">ল্যাপটপ · Star Tech · ৳৪৩৫,০০০ → ৳৪০৫,০০০</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳৩০,০০০ (৬.৯%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">MSI Stealth A16 AI+ A3XWJG Ryzen AI 9 HX 37…</text><text x=\"70\" y=\"624\" class=\"sm\">গেমিং ল্যাপটপ · PQS · ৳৬৭০,০০০ → ৳৬৪০,০০০</text><rect x=\"70\" y=\"636\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳৩০,০০০ (৪.৫%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">Lenovo IdeaPad 1 15AMN7 Ryzen 5 7520U 15.6&quot;…</text><text x=\"70\" y=\"712\" class=\"sm\">ল্যাপটপ · Star Tech · ৳৯৫,০০০ → ৳৭৯,৯৯৯</text><rect x=\"70\" y=\"724\" width=\"280\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"364\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳১৫,০০১ (১৬%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">Acer Predator Helios 16 PH16-73 Core Ultra…</text><text x=\"70\" y=\"880\" class=\"sm\">ল্যাপটপ · PQS · ৳৬১০,০০০ → ৳৭০০,০০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳৯০,০০০ (১৫%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">Acer Predator Helios Neo 16S AI PHN16S-71 C…</text><text x=\"70\" y=\"968\" class=\"sm\">ল্যাপটপ · PQS · ৳২৮৪,৫০০ → ৳৩২০,০০০</text><rect x=\"70\" y=\"980\" width=\"221\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"305\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳৩৫,৫০০ (১২%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">HP ProBook 440 G11 Core Ultra 5 16GB RAM 14…</text><text x=\"70\" y=\"1056\" class=\"sm\">ল্যাপটপ · PQS · ৳১১২,০০০ → ৳১৩৭,০০০</text><rect x=\"70\" y=\"1068\" width=\"156\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"240\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳২৫,০০০ (২২%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">নতুন এসেছে ১৭১টি ল্যাপটপ</text><text x=\"110\" y=\"1220\" class=\"sm\">সবচেয়ে দামি নতুন মডেল: MacBook Pro 16&quot; M4 Max M4 Max 14-core CPU/ 32-cor…</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">ল্যাপটপ · সাপ্তাহিক রিপোর্ট · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">এই সপ্তাহে ল্যাপটপের গড় দাম +০%</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">৮০টির দাম কমেছে, ৫৪টির বেড়েছে</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#c97a12\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">+০%</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">গড় দাম</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৮০</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৫৪</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "ল্যাপটপের দাম মোটামুটি স্থির। এখন কেনা আর কিছুদিন পরে কেনায় বড় পার্থক্য হওয়ার সম্ভাবনা কম।",
+  "একই মডেল দোকানভেদে আলাদা দামে বিক্রি হয়, তাই কেনার আগে প্রোডাক্ট পাতায় দাম মিলিয়ে নিন।"
+ ],
+ "label": "ল্যাপটপ · সাপ্তাহিক",
+ "created": "2026-12-18"
+}

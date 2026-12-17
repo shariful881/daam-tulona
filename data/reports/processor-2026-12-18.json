@@ -1,0 +1,406 @@
+{
+ "id": "processor-2026-12-18",
+ "kind": "week",
+ "cat": "processor",
+ "cat_name": "প্রসেসর",
+ "path": "bazar/processor/2026-12-18",
+ "title": "এই সপ্তাহে প্রসেসরের দাম: ১৯টির কমেছে, ১৮টির বেড়েছে (১২–১৮ ডিসেম্বর ২০২৬)",
+ "h1": "এই সপ্তাহে প্রসেসরের দাম: ১৯টির কমেছে, ১৮টির বেড়েছে (১২–১৮ ডিসেম্বর ২০২৬)",
+ "date": "2026-12-18",
+ "start": "2026-12-11",
+ "span": "১২–১৮ ডিসেম্বর ২০২৬",
+ "desc": "১২–১৮ ডিসেম্বর ২০২৬ সপ্তাহে ৩৭টি প্রসেসরের দাম বদলেছে: ১৯টির কমেছে, ১৮টির বেড়েছে। দুই সপ্তাহেই স্টকে থাকা ২২৬টি প্রসেসরের গড় দাম প্রায় একই আছে।",
+ "key": [
+  "১২–১৮ ডিসেম্বর ২০২৬ সপ্তাহে ৩৭টি প্রসেসরের দাম বদলেছে: ১৯টির কমেছে, ১৮টির বেড়েছে।",
+  "দুই সপ্তাহেই স্টকে থাকা ২২৬টি প্রসেসরের গড় দাম প্রায় একই আছে।",
+  "সবচেয়ে বেশি কমেছে AMD Ryzen 9 9950X3D Gaming Processor: ৳২,৬০০ (৩.৫%)।",
+  "সবচেয়ে বেশি বেড়েছে AMD Ryzen 9 5950X Processor: ৳২,৩০০ (৫.১%)।",
+  "সপ্তাহে ৫টি নতুন প্রসেসর দোকানে এসেছে।"
+ ],
+ "idx": 0.01016585592918077,
+ "n_cmp": 226,
+ "tabs": [
+  {
+   "key": "processor",
+   "name": "প্রসেসর",
+   "dn": [
+    {
+     "id": "amd-ryzen-9-9950x3d-gaming-processor",
+     "name": "AMD Ryzen 9 9950X3D Gaming Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 73500,
+     "new": 70900,
+     "diff": -2600,
+     "pct": -3.537414965986395
+    },
+    {
+     "id": "amd-ryzen-9-7950x3d-gaming-processor",
+     "name": "AMD Ryzen 9 7950X3D Gaming Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 49400,
+     "new": 48500,
+     "diff": -900,
+     "pct": -1.8218623481781375
+    },
+    {
+     "id": "intel-core-i7-14700kf-14th-gen-raptor-lake-processor",
+     "name": "Intel Core i7 14700KF 14th Gen Raptor Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 42400,
+     "new": 41500,
+     "diff": -900,
+     "pct": -2.1226415094339623
+    },
+    {
+     "id": "intel-12th-gen-core-i5-12500-alder-lake-processor",
+     "name": "Intel 12th Gen Core i5-12500 Alder Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 23200,
+     "new": 22500,
+     "diff": -700,
+     "pct": -3.0172413793103448
+    },
+    {
+     "id": "intel-13th-gen-core-i5-13400-raptor-lake-processor",
+     "name": "Intel 13th Gen Core i5 13400 Raptor Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 18600,
+     "new": 17900,
+     "diff": -700,
+     "pct": -3.763440860215054
+    },
+    {
+     "id": "amd-ryzen-9-5900x-processor",
+     "name": "AMD Ryzen 9 5900X Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 35990,
+     "new": 35300,
+     "diff": -690,
+     "pct": -1.9171992220061127
+    },
+    {
+     "id": "amd-ryzen-5-7500f-processor",
+     "name": "AMD Ryzen 5 7500F Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 14300,
+     "new": 13700,
+     "diff": -600,
+     "pct": -4.195804195804196
+    },
+    {
+     "id": "intel-12th-gen-core-i7-12700k-alder-lake-processor",
+     "name": "Intel 12th Gen Core i7-12700K Alder Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 34000,
+     "new": 33400,
+     "diff": -600,
+     "pct": -1.7647058823529411
+    },
+    {
+     "id": "amd-ryzen-5-7600-gaming-processor",
+     "name": "AMD Ryzen 5 7600 Gaming Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 18000,
+     "new": 17500,
+     "diff": -500,
+     "pct": -2.7777777777777777
+    },
+    {
+     "id": "amd-ryzen-7-5700x-3-4-ghz-am4-processor",
+     "name": "AMD Ryzen 7 5700X 3.4 GHz AM4 Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "ultratech",
+     "old": 17000,
+     "new": 16500,
+     "diff": -500,
+     "pct": -2.941176470588235
+    },
+    {
+     "id": "amd-ryzen-5-8400f-processor",
+     "name": "AMD Ryzen 5 8400F Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 10990,
+     "new": 10500,
+     "diff": -490,
+     "pct": -4.45859872611465
+    },
+    {
+     "id": "intel-pentium-gold-g6400-10th-gen-coffee-lake-processor",
+     "name": "Intel Pentium Gold G6400 10th gen Coffee Lake Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "computervision",
+     "old": 6200,
+     "new": 5800,
+     "diff": -400,
+     "pct": -6.451612903225806
+    }
+   ],
+   "up": [
+    {
+     "id": "amd-ryzen-9-5950x-processor",
+     "name": "AMD Ryzen 9 5950X Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 45000,
+     "new": 47300,
+     "diff": 2300,
+     "pct": 5.111111111111112
+    },
+    {
+     "id": "amd-ryzen-9-9950x-gaming-processor",
+     "name": "AMD Ryzen 9 9950X Gaming Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 49200,
+     "new": 51500,
+     "diff": 2300,
+     "pct": 4.67479674796748
+    },
+    {
+     "id": "amd-ryzen-7-7800x3d-processor",
+     "name": "AMD Ryzen 7 7800X3D Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "ultratech",
+     "old": 32500,
+     "new": 33500,
+     "diff": 1000,
+     "pct": 3.076923076923077
+    },
+    {
+     "id": "amd-ryzen-5-9600x-gaming-processor",
+     "name": "AMD Ryzen 5 9600X Gaming Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 19999,
+     "new": 20900,
+     "diff": 901,
+     "pct": 4.505225261263064
+    },
+    {
+     "id": "amd-ryzen-5-5600g-processor-with-radeon-graphics",
+     "name": "AMD Ryzen 5 5600G Processor with Radeon Graphics",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "creatus",
+     "old": 17500,
+     "new": 18400,
+     "diff": 900,
+     "pct": 5.142857142857142
+    },
+    {
+     "id": "amd-ryzen-9-7950x-processor",
+     "name": "AMD Ryzen 9 7950X Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 44900,
+     "new": 45800,
+     "diff": 900,
+     "pct": 2.0044543429844097
+    },
+    {
+     "id": "amd-ryzen-7-5700g-processor-with-radeon-graphics",
+     "name": "AMD Ryzen 7 5700G Processor with Radeon Graphics",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 21500,
+     "new": 22300,
+     "diff": 800,
+     "pct": 3.7209302325581395
+    },
+    {
+     "id": "amd-ryzen-7-8700g-processor-with-radeon-graphics",
+     "name": "AMD Ryzen 7 8700G Processor with Radeon Graphics",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 26400,
+     "new": 27200,
+     "diff": 800,
+     "pct": 3.0303030303030303
+    },
+    {
+     "id": "amd-ryzen-9-9900x-gaming-processor",
+     "name": "AMD Ryzen 9 9900X Gaming Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 40000,
+     "new": 40800,
+     "diff": 800,
+     "pct": 2.0
+    },
+    {
+     "id": "amd-ryzen-5-5600gt-am4-processor-with-radeon-graphics",
+     "name": "AMD Ryzen 5 5600GT AM4 Processor with Radeon Graphics",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "ryans",
+     "old": 19800,
+     "new": 20500,
+     "diff": 700,
+     "pct": 3.535353535353535
+    },
+    {
+     "id": "amd-ryzen-5-5600-processor",
+     "name": "AMD Ryzen 5 5600 Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 12100,
+     "new": 12700,
+     "diff": 600,
+     "pct": 4.958677685950414
+    },
+    {
+     "id": "amd-ryzen-7-7700x-processor",
+     "name": "AMD Ryzen 7 7700X Processor",
+     "category": "processor",
+     "cat_name": "প্রসেসর",
+     "store": "startech",
+     "old": 22400,
+     "new": 22999,
+     "diff": 599,
+     "pct": 2.674107142857143
+    }
+   ],
+   "n_dn": 19,
+   "n_up": 18,
+   "new": [
+    {
+     "id": "intel-core-ultra-9-285-desktop-processor",
+     "name": "Intel Core Ultra 9 285 Desktop Processor",
+     "cat_name": "প্রসেসর",
+     "price": 75000,
+     "store": "pcbstore",
+     "n": 1
+    },
+    {
+     "id": "budget-intel-core-i3-13100-4-50-ghz-4-core-lga-1700-socket-13th-gen-raptor-lake",
+     "name": "Budget Intel Core i3-13100 4.50 GHz 4 Core LGA 1700 Socket 13th Gen Raptor Lake Processor PC",
+     "cat_name": "প্রসেসর",
+     "price": 58000,
+     "store": "onix",
+     "n": 1
+    },
+    {
+     "id": "budget-intel-core-i3-12100-12th-gen-alder-lake-processor-pc",
+     "name": "Budget Intel Core i3-12100 12th Gen Alder Lake Processor PC",
+     "cat_name": "প্রসেসর",
+     "price": 44000,
+     "store": "onix",
+     "n": 1
+    },
+    {
+     "id": "amd-ryzen-5-9600x-5-4ghz-6-core-am5-processor",
+     "name": "AMD Ryzen 5 9600X 5.4GHz 6 Core AM5 Processor",
+     "cat_name": "প্রসেসর",
+     "price": 21500,
+     "store": "onix",
+     "n": 1
+    },
+    {
+     "id": "intel-core-i5-14400f-4-7-ghz-10core-lga-1700-14th-gen-processor",
+     "name": "Intel Core i5-14400F 4.7 GHz 10Core LGA 1700 14th Gen Processor",
+     "cat_name": "প্রসেসর",
+     "price": 21500,
+     "store": "onix",
+     "n": 1
+    }
+   ],
+   "n_new": 5,
+   "gaps": [
+    {
+     "id": "amd-ryzen-threadripper-pro-9975wx-processor-tray-box",
+     "name": "AMD Ryzen Threadripper PRO 9975WX Processor (Tray Box)",
+     "cat_name": "প্রসেসর",
+     "lo": 525900,
+     "los": "creatus",
+     "hi": 675000,
+     "his": "startech",
+     "diff": 149100,
+     "n": 2
+    },
+    {
+     "id": "amd-ryzen-9-9950x3d-gaming-processor",
+     "name": "AMD Ryzen 9 9950X3D Gaming Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 70900,
+     "los": "computervision",
+     "hi": 86500,
+     "his": "pcbstore",
+     "diff": 15600,
+     "n": 8
+    },
+    {
+     "id": "amd-ryzen-7-9800x3d-gaming-processor",
+     "name": "AMD Ryzen 7 9800X3D Gaming Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 45700,
+     "los": "creatus",
+     "hi": 58450,
+     "his": "bme",
+     "diff": 12750,
+     "n": 8
+    },
+    {
+     "id": "intel-core-i7-14700-14th-gen-raptor-lake-processor",
+     "name": "Intel Core i7 14700 14th Gen Raptor Lake Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 37000,
+     "los": "creatus",
+     "hi": 48000,
+     "his": "pcbstore",
+     "diff": 11000,
+     "n": 10
+    },
+    {
+     "id": "amd-ryzen-7-9850x3d-desktop-processor",
+     "name": "AMD Ryzen 7 9850X3D Desktop Processor",
+     "cat_name": "প্রসেসর",
+     "lo": 51400,
+     "los": "startech",
+     "hi": 61000,
+     "his": "pcbstore",
+     "diff": 9600,
+     "n": 6
+    }
+   ]
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"এই সপ্তাহে প্রসেসর · ১২–১৮ ডিসেম্বর ২০২৬\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">এই সপ্তাহে প্রসেসর · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">২২৬টি প্রসেসরের হিসাব</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#c97a12\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#c97a12\">+০%</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">গড় দাম</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের সপ্তাহের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"19\">১৯</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"18\">১৮</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">AMD Ryzen 9 9950X3D Gaming Processor</text><text x=\"70\" y=\"536\" class=\"sm\">প্রসেসর · Computer Vision · ৳৭৩,৫০০ → ৳৭০,৯০০</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳২,৬০০ (৩.৫%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">AMD Ryzen 9 7950X3D Gaming Processor</text><text x=\"70\" y=\"624\" class=\"sm\">প্রসেসর · Computer Vision · ৳৪৯,৪০০ → ৳৪৮,৫০০</text><rect x=\"70\" y=\"636\" width=\"194\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"278\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳৯০০ (১.৮%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">Intel Core i7 14700KF 14th Gen Raptor Lake…</text><text x=\"70\" y=\"712\" class=\"sm\">প্রসেসর · Star Tech · ৳৪২,৪০০ → ৳৪১,৫০০</text><rect x=\"70\" y=\"724\" width=\"194\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"278\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳৯০০ (২.১%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">AMD Ryzen 9 5950X Processor</text><text x=\"70\" y=\"880\" class=\"sm\">প্রসেসর · Star Tech · ৳৪৫,০০০ → ৳৪৭,৩০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳২,৩০০ (৫.১%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">AMD Ryzen 9 9950X Gaming Processor</text><text x=\"70\" y=\"968\" class=\"sm\">প্রসেসর · Star Tech · ৳৪৯,২০০ → ৳৫১,৫০০</text><rect x=\"70\" y=\"980\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳২,৩০০ (৪.৭%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">AMD Ryzen 7 7800X3D Processor</text><text x=\"70\" y=\"1056\" class=\"sm\">প্রসেসর · UltraTech · ৳৩২,৫০০ → ৳৩৩,৫০০</text><rect x=\"70\" y=\"1068\" width=\"243\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"327\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳১,০০০ (৩.১%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">নতুন এসেছে ৫টি প্রসেসর</text><text x=\"110\" y=\"1220\" class=\"sm\">সবচেয়ে দামি নতুন মডেল: Intel Core Ultra 9 285 Desktop Processor</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">প্রসেসর · সাপ্তাহিক রিপোর্ট · ১২–১৮ ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">এই সপ্তাহে প্রসেসরের গড় দাম +০%</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">১৯টির দাম কমেছে, ১৮টির বেড়েছে</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#c97a12\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">+০%</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">গড় দাম</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">১৯</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">১৮</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "প্রসেসরের দাম মোটামুটি স্থির। এখন কেনা আর কিছুদিন পরে কেনায় বড় পার্থক্য হওয়ার সম্ভাবনা কম।",
+  "একই মডেল দোকানভেদে আলাদা দামে বিক্রি হয়, তাই কেনার আগে প্রোডাক্ট পাতায় দাম মিলিয়ে নিন।"
+ ],
+ "label": "প্রসেসর · সাপ্তাহিক",
+ "created": "2026-12-18"
+}
