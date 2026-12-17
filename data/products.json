@@ -22241,14 +22241,10 @@
   "category": "laptop",
   "created": "2026-11-11",
   "features": [
-   "Processor Type.: Core i5",
-   "Generation: 13th (Intel)",
-   "RAM: 8GB",
-   "Storage: 512GB SSD",
-   "Graphics Memory: Shared",
-   "Graphics Chipset: Intel Iris Xe Graphics",
-   "Display Size (Inch): 14",
-   "Color: Silver"
+   "Processor: Intel Core i5-1335U (12 MB Cache, 3.40 GHz up to 4.60 GHz)",
+   "RAM: 8GB 3200MHz, Storage: 512GB Gen4 SSD",
+   "Display: 14\" IPS FHD ((1920 x 1080))",
+   "Features: Fingerprint, Backlit Keyboard, Type-C"
   ],
   "key": "laptop|1335u 13th 14 512gb 52m 8gb acer core display fhd i5 intel silver tl14 travellite",
   "name": "Acer TravelLite TL14-52M-i5 13th Gen Intel Core i5 1335U 8GB RAM, 512GB SSD 14 Inch FHD Display Silver Laptop",
@@ -101391,6 +101387,23 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/arktek-amd-radeon-rx-550-8gb-gddr5-single-fan-11790150620.webp"
  },
+ "arktek-amd-radeon-rx-5600-12gb-gddr6-graphics-card": {
+  "brand": "ARKTEK",
+  "category": "graphics-card",
+  "created": "2026-12-18",
+  "features": [
+   "Engine Clock: 1375~1560 MHz",
+   "Stream Processors: 2048SP",
+   "Memory Clock: 12Gbps; Memory Bus: 192 bit",
+   "Display Outputs: 3 x DP, 1 x HDMI"
+  ],
+  "key": "graphics-card|12gb 5600 amd arktek card gddr6 rx",
+  "name": "ARKTEK AMD Radeon RX 5600 12GB GDDR6 Graphics Card",
+  "specs": {
+   "capacity": "12GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/graphics-card/arktek/radeon-rx-5600-12gb/radeon-rx-5600-12gb-01-228x228.webp"
+ },
  "arktek-amd-radeon-rx-580-256bit-black-8gb-gddr5-graphics-card": {
   "brand": "ARKTEK",
   "category": "graphics-card",
@@ -161172,6 +161185,15 @@
   "name": "Awei KA1 Portable Bluetooth Speaker",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/speaker/awei/ka1/ka1-01-228x228.webp"
+ },
+ "awei-ka1-wireless-speaker-with-rgb-light-black": {
+  "brand": "Awei",
+  "category": "speaker",
+  "created": "2026-12-18",
+  "key": "speaker|awei black ka1 light rgb speaker wireless",
+  "name": "Awei KA1 Wireless Speaker With RGB Light Black",
+  "specs": {},
+  "store_image": "https://sheitech.com.bd/wp-content/uploads/2026/12/Awei-KA1-Wireless-Speaker-With-RGB-Light.webp"
  },
  "awei-ka10-60w-rgb-outdoor-portable-bluetooth-speaker": {
   "brand": "Awei",
@@ -263144,6 +263166,15 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0442506394/corsair-casing-fan-rs120-cover.webp"
  },
+ "corsair-rs120-argb-120mm-pwm-fan-black": {
+  "brand": "CORSAIR",
+  "category": "casing-fan",
+  "created": "2026-12-18",
+  "key": "casing-fan|120mm argb black corsair fan pwm rs120",
+  "name": "CORSAIR RS120 ARGB 120mm PWM Fan Black",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/Corsair/corsair-rs120-argb-120mm-pwm-fan-black-250x250.jpg"
+ },
  "corsair-rs120-argb-120mm-pwm-fan-white": {
   "brand": "Corsair",
   "category": "casing-fan",
@@ -309158,6 +309189,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/casing/deepcool/fk120/fk120-01-228x228.webp"
  },
+ "deepcool-fk120-single-high-performance-fan": {
+  "brand": "DeepCool",
+  "category": "casing-fan",
+  "created": "2026-12-18",
+  "key": "casing-fan|deepcool fan fk120 high performance",
+  "name": "DeepCool FK120 single High-Performance Fan",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/casing-fan/deepcool/fk120/deepcool-fk120-single-high-performance-fan-250x250.jpg"
+ },
  "deepcool-fl12-3-in-1-argb-120mm-case-fan": {
   "brand": "DeepCool",
   "category": "casing-fan",
@@ -309297,6 +309337,15 @@
   "name": "DeepCool FL12 SE 3IN1 ARGB 120mm Case Fan (Black)",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P1412601014/deepcool-casing-fan-fl12-se-cover.webp"
+ },
+ "deepcool-fl12-se-argb-case-fan": {
+  "brand": "Deepcool",
+  "category": "casing-fan",
+  "created": "2026-12-18",
+  "key": "casing-fan|argb case deepcool fan fl12 se",
+  "name": "Deepcool FL12 SE ARGB Case Fan",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/DeepCool/deepcool-fl12-se-argb-case-fan-250x250w.jpg"
  },
  "deepcool-fl12-se-rgb-120mm-case-fan-black": {
   "brand": "DeepCool",
@@ -322113,6 +322162,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/dell-alienware-aw2521hfla-25-inch-full-hd-hdmi-dp-51733742233.webp"
  },
+ "dell-alienware-aw2525hm-25-320hz-fast-ips-fhd-gaming-monitor": {
+  "brand": "Dell",
+  "category": "gaming-monitor",
+  "created": "2026-12-18",
+  "features": [
+   "Resolution: FHD (1920 x 1080)",
+   "Display: 24.5\" Fast IPS, 320Hz, 0.5 ms GTG",
+   "Connectivity: 1x DisplayPort, 2 x HDMI, 3 x USB",
+   "Features: FreeSync Premium, G-SYNC Compatible, VESA Mount"
+  ],
+  "key": "gaming-monitor|25 320hz alienware aw2525hm dell fast fhd ips monitor",
+  "name": "Dell Alienware AW2525HM 25\" 320Hz Fast IPS FHD Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/alienware-aw2525hm/alienware-aw2525hm-05-228x228.webp"
+ },
  "dell-alienware-aw2725q-27-inch-4k-uhd-display-dual-hdmi-dp-usb-usb-c-gaming-moni": {
   "brand": "Dell",
   "category": "gaming-monitor",
@@ -322130,6 +322194,36 @@
   "name": "Dell Alienware AW2725Q 27 Inch 4K UHD Display Dual HDMI, DP, USB, USB-C Gaming Monitor",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/dell-alienware-aw2725q-27-inch-4k-uhd-display-11736416148.webp"
+ },
+ "dell-alienware-aw2726dl-27-280hz-ips-2k-qhd-gaming-monitor": {
+  "brand": "Dell",
+  "category": "gaming-monitor",
+  "created": "2026-12-18",
+  "features": [
+   "Resolution: 2K QHD (2560 x 1440)",
+   "Display: 27\" IPS, 280Hz, 0.5 ms GTG",
+   "Connectivity: 1x DisplayPort, 1 x HDMI,",
+   "Features: FreeSync Premium, VESA Mount"
+  ],
+  "key": "gaming-monitor|27 280hz 2k alienware aw2726dl dell ips monitor qhd",
+  "name": "Dell Alienware AW2726DL 27\" 280hz IPS 2K QHD Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/alienware-aw2726dl/alienware-aw2726dl-01-228x228.webp"
+ },
+ "dell-alienware-aw2726dm-26-5-240hz-qd-oled-2k-qhd-gaming-monitor": {
+  "brand": "Dell",
+  "category": "gaming-monitor",
+  "created": "2026-12-18",
+  "features": [
+   "Resolution: 2K QHD (2560 x 1440)",
+   "Display: 26.5\" QD-OLED, 240Hz, 0.03ms GTG",
+   "Connectivity: 1x DisplayPort 1..4, 2 x HDMI 2.1",
+   "Features: FreeSync Premium, VESA Mount"
+  ],
+  "key": "gaming-monitor|240hz 26.5 2k alienware aw2726dm dell monitor oled qd qhd",
+  "name": "Dell Alienware AW2726DM 26.5\" 240Hz QD-OLED 2K QHD Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/dell/alienware-aw2726dm/alienware-aw2726dm-01-228x228.webp"
  },
  "dell-alienware-aw3225qf-32-inch-4k-uhd-display-dual-hdmi-dp-usb-usb-c-gaming-mon": {
   "brand": "Dell",
@@ -465079,6 +465173,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/haier-55p7-pro-55-inch-4k-uhd-hqled-google-tv-11785128627.webp"
  },
+ "haier-55p7pro-55-inch-4k-hqled-smart-google-tv": {
+  "brand": "Haier",
+  "category": "tv",
+  "created": "2026-12-18",
+  "key": "tv|4k 55 55p7pro google haier hqled smart tv",
+  "name": "Haier 55P7PRO 55-inch 4K HQLED Smart Google TV",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/Haier-55P7PRO-55-inch-4K-HQLED-Smart-Google-TV1-1990.png"
+ },
  "haier-55s85gux-55-inch-qled-4k-google-tv": {
   "brand": "Haier",
   "category": "tv",
@@ -465138,6 +465241,15 @@
   "name": "Haier 65P7 Pro 65 Inch 4K UHD HQLED Google TV (Official) (Wallmount Inside Box)",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/haier-65p7-pro-65-inch-4k-uhd-hqled-google-tv-11785129493.webp"
+ },
+ "haier-65p7pro-65-inch-hqled-pro-4k-google-tv": {
+  "brand": "Haier",
+  "category": "tv",
+  "created": "2026-12-18",
+  "key": "tv|4k 65 65p7pro google haier hqled pro tv",
+  "name": "Haier 65P7PRO 65-inch HQLED Pro 4K Google TV",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/Haier-65-Inch-HQLED-Pro-4K-Google-TV-(65P7PRO)1-9073.png"
  },
  "haier-7-kg-top-load-washing-machine-hwm70-1269s5": {
   "brand": "Haier",
@@ -543985,10 +544097,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "71% more usable pages than non-HP cartridges",
-   "Page yield (approx.): 7,300 pages",
-   "Recycled in cartridge: 17%",
-   "Compatibility: CP5220 Printer series"
+   "Toner Color: Cyan",
+   "Print Technology: Laser",
+   "Page Yield: Up to 7,300 pages",
+   "Compatible: HP Professional CP5225n/ HP LaserJet CP5225DN"
   ],
   "key": "printer-supplies|307a cartridge cyan hp laserjet toner",
   "name": "HP 307A Cyan LaserJet Toner Cartridge",
@@ -545612,10 +545724,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Print technology: Laser",
-   "Printing Color: Black",
-   "Page yield (black): Up to 8,500 pages",
-   "Supports: CP4025 & CP4525 Printers"
+   "Toner Color: Black",
+   "Print Technology: Laser",
+   "Page Yield: Up to 8,500 pages",
+   "Compatible: CP4025 & CP4525 Printers"
   ],
   "key": "printer-supplies|647a black cartridge hp laserjet original toner",
   "name": "HP 647A Black Original LaserJet Toner Cartridge",
@@ -545627,10 +545739,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Printing Technology: Laser",
-   "Printing Color: Cyan",
-   "Page yield (color): Up to 11,000 pages",
-   "Compatibility: CP4025 & CP4525 Printers"
+   "Toner Color: Cyan",
+   "Print Technology: Laser",
+   "Page Yield: Up to 11,000 pages",
+   "Compatible: CP4025 & CP4525 Printers"
   ],
   "key": "printer-supplies|648a cartridge cyan hp laserjet original toner",
   "name": "HP 648A Cyan Original LaserJet Toner Cartridge",
@@ -545657,10 +545769,10 @@
   "category": "printer-supplies",
   "created": "2026-11-10",
   "features": [
-   "Compatibility: CP4025 & CP4525 Printers",
-   "Page yield (color): 11,000 pages",
-   "Recycled material content: 13%",
-   "Cartridge color: Magenta"
+   "Toner Color: Magenta",
+   "Print Technology: Laser",
+   "Page Yield: Up to 11,000 pages",
+   "Compatible: CP4025 & CP4525 Printers"
   ],
   "key": "printer-supplies|648a cartridge hp laserjet magenta original toner",
   "name": "HP 648A Magenta Original LaserJet Toner Cartridge",
@@ -613043,6 +613155,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/nvr/jovision/jvs-nd7932-hv/jvs-nd7932-hv-01-228x228.webp"
  },
+ "jovision-jvs-nd9164-hz-64ch-h-265-4k-nvr": {
+  "brand": "Jovision",
+  "category": "dvr-nvr",
+  "created": "2026-12-18",
+  "features": [
+   "Number of Channels: 64; Max Decoding: Up to 5MP",
+   "Supported Resolution: Up to 4K@60Hz",
+   "Support 8 x SATA, Up to 10TB each",
+   "Interface: 1x HDMI, 1 x VGA, 2x RJ45, 2x USB2.0, 1x USB3.0"
+  ],
+  "key": "dvr-nvr|4k 64ch h.265 hz jovision jvs nd9164 nvr",
+  "name": "Jovision JVS-ND9164-HZ 64CH H.265 4K NVR",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/nvr/jovision/jvs-nd9164-hz/jvs-nd9164-hz-01-228x228.webp"
+ },
  "jovision-jvs-nl6a57-cat6-305m-utp-cable": {
   "brand": "Jovision",
   "category": "network-cable",
@@ -666187,6 +666314,23 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/lenovo-legion-5-15agp11-amd-ryzen-ai-7-450-16gb-11789880686.webp"
  },
+ "lenovo-legion-5-15agp11-ryzen-ai-9-465-rtx-5060-8gb-graphics-15-3-wqxga-oled": {
+  "brand": "Lenovo",
+  "category": "gaming-laptop",
+  "created": "2026-12-18",
+  "features": [
+   "Processor: AMD Ryzen AI 9 465 (24MB Cache, Up to 5.0GHz)",
+   "RAM: 32GB DDR5-5600, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD",
+   "Graphics: NVIDIA GeForce RTX 5060 8GB GDDR7, 572 AI TOPS",
+   "Features: 24-Zone RGB Keyboard, E-shutter, Wi-Fi 7, OLED Display"
+  ],
+  "key": "gaming-laptop|15.3 15agp11 465 5 5060 8gb 9 ai legion lenovo oled rtx ryzen wqxga",
+  "name": "Lenovo Legion 5 15AGP11 Ryzen AI 9 465 RTX 5060 8GB Graphics 15.3\" WQXGA OLED Gaming Laptop",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/legion-5-15agp11/legion-5-15agp11-01-228x228.webp"
+ },
  "lenovo-legion-5-15ahp10-amd-ryzen-7-260-15-1-inch-wqxga-oled-laptop": {
   "brand": "Lenovo",
   "category": "laptop",
@@ -667228,6 +667372,23 @@
    "capacity": "32GB"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0102609017/lenovo-laptop-legion-pro-5-16afr10-cover.webp"
+ },
+ "lenovo-legion-pro-5-16afr10-ryzen-9-9955hx-rtx-5070-8gb-graphics-16-wqxga-oled": {
+  "brand": "Lenovo",
+  "category": "gaming-laptop",
+  "created": "2026-12-18",
+  "features": [
+   "Processor: AMD Ryzen 9 9955HX (64MB Cache, Up to 5.4GHz)",
+   "RAM: 32GB DDR5-5600, Storage: 512GB M.2 2242 PCIe 4.0x4 NVMe SSD",
+   "Graphics: NVIDIA GeForce RTX 5070 8GB GDDR7, 798 AI TOPS",
+   "Features: 24-Zone RGB Keyboard, E-shutter, Wi-Fi 7, OLED Display"
+  ],
+  "key": "gaming-laptop|16 16afr10 5 5070 8gb 9 9955hx legion lenovo oled pro rtx ryzen wqxga",
+  "name": "Lenovo Legion Pro 5 16AFR10 Ryzen 9 9955HX RTX 5070 8GB Graphics 16\" WQXGA OLED Gaming Laptop",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/lenovo/legion-pro-5-16iax10/legion-pro-5-16iax10-01-228x228.webp"
  },
  "lenovo-legion-pro-5-16iax10-core-ultra-7-255hx-rtx-5060-8gb-graphics-16-wqxga-ol": {
   "brand": "Lenovo",
@@ -684992,6 +685153,15 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0532506087/lg-television-32lk510bpld-cover.webp"
  },
+ "lg-32lq636bpsa-smart-hd-tv": {
+  "brand": "LG",
+  "category": "tv",
+  "created": "2026-12-18",
+  "key": "tv|32lq636bpsa hd lg smart tv",
+  "name": "LG 32LQ636BPSA Smart HD TV",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/LG-32LQ636BPSA-Smart-HD-TV-7678.png"
+ },
  "lg-32mr50c-b-32-100hz-fhd-va-curved-monitor": {
   "brand": "LG",
   "category": "gaming-monitor",
@@ -700020,6 +700190,21 @@
   "name": "Logitech MX Master 3S Bluetooth Edition Graphite Bluetooth Mouse #910-007502",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/logitech-mx-master-3s-bluetooth-edition-graphite-11763374704.webp"
+ },
+ "logitech-mx-master-3s-bluetooth-edition-wireless-mouse": {
+  "brand": "Logitech",
+  "category": "mouse",
+  "created": "2026-12-18",
+  "features": [
+   "Sensor: Darkfield High Precision (200-8000 dpi)",
+   "Number of Buttons: 7; Gesture Button: Yes",
+   "Scroll Wheel: Yes, with auto-shift",
+   "Battery: Rechargeable Li-Ion (500 mAh) Battery"
+  ],
+  "key": "mouse|3s bluetooth logitech master mouse mx wireless",
+  "name": "Logitech MX Master 3S Bluetooth Edition Wireless Mouse",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/mouse/logitech/mx-master-3s-lite/mx-master-3s-lite-001-228x228.webp"
  },
  "logitech-mx-master-3s-graphite-bluetooth-mouse-910-006561": {
   "brand": "Logitech",
@@ -720306,6 +720491,246 @@
   "name": "Maxgreen PowerWave 230W ATX Non Modular Black Power Supply",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/maxgreen-powerwave-230w-atx-non-modular-black-11786706934.webp"
+ },
+ "maxgreen-pps-mg1000-1000w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 1000W max.",
+   "Battery Capacity: 30Ah 25.6V 768Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|1000w maxgreen mg1000 portable power pps station",
+  "name": "MaxGreen PPS-MG1000 1000W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg1000/pps-mg1000-01-228x228.webp"
+ },
+ "maxgreen-pps-mg1005-500w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 500W max.",
+   "Battery Capacity: 314Ah 3.2V 1005Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|500w maxgreen mg1005 portable power pps station",
+  "name": "MaxGreen PPS-MG1005 500W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg1005/pps-mg1005-01-228x228.webp"
+ },
+ "maxgreen-pps-mg1200-1200w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 1200W max.",
+   "Battery Capacity: 45Ah 22.4V 1008Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|1200w maxgreen mg1200 portable power pps station",
+  "name": "MaxGreen PPS-MG1200 1200W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg1200/pps-mg1200-01-228x228.webp"
+ },
+ "maxgreen-pps-mg1200a-1200w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 1200W Max.",
+   "Battery Capacity: 45Ah 25.6V 1152Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|1200w maxgreen mg1200a portable power pps station",
+  "name": "MaxGreen PPS-MG1200A 1200W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg1200a/pps-mg1200a-01-228x228.webp"
+ },
+ "maxgreen-pps-mg1500-1500w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 1500W max.",
+   "Battery Capacity: 60 Ah 25.6 V 1536 Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|1500w maxgreen mg1500 portable power pps station",
+  "name": "MaxGreen PPS-MG1500 1500W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg1500/pps-mg1500-01-228x228.webp"
+ },
+ "maxgreen-pps-mg2000-2000w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 2000W max.",
+   "Battery Capacity: 45Ah 41.6V 1872Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|2000w maxgreen mg2000 portable power pps station",
+  "name": "MaxGreen PPS-MG2000 2000W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg2000/pps-mg2000-01-228x228.webp"
+ },
+ "maxgreen-pps-mg2120-2000w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 2000W max.",
+   "Battery Capacity: 45Ah 48V 2160Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|2000w maxgreen mg2120 portable power pps station",
+  "name": "MaxGreen PPS-MG2120 2000W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg2120/pps-mg2120-01-228x228.webp"
+ },
+ "maxgreen-pps-mg2400-2400w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 2400W Max.",
+   "Battery Capacity: 75Ah 48V 3600Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|2400w maxgreen mg2400 portable power pps station",
+  "name": "MaxGreen PPS-MG2400 2400W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg2400/pps-mg2400-01-228x228.webp"
+ },
+ "maxgreen-pps-mg288-200w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 200W max.",
+   "Battery Capacity: 15Ah 19.2V 288Wh",
+   "Lifecycles: Up to 3500 Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|200w maxgreen mg288 portable power pps station",
+  "name": "MaxGreen PPS-MG288 200W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg288/pps-mg288-01-228x228.webp"
+ },
+ "maxgreen-pps-mg300-300w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 300W max.",
+   "Battery Capacity: 18 Ah, 12.8 V, 230.4 Wh",
+   "Lifecycles: Up to 3500 Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|300w maxgreen mg300 portable power pps station",
+  "name": "MaxGreen PPS-MG300 300W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg300/pps-mg300-01-228x228.webp"
+ },
+ "maxgreen-pps-mg3600-3600w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 3600W Max.",
+   "Battery Capacity: 75Ah 48V 3600Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|3600w maxgreen mg3600 portable power pps station",
+  "name": "MaxGreen PPS-MG3600 3600W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg3600/pps-mg3600-01-228x228.webp"
+ },
+ "maxgreen-pps-mg500-500w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 500W max.",
+   "Battery Capacity: 25Ah 22.4V 537.6Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|500w maxgreen mg500 portable power pps station",
+  "name": "MaxGreen PPS-MG500 500W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg500/pps-mg500-01-228x228.webp"
+ },
+ "maxgreen-pps-mg600-600w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 600W max.",
+   "Battery Capacity: 12Ah 25.6V 307Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|600w maxgreen mg600 portable power pps station",
+  "name": "MaxGreen PPS-MG600 600W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg600/pps-mg600-01-228x228.webp"
+ },
+ "maxgreen-pps-mg6000-6000w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 6000W Max.",
+   "Battery Capacity: 75Ah 48V 3600Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|6000w maxgreen mg6000 portable power pps station",
+  "name": "MaxGreen PPS-MG6000 6000W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg6000/pps-mg6000-01-228x228.webp"
+ },
+ "maxgreen-pps-mg600b-600w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 600W max.",
+   "Battery Capacity: 314Ah 3.2V 1005Wh",
+   "Lifecycles: Up to 800 Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|600w maxgreen mg600b portable power pps station",
+  "name": "MaxGreen PPS-MG600B 600W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg600b/pps-mg600b-01-228x228.webp"
+ },
+ "maxgreen-pps-mg800-800w-portable-power-station": {
+  "brand": "MaxGreen",
+  "category": "power-station",
+  "created": "2026-12-18",
+  "features": [
+   "Max Output: 800W max.",
+   "Battery Capacity: 30 Ah, 25.6 V, 768 Wh",
+   "Lifecycles: Up to 3000+ Cycles",
+   "Output Waveform: Pure Sine Wave"
+  ],
+  "key": "power-station|800w maxgreen mg800 portable power pps station",
+  "name": "MaxGreen PPS-MG800 800W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/maxgreen/pps-mg800/pps-mg800-01-228x228.webp"
  },
  "maxgreen-pr06-pr09-laptop-battery-for-hp-probook-4330s-4430s-4431s-4530s-4535s-s": {
   "brand": "MaxGreen",
@@ -877070,6 +877495,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/mobile-accessories/plextone/ex3-pro-1-228x228.webp"
  },
+ "plextone-g18-type-c-wired-gaming-earphone": {
+  "brand": "Plextone",
+  "category": "earphone",
+  "created": "2026-12-18",
+  "key": "earphone|c earphone g18 plextone type wired",
+  "name": "Plextone G18 Type-C Wired Gaming Earphone",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2026/05/Plextone-G18-Type-C-Wired-Gaming-Earphone-300x300.jpg"
+ },
  "plextone-g20-gaming-earphone-in-ear-magnetic-earbuds": {
   "brand": "Plextone",
   "category": "earphone",
@@ -940565,6 +940999,15 @@
   "name": "Samsung 75Q7F 75-Inch QLED 4K UHD Vision AI Smart TV",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0112511001/samsung-television-75q7f-cover.webp"
+ },
+ "samsung-75q7f-75-inch-qled-4k-vision-ai-smart-tv": {
+  "brand": "Samsung",
+  "category": "tv",
+  "created": "2026-12-18",
+  "key": "tv|4k 75 75q7f ai qled samsung smart tv vision",
+  "name": "Samsung 75Q7F 75-inch QLED 4K Vision AI Smart TV",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/Samsung-65Q7F-65-inch-QLED-4K-Vision-AI-Smart-TV4-4119.png"
  },
  "samsung-75q8f-75-inch-4k-qled-vision-ai-smart-tv": {
   "brand": "Samsung",
@@ -1065493,6 +1065936,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/toshiba-32v35kp-32-inch-hd-smart-tv-11759145476.webp"
  },
+ "toshiba-32v35mp-32-inch-android-smart-tv": {
+  "brand": "TOSHIBA",
+  "category": "tv",
+  "created": "2026-12-18",
+  "key": "tv|32 32v35mp android smart toshiba tv",
+  "name": "TOSHIBA 32V35MP 32-Inch Android Smart TV",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/Toshiba-32V35MP-32-Inch-Android-Smart-TV-3078.png"
+ },
  "toshiba-32v35mp-32-inch-hd-bezel-less-smart-television": {
   "brand": "TOSHIBA",
   "category": "tv",
@@ -1148934,6 +1149386,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/router/vemo/u10s-plus-pro/u10s-plus-pro-01-228x228.webp"
  },
+ "vendy-pureflow-pf-10-fan-argb-controller": {
+  "brand": "Vendy",
+  "category": "casing-fan",
+  "created": "2026-12-18",
+  "key": "casing-fan|10 argb controller fan pf pureflow vendy",
+  "name": "Vendy PureFlow PF-10 Fan & ARGB Controller",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/Vendy/vendy-pureflow-pf-10-fan-and-argb-controller-1-250x250.jpg"
+ },
  "vention-2-in-1-usb-3-0-a-card-reader-sd-tf-black-single-drive-letter": {
   "brand": "Vention",
   "category": "card-reader",
@@ -1198929,6 +1199390,21 @@
   "specs": {},
   "store_image": "https://cdn.shopify.com/s/files/1/1706/9177/products/c385c6_5382ae922f5d4c6390fa40754fd521a8_mv2.jpg?v=1613635036"
  },
+ "wiwu-pilot-sleeve-waterproof-polyester-laptop-bag-for-14-inch-laptop": {
+  "brand": "WiWU",
+  "category": "laptop-bag",
+  "created": "2026-12-18",
+  "features": [
+   "Compatible with 14 inch Laptop",
+   "Nylon material with flexible TPU strap",
+   "Waterproof and anti seepage",
+   "Faux fur lining and high-quality YKK zipper"
+  ],
+  "key": "laptop-bag|14 bag pilot polyester sleeve waterproof wiwu",
+  "name": "WiWU Pilot Sleeve Waterproof Polyester Laptop Bag for 14 Inch Laptop",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/backpack/wiwu/pilot-sleeve/pilot-sleeve-front-228x228.webp"
+ },
  "wiwu-pilot-travel-pouch": {
   "brand": "WIWU",
   "category": "laptop-bag",
@@ -1206249,6 +1206725,15 @@
    "capacity": "2GB"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P1072506204/xiaomi-tv-box-mi-4k-cover.webp"
+ },
+ "xiaomi-mi-a2-l43m7-eaukr-43-4k-ultrahd-android-smart-led-tv": {
+  "brand": "Xiaomi",
+  "category": "tv",
+  "created": "2026-12-18",
+  "key": "tv|43 4k a2 android eaukr l43m7 led mi smart tv ultrahd xiaomi",
+  "name": "Xiaomi Mi A2 L43M7-EAUKR 43\" 4K UltraHD Android Smart LED TV",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/Xiaomi-Mi-A2-L43M7-EAUKR-43-4K-UltraHD-Android-Smart-LED-TV-2756.png"
  },
  "xiaomi-mi-action-camera-4k-battery": {
   "brand": "Xiaomi",
