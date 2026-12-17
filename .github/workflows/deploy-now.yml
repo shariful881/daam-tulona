@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
   push:
     branches: [main]
-    paths: ["web/**", "config/**", "data/manual_matches.json", "data/manual_prices.json", "data/report_status.json", ".github/workflows/deploy-now.yml"]
+    paths: ["web/**", "config/**", "data/manual_matches.json", "data/manual_prices.json", "data/report_status.json", "ads.txt", ".github/workflows/deploy-now.yml"]
 
 permissions:
   contents: read
@@ -37,6 +37,8 @@ jobs:
         run: |
           if [ "$BASE_URL" = "/" ]; then export BASE_URL=""; fi
           python -m web.build
+      - name: AdSense ads.txt কপি
+        run: cp ads.txt dist/ads.txt
 
       - name: বাজার আপডেটের ইনফোগ্রাফিক ছবি
         run: |
