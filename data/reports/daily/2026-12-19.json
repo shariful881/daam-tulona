@@ -1,0 +1,888 @@
+{
+ "id": "day-2026-12-19",
+ "kind": "day",
+ "path": "bazar/2026-12-19",
+ "title": "১৯ ডিসেম্বর ২০২৬-এর বাজার: ৭৬টি প্রোডাক্টের দাম কমেছে, ৬৪টির বেড়েছে",
+ "h1": "১৯ ডিসেম্বর ২০২৬-এর বাজার: ৭৬টি প্রোডাক্টের দাম কমেছে, ৬৪টির বেড়েছে; সবচেয়ে বেশি নড়াচড়া মনিটর-এ",
+ "date": "2026-12-19",
+ "desc": "আগের দামের তুলনায় ১৯ ডিসেম্বর ৭৬টি প্রোডাক্টের দাম কমেছে আর ৬৪টির বেড়েছে। সবচেয়ে বেশি কমেছে HP ProBook 440 G11 Core Ultra 5 16GB RAM 14\" WUXGA Laptop: ৳২৫,০০০ (১৮%)।",
+ "key": [
+  "আগের দামের তুলনায় ১৯ ডিসেম্বর ৭৬টি প্রোডাক্টের দাম কমেছে আর ৬৪টির বেড়েছে।",
+  "সবচেয়ে বেশি কমেছে HP ProBook 440 G11 Core Ultra 5 16GB RAM 14\" WUXGA Laptop: ৳২৫,০০০ (১৮%)।",
+  "সবচেয়ে বেশি বেড়েছে GoodWe LX A5.0-30 5.12kWh Lithium Solar Battery: ৳২৫,১০০ (১৭%)।",
+  "দোকানগুলোতে ১৯ ডিসেম্বর ৯টি নতুন প্রোডাক্ট এসেছে।",
+  "ক্যাটাগরির মধ্যে সবচেয়ে বেশি দাম বদলেছে মনিটর-এ: ২৪টি কমেছে, ১টি বেড়েছে।"
+ ],
+ "n_chg": 140,
+ "tabs": [
+  {
+   "key": "all",
+   "name": "সব",
+   "dn": [
+    {
+     "id": "hp-probook-440-g11-core-ultra-5-16gb-ram-14-wuxga-laptop",
+     "name": "HP ProBook 440 G11 Core Ultra 5 16GB RAM 14\" WUXGA Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 137000,
+     "new": 112000,
+     "diff": -25000,
+     "pct": -18.248175182481752
+    },
+    {
+     "id": "hp-victus-gaming-15-fb3180ax-ryzen-7-7445h-rtx-3050-4gb-graphics-15-6-fhd-gaming",
+     "name": "HP Victus Gaming 15-fb3180AX Ryzen 7 7445H RTX 3050 4GB Graphics 15.6\" FHD Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 145000,
+     "new": 135000,
+     "diff": -10000,
+     "pct": -6.896551724137931
+    },
+    {
+     "id": "hp-victus-gaming-15-fa2276tx-core-i5-13th-gen-rtx-3050-6gb-graphics-15-6-fhd-lap",
+     "name": "HP Victus Gaming 15-fa2276TX Core i5 13th Gen RTX 3050 6GB Graphics 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 128800,
+     "new": 121999,
+     "diff": -6801,
+     "pct": -5.28027950310559
+    },
+    {
+     "id": "xiaomi-redmi-a27u-27-4k-uhd-ips-type-c-monitor",
+     "name": "Xiaomi Redmi A27U 27\" 4K UHD IPS Type-C Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 37800,
+     "new": 31799,
+     "diff": -6001,
+     "pct": -15.875661375661377
+    },
+    {
+     "id": "hp-15-fc0623au-ryzen-3-7320u-15-6-fhd-laptop",
+     "name": "HP 15-fc0623AU Ryzen 3 7320U 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 78000,
+     "new": 72000,
+     "diff": -6000,
+     "pct": -7.6923076923076925
+    },
+    {
+     "id": "iphone-17-pro",
+     "name": "iPhone 17 Pro",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "applegadgets",
+     "old": 153999,
+     "new": 147999,
+     "diff": -6000,
+     "pct": -3.8961291956441277
+    },
+    {
+     "id": "hp-15-fc0625au-ryzen-3-7320u-8gb-ram-512gb-ssd-15-6-inch-laptop",
+     "name": "HP 15-fc0625AU Ryzen 3 7320U 8GB RAM 512GB SSD 15.6 Inch Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 78000,
+     "new": 72000,
+     "diff": -6000,
+     "pct": -7.6923076923076925
+    },
+    {
+     "id": "hp-250r-g10-intel-core-5-120u-8gb-ram-512gb-ssd-15-6-inch-fhd-laptop",
+     "name": "HP 250R G10 Intel Core 5 120U 8GB RAM 512GB SSD 15.6 Inch FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 109900,
+     "new": 103900,
+     "diff": -6000,
+     "pct": -5.45950864422202
+    },
+    {
+     "id": "hp-victus-15-fa2275tx-core-i5-13420h-rtx-3050-6gb-gpu-8gb-ram-512gb-ssd-15-6-inc",
+     "name": "HP Victus 15-fa2275TX Core i5-13420H RTX 3050 6GB GPU 8GB RAM 512GB SSD 15.6 Inch 144Hz FHD Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 128800,
+     "new": 123000,
+     "diff": -5800,
+     "pct": -4.503105590062112
+    },
+    {
+     "id": "hp-15-fd0909tu-intel-core-5-120u-8gb-ram-512gb-ssd-15-6-inch-fhd-laptop",
+     "name": "HP 15-fd0909TU Intel Core 5 120U 8GB RAM 512GB SSD 15.6 Inch FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 95000,
+     "new": 89999,
+     "diff": -5001,
+     "pct": -5.2642105263157895
+    }
+   ],
+   "up": [
+    {
+     "id": "goodwe-lx-a5-0-30-5-12kwh-lithium-solar-battery",
+     "name": "GoodWe LX A5.0-30 5.12kWh Lithium Solar Battery",
+     "category": "battery",
+     "cat_name": "ইউপিএস ও সোলার ব্যাটারি",
+     "store": "startech",
+     "old": 144900,
+     "new": 170000,
+     "diff": 25100,
+     "pct": 17.322291235334713
+    },
+    {
+     "id": "oneplus-13s-5g",
+     "name": "OnePlus 13s 5G",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "rio",
+     "old": 62999,
+     "new": 73999,
+     "diff": 11000,
+     "pct": 17.460594612612898
+    },
+    {
+     "id": "xiaomi-pad-8",
+     "name": "Xiaomi Pad 8",
+     "category": "tablet",
+     "cat_name": "ট্যাবলেট",
+     "store": "rio",
+     "old": 43499,
+     "new": 45499,
+     "diff": 2000,
+     "pct": 4.597806846134394
+    },
+    {
+     "id": "samsung-galaxy-tab-s11-ram-12gb-rom-128gb-11-inch-tablet-grey",
+     "name": "Samsung Galaxy Tab S11 RAM 12GB ROM 128GB 11-inch Tablet ( Grey)",
+     "category": "tablet",
+     "cat_name": "ট্যাবলেট",
+     "store": "custommacbd",
+     "old": 90000,
+     "new": 92000,
+     "diff": 2000,
+     "pct": 2.2222222222222223
+    },
+    {
+     "id": "samsung-galaxy-tab-s11-ram-12gb-rom-128gb-11-inch-tablet-silver",
+     "name": "Samsung Galaxy Tab S11 RAM 12GB ROM 128GB 11-inch Tablet (Silver)",
+     "category": "tablet",
+     "cat_name": "ট্যাবলেট",
+     "store": "custommacbd",
+     "old": 90000,
+     "new": 92000,
+     "diff": 2000,
+     "pct": 2.2222222222222223
+    },
+    {
+     "id": "xiaomi-redmi-g27q-2026-edition-27-200hz-2k-qhd-ips-gaming-monitor",
+     "name": "Xiaomi Redmi G27Q 2026 Edition 27\" 200Hz 2K QHD IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "pqs",
+     "old": 25500,
+     "new": 27299,
+     "diff": 1799,
+     "pct": 7.054901960784314
+    },
+    {
+     "id": "jinko-66hl5-bdv-720w-n-type-bifacial-module-dual-glass-solar-panel",
+     "name": "Jinko 66HL5-BDV 720W N-Type Bifacial Module Dual Glass Solar Panel",
+     "category": "solar",
+     "cat_name": "সোলার প্যানেল, ইনভার্টার ও প্যাকেজ",
+     "store": "startech",
+     "old": 14399,
+     "new": 15999,
+     "diff": 1600,
+     "pct": 11.11188276963678
+    },
+    {
+     "id": "zkteco-zkups-600w-led-1000va-600w-offline-ups",
+     "name": "ZKTeco ZKUPS-600W-LED 1000VA 600W Offline UPS",
+     "category": "ups",
+     "cat_name": "ইউপিএস",
+     "store": "startech",
+     "old": 6500,
+     "new": 7900,
+     "diff": 1400,
+     "pct": 21.53846153846154
+    },
+    {
+     "id": "tp-link-archer-ax53-ax3000-dual-band-gigabit-wi-fi-6-router",
+     "name": "TP-Link Archer AX53 AX3000 Dual Band Gigabit Wi-Fi 6 Router",
+     "category": "router",
+     "cat_name": "রাউটার",
+     "store": "applegadgets",
+     "old": 6599,
+     "new": 7650,
+     "diff": 1051,
+     "pct": 15.926655553871798
+    },
+    {
+     "id": "ocypus-delta-p750-750w-80-bronze-non-modular-atx-power-supply",
+     "name": "Ocypus DELTA P750 750W 80+ BRONZE Non Modular ATX Power Supply",
+     "category": "power-supply",
+     "cat_name": "পাওয়ার সাপ্লাই",
+     "store": "startech",
+     "old": 4699,
+     "new": 5700,
+     "diff": 1001,
+     "pct": 21.302404766971698
+    }
+   ],
+   "n_dn": 76,
+   "n_up": 64,
+   "new": [
+    {
+     "id": "ezviz-dl50fvs-smart-door-lock",
+     "name": "Ezviz DL50FVS Smart Door Lock",
+     "cat_name": "স্মার্ট ডোর লক",
+     "price": 52000,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "ezviz-dl20fvs-plus-smart-door-lock",
+     "name": "Ezviz DL20FVS Plus Smart Door Lock",
+     "cat_name": "স্মার্ট ডোর লক",
+     "price": 34000,
+     "store": "startech",
+     "n": 1
+    },
+    {
+     "id": "hoco-hp36-3-in-1-trimmer",
+     "name": "Hoco HP36 3-in-1 Trimmer",
+     "cat_name": "ট্রিমার ও হেয়ার কেয়ার",
+     "price": 3000,
+     "store": "startech",
+     "n": 1
+    }
+   ],
+   "n_new": 9,
+   "gaps": [
+    {
+     "id": "sony-bravia-5-k-98xr50-98-4k-mini-led-smart-google-tv",
+     "name": "Sony Bravia 5 K-98XR50 98\" 4K Mini LED Smart Google TV",
+     "cat_name": "টিভি",
+     "lo": 1060199,
+     "los": "startech",
+     "hi": 1275900,
+     "his": "eerna",
+     "diff": 215701,
+     "n": 5
+    },
+    {
+     "id": "canon-imageprograf-gp-5300-36-inch-single-function-large-format-printer-with-sta",
+     "name": "Canon imagePROGRAF GP-5300 36-inch Single Function Large Format Printer With Stand",
+     "cat_name": "প্রিন্টার",
+     "lo": 465000,
+     "los": "eerna",
+     "hi": 570000,
+     "his": "startech",
+     "diff": 105000,
+     "n": 6
+    },
+    {
+     "id": "haier-h100s90fux-100-4k-uhd-qd-mini-led-smart-google-tv",
+     "name": "Haier H100S90FUX 100\" 4K UHD QD-Mini LED Smart Google TV",
+     "cat_name": "টিভি",
+     "lo": 394921,
+     "los": "startech",
+     "hi": 499900,
+     "his": "pcbstore",
+     "diff": 104979,
+     "n": 5
+    },
+    {
+     "id": "adata-td5s30-7-68tb-2-5-inch-sataiii-enterprise-grade-ssd",
+     "name": "ADATA TD5S30 7.68TB 2.5 Inch SATAIII Enterprise Grade SSD",
+     "cat_name": "এসএসডি",
+     "lo": 595000,
+     "los": "pqs",
+     "hi": 684400,
+     "his": "globalbrand",
+     "diff": 89400,
+     "n": 4
+    },
+    {
+     "id": "apollo-3p20k-l-20kva-long-backup-online-ups",
+     "name": "Apollo 3P20K-L 20KVA Long Backup Online UPS",
+     "cat_name": "অনলাইন ইউপিএস",
+     "lo": 379500,
+     "los": "pqs",
+     "hi": 450000,
+     "his": "startech",
+     "diff": 70500,
+     "n": 5
+    }
+   ]
+  },
+  {
+   "key": "monitor",
+   "name": "মনিটর",
+   "dn": [
+    {
+     "id": "xiaomi-redmi-a27u-27-4k-uhd-ips-type-c-monitor",
+     "name": "Xiaomi Redmi A27U 27\" 4K UHD IPS Type-C Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 37800,
+     "new": 31799,
+     "diff": -6001,
+     "pct": -15.875661375661377
+    },
+    {
+     "id": "xiaomi-redmi-x27a-27-120hz-fhd-ips-gaming-monitor",
+     "name": "Xiaomi Redmi X27A 27\" 120Hz FHD IPS Gaming Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 17500,
+     "new": 14189,
+     "diff": -3311,
+     "pct": -18.92
+    },
+    {
+     "id": "xiaomi-redmi-g24-23-8-inch-full-hd-240hz-gaming-monitor",
+     "name": "Xiaomi Redmi G24 23.8 Inch Full HD 240Hz Gaming Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 16500,
+     "new": 13199,
+     "diff": -3301,
+     "pct": -20.006060606060604
+    },
+    {
+     "id": "xiaomi-redmi-g27-p27fda-rg-27-inch-200hz-1ms-fhd-ips-gaming-monitor",
+     "name": "Xiaomi Redmi G27 P27FDA-RG 27 Inch 200Hz 1ms FHD IPS Gaming monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 18500,
+     "new": 15889,
+     "diff": -2611,
+     "pct": -14.113513513513515
+    },
+    {
+     "id": "xiaomi-redmi-g27q-27-320hz-2k-qhd-ips-gaming-monitor",
+     "name": "Xiaomi Redmi G27Q 27\" 320Hz 2K QHD IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "pqs",
+     "old": 29500,
+     "new": 26899,
+     "diff": -2601,
+     "pct": -8.816949152542373
+    },
+    {
+     "id": "acer-ek240y-p6-23-8-144hz-ips-fhd-monitor",
+     "name": "Acer EK240Y P6 23.8\" 144Hz IPS FHD Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 11599,
+     "new": 10300,
+     "diff": -1299,
+     "pct": -11.199241313906372
+    },
+    {
+     "id": "benq-gw2790c-27-inch-fhd-144hz-eye-care-ips-gaming-monitor",
+     "name": "BenQ GW2790C 27 inch FHD 144Hz Eye-Care IPS Gaming Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 19500,
+     "new": 18399,
+     "diff": -1101,
+     "pct": -5.646153846153846
+    },
+    {
+     "id": "xiaomi-redmi-a27q-27-inch-2k-ips-monitor",
+     "name": "Xiaomi Redmi A27Q 27-inch 2K IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 18500,
+     "new": 17490,
+     "diff": -1010,
+     "pct": -5.45945945945946
+    },
+    {
+     "id": "benq-gw2291-21-5-100hz-fhd-ips-monitor",
+     "name": "BenQ GW2291 21.5\" 100Hz FHD IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 11300,
+     "new": 10399,
+     "diff": -901,
+     "pct": -7.9734513274336285
+    },
+    {
+     "id": "acer-sa222q-ultra-slim-21-5-100hz-ips-fhd-monitor",
+     "name": "Acer SA222Q Ultra Slim 21.5\" 100Hz IPS FHD Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 11200,
+     "new": 10399,
+     "diff": -801,
+     "pct": -7.151785714285714
+    }
+   ],
+   "up": [
+    {
+     "id": "xiaomi-redmi-g27q-2026-edition-27-200hz-2k-qhd-ips-gaming-monitor",
+     "name": "Xiaomi Redmi G27Q 2026 Edition 27\" 200Hz 2K QHD IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "pqs",
+     "old": 25500,
+     "new": 27299,
+     "diff": 1799,
+     "pct": 7.054901960784314
+    }
+   ],
+   "n_dn": 24,
+   "n_up": 1,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "gigabyte-mo34wqc2-34-inch-wqhd-240hz-oled-curved-gaming-monitor",
+     "name": "Gigabyte MO34WQC2 34-inch WQHD 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "মনিটর",
+     "lo": 129800,
+     "los": "startech",
+     "hi": 160000,
+     "his": "smartbd",
+     "diff": 30200,
+     "n": 7
+    },
+    {
+     "id": "lg-ultragear-34gs95qe-b-34-240hz-oled-curved-gaming-monitor",
+     "name": "LG UltraGear 34GS95QE-B 34\" 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 251999,
+     "los": "startech",
+     "hi": 272000,
+     "his": "globalbrand",
+     "diff": 20001,
+     "n": 9
+    },
+    {
+     "id": "asus-proart-display-pa27jcv-27-5k-professional-monitor",
+     "name": "ASUS ProArt Display PA27JCV 27\" 5K Professional Monitor",
+     "cat_name": "মনিটর",
+     "lo": 117499,
+     "los": "startech",
+     "hi": 135000,
+     "his": "pqs",
+     "diff": 17501,
+     "n": 6
+    },
+    {
+     "id": "benq-ma320u-32-4k-uhd-ips-monitor-for-macbook",
+     "name": "BenQ MA320U 32\" 4K UHD IPS Monitor for MacBook",
+     "cat_name": "মনিটর",
+     "lo": 85500,
+     "los": "pqs",
+     "hi": 102000,
+     "his": "smartbd",
+     "diff": 16500,
+     "n": 5
+    },
+    {
+     "id": "lg-38wr85qc-w-38-wqhd-ultrawide-144hz-curved-monitor",
+     "name": "LG 38WR85QC-W 38\" WQHD+ UltraWide 144Hz Curved Monitor",
+     "cat_name": "মনিটর",
+     "lo": 189990,
+     "los": "startech",
+     "hi": 206000,
+     "his": "globalbrand",
+     "diff": 16010,
+     "n": 10
+    }
+   ]
+  },
+  {
+   "key": "laptop",
+   "name": "ল্যাপটপ",
+   "dn": [
+    {
+     "id": "hp-probook-440-g11-core-ultra-5-16gb-ram-14-wuxga-laptop",
+     "name": "HP ProBook 440 G11 Core Ultra 5 16GB RAM 14\" WUXGA Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 137000,
+     "new": 112000,
+     "diff": -25000,
+     "pct": -18.248175182481752
+    },
+    {
+     "id": "hp-victus-gaming-15-fb3180ax-ryzen-7-7445h-rtx-3050-4gb-graphics-15-6-fhd-gaming",
+     "name": "HP Victus Gaming 15-fb3180AX Ryzen 7 7445H RTX 3050 4GB Graphics 15.6\" FHD Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 145000,
+     "new": 135000,
+     "diff": -10000,
+     "pct": -6.896551724137931
+    },
+    {
+     "id": "hp-victus-gaming-15-fa2276tx-core-i5-13th-gen-rtx-3050-6gb-graphics-15-6-fhd-lap",
+     "name": "HP Victus Gaming 15-fa2276TX Core i5 13th Gen RTX 3050 6GB Graphics 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 128800,
+     "new": 121999,
+     "diff": -6801,
+     "pct": -5.28027950310559
+    },
+    {
+     "id": "hp-15-fc0623au-ryzen-3-7320u-15-6-fhd-laptop",
+     "name": "HP 15-fc0623AU Ryzen 3 7320U 15.6\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 78000,
+     "new": 72000,
+     "diff": -6000,
+     "pct": -7.6923076923076925
+    },
+    {
+     "id": "hp-15-fc0625au-ryzen-3-7320u-8gb-ram-512gb-ssd-15-6-inch-laptop",
+     "name": "HP 15-fc0625AU Ryzen 3 7320U 8GB RAM 512GB SSD 15.6 Inch Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 78000,
+     "new": 72000,
+     "diff": -6000,
+     "pct": -7.6923076923076925
+    },
+    {
+     "id": "hp-250r-g10-intel-core-5-120u-8gb-ram-512gb-ssd-15-6-inch-fhd-laptop",
+     "name": "HP 250R G10 Intel Core 5 120U 8GB RAM 512GB SSD 15.6 Inch FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 109900,
+     "new": 103900,
+     "diff": -6000,
+     "pct": -5.45950864422202
+    },
+    {
+     "id": "hp-victus-15-fa2275tx-core-i5-13420h-rtx-3050-6gb-gpu-8gb-ram-512gb-ssd-15-6-inc",
+     "name": "HP Victus 15-fa2275TX Core i5-13420H RTX 3050 6GB GPU 8GB RAM 512GB SSD 15.6 Inch 144Hz FHD Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 128800,
+     "new": 123000,
+     "diff": -5800,
+     "pct": -4.503105590062112
+    },
+    {
+     "id": "hp-15-fd0909tu-intel-core-5-120u-8gb-ram-512gb-ssd-15-6-inch-fhd-laptop",
+     "name": "HP 15-fd0909TU Intel Core 5 120U 8GB RAM 512GB SSD 15.6 Inch FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 95000,
+     "new": 89999,
+     "diff": -5001,
+     "pct": -5.2642105263157895
+    },
+    {
+     "id": "hp-victus-gaming-15-fa2288tx-core-i7-13th-gen-16gb-ram-512gb-ssd-15-6-inch-fhd-g",
+     "name": "HP Victus Gaming 15-fa2288TX Core i7 13th Gen 16GB RAM 512GB SSD 15.6 Inch FHD Gaming Laptop with RTX 3050 6GB Graphics",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 175000,
+     "new": 170000,
+     "diff": -5000,
+     "pct": -2.857142857142857
+    },
+    {
+     "id": "hp-probook-440-g11-core-ultra-7-14-fhd-laptop",
+     "name": "HP ProBook 440 G11 Core Ultra 7 14\" FHD Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 137999,
+     "new": 133000,
+     "diff": -4999,
+     "pct": -3.622490018043609
+    }
+   ],
+   "up": [],
+   "n_dn": 21,
+   "n_up": 0,
+   "new": [],
+   "n_new": 0,
+   "gaps": [
+    {
+     "id": "macbook-pro-16-m4-max-m4-max-14-core-cpu-32-core-gpu-36gb-1tb",
+     "name": "MacBook Pro 16\" M4 Max M4 Max 14-core CPU/ 32-core GPU 36GB 1TB",
+     "cat_name": "ল্যাপটপ",
+     "lo": 387999,
+     "los": "istockbd",
+     "hi": 440000,
+     "his": "custommacbd",
+     "diff": 52001,
+     "n": 2
+    },
+    {
+     "id": "acer-predator-helios-neo-16s-ai-phn16s-71-core-ultra-7-255hx-rtx-5050-8gb-gddr7",
+     "name": "Acer Predator Helios Neo 16S AI PHN16S-71 Core Ultra 7 255HX RTX 5050 8GB GDDR7 Graphics 16 Inch Gaming Laptop",
+     "cat_name": "ল্যাপটপ",
+     "lo": 278000,
+     "los": "smartbd",
+     "hi": 320000,
+     "his": "pqs",
+     "diff": 42000,
+     "n": 4
+    },
+    {
+     "id": "lenovo-thinkpad-x1-2-in-1-gen-10-aura-edition-core-ultra-7-265u-14-wuxga-touch-l",
+     "name": "Lenovo ThinkPad X1 2-in-1 Gen 10 Aura Edition Core Ultra 7 265U 14\" WUXGA Touch Laptop",
+     "cat_name": "ল্যাপটপ",
+     "lo": 405000,
+     "los": "startech",
+     "hi": 435000,
+     "his": "pqs",
+     "diff": 30000,
+     "n": 2
+    },
+    {
+     "id": "hp-probook-440-g11-core-ultra-5-16gb-ram-14-wuxga-laptop",
+     "name": "HP ProBook 440 G11 Core Ultra 5 16GB RAM 14\" WUXGA Laptop",
+     "cat_name": "ল্যাপটপ",
+     "lo": 112000,
+     "los": "pqs",
+     "hi": 137000,
+     "his": "startech",
+     "diff": 25000,
+     "n": 2
+    },
+    {
+     "id": "lenovo-ideapad-slim-3i-14iph11-intel-core-ultra-7-355-16gb-ram-512gb-ssd-14-inch",
+     "name": "Lenovo IdeaPad Slim 3i 14IPH11 Intel Core Ultra 7 355 16GB RAM 512GB SSD 14-inch Copilot+ PC",
+     "cat_name": "ল্যাপটপ",
+     "lo": 120900,
+     "los": "startech",
+     "hi": 140949,
+     "his": "pqs",
+     "diff": 20049,
+     "n": 3
+    }
+   ]
+  },
+  {
+   "key": "mobile",
+   "name": "মোবাইল",
+   "dn": [
+    {
+     "id": "iphone-17-pro",
+     "name": "iPhone 17 Pro",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "applegadgets",
+     "old": 153999,
+     "new": 147999,
+     "diff": -6000,
+     "pct": -3.8961291956441277
+    },
+    {
+     "id": "apple-iphone-18-pro-max-256gb-burgundy-single-physical-sim-single-esim",
+     "name": "Apple iPhone 18 Pro Max 256GB Burgundy (Single Physical Sim & Single eSim)",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "custommacbd",
+     "old": 184000,
+     "new": 182000,
+     "diff": -2000,
+     "pct": -1.0869565217391304
+    },
+    {
+     "id": "apple-iphone-18-pro-max-256gb-black-single-physical-sim-single-esim",
+     "name": "Apple iPhone 18 Pro Max 256GB Black (Single Physical Sim & Single eSim)",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "custommacbd",
+     "old": 184000,
+     "new": 182000,
+     "diff": -2000,
+     "pct": -1.0869565217391304
+    },
+    {
+     "id": "oppo-reno-15c-5g",
+     "name": "Oppo Reno 15c 5G",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "rio",
+     "old": 44499,
+     "new": 42499,
+     "diff": -2000,
+     "pct": -4.494483022090384
+    },
+    {
+     "id": "samsung-galaxy-a56-5g",
+     "name": "Samsung Galaxy A56 5G",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "rio",
+     "old": 44499,
+     "new": 42999,
+     "diff": -1500,
+     "pct": -3.370862266567788
+    },
+    {
+     "id": "iphone-18-pro-max",
+     "name": "iPhone 18 Pro Max",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "applegadgets",
+     "old": 187999,
+     "new": 186999,
+     "diff": -1000,
+     "pct": -0.5319177229666116
+    },
+    {
+     "id": "iphone-air",
+     "name": "iPhone Air",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "rio",
+     "old": 117999,
+     "new": 116999,
+     "diff": -1000,
+     "pct": -0.8474648090238053
+    },
+    {
+     "id": "redmi-turbo-5-max",
+     "name": "Redmi Turbo 5 Max",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "rio",
+     "old": 52999,
+     "new": 51999,
+     "diff": -1000,
+     "pct": -1.8868280533594974
+    },
+    {
+     "id": "iphone-18-pro",
+     "name": "iPhone 18 Pro",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "applegadgets",
+     "old": 177499,
+     "new": 176999,
+     "diff": -500,
+     "pct": -0.2816917278407202
+    },
+    {
+     "id": "galaxy-s25-ultra-5g",
+     "name": "Galaxy S25 Ultra 5G",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "applegadgets",
+     "old": 105999,
+     "new": 105499,
+     "diff": -500,
+     "pct": -0.4717025632317286
+    }
+   ],
+   "up": [
+    {
+     "id": "oneplus-13s-5g",
+     "name": "OnePlus 13s 5G",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "rio",
+     "old": 62999,
+     "new": 73999,
+     "diff": 11000,
+     "pct": 17.460594612612898
+    },
+    {
+     "id": "xiaomi-17t",
+     "name": "Xiaomi 17T",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "rio",
+     "old": 69999,
+     "new": 70999,
+     "diff": 1000,
+     "pct": 1.4285918370262431
+    },
+    {
+     "id": "apple-iphone-17-pro-256gb-silver-single-physical-sim-single-esim",
+     "name": "Apple iPhone 17 Pro 256GB Silver (Single Physical Sim & Single eSim)",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "custommacbd",
+     "old": 149000,
+     "new": 150000,
+     "diff": 1000,
+     "pct": 0.6711409395973155
+    },
+    {
+     "id": "apple-iphone-18-pro-256gb-black-single-physical-sim-single-esim",
+     "name": "Apple iPhone 18 Pro 256GB Black (Single Physical Sim & Single eSim)",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "custommacbd",
+     "old": 170000,
+     "new": 171000,
+     "diff": 1000,
+     "pct": 0.5882352941176471
+    },
+    {
+     "id": "apple-iphone-18-pro-256gb-burgundy-single-physical-sim-single-esim",
+     "name": "Apple iPhone 18 Pro 256GB Burgundy (Single Physical Sim & Single eSim)",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "custommacbd",
+     "old": 170000,
+     "new": 171000,
+     "diff": 1000,
+     "pct": 0.5882352941176471
+    }
+   ],
+   "n_dn": 10,
+   "n_up": 5,
+   "new": [],
+   "n_new": 0,
+   "gaps": []
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"দিনের বাজার · ১৯ ডিসেম্বর ২০২৬\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">দিনের বাজার · ১৯ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">৩৩ দোকান</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"76\">৭৬</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের দামের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"64\">৬৪</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের দামের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#c97a12\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#c97a12\" data-n=\"9\">৯</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">নতুন প্রোডাক্ট</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">১৯ ডিসেম্বর দোকানে এসেছে</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">HP ProBook 440 G11 Core Ultra 5 16GB RAM 14…</text><text x=\"70\" y=\"536\" class=\"sm\">ল্যাপটপ · PQS · ৳১৩৭,০০০ → ৳১১২,০০০</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳২৫,০০০ (১৮%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">HP Victus Gaming 15-fb3180AX Ryzen 7 7445H…</text><text x=\"70\" y=\"624\" class=\"sm\">গেমিং ল্যাপটপ · PQS · ৳১৪৫,০০০ → ৳১৩৫,০০০</text><rect x=\"70\" y=\"636\" width=\"224\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"308\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳১০,০০০ (৬.৯%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">HP Victus Gaming 15-fa2276TX Core i5 13th G…</text><text x=\"70\" y=\"712\" class=\"sm\">ল্যাপটপ · PQS · ৳১২৮,৮০০ → ৳১২১,৯৯৯</text><rect x=\"70\" y=\"724\" width=\"152\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"236\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳৬,৮০১ (৫.৩%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">GoodWe LX A5.0-30 5.12kWh Lithium Solar Bat…</text><text x=\"70\" y=\"880\" class=\"sm\">ইউপিএস ও সোলার ব্যাটারি · Star Tech · ৳১৪৪,৯০০ → ৳১৭০,০০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳২৫,১০০ (১৭%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">OnePlus 13s 5G</text><text x=\"70\" y=\"968\" class=\"sm\">স্মার্টফোন · Rio International · ৳৬২,৯৯৯ → ৳৭৩,৯৯৯</text><rect x=\"70\" y=\"980\" width=\"245\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"329\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳১১,০০০ (১৭%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">Xiaomi Pad 8</text><text x=\"70\" y=\"1056\" class=\"sm\">ট্যাবলেট · Rio International · ৳৪৩,৪৯৯ → ৳৪৫,৪৯৯</text><rect x=\"70\" y=\"1068\" width=\"45\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"129\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳২,০০০ (৪.৬%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">দিনের ধারা: সবচেয়ে বেশি নড়াচড়া মনিটর-এ</text><text x=\"110\" y=\"1220\" class=\"sm\">মনিটর: ২৪টির দাম কমেছে, ১টির বেড়েছে</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ১৯ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">দিনের বাজার · ১৯ ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">৭৬টির দাম কমেছে, ৬৪টির বেড়েছে</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">সবচেয়ে বেশি নড়াচড়া মনিটর-এ</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৭৬</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৬৪</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#c97a12\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৯</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">নতুন প্রোডাক্ট</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "মনিটর কিনতে চাইলে: ১৯ ডিসেম্বর এখানে দাম সবচেয়ে বেশি বদলেছে। তালিকা দেখে নিন, আর কেনার আগে প্রোডাক্ট পাতায় সব দোকানের দাম মিলিয়ে নিন।",
+  "দাম কমার অপেক্ষায় থাকলে: প্রোডাক্ট পাতায় \"দাম কমলে জানান\" চালু রাখুন।",
+  "একই প্রোডাক্ট দোকানভেদে আলাদা দামে বিক্রি হয়। কেনার আগে প্রোডাক্ট পাতায় আজকের দাম মিলিয়ে নিন।"
+ ],
+ "label": "দিনের বাজার",
+ "created": "2026-12-19"
+}
