@@ -1,26 +1,26 @@
 {
- "date": "2026-12-18",
- "scraped_at": "2026-12-18T02:01+06:00",
+ "date": "2026-12-19",
+ "scraped_at": "2026-12-19T02:01+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32281,
+   "items": 32291,
    "errors": [],
-   "seconds": 1819,
+   "seconds": 1817,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1427,
+   "seconds": 1424,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 293,
+   "seconds": 296,
    "failed_cats": []
   },
   "creatus": {
@@ -105,14 +105,14 @@
    "enabled": true,
    "items": 1534,
    "errors": [],
-   "seconds": 653,
+   "seconds": 650,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 494,
+   "seconds": 493,
    "failed_cats": []
   },
   "walton": {
@@ -130,7 +130,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 685,
+   "seconds": 683,
    "failed_cats": []
   },
   "ryans": {
@@ -407,55 +407,71 @@
    "enabled": true,
    "items": 1847,
    "errors": [],
-   "seconds": 566,
+   "seconds": 505,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 398,
    "errors": [],
-   "seconds": 140,
+   "seconds": 138,
    "failed_cats": []
   },
   "computervision": {
    "enabled": true,
    "items": 0,
    "errors": [
-    "https://computervision.com.bd/desktop: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /desktop (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2aef4da0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/laptop: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /laptop (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd44795250>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/component-1395: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /component-1395 (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2a798560>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/monitor: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /monitor (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd444f8230>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/printers-price-in-bangladesh: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /printers-price-in-bangladesh (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2a94e390>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/accessories: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /accessories (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2a9c0dd0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/gaming-accessories: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /gaming-accessories (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2a8e1e50>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/networking: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /networking (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd3edb9880>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/office-solution: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /office-solution (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2ab6d6d0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/security-systems: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /security-systems (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2a4610a0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/tablets-mobiles: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /tablets-mobiles (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd3ea097c0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/gadgets: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /gadgets (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd3cc92570>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/home-appliances: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /home-appliances (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd2b95ea50>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
-    "https://computervision.com.bd/television-best-price-in-bangladesh: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /television-best-price-in-bangladesh (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7fcd3ee1e840>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))"
+    "https://computervision.com.bd/desktop: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /desktop (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02c41a2690>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/laptop: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /laptop (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b48be9c0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/component-1395: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /component-1395 (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b446d370>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/monitor: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /monitor (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02c43a2a80>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/printers-price-in-bangladesh: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /printers-price-in-bangladesh (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b43bcaa0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/accessories: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /accessories (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02a707a540>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/gaming-accessories: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /gaming-accessories (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b4747770>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/networking: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /networking (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02c4365a00>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/office-solution: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /office-solution (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b4b74dd0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/security-systems: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /security-systems (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02a7d6aea0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/tablets-mobiles: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /tablets-mobiles (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b446d1f0>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/gadgets: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /gadgets (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b4b18320>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/home-appliances: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /home-appliances (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02b45f4590>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))",
+    "https://computervision.com.bd/television-best-price-in-bangladesh: ConnectTimeout: HTTPSConnectionPool(host='computervision.com.bd', port=443): Max retries exceeded with url: /television-best-price-in-bangladesh (Caused by ConnectTimeoutError(<HTTPSConnection(host='computervision.com.bd', port=443) at 0x7f02a7be4a10>, 'Connection to computervision.com.bd timed out. (connect timeout=20)'))"
    ],
-   "seconds": 1502,
+   "seconds": 1503,
    "failed_cats": []
   },
   "eerna": {
    "enabled": true,
-   "items": 2920,
-   "errors": [],
-   "seconds": 1286,
-   "failed_cats": [],
-   "matched": 2142,
-   "scraped": 2891
+   "items": 0,
+   "errors": [
+    "https://eerna.com.bd/desktop: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/desktop",
+    "https://eerna.com.bd/laptop: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/laptop",
+    "https://eerna.com.bd/pc-components: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/pc-components",
+    "https://eerna.com.bd/monitor: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/monitor",
+    "https://eerna.com.bd/mobile-phone: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/mobile-phone",
+    "https://eerna.com.bd/tablets: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/tablets",
+    "https://eerna.com.bd/office-solution: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/office-solution",
+    "https://eerna.com.bd/camera: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/camera",
+    "https://eerna.com.bd/security-systems: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/security-systems",
+    "https://eerna.com.bd/networking: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/networking",
+    "https://eerna.com.bd/gadgets: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/gadgets",
+    "https://eerna.com.bd/tv: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/tv",
+    "https://eerna.com.bd/appliance: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/appliance",
+    "https://eerna.com.bd/software: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/software",
+    "https://eerna.com.bd/server: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/server",
+    "https://eerna.com.bd/accessories: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/accessories",
+    "https://eerna.com.bd/gaming-accessories: HTTPError: 500 Server Error: Internal Server Error for url: https://eerna.com.bd/gaming-accessories"
+   ],
+   "seconds": 1647,
+   "failed_cats": []
   },
   "pqs": {
    "enabled": true,
-   "items": 11586,
+   "items": 11589,
    "errors": [],
-   "seconds": 1427,
+   "seconds": 1394,
    "failed_cats": [],
-   "matched": 7560,
-   "scraped": 11496
+   "matched": 7559,
+   "scraped": 11499
   },
   "bme": {
    "enabled": true,
@@ -475,29 +491,29 @@
    "enabled": true,
    "items": 4678,
    "errors": [],
-   "seconds": 395,
+   "seconds": 400,
    "failed_cats": [],
-   "matched": 1258,
+   "matched": 1253,
    "scraped": 4674,
-   "price_mismatch": 37,
+   "price_mismatch": 41,
    "own_products": 1
   },
   "sheitech": {
    "enabled": true,
    "items": 5787,
    "errors": [],
-   "seconds": 848,
+   "seconds": 734,
    "failed_cats": [],
    "matched": 1375,
    "scraped": 5776,
-   "price_mismatch": 29,
-   "own_products": 1
+   "price_mismatch": 30,
+   "own_products": 2
   },
   "gadgetbd": {
    "enabled": true,
    "items": 3755,
    "errors": [],
-   "seconds": 229,
+   "seconds": 213,
    "failed_cats": [],
    "matched": 512,
    "scraped": 3712,
@@ -505,19 +521,19 @@
   },
   "custommacbd": {
    "enabled": true,
-   "items": 4102,
+   "items": 4110,
    "errors": [],
    "seconds": 13,
    "failed_cats": [],
-   "matched": 889,
-   "scraped": 4102,
+   "matched": 893,
+   "scraped": 4110,
    "price_mismatch": 34
   },
   "istockbd": {
    "enabled": true,
    "items": 3059,
    "errors": [],
-   "seconds": 2,
+   "seconds": 1,
    "failed_cats": [],
    "matched": 603,
    "scraped": 3059
@@ -526,19 +542,19 @@
    "enabled": true,
    "items": 0,
    "errors": [
-    "https://nexttech.com.bd/wp-json/wc/store/v1/products: ConnectTimeout: HTTPSConnectionPool(host='nexttech.com.bd', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?per_page=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='nexttech.com.bd', port=443) at 0x7fcd4451c440>, 'Connection to nexttech.com.bd timed out. (connect timeout=20)'))"
+    "https://nexttech.com.bd/wp-json/wc/store/v1/products: ConnectTimeout: HTTPSConnectionPool(host='nexttech.com.bd', port=443): Max retries exceeded with url: /wp-json/wc/store/v1/products?per_page=100&page=1 (Caused by ConnectTimeoutError(<HTTPSConnection(host='nexttech.com.bd', port=443) at 0x7f02c448b2f0>, 'Connection to nexttech.com.bd timed out. (connect timeout=20)'))"
    ],
    "seconds": 136,
    "failed_cats": []
   },
   "trimmershop": {
    "enabled": true,
-   "items": 100,
-   "errors": [],
-   "seconds": 9,
-   "failed_cats": [],
-   "matched": 60,
-   "scraped": 100
+   "items": 0,
+   "errors": [
+    "https://trimmershopbd.com.bd/wp-json/wc/store/v1/products: ReadTimeout: HTTPSConnectionPool(host='trimmershopbd.com.bd', port=443): Read timed out. (read timeout=20)"
+   ],
+   "seconds": 136,
+   "failed_cats": []
   },
   "executivemachines": {
    "enabled": true,
@@ -571,48 +587,48 @@
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 61,
+   "seconds": 60,
    "failed_cats": []
   },
   "globalbrand": {
    "enabled": true,
    "items": 4297,
    "errors": [],
-   "seconds": 1364,
+   "seconds": 1353,
    "failed_cats": [],
    "matched": 2123,
    "scraped": 4297,
-   "price_mismatch": 31
+   "price_mismatch": 32
   },
   "pcbstore": {
    "enabled": true,
-   "items": 3100,
+   "items": 3102,
    "errors": [],
-   "seconds": 1769,
+   "seconds": 1728,
    "failed_cats": [],
-   "matched": 1653,
-   "scraped": 3005,
-   "price_mismatch": 73
+   "matched": 1652,
+   "scraped": 3007,
+   "price_mismatch": 75
   },
   "motionview": {
    "enabled": true,
    "items": 901,
    "errors": [],
-   "seconds": 453,
+   "seconds": 455,
    "failed_cats": [],
-   "matched": 227,
+   "matched": 224,
    "scraped": 674,
-   "price_mismatch": 16
+   "price_mismatch": 19
   },
   "rio": {
    "enabled": true,
    "items": 1463,
    "errors": [],
-   "seconds": 652,
+   "seconds": 650,
    "failed_cats": [],
-   "matched": 461,
+   "matched": 459,
    "scraped": 1235,
-   "price_mismatch": 10,
+   "price_mismatch": 12,
    "own_products": 1
   },
   "mcsolution": {
