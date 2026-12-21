@@ -948,6 +948,14 @@ PCB_KEY = {"প্রসেসর": "cpu", "মাদারবোর্ড": "mb
            "পাওয়ার সাপ্লাই": "psu", "কেসিং": "case", "সিপিইউ কুলার": "cooler"}
 
 
+def OVER_NEAR(b):
+    """বাজেটের চেয়ে বেশি হলে: "near" = ১০ হাজারের ভেতরে (স্বাভাবিক দেখায়), "far" = তার বেশি (সতর্কতা), "" = বাজেটে ধরে।"""
+    from web import pcbuild
+    if not b.get("over"):
+        return ""
+    return "near" if b["over"] <= pcbuild.OVER_OK else "far"
+
+
 def build_pc_pages(items, write, today, crumbs_ld, SITE_URL, stores):
     """/build/pc-under-<টাকা>/: বাজেট অনুযায়ী পূর্ণ পিসি বিল্ড (web/pcbuild.py), প্রতিদিনের সবচেয়ে কম দামে।"""
     from web import pcbuild
@@ -961,11 +969,21 @@ def build_pc_pages(items, write, today, crumbs_ld, SITE_URL, stores):
         b["slug"] = slug
         b["builder"] = "?" + urlencode({PCB_KEY[r]: p["id"] for r, p in b["parts"] if r in PCB_KEY})
         b["store_n"] = len({p["best"]["store"] for _, p in b["parts"]})
-        b["left"] = b["amt"] - b["total"]
+        b["left"] = b["amt"] - b["total"] if b["parts"] else 0
+        b["near"] = OVER_NEAR(b)
+        if not b["parts"]:
+            # মানানসই পার্টস নেই — পাতা তবু থাকে (কখনো সরে না), পাশের বাজেটের লিংক দেখায়
+            write(f"build/{slug}", "pcbuild.html", b=b, words=words, month=month, siblings=sib, faq=[], itemlist=[],
+                  title=f"{words} টাকায় পিসি বিল্ড ({month}) | PC Build Under {b['amt']:,} Taka in Bangladesh",
+                  description=f"{words} টাকার মধ্যে {b['label']} পিসি বিল্ড: প্রতিটা পার্টস কোন দোকানে সবচেয়ে সস্তা আর পার্টস মানানসই কিনা যাচাই করা। পাশের বাজেটের বিল্ডও দেখুন।",
+                  crumbs=crumbs_ld(("হোম", ""), ("পিসি বিল্ড", "build/"), (f"{words} টাকায়", f"build/{slug}/")),
+                  canonical=f"{SITE_URL}/build/{slug}/" if SITE_URL else None)
+            continue
         cpu = b["parts"][0][1]
         gpu = next((p for r, p in b["parts"] if r == "গ্রাফিক্স কার্ড"), None)
+        _ov = (f" বাজেটের চেয়ে {taka(b['over'])} বেশি, কারণ এই মুহূর্তে পার্টসের দাম বেশি।" if b["over"] else "")
         faq = [(f"{words} টাকায় পিসি বানাতে আজ মোট কত লাগবে?",
-                f"আমাদের বাছাই করা পার্টস দিয়ে আজকের সর্বনিম্ন দামে মোট {taka(b['total'])}; প্রতিটা পার্টস যে দোকানে সবচেয়ে সস্তা সেখান থেকে কিনলে।"),
+                f"আমাদের বাছাই করা পার্টস দিয়ে আজকের সর্বনিম্ন দামে মোট {taka(b['total'])}; প্রতিটা পার্টস যে দোকানে সবচেয়ে সস্তা সেখান থেকে কিনলে।" + _ov),
                ("এই বিল্ডে কোন প্রসেসর?", f"{cpu['name']}, আজ {taka(cpu['best']['price'])} ({stores[cpu['best']['store']]['name']})।"),
                ("গেম খেলা যাবে?", (f"হ্যাঁ, {gpu['name']} গ্রাফিক্স কার্ড আছে; {b['use']}।" if gpu else
                                    "এই বিল্ডে আলাদা গ্রাফিক্স কার্ড নেই, প্রসেসরের গ্রাফিক্সে হালকা ও পুরনো গেম চলবে। নিয়মিত গেম খেললে উপরের বাজেটের বিল্ড দেখুন।")),
@@ -985,7 +1003,9 @@ def build_pc_pages(items, write, today, crumbs_ld, SITE_URL, stores):
               title=f"বাজেট অনুযায়ী পিসি বিল্ড ({month}) | PC Build Guide Bangladesh",
               description="৩০ হাজার থেকে ১.৫ লাখ টাকা বাজেটে পূর্ণ পিসি বিল্ড: প্রতিদিনের সবচেয়ে কম দাম, প্রতিটা পার্টস কোন দোকানে সস্তা, আর পার্টস মানানসই কিনা যাচাই করা।",
               crumbs=crumbs_ld(("হোম", ""), ("পিসি বিল্ড", "build/")), canonical=f"{SITE_URL}/build/" if SITE_URL else None)
-    print(f"পিসি বিল্ড পাতা: {len(builds)}টা")
+    print(f"পিসি বিল্ড পাতা: {len(builds)}টা" + "".join(
+        f" · ⚠️ {b['amt']:,}: " + ("মানানসই পার্টস নেই" if not b["parts"] else f"বাজেটের চেয়ে {b['over']:,} বেশি")
+        for b in builds if b.get("over") or not b["parts"]))
     return builds
 
 

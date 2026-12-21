@@ -150,7 +150,7 @@
     {% if pc_builds %}
     <div class="bh-pc">
       <div class="bh-pch"><span class="cic">{{ cicon("desktop-pc") }}</span><b>বাজেট অনুযায়ী পিসি বিল্ড</b><a href="{{ base }}/build/">সব ›</a></div>
-      <div class="bh-pcl">{% for b in pc_builds %}<a href="{{ base }}/build/{{ b.slug }}/"><b>{{ b.amt | taka }}</b><small>{{ b.label }}</small><span>আজ মোট {{ b.total | taka }}</span></a>{% endfor %}</div>
+      <div class="bh-pcl">{% for b in pc_builds %}<a href="{{ base }}/build/{{ b.slug }}/"><b>{{ b.amt | taka }}</b><small>{{ b.label }}</small><span>{% if b.parts %}আজ মোট {{ b.total | taka }}{% else %}দেখুন{% endif %}</span></a>{% endfor %}</div>
     </div>
     {% endif %}
   </section>

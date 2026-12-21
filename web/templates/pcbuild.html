@@ -6,13 +6,18 @@
     <h1 class="ihd"><span class="cic">{{ cicon("desktop-pc") }}</span>{{ words }} টাকায় পিসি বিল্ড</h1>
     <p class="ensub">PC Build Under {{ "{:,}".format(b.amt) }} Taka in Bangladesh · {{ month }}, আজকের দাম</p>
     <p class="pcbuse"><b>{{ b.label }}:</b> {{ b.use }}।</p>
-    <div class="pcbtot">
+    {% if b.parts %}<div class="pcbtot">
       <div><small>আজকের সর্বনিম্ন দামে মোট</small><b>{{ b.total | taka }}</b></div>
-      {% if b.left >= 500 %}<div class="lft"><small>বাজেটের চেয়ে কম</small><b>{{ b.left | taka }}</b></div>{% endif %}
+      {% if b.over %}<div class="ovr"><small>বাজেটের চেয়ে বেশি</small><b>{{ b.over | taka }}</b></div>
+      {% elif b.left >= 500 %}<div class="lft"><small>বাজেটের চেয়ে কম</small><b>{{ b.left | taka }}</b></div>{% endif %}
     </div>
+    {% if b.near == "far" %}<p class="insnote" style="margin-top:10px">এই মুহূর্তের দামে {{ words }} টাকার মধ্যে পুরো বিল্ড হচ্ছে না। নিচে সবচেয়ে কম দামের মানানসই বিল্ড দেওয়া হলো; দাম কমলে বিল্ড নিজে থেকেই বাজেটে চলে আসবে।</p>
+    {% elif b.near == "near" %}<p class="muted" style="margin:10px 0 0;font-size:.9rem">পার্টসের দাম বাড়ায় এই মুহূর্তে বাজেটের চেয়ে সামান্য বেশি লাগছে। কম খরচে চাইলে পিসি বিল্ডারে র‍্যাম বা SSD বদলে দেখুন।</p>{% endif %}
+    {% else %}<p class="insnote" style="margin-top:10px">এই মুহূর্তে এই বাজেটের মানানসই সব পার্টস দোকানে পাওয়া যাচ্ছে না। পাশের বাজেটের বিল্ড দেখুন, অথবা পিসি বিল্ডারে নিজের মতো পার্টস বাছুন।</p>{% endif %}
     <div class="chips szr" style="margin-top:12px;flex-wrap:wrap">{% for a, sl, lb in siblings %}<a class="chip" href="{{ base }}/build/{{ sl }}/"{% if a == b.amt %} aria-current="page"{% endif %}>{{ a | taka }}</a>{% endfor %}</div>
   </section>
 
+  {% if b.parts %}
   <section class="card">
     <h2>পার্টসের তালিকা</h2>
     <div class="pcbl">{% for role, p in b.parts %}
@@ -38,8 +43,13 @@
     <p class="insnote">পার্টস {{ b.store_n|bn }}টা দোকান থেকে নিলে মোট এই দাম। এক দোকান থেকে সব কিনলে দাম কিছুটা বেশি হতে পারে, তবে বিল্ড আর ওয়ারেন্টির ঝামেলা কম। মনিটর, কিবোর্ড, মাউস আর উইন্ডোজ এই হিসাবে নেই। কেনার আগে দোকানে স্টক আর সামঞ্জস্য একবার নিশ্চিত হয়ে নিন।</p>
   </section>
 
+  {% else %}
+  <section class="card"><p style="margin:0"><a class="btn" href="{{ base }}/pc-builder/">পিসি বিল্ডার খুলুন ›</a></p></section>
+  {% endif %}
+  {% if faq %}
   <section class="card faq">
     <h2>সাধারণ প্রশ্ন</h2>
     {% for q, a in faq %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>{% endfor %}
   </section>
+  {% endif %}
 {% endblock %}

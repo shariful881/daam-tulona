@@ -138,8 +138,15 @@ TIERS = [
 ]
 
 
+OVER_OK = 10000  # মালিকের নিয়ম (২১ ডিসেম্বর ২০২৬): বাজেটের চেয়ে ১০ হাজার পর্যন্ত বেশি হলেও বিল্ড স্বাভাবিকভাবে দেখায়
+
+
 def build_all(items, pick_ok=lambda i: True):
-    """ফেরত: [{amt, label, use, parts: [(ভূমিকা, item)], total, socket, ddr, igpu}]"""
+    """ফেরত: [{amt, label, use, parts: [(ভূমিকা, item)], total, socket, ddr, igpu, over}]
+    প্রতিটা বাজেটের পাতা সবসময় থাকে (পাতা কখনো সরে না):
+    - বাজেটে ধরলে আগের মতো (over = 0)।
+    - না ধরলে সবচেয়ে সস্তা মানানসই বিল্ড, over = কত টাকা বেশি (১০ হাজার পর্যন্ত স্বাভাবিক, বেশি হলে পাতায় সতর্কতা)।
+    - কোনো মানানসই পার্টসই না মিললে parts = [] (পাতা থাকে, পাশের বাজেটের লিংক দেখায়)।"""
     def pool(cat):
         rx = re.compile(OK_BRAND.get(cat, "."), re.I)
         return [i for i in items.values() if i["category"] == cat and i["best"] and not i["sus"] and pick_ok(i)
@@ -183,9 +190,12 @@ def build_all(items, pick_ok=lambda i: True):
     for t in TIERS:
         case = first(cases, lambda x: True)
         if not case:
+            out.append({"amt": t["amt"], "label": t["label"], "use": t["use"], "parts": [], "total": 0,
+                        "socket": "", "ddr": "", "igpu": not t["gpu"], "over": 0})
             continue
         gpu_rx = t["gpu"] or [None]
         done = None
+        cheapest = None  # বাজেটে না ধরলে সবচেয়ে কম মোটের বিল্ড
         # পছন্দের ক্রমে (GPU আগে, তারপর CPU) প্রথম যেটা বাজেটে ধরে
         combos = sorted(((g, c) for g in range(len(gpu_rx)) for c in range(len(t["cpu"]))), key=lambda x: (x[0] + x[1], x[0]))
         for gi, ci_ in combos:
@@ -216,12 +226,19 @@ def build_all(items, pick_ok=lambda i: True):
                     parts.append(("সিপিইউ কুলার", cool))
                 parts += [("পাওয়ার সাপ্লাই", psu[0]), ("কেসিং", case)]
                 total = sum(pr(p) for _, p in parts)
+                cand = {"amt": t["amt"], "label": t["label"], "use": t["use"], "parts": parts, "total": total,
+                        "socket": cpu[1]["socket"], "ddr": mb[1]["ddr"], "igpu": not gpu, "over": 0}
                 if total <= t["amt"]:
-                    done = {"amt": t["amt"], "label": t["label"], "use": t["use"], "parts": parts, "total": total,
-                            "socket": cpu[1]["socket"], "ddr": mb[1]["ddr"], "igpu": not gpu}
+                    done = cand
                     break
+                if cheapest is None or total < cheapest["total"]:
+                    cheapest = cand
             if done:
                 break
-        if done:
-            out.append(done)
+        if not done and cheapest:
+            done = dict(cheapest, over=cheapest["total"] - t["amt"])
+        if not done:
+            done = {"amt": t["amt"], "label": t["label"], "use": t["use"], "parts": [], "total": 0,
+                    "socket": "", "ddr": "", "igpu": not t["gpu"], "over": 0}
+        out.append(done)
     return out
