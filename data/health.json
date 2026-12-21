@@ -1,26 +1,26 @@
 {
- "date": "2026-12-21",
- "scraped_at": "2026-12-21T02:00+06:00",
+ "date": "2026-12-22",
+ "scraped_at": "2026-12-22T02:01+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32293,
+   "items": 32308,
    "errors": [],
-   "seconds": 1840,
+   "seconds": 1790,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1439,
+   "seconds": 1464,
    "failed_cats": []
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 300,
+   "seconds": 309,
    "failed_cats": []
   },
   "creatus": {
@@ -103,16 +103,16 @@
   },
   "smartbd": {
    "enabled": true,
-   "items": 1534,
+   "items": 1543,
    "errors": [],
-   "seconds": 668,
+   "seconds": 681,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 500,
+   "seconds": 498,
    "failed_cats": []
   },
   "walton": {
@@ -130,7 +130,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 724,
+   "seconds": 682,
    "failed_cats": []
   },
   "ryans": {
@@ -405,16 +405,16 @@
   },
   "diamu": {
    "enabled": true,
-   "items": 1851,
+   "items": 1853,
    "errors": [],
-   "seconds": 544,
+   "seconds": 541,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
-   "items": 398,
+   "items": 399,
    "errors": [],
-   "seconds": 139,
+   "seconds": 133,
    "failed_cats": []
   },
   "computervision": {
@@ -423,43 +423,43 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3249,
+   "seconds": 3230,
    "failed_cats": [],
-   "matched": 6933,
+   "matched": 6934,
    "scraped": 9738
   },
   "eerna": {
    "enabled": true,
-   "items": 6716,
+   "items": 5723,
    "errors": [],
-   "seconds": 2788,
+   "seconds": 2170,
    "failed_cats": [],
-   "matched": 4638,
-   "scraped": 6610
+   "matched": 4089,
+   "scraped": 5647
   },
   "pqs": {
    "enabled": true,
    "items": 11590,
    "errors": [],
-   "seconds": 1412,
+   "seconds": 1428,
    "failed_cats": [],
-   "matched": 7564,
+   "matched": 7567,
    "scraped": 11500
   },
   "bme": {
    "enabled": true,
-   "items": 9448,
+   "items": 9465,
    "errors": [],
-   "seconds": 2718,
+   "seconds": 2402,
    "failed_cats": [],
-   "matched": 4125,
-   "scraped": 9448
+   "matched": 4141,
+   "scraped": 9465
   },
   "selltech": {
    "enabled": true,
    "items": 1211,
    "errors": [],
-   "seconds": 524,
+   "seconds": 417,
    "failed_cats": [],
    "matched": 798,
    "scraped": 1209
@@ -468,23 +468,23 @@
    "enabled": true,
    "items": 4679,
    "errors": [],
-   "seconds": 872,
+   "seconds": 601,
    "failed_cats": [],
-   "matched": 1252,
+   "matched": 1255,
    "scraped": 4675,
-   "price_mismatch": 42,
-   "own_products": 2
+   "price_mismatch": 40,
+   "own_products": 1
   },
   "sheitech": {
    "enabled": true,
-   "items": 5787,
+   "items": 5821,
    "errors": [],
-   "seconds": 1019,
+   "seconds": 816,
    "failed_cats": [],
-   "matched": 1378,
-   "scraped": 5776,
-   "price_mismatch": 30,
-   "own_products": 1
+   "matched": 1390,
+   "scraped": 5806,
+   "price_mismatch": 29,
+   "own_products": 4
   },
   "gadgetbd": {
    "enabled": true,
@@ -499,27 +499,26 @@
    "enabled": true,
    "items": 4110,
    "errors": [],
-   "seconds": 13,
+   "seconds": 12,
    "failed_cats": [],
-   "matched": 889,
+   "matched": 892,
    "scraped": 4110,
-   "price_mismatch": 34,
-   "own_products": 1
+   "price_mismatch": 34
   },
   "istockbd": {
    "enabled": true,
-   "items": 3061,
+   "items": 2761,
    "errors": [],
-   "seconds": 5,
+   "seconds": 1,
    "failed_cats": [],
-   "matched": 606,
-   "scraped": 3061
+   "matched": 596,
+   "scraped": 2761
   },
   "nexttech": {
    "enabled": true,
    "items": 844,
    "errors": [],
-   "seconds": 80,
+   "seconds": 59,
    "failed_cats": [],
    "matched": 243,
    "scraped": 844,
@@ -529,7 +528,7 @@
    "enabled": true,
    "items": 100,
    "errors": [],
-   "seconds": 9,
+   "seconds": 24,
    "failed_cats": [],
    "matched": 60,
    "scraped": 100
@@ -538,25 +537,25 @@
    "enabled": true,
    "items": 502,
    "errors": [],
-   "seconds": 44,
+   "seconds": 31,
    "failed_cats": [],
    "matched": 139,
    "scraped": 502
   },
   "bdamajan": {
    "enabled": true,
-   "items": 516,
+   "items": 515,
    "errors": [],
-   "seconds": 38,
+   "seconds": 105,
    "failed_cats": [],
    "matched": 19,
-   "scraped": 516
+   "scraped": 515
   },
   "techmarvels": {
    "enabled": true,
    "items": 316,
    "errors": [],
-   "seconds": 34,
+   "seconds": 35,
    "failed_cats": [],
    "matched": 37,
    "scraped": 316
@@ -565,65 +564,63 @@
    "enabled": true,
    "items": 3453,
    "errors": [],
-   "seconds": 1866,
+   "seconds": 1696,
    "failed_cats": [],
-   "matched": 1937,
+   "matched": 1939,
    "scraped": 3352,
-   "price_mismatch": 41
+   "price_mismatch": 38
   },
   "globalbrand": {
    "enabled": true,
    "items": 4306,
    "errors": [],
-   "seconds": 1390,
+   "seconds": 1415,
    "failed_cats": [],
-   "matched": 2125,
+   "matched": 2129,
    "scraped": 4306,
-   "price_mismatch": 31,
-   "own_products": 4
+   "price_mismatch": 31
   },
   "pcbstore": {
    "enabled": true,
-   "items": 3102,
+   "items": 3100,
    "errors": [],
-   "seconds": 1758,
+   "seconds": 1949,
    "failed_cats": [],
    "matched": 1656,
-   "scraped": 3007,
-   "price_mismatch": 74,
-   "own_products": 1
+   "scraped": 3005,
+   "price_mismatch": 74
   },
   "motionview": {
    "enabled": true,
    "items": 907,
    "errors": [],
-   "seconds": 426,
+   "seconds": 459,
    "failed_cats": [],
-   "matched": 222,
-   "scraped": 678,
-   "price_mismatch": 23
+   "matched": 224,
+   "scraped": 677,
+   "price_mismatch": 22
   },
   "rio": {
    "enabled": true,
-   "items": 1466,
+   "items": 1469,
    "errors": [],
-   "seconds": 558,
+   "seconds": 619,
    "failed_cats": [],
-   "matched": 462,
-   "scraped": 1237,
+   "matched": 463,
+   "scraped": 1240,
    "price_mismatch": 10,
-   "own_products": 1
+   "own_products": 2
   },
   "mcsolution": {
    "enabled": true,
-   "items": 3597,
+   "items": 3605,
    "errors": [],
-   "seconds": 267,
+   "seconds": 285,
    "failed_cats": [],
-   "matched": 872,
-   "scraped": 3582,
+   "matched": 873,
+   "scraped": 3590,
    "price_mismatch": 16,
-   "own_products": 1
+   "own_products": 2
   }
  }
 }
