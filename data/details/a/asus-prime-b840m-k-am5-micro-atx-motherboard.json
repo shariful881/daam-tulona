@@ -1,0 +1,64 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "AMD Socket AM5 for AMD Ryzen™ 9000 & 8000 & 7000 Series Desktop Processors",
+   "Chipset": "AMD B840 Chipset",
+   "BIOS": "32MB (256Mb) Flash ROM, UEFI AMI BIOS",
+   "Form Factor": "micro-ATX Form Factor\n9.6 inch x 8.7 inch ( 24.4 cm x 22.1 cm )",
+   "Audio": "Realtek 7.1 Surround Sound High Definition Audio CODEC\nSupports: Jack-detection, Multi-streaming, Front Panel Jack-retasking\nSupports up to 24-Bit/192 kHz playback\nAudio Features\nAudio Shielding\nPremium audio capacitors\nDedicated audio PCB layers\nA chassis with an HD audio module in the front panel is required to support 7.1 Surround Sound audio output."
+  },
+  "Expansion Slots": {
+   "PCI": "AMD Ryzen 9000 & 7000 Series Desktop Processors\n1 x PCIe 4.0 x16 slot (supports x16 mode)\nAMD Ryzen 8000 Series Desktop Processors\n1 x PCIe 4.0 x16 slot (supports x8/x4 mode)\nAMD B840 Chipset\n1 x PCIe 3.0 x16 slot (supports x4 mode)",
+   "M.2 Socket": "Total supports 2 x M.2 slots"
+  },
+  "Memory": {
+   "Type": "DDR5",
+   "Slots": "2 x DIMM slots",
+   "Supported Memory": "Supports up to 8000+MT/s(OC) with Ryzen 9000 & 8000 & 7000 Series Processors, ECC and Non-ECC Un-buffered DIMM",
+   "Maximum Memory": "Max. 128GB"
+  },
+  "Graphics": {
+   "Graphics": "1 x HDMI port"
+  },
+  "Connector & Ports": {
+   "HDMI": "1x HDMI",
+   "USB (s)": "4 x USB 5Gbps ports (4 x Type-A)\n2 x USB 2.0 ports (2 x Type-A)",
+   "LAN Port (s)": "1 x Realtek 2.5Gb Ethernet port\nASUS LANGuard",
+   "Supported Storage": "Total supports 2 x M.2 slots and 4 x SATA 6Gb/s ports\nAMD Ryzen 9000 & 7000 Series Desktop Processors\nM.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nAMD Ryzen 8000 Series Desktop Processors\nM.2_1 slot (Key M), type 2280 (supports PCIe 4.0 x4 mode)\nM.2_2 slot (Key M), type 2280 (supports PCIe 4.0 x4/x2 mode)\nAMD B840 Chipset\n4 x SATA 6Gb/s ports\nSpecifications vary by CPU types.",
+   "RAID": "AMD RAIDXpert2 Technology\nRyzen 9000 & 8000 & 7000 Series Processors: RAID 0/1/5/10",
+   "Audio": "3 x Audio jacks",
+   "Internal I/O Ports": "Fan and Cooling Related\n1 x 4-pin CPU Fan header\n3 x 4-pin Chassis Fan headers\nPower Related\n1 x 24-pin Main Power connector\n1 x 8-pin +12V CPU Power connector\nStorage Related\n2 x M.2 slots (Key M)\n4 x SATA 6Gb/s ports\nUSB\n1 x USB 5Gbps connector (supports USB Type-C )\n1 x USB 5Gbps header supports 2 additional USB 5Gbps ports\n2 x USB 2.0 headers support 4 additional USB 2.0 ports\nMiscellaneous\n3 x Addressable RGB Gen 2 headers\n1 x Clear CMOS header\n1 x COM Port header\n1 x Front Panel Audio header (F_AUDIO)\n1 x S/PDIF Out header\n1 x 10-1 pin Front Panel System header",
+   "TPM (Trusted Platform Module )": "1 x SPI TPM header (14-1 pin)"
+  },
+  "Others": {
+   "Special Features": "ASUS 5X PROTECTION III\n- DIGI+ VRM\n- LANGuard\n- Overvoltage protection\n-  SafeSlot Core+\n- Stainless-steel back I/O\nASUS Q-Design\n- Q-Dashboard\n- Q-DIMM\n- Q-LED (CPU [red], DRAM [yellow], VGA [white], Boot Device [yellow green])\n- Q-Slot\nASUS Thermal Solution\n- VRM heatsink design\nAura Sync\n-  Addressable RGB Gen 2 headers",
+   "Bundled Software": "ASUS Exclusive Software\nArmoury Crate\n- Aura Creator\n- Aura Sync\n- Fan Xpert 2+\nASUS DriverHub\n- ASUS AI Advisor\n- ASUS CPU-Z\n- TurboV Core\n- Norton 360 Deluxe (60 Days Free Trial)\n- WinRAR (40 Days Free Trial)\nAdobe Creative Cloud (Free Trial)**\nUEFI BIOS\nAI Cache Boost\nASUS EZ DIY\n- ASUS CrashFree BIOS 3\n- ASUS EZ Flash 3\n- ASUS UEFI BIOS EZ Mode\n- ASUS MyHotkey"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 Years Warranty"
+  }
+ },
+ "key_features": [
+  "Supported CPU: Ryzen 9000/8000/7000 Series for Socket AM5",
+  "RAM: 2 x DDR5, Up to 128GB, 8000+MT/s(OC)",
+  "Graphics Output: 1x HDMI",
+  "Features: 1 x Realtek 2.5Gb"
+ ],
+ "price": 20599,
+ "regular": 22460,
+ "status": "In Stock",
+ "code": "55294",
+ "brand": "Asus",
+ "model": "PRIME B840M-K",
+ "warranty": "3 Years Warranty",
+ "name": "Asus PRIME B840M-K AM5 micro-ATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASUS (AMD)",
+  "Asus PRIME B840M-K AM5 micro-ATX Motherboard"
+ ],
+ "fetched": "2026-12-21T17:13+06:00",
+ "source": "https://www.startech.com.bd/asus-prime-b840m-k-motherboard",
+ "store": "startech"
+}
