@@ -409,9 +409,9 @@
  },
  "flucloxacillin": {
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
-   "code": 200,
-   "title": "Specialist Pharmacy Service",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=280d83d7ed83182854c2b01783dbb359&nonce=9ca75d68aaee72d0942577406ba14139&code_challenge=XGP_o3dDd056zjHdcZyYefTyLKDKYVF34DL808pcEQM&code_challenge_method=S256"
+   "code": 403,
+   "title": "Access not available",
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=9399455d2cf75a077bbcd9e883b760af&nonce=ff869a59f94f5474306d5fefdb44e9cf&code_challenge=Rdq4DGSOU3ubhsTZMw5t-SFMV9_qeIEtSX61IoGYn3o&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -1188,7 +1188,7 @@
  "ferrous-sulphate-plus-folic-acid-plus-zinc": {
   "https://www.nhs.uk/medicines/ferrous-sulfate/": {
    "code": 200,
-   "title": "Ferrous sulfate: medicine for iron deficiency anaemia - NHS",
+   "title": "Ferrous sulfate: a medicine for iron deficiency anaemia - NHS",
    "final": "https://www.nhs.uk/medicines/ferrous-sulfate/"
   },
   "https://ods.od.nih.gov/factsheets/Folate-Consumer/": {
@@ -2721,7 +2721,7 @@
  "vitamin-c-plus-vitamin-e-plus-zinc-plus-copper-plus-lutein-antioxidant-and-anti-cataract-preparations": {
   "https://www.nih.gov/news-events/news-releases/nih-study-confirms-benefit-supplements-slowing-age-related-macular-degeneration": {
    "code": 200,
-   "title": "NIH study confirms benefit of supplements for slowing age-related macular degeneration | National Institutes of Health (",
+   "title": "NIH study confirms benefit of supplements for slowing age-related macular degeneration | NIH",
    "final": "https://www.nih.gov/news-events/news-releases/nih-study-confirms-benefit-supplements-slowing-age-related-macular-degeneration"
   },
   "https://ods.od.nih.gov/factsheets/Zinc-Consumer/": {
@@ -2857,14 +2857,14 @@
  "ferrous-sulphate": {
   "https://www.nhs.uk/medicines/ferrous-sulfate/": {
    "code": 200,
-   "title": "Ferrous sulfate: medicine for iron deficiency anaemia - NHS",
+   "title": "Ferrous sulfate: a medicine for iron deficiency anaemia - NHS",
    "final": "https://www.nhs.uk/medicines/ferrous-sulfate/"
   }
  },
  "ferrous-sulphate-plus-folic-acid": {
   "https://www.nhs.uk/medicines/ferrous-sulfate/": {
    "code": 200,
-   "title": "Ferrous sulfate: medicine for iron deficiency anaemia - NHS",
+   "title": "Ferrous sulfate: a medicine for iron deficiency anaemia - NHS",
    "final": "https://www.nhs.uk/medicines/ferrous-sulfate/"
   },
   "https://ods.od.nih.gov/factsheets/Folate-Consumer/": {
@@ -3604,8 +3604,8 @@
  "doxophylline": {
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117": {
    "code": 200,
-   "title": "Doxofylline is not just another theophylline! - PMC",
-   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117/"
+   "title": "Checking your browser - reCAPTCHA",
+   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117"
   }
  },
  "mirogabalin-besylate": {
@@ -3629,9 +3629,9 @@
    "final": "https://www.ema.europa.eu/en/medicines/human/referrals/flupentixol-melitracen-containing-medicinal-products"
   },
   "https://cima.aemps.es/cima/dochtml/p/50102/Prospecto_50102.html": {
-   "code": 200,
-   "title": ".:: CIMA ::. PROSPECTO DEANXIT COMPRIMIDOS RECUBIERTOS CON PELICULA",
-   "final": "https://cima.aemps.es/cima/dochtml/p/50102/Prospecto_50102.html"
+   "code": 0,
+   "title": "ConnectionError",
+   "final": ""
   }
  },
  "bromazepam": {
@@ -4416,8 +4416,8 @@
  },
  "estriol": {
   "https://www.medicines.org.uk/emc/search?q=estriol": {
-   "code": 200,
-   "title": "Search Results - (emc)",
+   "code": 429,
+   "title": "emc - are you human?",
    "final": "https://www.medicines.org.uk/emc/search?q=estriol"
   }
  },
@@ -4571,8 +4571,8 @@
  },
  "piracetam": {
   "https://www.medicines.org.uk/emc/search?q=piracetam": {
-   "code": 200,
-   "title": "Search Results - (emc)",
+   "code": 429,
+   "title": "emc - are you human?",
    "final": "https://www.medicines.org.uk/emc/search?q=piracetam"
   }
  },
@@ -4585,8 +4585,8 @@
  },
  "flupenthixol-flupentixol": {
   "https://www.medicines.org.uk/emc/search?q=flupentixol": {
-   "code": 200,
-   "title": "Search Results - (emc)",
+   "code": 429,
+   "title": "emc - are you human?",
    "final": "https://www.medicines.org.uk/emc/search?q=flupentixol"
   }
  },
@@ -4641,8 +4641,8 @@
  },
  "lacidipine": {
   "https://www.medicines.org.uk/emc/search?q=lacidipine": {
-   "code": 200,
-   "title": "Search Results - (emc)",
+   "code": 429,
+   "title": "emc - are you human?",
    "final": "https://www.medicines.org.uk/emc/search?q=lacidipine"
   }
  },
@@ -5255,8 +5255,8 @@
  },
  "nicorandil": {
   "https://www.medicines.org.uk/emc/search?q=nicorandil": {
-   "code": 200,
-   "title": "Search Results - (emc)",
+   "code": 429,
+   "title": "emc - are you human?",
    "final": "https://www.medicines.org.uk/emc/search?q=nicorandil"
   }
  },
@@ -5347,7 +5347,7 @@
  "nortriptyline": {
   "https://www.nhs.uk/medicines/nortriptyline/": {
    "code": 200,
-   "title": "Nortriptyline: a medicine used to treat nerve pain and depression - NHS",
+   "title": "Nortriptyline: a medicine used to treat depression - NHS",
    "final": "https://www.nhs.uk/medicines/nortriptyline/"
   }
  },
@@ -5759,7 +5759,7 @@
  "lutein-plus-zeaxanthin": {
   "https://www.nih.gov/news-events/news-releases/nih-study-confirms-benefit-supplements-slowing-age-related-macular-degeneration": {
    "code": 200,
-   "title": "NIH study confirms benefit of supplements for slowing age-related macular degeneration | National Institutes of Health (",
+   "title": "NIH study confirms benefit of supplements for slowing age-related macular degeneration | NIH",
    "final": "https://www.nih.gov/news-events/news-releases/nih-study-confirms-benefit-supplements-slowing-age-related-macular-degeneration"
   }
  },
@@ -5819,11 +5819,789 @@
    "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lidocaine+epinephrine"
   }
  },
+ "sodium-chloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sodium+chloride+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for sodium chloride injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sodium+chloride+injection"
+  }
+ },
+ "calcium-chloride-plus-potassium-chloride-plus-sodium-chloride-plus-sodium-lactate-lactated-ringers-solution": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lactated+ringers": {
+   "code": 200,
+   "title": "DailyMed - Search Results for lactated ringers",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lactated+ringers"
+  }
+ },
+ "dextrose-5": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+5%+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dextrose 5% injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+5%25+injection"
+  }
+ },
+ "dextrose-10": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+10%+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dextrose 10% injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+10%25+injection"
+  }
+ },
+ "dextrose-25": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+25%": {
+   "code": 200,
+   "title": "DailyMed - 25% DEXTROSE INFANT injection, solution",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=73d04839-a2bb-65dd-e053-2991aa0a82ca"
+  }
+ },
+ "dextrose-10-plus-sodium-chloride-0-225": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+sodium+chloride+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dextrose sodium chloride injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+sodium+chloride+injection"
+  }
+ },
+ "dextrose-5-plus-sodium-chloride-0-225": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+sodium+chloride+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dextrose sodium chloride injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dextrose+sodium+chloride+injection"
+  }
+ },
+ "potassium-chloride-0-1-plus-sodium-acetate-0-65-plus-sodium-chloride-0-5": {
+  "https://www.who.int/news-room/fact-sheets/detail/cholera": {
+   "code": 200,
+   "title": "Cholera",
+   "final": "https://www.who.int/news-room/fact-sheets/detail/cholera"
+  }
+ },
+ "glycine-1-5-irrigation-solution": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glycine+irrigation": {
+   "code": 200,
+   "title": "DailyMed - Search Results for glycine irrigation",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=glycine+irrigation"
+  }
+ },
+ "refined-soyabean-oil-plus-purified-egg-lecithin-plus-glycerol-10": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=soybean+oil+emulsion": {
+   "code": 200,
+   "title": "DailyMed - Search Results for soybean oil emulsion",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=soybean+oil+emulsion"
+  }
+ },
+ "amino-acids-7-plus-glucose-and-electrolytes-10": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=amino+acids+dextrose+electrolytes": {
+   "code": 200,
+   "title": "DailyMed - Search Results for amino acids dextrose electrolytes",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=amino+acids+dextrose+electrolytes"
+  }
+ },
+ "bupivacaine-plus-dextrose": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bupivacaine+dextrose": {
+   "code": 200,
+   "title": "DailyMed - Search Results for bupivacaine dextrose",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bupivacaine+dextrose"
+  }
+ },
+ "lidocaine-lignocaine-hydrochloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lidocaine+hydrochloride+injection": {
+   "code": 200,
+   "title": "DailyMed - XYLOCAINE- lidocaine hydrochloride, epinephrine bitartrate injection, solution injection, solution",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=9e8d0318-b2fe-4084-aedf-de97f61605a8"
+  }
+ },
+ "ephedrine-hydrochloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ephedrine+sulfate+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ephedrine sulfate injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ephedrine+sulfate+injection"
+  }
+ },
+ "vecuronium-bromide": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=vecuronium": {
+   "code": 200,
+   "title": "DailyMed - Search Results for vecuronium",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=vecuronium"
+  }
+ },
+ "atracurium-besylate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=atracurium": {
+   "code": 200,
+   "title": "DailyMed - Search Results for atracurium",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=atracurium"
+  }
+ },
+ "neostigmine-methyl-sulphate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=neostigmine+methylsulfate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for neostigmine methylsulfate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=neostigmine+methylsulfate"
+  }
+ },
+ "ketamine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketamine+hydrochloride+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ketamine hydrochloride injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ketamine+hydrochloride+injection"
+  }
+ },
+ "phytomenadione-vitamin-k1": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=phytonadione": {
+   "code": 200,
+   "title": "DailyMed - Search Results for phytonadione",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=phytonadione"
+  }
+ },
+ "methylprednisolone-acetate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=methylprednisolone+acetate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for methylprednisolone acetate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=methylprednisolone+acetate"
+  }
+ },
+ "budesonide": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=budesonide": {
+   "code": 200,
+   "title": "DailyMed - Search Results for budesonide",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=budesonide"
+  }
+ },
+ "salbutamol-plus-budesonide": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=albuterol+budesonide": {
+   "code": 200,
+   "title": "DailyMed - AIRSUPRA- albuterol sulfate and budesonide aerosol, metered",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e60aa9f9-5139-44df-b886-ebddc3c7eb13"
+  }
+ },
+ "beclometasone-dipropionate-plus-formoterol-fumarate": {
+  "https://www.medicines.org.uk/emc/search?q=beclometasone+formoterol": {
+   "code": 200,
+   "title": "Search Results - (emc)",
+   "final": "https://www.medicines.org.uk/emc/search?q=beclometasone+formoterol"
+  }
+ },
+ "fluticasone-propionate-plus-formoterol-fumarate-inhaler": {
+  "https://www.medicines.org.uk/emc/search?q=flutiform": {
+   "code": 429,
+   "title": "emc - are you human?",
+   "final": "https://www.medicines.org.uk/emc/search?q=flutiform"
+  }
+ },
+ "vilanterol-plus-umeclidinium-plus-fluticasone-furoate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluticasone+furoate+umeclidinium+vilanterol": {
+   "code": 200,
+   "title": "DailyMed - TRELEGY ELLIPTA- fluticasone furoate, umeclidinium bromide and vilanterol trifenatate powder",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=b5a81d5a-4648-4c7a-951d-33c014a63c7e"
+  }
+ },
+ "ciclesonide": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ciclesonide": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ciclesonide",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ciclesonide"
+  }
+ },
+ "azelastine-plus-fluticasone-propionate-nasal-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=azelastine+fluticasone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for azelastine fluticasone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=azelastine+fluticasone"
+  }
+ },
+ "zafirlukast": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zafirlukast": {
+   "code": 200,
+   "title": "DailyMed - Search Results for zafirlukast",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zafirlukast"
+  }
+ },
+ "terbutaline-sulphate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=terbutaline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for terbutaline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=terbutaline"
+  }
+ },
+ "desloratadine-plus-pseudoephedrine-sulphate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=desloratadine+pseudoephedrine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for desloratadine pseudoephedrine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=desloratadine+pseudoephedrine"
+  }
+ },
+ "cetirizine-hydrochloride": {
+  "https://www.nhs.uk/medicines/cetirizine/": {
+   "code": 200,
+   "title": "Cetirizine: a medicine for allergies - NHS",
+   "final": "https://www.nhs.uk/medicines/cetirizine/"
+  }
+ },
+ "mizolastine": {
+  "https://www.medicines.org.uk/emc/search?q=mizolastine": {
+   "code": 429,
+   "title": "emc - are you human?",
+   "final": "https://www.medicines.org.uk/emc/search?q=mizolastine"
+  }
+ },
+ "pitavastatin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=pitavastatin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for pitavastatin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=pitavastatin"
+  }
+ },
+ "fluvastatin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluvastatin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for fluvastatin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluvastatin"
+  }
+ },
+ "olmesartan-medoxomil-plus-hydrochlorothiazide": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=olmesartan+hydrochlorothiazide": {
+   "code": 200,
+   "title": "DailyMed - Search Results for olmesartan hydrochlorothiazide",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=olmesartan+hydrochlorothiazide"
+  }
+ },
+ "atenolol-plus-chlorthalidone": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=atenolol+chlorthalidone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for atenolol chlorthalidone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=atenolol+chlorthalidone"
+  }
+ },
+ "nifedipine": {
+  "https://www.nhs.uk/medicines/nifedipine/": {
+   "code": 200,
+   "title": "Nifedipine: medicine to treat high blood pressure and angina - NHS",
+   "final": "https://www.nhs.uk/medicines/nifedipine/"
+  }
+ },
+ "lercanidipine-hydrochloride": {
+  "https://www.medicines.org.uk/emc/search?q=lercanidipine": {
+   "code": 429,
+   "title": "emc - are you human?",
+   "final": "https://www.medicines.org.uk/emc/search?q=lercanidipine"
+  }
+ },
+ "calcium-dobesilate": {
+  "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf": {
+   "code": 404,
+   "title": "Page or document not found | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf"
+  }
+ },
+ "calcium-dobesilate-4-plus-lidocaine-2-plus-dexamethasone-acetate-0-025-rectal-prep": {
+  "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf": {
+   "code": 404,
+   "title": "Page or document not found | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf"
+  }
+ },
+ "cinchocaine-hydrochloride-0-5-plus-esculin-1-plus-hydrocortisone-plus-neomycin-sulphate-rectal-prep": {
+  "https://www.medicines.org.uk/emc/search?q=cinchocaine": {
+   "code": 200,
+   "title": "Search Results - (emc)",
+   "final": "https://www.medicines.org.uk/emc/search?q=cinchocaine"
+  }
+ },
+ "acarbose": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=acarbose": {
+   "code": 200,
+   "title": "DailyMed - Search Results for acarbose",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=acarbose"
+  }
+ },
+ "alogliptin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=alogliptin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for alogliptin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=alogliptin"
+  }
+ },
+ "insulin-glulisine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=insulin+glulisine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for insulin glulisine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=insulin+glulisine"
+  }
+ },
+ "ferric-citrate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ferric+citrate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for ferric citrate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=ferric+citrate"
+  }
+ },
+ "calcium-acetate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=calcium+acetate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for calcium acetate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=calcium+acetate"
+  }
+ },
+ "amino-acid-ketoanalogues": {
+  "https://www.kidney.org/kidney-topics/nutrition-and-chronic-kidney-disease": {
+   "code": 404,
+   "title": "Page Not Found | National Kidney Foundation",
+   "final": "https://www.kidney.org/kidney-topics/nutrition-and-chronic-kidney-disease"
+  }
+ },
+ "risedronate-sodium-risedronic-acid": {
+  "https://medlineplus.gov/druginfo/meds/a603018.html": {
+   "code": 200,
+   "title": "Teriparatide Injection: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a603018.html"
+  }
+ },
+ "zoledronic-acid-5mg": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zoledronic+acid+reclast": {
+   "code": 200,
+   "title": "DailyMed - Search Results for zoledronic acid reclast",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=zoledronic+acid+reclast"
+  }
+ },
+ "cabergoline": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cabergoline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for cabergoline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cabergoline"
+  }
+ },
+ "chorionic-gonadotrophin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=chorionic+gonadotropin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for chorionic gonadotropin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=chorionic+gonadotropin"
+  }
+ },
+ "recombinant-follicle-stimulating-hormone": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=follitropin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for follitropin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=follitropin"
+  }
+ },
+ "follicle-stimulating-hormone": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=follitropin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for follitropin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=follitropin"
+  }
+ },
+ "relugolix": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=relugolix": {
+   "code": 200,
+   "title": "DailyMed - Search Results for relugolix",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=relugolix"
+  }
+ },
+ "ethinylestradiol-plus-lynestrenol": {
+  "https://www.nhs.uk/contraception/methods-of-contraception/combined-pill/": {
+   "code": 200,
+   "title": "Combined pill - NHS",
+   "final": "https://www.nhs.uk/contraception/methods-of-contraception/combined-pill/"
+  }
+ },
+ "flibanserin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=flibanserin": {
+   "code": 200,
+   "title": "DailyMed - ADDYI- flibanserin tablet, film coated",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=3819daf3-e935-2c53-c527-e1d57922f394"
+  }
+ },
+ "avanafil": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=avanafil": {
+   "code": 200,
+   "title": "DailyMed - Search Results for avanafil",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=avanafil"
+  }
+ },
+ "minoxidil-plus-finasteride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=finasteride+topical": {
+   "code": 200,
+   "title": "DailyMed - Search Results for finasteride topical",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=finasteride+topical"
+  },
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=minoxidil+topical": {
+   "code": 200,
+   "title": "DailyMed - Search Results for minoxidil topical",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=minoxidil+topical"
+  }
+ },
+ "mifepristone": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mifepristone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for mifepristone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mifepristone"
+  }
+ },
+ "methimazole": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=methimazole": {
+   "code": 200,
+   "title": "DailyMed - Search Results for methimazole",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=methimazole"
+  }
+ },
+ "lithium-carbonate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lithium+carbonate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for lithium carbonate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lithium+carbonate"
+  }
+ },
+ "clomipramine-hydrochloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clomipramine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for clomipramine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=clomipramine"
+  }
+ },
+ "fluphenazine-decanoate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluphenazine+decanoate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for fluphenazine decanoate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluphenazine+decanoate"
+  }
+ },
+ "fluphenazine-hydrochloride-plus-nortriptyline": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nortriptyline": {
+   "code": 200,
+   "title": "DailyMed - Search Results for nortriptyline",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=nortriptyline"
+  },
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluphenazine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for fluphenazine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=fluphenazine"
+  }
+ },
+ "zuclopenthixol": {
+  "https://www.medicines.org.uk/emc/search?q=zuclopenthixol": {
+   "code": 429,
+   "title": "emc - are you human?",
+   "final": "https://www.medicines.org.uk/emc/search?q=zuclopenthixol"
+  }
+ },
+ "cenobamate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cenobamate": {
+   "code": 200,
+   "title": "DailyMed - XCOPRI TITRATION PACK- cenobamate kit XCOPRI- cenobamate tablet, film coated XCOPRI MAINTENANCE PACK- cenobam",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=565c2126-57ae-4e29-b443-723bbe7e2072"
+  }
+ },
+ "carisoprodol": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=carisoprodol": {
+   "code": 200,
+   "title": "DailyMed - Search Results for carisoprodol",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=carisoprodol"
+  }
+ },
+ "sofosbuvir-plus-velpatasvir": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sofosbuvir+velpatasvir": {
+   "code": 200,
+   "title": "DailyMed - Search Results for sofosbuvir velpatasvir",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sofosbuvir+velpatasvir"
+  }
+ },
+ "daclatasvir": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/daklinza": {
+   "code": 200,
+   "title": "Daklinza | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/daklinza"
+  }
+ },
+ "adefovir-dipivoxil": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=adefovir": {
+   "code": 200,
+   "title": "DailyMed - Search Results for adefovir",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=adefovir"
+  }
+ },
+ "posaconazole": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=posaconazole": {
+   "code": 200,
+   "title": "DailyMed - Search Results for posaconazole",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=posaconazole"
+  }
+ },
+ "oteseconazole": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=oteseconazole": {
+   "code": 200,
+   "title": "DailyMed - VIVJOA- oteseconazole capsule",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=e21d5008-800e-4417-927f-14340341865f"
+  }
+ },
+ "terbinafine-plus-itraconazole": {
+  "https://medlineplus.gov/druginfo/meds/a699047.html": {
+   "code": 200,
+   "title": "Ursodiol: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a699047.html"
+  },
+  "https://medlineplus.gov/druginfo/meds/a692049.html": {
+   "code": 200,
+   "title": "Itraconazole: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a692049.html"
+  }
+ },
+ "lefamulin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lefamulin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for lefamulin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=lefamulin"
+  }
+ },
+ "dicloxacillin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dicloxacillin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for dicloxacillin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=dicloxacillin"
+  }
+ },
+ "linezolid-0-2-inj": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=linezolid+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for linezolid injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=linezolid+injection"
+  }
+ },
+ "vonoprazan-plus-amoxicillin-plus-clarithromycin": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=vonoprazan+amoxicillin+clarithromycin": {
+   "code": 200,
+   "title": "DailyMed - VOQUEZNA DUAL PAK- vonoprazan fumarate and amoxicillin kit VOQUEZNA TRIPLE PAK- vonoprazan fumarate, amoxicil",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0cb2ee04-8581-46c8-a781-7be170ab5c86"
+  }
+ },
+ "mesalazine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mesalamine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for mesalamine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mesalamine"
+  }
+ },
+ "sulfasalazine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sulfasalazine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for sulfasalazine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=sulfasalazine"
+  }
+ },
+ "bisacodyl": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bisacodyl": {
+   "code": 200,
+   "title": "DailyMed - Search Results for bisacodyl",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=bisacodyl"
+  }
+ },
+ "alverine-citrate": {
+  "https://www.medicines.org.uk/emc/search?q=alverine": {
+   "code": 200,
+   "title": "Search Results - (emc)",
+   "final": "https://www.medicines.org.uk/emc/search?q=alverine"
+  }
+ },
+ "flavoxate-hydrochloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=flavoxate": {
+   "code": 200,
+   "title": "DailyMed - Search Results for flavoxate",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=flavoxate"
+  }
+ },
+ "niacin-nicotinic-acid": {
+  "https://ods.od.nih.gov/factsheets/Niacin-Consumer/": {
+   "code": 200,
+   "title": "Niacin - Consumer",
+   "final": "https://ods.od.nih.gov/factsheets/Niacin-Consumer/"
+  }
+ },
+ "folinic-acid": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=leucovorin": {
+   "code": 200,
+   "title": "DailyMed - Search Results for leucovorin",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=leucovorin"
+  }
+ },
+ "mycophenolic-acid-mycophenolate-sodium": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mycophenolic+acid": {
+   "code": 200,
+   "title": "DailyMed - Search Results for mycophenolic acid",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mycophenolic+acid"
+  }
+ },
+ "colchicine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=colchicine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for colchicine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=colchicine"
+  }
+ },
+ "dexketoprofen": {
+  "https://www.medicines.org.uk/emc/search?q=dexketoprofen": {
+   "code": 200,
+   "title": "Search Results - (emc)",
+   "final": "https://www.medicines.org.uk/emc/search?q=dexketoprofen"
+  }
+ },
+ "nimesulide": {
+  "https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-containing-medicinal-products": {
+   "code": 404,
+   "title": "Page or document not found | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-containing-medicinal-products"
+  }
+ },
+ "atropine-sulphate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=atropine+sulfate+injection": {
+   "code": 200,
+   "title": "DailyMed - Search Results for atropine sulfate injection",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=atropine+sulfate+injection"
+  }
+ },
+ "homatropine-hydrobromide-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=homatropine+ophthalmic": {
+   "code": 200,
+   "title": "DailyMed - Search Results for homatropine ophthalmic",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=homatropine+ophthalmic"
+  }
+ },
+ "timolol-maleate-0-5-plus-travoprost-0-004-eye-prep": {
+  "https://www.ema.europa.eu/en/medicines/human/EPAR/duotrav": {
+   "code": 200,
+   "title": "DuoTrav | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/EPAR/duotrav"
+  }
+ },
+ "cyclosporine-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cyclosporine+ophthalmic": {
+   "code": 200,
+   "title": "DailyMed - VEVYE- cyclosporine ophthalmic solution solution/ drops",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=0a60fccf-7e1b-44fe-e063-6394a90aadd5"
+  }
+ },
+ "dexamethasone-0-1-plus-neomycin-0-35-plus-polymixin-b-eye-prep": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=neomycin+polymyxin+dexamethasone+ophthalmic": {
+   "code": 200,
+   "title": "DailyMed - Search Results for neomycin polymyxin dexamethasone ophthalmic",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=neomycin+polymyxin+dexamethasone+ophthalmic"
+  }
+ },
+ "crotamiton-10-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=crotamiton": {
+   "code": 200,
+   "title": "DailyMed - Search Results for crotamiton",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=crotamiton"
+  }
+ },
+ "naftifine-topical": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=naftifine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for naftifine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=naftifine"
+  }
+ },
+ "sodium-fusidate-fusidic-acid-2-topical": {
+  "https://www.medicines.org.uk/emc/search?q=fusidic+acid+cream": {
+   "code": 429,
+   "title": "emc - are you human?",
+   "final": "https://www.medicines.org.uk/emc/search?q=fusidic+acid+cream"
+  }
+ },
+ "fusidic-acid-plus-betamethasone": {
+  "https://www.medicines.org.uk/emc/search?q=fucibet": {
+   "code": 429,
+   "title": "emc - are you human?",
+   "final": "https://www.medicines.org.uk/emc/search?q=fucibet"
+  }
+ },
+ "trifarotene": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=trifarotene": {
+   "code": 200,
+   "title": "DailyMed - AKLIEF- trifarotene cream",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=62d910db-85a6-4696-b69b-4bd2f3080cfc"
+  }
+ },
+ "dequalinium-chloride": {
+  "https://www.medicines.org.uk/emc/search?q=dequalinium": {
+   "code": 200,
+   "title": "Fluomizin 10 mg vaginal tablets - Summary of Product Characteristics (SmPC) - (emc) | 1997",
+   "final": "https://www.medicines.org.uk/emc/product/1997/smpc"
+  }
+ },
+ "permethrin-plus-cetrimid": {
+  "https://medlineplus.gov/druginfo/meds/a698037.html": {
+   "code": 200,
+   "title": "Permethrin Topical: MedlinePlus Drug Information",
+   "final": "https://medlineplus.gov/druginfo/meds/a698037.html"
+  }
+ },
+ "temozolomide-hydrochloride": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=temozolomide": {
+   "code": 200,
+   "title": "DailyMed - Search Results for temozolomide",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=temozolomide"
+  }
+ },
+ "mercaptopurine": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mercaptopurine": {
+   "code": 200,
+   "title": "DailyMed - Search Results for mercaptopurine",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=mercaptopurine"
+  }
+ },
+ "abiraterone-acetate": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=abiraterone": {
+   "code": 200,
+   "title": "DailyMed - Search Results for abiraterone",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=abiraterone"
+  }
+ },
+ "cabozantinib": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cabozantinib": {
+   "code": 200,
+   "title": "DailyMed - Search Results for cabozantinib",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=cabozantinib"
+  }
+ },
+ "tocilizumab": {
+  "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tocilizumab": {
+   "code": 200,
+   "title": "DailyMed - Search Results for tocilizumab",
+   "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=tocilizumab"
+  }
+ },
+ "hepatitis-b-vaccine-rdna-bp": {
+  "https://www.cdc.gov/vaccines/hcp/current-vis/hepatitis-b.html": {
+   "code": 200,
+   "title": "Hepatitis B Vaccine (Interim) VIS | Vaccines &amp; Immunizations | CDC",
+   "final": "https://www.cdc.gov/vaccines/hcp/current-vis/hepatitis-b.html"
+  }
+ },
+ "hepatitis-a-virus-inactivated-vaccine": {
+  "https://www.cdc.gov/vaccines/hcp/current-vis/hepatitis-a.html": {
+   "code": 200,
+   "title": "Hepatitis A Vaccine VIS | Vaccines &amp; Immunizations | CDC",
+   "final": "https://www.cdc.gov/vaccines/hcp/current-vis/hepatitis-a.html"
+  }
+ },
+ "influenza-vaccine-inactivated-split-virion": {
+  "https://www.cdc.gov/vaccines/hcp/current-vis/flu.html": {
+   "code": 404,
+   "title": "Page Not Found | CDC",
+   "final": "https://www.cdc.gov/vaccines/hcp/current-vis/flu.html"
+  }
+ },
+ "meningococcal-polysaccharide-acwy-vaccine": {
+  "https://www.cdc.gov/vaccines/hcp/current-vis/meningococcal-acwy.html": {
+   "code": 200,
+   "title": "Meningococcal ACWY Vaccine VIS | Vaccines &amp; Immunizations | CDC",
+   "final": "https://www.cdc.gov/vaccines/hcp/current-vis/meningococcal-acwy.html"
+  }
+ },
  "guide:sunscreen": {
   "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun": {
    "code": 200,
    "title": "Sunscreen: How to Help Protect Your Skin from the Sun | FDA",
-   "final": "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun"
+   "final": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sunscreen-how-help-protect-your-skin-sun"
   },
   "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen": {
    "code": 200,
@@ -5958,7 +6736,7 @@
   "https://www.fda.gov/drugs/medication-health-fraud/tainted-sexual-enhancement-products": {
    "code": 200,
    "title": "Sexual Enhancement and Energy Product Notifications | FDA",
-   "final": "https://www.fda.gov/drugs/medication-health-fraud-notifications/sexual-enhancement-and-energy-product-notifications?hsa_acc=4901033310&hsa_src=s&hsa_ver=3"
+   "final": "https://www.fda.gov/drugs/medication-health-fraud-notifications/sexual-enhancement-and-energy-product-notifications"
   },
   "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/": {
    "code": 200,
