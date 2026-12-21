@@ -411,7 +411,7 @@
   "https://www.sps.nhs.uk/medicines/flucloxacillin/": {
    "code": 403,
    "title": "Access not available",
-   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=9399455d2cf75a077bbcd9e883b760af&nonce=ff869a59f94f5474306d5fefdb44e9cf&code_challenge=Rdq4DGSOU3ubhsTZMw5t-SFMV9_qeIEtSX61IoGYn3o&code_challenge_method=S256"
+   "final": "https://signon.sps.nhs.uk/realms/SPS/protocol/openid-connect/auth?response_type=code&client_id=sps&redirect_uri=https%3A%2F%2Fsps.nhs.uk%2Fwp-login.php%3Faction%3Dsps2-keycloak-callback&scope=openid%20email%20profile%20roles&state=6504c4f0d3ad2f8102930b4c1aa5821c&nonce=e3133a8a147643d439a2a72fc975e0bf&code_challenge=MIl0WRoiWEs9jNSqCNn70guyEm0ULT58zsRf23CpbS4&code_challenge_method=S256"
   }
  },
  "gliclazide": {
@@ -3605,7 +3605,7 @@
   "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117": {
    "code": 200,
    "title": "Checking your browser - reCAPTCHA",
-   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117"
+   "final": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5723117/"
   }
  },
  "mirogabalin-besylate": {
@@ -3629,9 +3629,9 @@
    "final": "https://www.ema.europa.eu/en/medicines/human/referrals/flupentixol-melitracen-containing-medicinal-products"
   },
   "https://cima.aemps.es/cima/dochtml/p/50102/Prospecto_50102.html": {
-   "code": 0,
-   "title": "ConnectionError",
-   "final": ""
+   "code": 200,
+   "title": ".:: CIMA ::. PROSPECTO DEANXIT COMPRIMIDOS RECUBIERTOS CON PELICULA",
+   "final": "https://cima.aemps.es/cima/dochtml/p/50102/Prospecto_50102.html"
   }
  },
  "bromazepam": {
@@ -4437,9 +4437,9 @@
  },
  "vinpocetine": {
   "https://www.fda.gov/food/dietary-supplement-products-ingredients/vinpocetine-dietary-supplements": {
-   "code": 200,
-   "title": "Vinpocetine in Dietary Supplements | FDA",
-   "final": "https://www.fda.gov/food/information-select-dietary-supplement-ingredients-and-other-substances/vinpocetine-dietary-supplements"
+   "code": 404,
+   "title": "",
+   "final": "https://www.fda.gov/apology_objects/abuse-detection-apology.html"
   }
  },
  "guaifenesin-plus-dextromethorphan-plus-menthol": {
@@ -6085,20 +6085,6 @@
    "final": "https://www.medicines.org.uk/emc/search?q=lercanidipine"
   }
  },
- "calcium-dobesilate": {
-  "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf": {
-   "code": 404,
-   "title": "Page or document not found | European Medicines Agency (EMA)",
-   "final": "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf"
-  }
- },
- "calcium-dobesilate-4-plus-lidocaine-2-plus-dexamethasone-acetate-0-025-rectal-prep": {
-  "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf": {
-   "code": 404,
-   "title": "Page or document not found | European Medicines Agency (EMA)",
-   "final": "https://www.ema.europa.eu/en/documents/referral/calcium-dobesilate-article-31-referral-annex-i-ii-iii_en.pdf"
-  }
- },
  "cinchocaine-hydrochloride-0-5-plus-esculin-1-plus-hydrocortisone-plus-neomycin-sulphate-rectal-prep": {
   "https://www.medicines.org.uk/emc/search?q=cinchocaine": {
    "code": 200,
@@ -6139,13 +6125,6 @@
    "code": 200,
    "title": "DailyMed - Search Results for calcium acetate",
    "final": "https://dailymed.nlm.nih.gov/dailymed/search.cfm?labeltype=all&query=calcium+acetate"
-  }
- },
- "amino-acid-ketoanalogues": {
-  "https://www.kidney.org/kidney-topics/nutrition-and-chronic-kidney-disease": {
-   "code": 404,
-   "title": "Page Not Found | National Kidney Foundation",
-   "final": "https://www.kidney.org/kidney-topics/nutrition-and-chronic-kidney-disease"
   }
  },
  "risedronate-sodium-risedronic-acid": {
@@ -6438,16 +6417,16 @@
  },
  "dexketoprofen": {
   "https://www.medicines.org.uk/emc/search?q=dexketoprofen": {
-   "code": 200,
-   "title": "Search Results - (emc)",
+   "code": 429,
+   "title": "emc - are you human?",
    "final": "https://www.medicines.org.uk/emc/search?q=dexketoprofen"
   }
  },
  "nimesulide": {
-  "https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-containing-medicinal-products": {
-   "code": 404,
-   "title": "Page or document not found | European Medicines Agency (EMA)",
-   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-containing-medicinal-products"
+  "https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-1": {
+   "code": 200,
+   "title": "Nimesulide - referral | European Medicines Agency (EMA)",
+   "final": "https://www.ema.europa.eu/en/medicines/human/referrals/nimesulide-1"
   }
  },
  "atropine-sulphate": {
@@ -6584,10 +6563,10 @@
   }
  },
  "influenza-vaccine-inactivated-split-virion": {
-  "https://www.cdc.gov/vaccines/hcp/current-vis/flu.html": {
-   "code": 404,
-   "title": "Page Not Found | CDC",
-   "final": "https://www.cdc.gov/vaccines/hcp/current-vis/flu.html"
+  "https://www.cdc.gov/vaccines/hcp/current-vis/influenza-inactivated.html": {
+   "code": 200,
+   "title": "Inactivated Influenza Vaccine VIS | Vaccines &amp; Immunizations | CDC",
+   "final": "https://www.cdc.gov/vaccines/hcp/current-vis/influenza-inactivated.html"
   }
  },
  "meningococcal-polysaccharide-acwy-vaccine": {
@@ -6599,9 +6578,9 @@
  },
  "guide:sunscreen": {
   "https://www.fda.gov/drugs/understanding-over-counter-medicines/sunscreen-how-help-protect-your-skin-sun": {
-   "code": 200,
-   "title": "Sunscreen: How to Help Protect Your Skin from the Sun | FDA",
-   "final": "https://www.fda.gov/drugs/nonprescription-over-counter-drugs-consumer-information/sunscreen-how-help-protect-your-skin-sun"
+   "code": 404,
+   "title": "",
+   "final": "https://www.fda.gov/apology_objects/abuse-detection-apology.html"
   },
   "https://www.aad.org/public/everyday-care/sun-protection/shade-clothing-sunscreen/how-to-select-sunscreen": {
    "code": 200,
@@ -6637,9 +6616,9 @@
  "guide:conditioner-hair-mask": {},
  "guide:hair-color": {
   "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes": {
-   "code": 200,
-   "title": "Hair Dyes | FDA",
-   "final": "https://www.fda.gov/cosmetics/cosmetic-products/hair-dyes"
+   "code": 404,
+   "title": "",
+   "final": "https://www.fda.gov/apology_objects/abuse-detection-apology.html"
   }
  },
  "guide:hair-oil": {},
@@ -6667,9 +6646,9 @@
  "guide:foundation-face-makeup": {},
  "guide:eye-makeup": {
   "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety": {
-   "code": 200,
-   "title": "Eye Cosmetic Safety | FDA",
-   "final": "https://www.fda.gov/cosmetics/cosmetic-products/eye-cosmetic-safety"
+   "code": 404,
+   "title": "",
+   "final": "https://www.fda.gov/apology_objects/abuse-detection-apology.html"
   }
  },
  "guide:body-lotion": {
@@ -6734,9 +6713,9 @@
  },
  "guide:sexual-enhancement-supplements": {
   "https://www.fda.gov/drugs/medication-health-fraud/tainted-sexual-enhancement-products": {
-   "code": 200,
-   "title": "Sexual Enhancement and Energy Product Notifications | FDA",
-   "final": "https://www.fda.gov/drugs/medication-health-fraud-notifications/sexual-enhancement-and-energy-product-notifications"
+   "code": 404,
+   "title": "",
+   "final": "https://www.fda.gov/apology_objects/abuse-detection-apology.html"
   },
   "https://www.nhs.uk/conditions/erection-problems-erectile-dysfunction/": {
    "code": 200,
