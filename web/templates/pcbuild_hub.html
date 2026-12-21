@@ -10,8 +10,9 @@
     <a class="card pchc" href="{{ base }}/build/{{ b.slug }}/">
       <span class="amt">{{ b.amt | taka }}</span>
       <b>{{ b.label }}</b>
-      <small>{{ b.parts[0][1].name }}{% for r, p in b.parts if r == "গ্রাফিক্স কার্ড" %} · {{ p.name }}{% endfor %}</small>
-      <span class="tot">আজ মোট {{ b.total | taka }} ›</span>
+      {% if b.parts %}<small>{{ b.parts[0][1].name }}{% for r, p in b.parts if r == "গ্রাফিক্স কার্ড" %} · {{ p.name }}{% endfor %}</small>
+      <span class="tot">আজ মোট {{ b.total | taka }}{% if b.over %} (বাজেটের চেয়ে {{ b.over | taka }} বেশি){% endif %} ›</span>
+      {% else %}<small>এই মুহূর্তে সব পার্টস পাওয়া যাচ্ছে না</small><span class="tot">দেখুন ›</span>{% endif %}
     </a>{% endfor %}
   </div>
 {% endblock %}

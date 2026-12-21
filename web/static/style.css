@@ -1125,7 +1125,7 @@ main.col>.foot,main.col>.footnav{order:99}
 .pcbtot>div{flex:1;min-width:140px;padding:10px 12px;border-radius:12px;background:var(--best-soft);display:flex;flex-direction:column}
 .pcbtot small{font-size:.74rem;color:var(--best);font-weight:600}
 .pcbtot b{font-size:1.45rem;color:var(--best)}
-.pcbtot .lft{background:var(--bg)}.pcbtot .lft small,.pcbtot .lft b{color:var(--ink)}
+.pcbtot .lft{background:var(--bg)}.pcbtot .ovr{background:#fdf1e7}.pcbtot .ovr small,.pcbtot .ovr b{color:#b45309}.pcbtot .lft small,.pcbtot .lft b{color:var(--ink)}
 .pcbl{display:grid}
 .pcbr{display:grid;grid-template-columns:96px 1fr auto;gap:10px;align-items:start;padding:10px 0;border-bottom:1px solid var(--line);color:var(--ink);text-decoration:none}
 .pcbr .rl{font-size:.76rem;color:var(--muted);font-weight:600;padding-top:2px}
