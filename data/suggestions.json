@@ -77,13 +77,6 @@
   "b_name": "Netac SA500 128GB 2.5\" SATAIII SSD"
  },
  {
-  "a": "miphi-mp100-256gb-2-5-sata-iii-ssd",
-  "b": "miphi-mp100-256gb-2-5-inch-sata-iii-ssd",
-  "score": 1.0,
-  "a_name": "MiPhi MP100 256GB 2.5'' SATA III SSD",
-  "b_name": "MiPhi MP100 256GB 2.5 Inch SATA III SSD"
- },
- {
   "a": "netac-sa500-240gb-2-5-inch-sataiii-ssd",
   "b": "netac-sa500-240gb-2-5-sataiii-ssd",
   "score": 1.0,
@@ -96,6 +89,13 @@
   "score": 1.0,
   "a_name": "Netac N535S 240GB 2.5 Inch SATAIII SSD",
   "b_name": "Netac N535S 240GB 2.5\" SATAIII SSD"
+ },
+ {
+  "a": "miphi-mp100-256gb-2-5-sata-iii-ssd",
+  "b": "miphi-mp100-256gb-2-5-inch-sata-iii-ssd",
+  "score": 1.0,
+  "a_name": "MiPhi MP100 256GB 2.5'' SATA III SSD",
+  "b_name": "MiPhi MP100 256GB 2.5 Inch SATA III SSD"
  },
  {
   "a": "oscoo-os001-256gb-2-5-sata-iii-ssd",
@@ -154,18 +154,18 @@
   "b_name": "NZXT H7 Flow 2024 Edition Mid-Tower ATX Airflow Gaming Casing (White)"
  },
  {
-  "a": "1stplayer-ts4-240-argb-liquid-cpu-cooler-white",
-  "b": "1stplayer-ts4-240-argb-liquid-cpu-cooler-black",
-  "score": 1.0,
-  "a_name": "1STPLAYER TS4 240 ARGB Liquid CPU Cooler (White)",
-  "b_name": "1STPLAYER TS4 240 ARGB Liquid CPU Cooler (Black)"
- },
- {
   "a": "1stplayer-ts4-360-argb-liquid-cpu-cooler-white",
   "b": "1stplayer-ts4-360-argb-liquid-cpu-cooler-black",
   "score": 1.0,
   "a_name": "1STPLAYER TS4 360 ARGB Liquid CPU Cooler (White)",
   "b_name": "1STPLAYER TS4 360 ARGB Liquid CPU Cooler (Black)"
+ },
+ {
+  "a": "1stplayer-ts4-240-argb-liquid-cpu-cooler-white",
+  "b": "1stplayer-ts4-240-argb-liquid-cpu-cooler-black",
+  "score": 1.0,
+  "a_name": "1STPLAYER TS4 240 ARGB Liquid CPU Cooler (White)",
+  "b_name": "1STPLAYER TS4 240 ARGB Liquid CPU Cooler (Black)"
  },
  {
   "a": "arctic-p12-pro-reverse-a-rgb-120mm-casing-fan-3-pack",
@@ -343,13 +343,6 @@
   "b_name": "PC Power OBSIDIAN PGM-P7 Bluetooth Mouse (White)"
  },
  {
-  "a": "a4tech-g3-200n-v-track-wireless-mouse",
-  "b": "a4tech-g3-200n-v-track-wireless-mouse-black-blue",
-  "score": 1.0,
-  "a_name": "A4TECH G3-200N V-TRACK Wireless Mouse",
-  "b_name": "A4TECH G3-200N V-TRACK Wireless Mouse (Black Blue)"
- },
- {
   "a": "logitech-signature-m650-wireless-mouse",
   "b": "logitech-signature-m650-wireless-mouse-off-white",
   "score": 1.0,
@@ -390,13 +383,6 @@
   "score": 1.0,
   "a_name": "AJAZZ AJ039 V2 Wired Gaming Mouse",
   "b_name": "Ajazz AJ039 V2 Wired Gaming Mouse (Black)"
- },
- {
-  "a": "ajazz-aj039-v2-wired-gaming-mouse",
-  "b": "ajazz-aj039-v2-wired-gaming-mouse-white",
-  "score": 1.0,
-  "a_name": "AJAZZ AJ039 V2 Wired Gaming Mouse",
-  "b_name": "Ajazz AJ039 V2 Wired Gaming Mouse (White)"
  },
  {
   "a": "ajazz-nj08-ultra-tri-mode-wireless-gaming-mouse",
@@ -1281,11 +1267,11 @@
   "b_name": "Tenda Nova MX12 AX3000 Dual Band Mesh WiFi 6 Router (3 Pack)"
  },
  {
-  "a": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-1-pack",
-  "b": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-2-pack",
+  "a": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-2-pack",
+  "b": "cudy-m1200-ac1200-whole-home-mesh-wifi-router-1-pack",
   "score": 1.0,
-  "a_name": "Cudy M1200 AC1200 Whole Home Mesh WiFi Router (1 Pack)",
-  "b_name": "CUDY M1200 AC1200 WHOLE HOME MESH WIFI ROUTER (2 PACK)"
+  "a_name": "CUDY M1200 AC1200 WHOLE HOME MESH WIFI ROUTER (2 PACK)",
+  "b_name": "Cudy M1200 AC1200 Whole Home Mesh WiFi Router (1 Pack)"
  },
  {
   "a": "mikrotik-rb450gx4-gigabit-ethernet-router-without-case",
@@ -1398,5 +1384,19 @@
   "score": 1.0,
   "a_name": "ESET Internet Security 3 User for 1 Year",
   "b_name": "ESET Internet Security 3 User 1 Year"
+ },
+ {
+  "a": "eset-3-user-1-year-internet-security",
+  "b": "eset-internet-security-3-user-1-year",
+  "score": 1.0,
+  "a_name": "ESET 3 User 1 Year Internet Security",
+  "b_name": "ESET Internet Security 3 User 1 Year"
+ },
+ {
+  "a": "samsung-75u8500h-75-crystal-4k-uhd-led-smart-tv",
+  "b": "samsung-75u8500h-75-inch-crystal-4k-uhd-led-smart-tv",
+  "score": 1.0,
+  "a_name": "Samsung 75U8500H 75\" Crystal 4K UHD LED Smart TV",
+  "b_name": "Samsung 75U8500H 75 Inch Crystal 4K UHD LED Smart TV"
  }
 ]
