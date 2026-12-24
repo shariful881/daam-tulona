@@ -1,19 +1,19 @@
 {
- "date": "2026-12-24",
- "scraped_at": "2026-12-24T02:00+06:00",
+ "date": "2026-12-25",
+ "scraped_at": "2026-12-25T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32339,
+   "items": 32345,
    "errors": [],
-   "seconds": 1861,
+   "seconds": 1834,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
    "items": 1118,
    "errors": [],
-   "seconds": 1440,
+   "seconds": 1423,
    "failed_cats": []
   },
   "pchouse": {
@@ -26,93 +26,22 @@
   "creatus": {
    "enabled": true,
    "items": 4030,
-   "errors": [
-    "tablet: স্টোর ব্লক করেছে (503 https://www.creatus.com.bd/tablet-pc?page=3); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
-   ],
-   "seconds": 13,
-   "failed_cats": [
-    "tablet",
-    "gaming-laptop",
-    "laptop",
-    "laptop-bag",
-    "gaming-pc",
-    "all-in-one-pc",
-    "desktop-pc",
-    "processor",
-    "motherboard",
-    "graphics-card",
-    "desktop-ram",
-    "laptop-ram",
-    "portable-ssd",
-    "ssd",
-    "portable-hdd",
-    "hdd",
-    "power-supply",
-    "casing",
-    "cpu-cooler",
-    "casing-fan",
-    "laptop-accessories",
-    "monitor-arm",
-    "gaming-monitor",
-    "monitor-all",
-    "keyboard",
-    "mouse",
-    "mouse-pad",
-    "headphone",
-    "webcam",
-    "microphone",
-    "speaker",
-    "bluetooth-speaker",
-    "soundbar",
-    "pen-drive",
-    "memory-card",
-    "card-reader",
-    "enclosure",
-    "capture-card",
-    "power-strip",
-    "thermal-paste",
-    "smart-watch",
-    "earbuds",
-    "earphone",
-    "power-bank",
-    "drone",
-    "gimbal",
-    "gamepad",
-    "gaming-chair",
-    "router",
-    "network-switch",
-    "lan-card",
-    "ip-camera",
-    "cc-camera",
-    "dvr-nvr",
-    "printer",
-    "scanner",
-    "photocopier",
-    "projector",
-    "telephone",
-    "calculator",
-    "ups",
-    "voltage-stabilizer",
-    "server",
-    "os-office",
-    "antivirus",
-    "tv",
-    "ac"
-   ],
-   "partial_fail": "আজ 40টি, আগের রানে 4030টি — আগের দাম রাখা হয়েছে"
+   "errors": [],
+   "seconds": 1318,
+   "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1543,
    "errors": [],
-   "seconds": 682,
+   "seconds": 686,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 504,
+   "seconds": 501,
    "failed_cats": []
   },
   "walton": {
@@ -130,7 +59,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 691,
+   "seconds": 695,
    "failed_cats": []
   },
   "ryans": {
@@ -139,7 +68,7 @@
    "errors": [
     "feature-phone: স্টোর ব্লক করেছে (403 https://www.ryans.com/category/mobile-phone-feature-phone); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
    ],
-   "seconds": 1,
+   "seconds": 0,
    "failed_cats": [
     "feature-phone",
     "smartphone",
@@ -407,14 +336,14 @@
    "enabled": true,
    "items": 1861,
    "errors": [],
-   "seconds": 516,
+   "seconds": 541,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 399,
    "errors": [],
-   "seconds": 139,
+   "seconds": 136,
    "failed_cats": []
   },
   "computervision": {
@@ -423,46 +352,46 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3241,
+   "seconds": 3222,
    "failed_cats": [],
-   "matched": 6933,
+   "matched": 6929,
    "scraped": 9737
   },
   "eerna": {
    "enabled": true,
-   "items": 5461,
+   "items": 6785,
    "errors": [],
-   "seconds": 2353,
+   "seconds": 2837,
    "failed_cats": [],
-   "matched": 3600,
-   "scraped": 5319
+   "matched": 4452,
+   "scraped": 6553
   },
   "pqs": {
    "enabled": true,
-   "items": 11590,
+   "items": 11597,
    "errors": [],
-   "seconds": 1402,
+   "seconds": 1386,
    "failed_cats": [],
-   "matched": 7562,
-   "scraped": 11500
+   "matched": 7565,
+   "scraped": 11507
   },
   "bme": {
    "enabled": true,
-   "items": 9497,
+   "items": 9510,
    "errors": [],
-   "seconds": 2449,
+   "seconds": 2405,
    "failed_cats": [],
-   "matched": 4170,
-   "scraped": 9497
+   "matched": 4180,
+   "scraped": 9510
   },
   "selltech": {
    "enabled": true,
-   "items": 1212,
+   "items": 1215,
    "errors": [],
-   "seconds": 428,
+   "seconds": 426,
    "failed_cats": [],
    "matched": 798,
-   "scraped": 1210
+   "scraped": 1213
   },
   "arafatelecom": {
    "enabled": true,
@@ -475,14 +404,14 @@
   },
   "sheitech": {
    "enabled": true,
-   "items": 5838,
+   "items": 5866,
    "errors": [],
-   "seconds": 853,
+   "seconds": 780,
    "failed_cats": [],
-   "matched": 1188,
-   "scraped": 5828,
-   "price_mismatch": 29,
-   "own_products": 181
+   "matched": 1370,
+   "scraped": 5855,
+   "price_mismatch": 30,
+   "own_products": 7
   },
   "gadgetbd": {
    "enabled": true,
@@ -497,27 +426,26 @@
    "enabled": true,
    "items": 4244,
    "errors": [],
-   "seconds": 19,
+   "seconds": 17,
    "failed_cats": [],
-   "matched": 900,
+   "matched": 923,
    "scraped": 4244,
-   "price_mismatch": 33,
-   "own_products": 15
+   "price_mismatch": 34
   },
   "istockbd": {
    "enabled": true,
-   "items": 2831,
+   "items": 2834,
    "errors": [],
-   "seconds": 10,
+   "seconds": 1,
    "failed_cats": [],
-   "matched": 596,
-   "scraped": 2831
+   "matched": 600,
+   "scraped": 2834
   },
   "nexttech": {
    "enabled": true,
    "items": 844,
    "errors": [],
-   "seconds": 58,
+   "seconds": 57,
    "failed_cats": [],
    "matched": 243,
    "scraped": 844,
@@ -534,93 +462,93 @@
   },
   "executivemachines": {
    "enabled": true,
-   "items": 503,
+   "items": 506,
    "errors": [],
-   "seconds": 31,
+   "seconds": 37,
    "failed_cats": [],
-   "matched": 136,
-   "scraped": 503,
-   "price_mismatch": 3
+   "matched": 139,
+   "scraped": 506
   },
   "bdamajan": {
    "enabled": true,
-   "items": 514,
+   "items": 511,
    "errors": [],
-   "seconds": 30,
+   "seconds": 31,
    "failed_cats": [],
    "matched": 19,
-   "scraped": 514
+   "scraped": 511
   },
   "techmarvels": {
    "enabled": true,
    "items": 316,
    "errors": [],
-   "seconds": 33,
+   "seconds": 30,
    "failed_cats": [],
    "matched": 37,
    "scraped": 316
   },
   "onix": {
    "enabled": true,
-   "items": 3454,
+   "items": 3455,
    "errors": [],
-   "seconds": 1615,
+   "seconds": 1145,
    "failed_cats": [],
-   "matched": 1938,
-   "scraped": 3353,
-   "price_mismatch": 39
+   "matched": 1940,
+   "scraped": 3354,
+   "price_mismatch": 38
   },
   "globalbrand": {
    "enabled": true,
-   "items": 4315,
+   "items": 4293,
    "errors": [],
-   "seconds": 1434,
+   "seconds": 1347,
    "failed_cats": [],
-   "matched": 2129,
-   "scraped": 4315,
-   "price_mismatch": 33,
+   "matched": 2121,
+   "scraped": 4293,
+   "price_mismatch": 35,
    "own_products": 1
   },
   "pcbstore": {
    "enabled": true,
-   "items": 3101,
+   "items": 3095,
    "errors": [],
-   "seconds": 1792,
+   "seconds": 1759,
    "failed_cats": [],
-   "matched": 1657,
-   "scraped": 3006,
-   "price_mismatch": 72
+   "matched": 1656,
+   "scraped": 3000,
+   "price_mismatch": 71,
+   "own_products": 1
   },
   "motionview": {
    "enabled": true,
    "items": 912,
    "errors": [],
-   "seconds": 427,
+   "seconds": 418,
    "failed_cats": [],
-   "matched": 223,
+   "matched": 224,
    "scraped": 681,
-   "price_mismatch": 23
+   "price_mismatch": 24
   },
   "rio": {
    "enabled": true,
-   "items": 1473,
+   "items": 1474,
    "errors": [],
-   "seconds": 689,
+   "seconds": 685,
    "failed_cats": [],
-   "matched": 468,
-   "scraped": 1244,
-   "price_mismatch": 10,
+   "matched": 474,
+   "scraped": 1245,
+   "price_mismatch": 11,
    "own_products": 1
   },
   "mcsolution": {
    "enabled": true,
    "items": 3605,
    "errors": [],
-   "seconds": 279,
+   "seconds": 281,
    "failed_cats": [],
-   "matched": 875,
+   "matched": 876,
    "scraped": 3590,
-   "price_mismatch": 16
+   "price_mismatch": 15
   }
  }
 }

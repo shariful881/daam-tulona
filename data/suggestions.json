@@ -1106,25 +1106,18 @@
   "b_name": "CORSAIR TC60 FABRIC GAMING CHAIR (WHITE)"
  },
  {
-  "a": "fantech-gc-182-alpha-gaming-chair-sakura",
-  "b": "fantech-alpha-gc-182-gaming-chair",
+  "a": "fantech-alpha-gc-182-gaming-chair",
+  "b": "fantech-gc-182-alpha-gaming-chair-sakura",
   "score": 1.0,
-  "a_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)",
-  "b_name": "Fantech Alpha GC-182 Gaming Chair"
+  "a_name": "Fantech Alpha GC-182 Gaming Chair",
+  "b_name": "Fantech GC-182 Alpha Gaming Chair (Sakura)"
  },
  {
-  "a": "fantech-gc-182-alpha-gaming-chair-white",
-  "b": "fantech-alpha-gc-182-gaming-chair",
+  "a": "fantech-alpha-gc-182-gaming-chair",
+  "b": "fantech-gc-182-alpha-gaming-chair-white",
   "score": 1.0,
-  "a_name": "Fantech GC-182 Alpha Gaming Chair (white)",
-  "b_name": "Fantech Alpha GC-182 Gaming Chair"
- },
- {
-  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
-  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
-  "score": 1.0,
-  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
-  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
+  "a_name": "Fantech Alpha GC-182 Gaming Chair",
+  "b_name": "Fantech GC-182 Alpha Gaming Chair (white)"
  },
  {
   "a": "fantech-alpha-gc-182-gaming-chair",
@@ -1139,6 +1132,13 @@
   "score": 1.0,
   "a_name": "Fantech Alpha GC-182 Gaming Chair",
   "b_name": "Fantech GC-182 Alpha Gaming Chair (Blue)"
+ },
+ {
+  "a": "fantech-alpha-gc-181-ergonomic-gaming-chair",
+  "b": "fantech-alpha-gc-181-ergonomic-gaming-chair-red",
+  "score": 1.0,
+  "a_name": "FANTECH ALPHA GC-181 ERGONOMIC GAMING CHAIR",
+  "b_name": "Fantech Alpha GC-181 Ergonomic Gaming Chair(Red)"
  },
  {
   "a": "tenda-nova-mx3-ax1500-dual-band-wifi-6-mesh-router-1-pack",
@@ -1366,13 +1366,6 @@
  },
  {
   "a": "eset-internet-security-3-user-for-1-year",
-  "b": "eset-3-user-1-year-internet-security",
-  "score": 1.0,
-  "a_name": "ESET Internet Security 3 User for 1 Year",
-  "b_name": "ESET 3 User 1 Year Internet Security"
- },
- {
-  "a": "eset-internet-security-3-user-for-1-year",
   "b": "eset-internet-security-1-user-3-year",
   "score": 1.0,
   "a_name": "ESET Internet Security 3 User for 1 Year",
@@ -1386,11 +1379,18 @@
   "b_name": "ESET Internet Security 3 User 1 Year"
  },
  {
-  "a": "eset-3-user-1-year-internet-security",
-  "b": "eset-internet-security-3-user-1-year",
+  "a": "eset-internet-security-3-user-for-1-year",
+  "b": "eset-3-user-1-year-internet-security",
   "score": 1.0,
-  "a_name": "ESET 3 User 1 Year Internet Security",
-  "b_name": "ESET Internet Security 3 User 1 Year"
+  "a_name": "ESET Internet Security 3 User for 1 Year",
+  "b_name": "ESET 3 User 1 Year Internet Security"
+ },
+ {
+  "a": "eset-internet-security-3-user-1-year",
+  "b": "eset-3-user-1-year-internet-security",
+  "score": 1.0,
+  "a_name": "ESET Internet Security 3 User 1 Year",
+  "b_name": "ESET 3 User 1 Year Internet Security"
  },
  {
   "a": "samsung-75u8500h-75-crystal-4k-uhd-led-smart-tv",
