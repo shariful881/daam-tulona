@@ -46667,7 +46667,7 @@
    "AMD Athlon PRO 300GE Processor with Radeon Graphics",
    "XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard",
    "KingBank KJXB 8GB DDR4 3200MHz Desktop RAM",
-   "COLORFUL SL500 256GB 2.5\" SATA III SSD"
+   "Colorful CN600 PRO 256GB M.2 NVMe SSD"
   ],
   "key": "desktop-pc|300ge amd athlon budget pro",
   "name": "AMD Athlon PRO 300GE Budget Desktop PC",
@@ -47094,7 +47094,7 @@
    "AMD Ryzen 3 2200G Desktop Processor with Radeon Vega 8 Graphics",
    "XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard",
    "KingBank KJXB 8GB DDR4 3200MHz Desktop RAM",
-   "COLORFUL SL500 256GB 2.5'' SATA III SSD"
+   "Colorful CN600 PRO 256GB M.2 NVMe SSD"
   ],
   "key": "desktop-pc|2200g 3 amd budget ryzen",
   "name": "AMD Ryzen 3 2200G Budget Desktop PC",
@@ -47108,7 +47108,7 @@
   "features": [
    "AMD Ryzen 3 2200G Quad-Core Processor With Radeon Vega 8 Graphics",
    "XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard",
-   "KingBank KJXB 8GB DDR4 3200MHz RAM; COLORFUL SL500 256GB 2.5'' SATA III SSD",
+   "KingBank KJXB 8GB DDR4 3200MHz RAM; Colorful CN600 PRO 256GB M.2 NVMe SSD",
    "Alimoto 22C 21.5\" 100Hz FHD IPS Monitor"
   ],
   "key": "desktop-pc|2200g 3 amd ryzen",
@@ -47182,7 +47182,7 @@
   "features": [
    "AMD Ryzen 3 3200G Processor with Radeon RX Vega 8 Graphics",
    "XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard",
-   "KingBank KJXB 8GB DDR4 3200MHz RAM; COLORFUL SL500 256GB 2.5\" SATA III SSD",
+   "KingBank KJXB 8GB DDR4 3200MHz RAM; Colorful CN600 PRO 256GB M.2 NVMe SSD",
    "Eurovision EV-GT2200 21.45\" 100Hz FHD Monitor"
   ],
   "key": "desktop-pc|3 3200g amd budget monitor ryzen",
@@ -47452,7 +47452,7 @@
    "AMD Ryzen 5 2400G Desktop Processor with Radeon RX Vega 11 Graphics",
    "XENTHRA XN-B450M-PRO AMD AM4 mATX Motherboard",
    "KingBank KJXB 8GB DDR4 3200MHz Desktop RAM",
-   "COLORFUL SL500 256GB 2.5'' SATA III SSD"
+   "Colorful CN600 PRO 256GB M.2 NVMe SSD"
   ],
   "key": "desktop-pc|2400g 5 amd budget ryzen",
   "name": "AMD Ryzen 5 2400G Budget Desktop PC",
@@ -61010,6 +61010,21 @@
   "name": "Anker Zolo 20000mAh 30W Power Bank with Built-in Cables (CN Variant)",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/power-bank/anker/zolo-20000mah-30w/zolo-20000mah-30w-01-228x228.webp"
+ },
+ "anker-zolo-20000mah-30w-power-bank-with-dual-built-in-cable": {
+  "brand": "Anker",
+  "category": "power-bank",
+  "created": "2026-12-26",
+  "features": [
+   "Interface: USB-A, Type-C",
+   "Output Capacity: 20000mAh",
+   "Output Power: 30W Max",
+   "Built-in Type-C & Lightning Cable"
+  ],
+  "key": "power-bank|20000mah 30w anker bank built cable dual power zolo",
+  "name": "Anker Zolo 20000mAh 30W Power Bank with Dual Built-in Cable",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/power-bank/anker/zolo-20k-30w/zolo-20000mah-black-01-228x228.webp"
  },
  "anker-zolo-20000mah-45w-black-power-bank-with-digital-display-and-built-in-dual": {
   "brand": "Anker",
@@ -115495,6 +115510,36 @@
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0082511009/asus-laptop-expertbook-p3-cover.webp"
  },
+ "asus-expertbook-p5-g1-p5406cca-core-ultra-5-225h-14-wuxga-oled-business-laptop": {
+  "brand": "ASUS",
+  "category": "laptop",
+  "created": "2026-12-26",
+  "features": [
+   "Processor: Intel Core Ultra 5 225H (18MB Cache, Up to 4.9 GHz)",
+   "Ram: 16GB PDDR5 5600MT/s, Storage: 512GB Gen4 SSD",
+   "Display: 14.0-inch, OLED, WUXGA (2560 x 1600), 60Hz, 300nits",
+   "Features: Fingerprint, Backlit Keyboard, up to 13 TOPS"
+  ],
+  "key": "laptop|14 225h 5 asus business core expertbook g1 oled p5 p5406cca ultra wuxga",
+  "name": "ASUS ExpertBook P5 G1 P5406CCA Core Ultra 5 225H 14\" WUXGA OLED Business Laptop",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/expertbook-p5-g1-p5405csa/expertbook-p5-g1-p5405csa-01-228x228.webp"
+ },
+ "asus-expertbook-p5-g1-p5406cca-core-ultra-7-255h-14-wuxga-oled-business-laptop": {
+  "brand": "ASUS",
+  "category": "laptop",
+  "created": "2026-12-26",
+  "features": [
+   "Processor: Intel Core Ultra 7 255H (24MB Cache, Up to 5.1GHz)",
+   "Ram: 32GB PDDR5 5600MT/s, Storage: 1TB Gen4 SSD",
+   "Display: 14.0-inch, OLED, WUXGA (2560 x 1600), 60Hz, 300nits",
+   "Features: Fingerprint, Backlit Keyboard, up to 13 TOPS"
+  ],
+  "key": "laptop|14 255h 7 asus business core expertbook g1 oled p5 p5406cca ultra wuxga",
+  "name": "ASUS ExpertBook P5 G1 P5406CCA Core Ultra 7 255H 14\" WUXGA OLED Business Laptop",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/expertbook-p5-g1-p5405csa/expertbook-p5-g1-p5405csa-01-228x228.webp"
+ },
  "asus-expertbook-p5-g1-p5406cca-intel-core-ultra-5-225h-16gb-ram-512gb-ssd-14-inc": {
   "brand": "Asus",
   "category": "laptop",
@@ -115602,6 +115647,21 @@
    "capacity": "32GB"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0082607002/asus-laptop-expertbook-p5-g2-cover.webp"
+ },
+ "asus-expertbook-p5-g2-p5405caa-core-ultra-5-325-14-2-5k-wqxga-business-laptop": {
+  "brand": "Asus",
+  "category": "laptop",
+  "created": "2026-12-26",
+  "features": [
+   "Processor: Intel Core Ultra 5 325 (12MB Cache, Up to 4.5 GHz)",
+   "RAM: 16GB DDR5, Storage: 512GB Gen4 SSD",
+   "Display: 14.0-inch, 2.5K WQXGA (2560 x 1600), 400nits, 144Hz",
+   "Features: Fingerprint, Backlit Keyboard, Up to 47 TOPS, Privacy Shutter"
+  ],
+  "key": "laptop|14 2.5k 325 5 asus business copilot core expertbook g2 p5 p5405caa ultra wqxga",
+  "name": "Asus ExpertBook P5 G2 P5405CAA Core Ultra 5 325 14\" 2.5K WQXGA Business Laptop Copilot+ PC",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/asus/expertbook-p5-g2/expertbook-p5-g2-01-228x228.webp"
  },
  "asus-expertbook-p5-g2-p5405caa-intel-core-ultra-5-325-16gb-ram-512gb-ssd-14-inch": {
   "brand": "Asus",
@@ -115909,6 +115969,21 @@
    "capacity": "16GB"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0082610043/asus-all-in-one-expertcenter-aio-p440va-cover.webp"
+ },
+ "asus-expertcenter-aio-p440va-core-7-240h-23-8-fhd-all-in-one-pc": {
+  "brand": "ASUS",
+  "category": "all-in-one-pc",
+  "created": "2026-12-26",
+  "features": [
+   "Processor: Intel Core 7 240H (24MB Cache, up to 5.2 GHz)",
+   "RAM: 16GB DDR5 SO-DIMM, Storage: 512GB NVMe PCIe 4.0 SSD",
+   "Display: 23.8\" IPS FHD (1920 x 1080) 16:9, 250nits, Non Touch",
+   "Features: 1080p FHD camera with Privacy Shutter, WI-FI-7, Bluetooth 5.4"
+  ],
+  "key": "all-in-one-pc|23.8 240h 7 aio all asus core expertcenter fhd one p440va",
+  "name": "ASUS ExpertCenter AiO P440VA Core 7 240H 23.8\" FHD All-in-One PC",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/all-in-one-pc/asus/expertcenter-p400-aio-p470vak/expertcenter-p400-aio-p470vak-01-228x228.webp"
  },
  "asus-expertcenter-aio-p440vat-core-3-100u-23-8-fhd-all-in-one-pc": {
   "brand": "ASUS",
@@ -117045,6 +117120,21 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/asus-expertcenter-p400-aio-p440vak-13th-gen-intel-11751116177.webp"
  },
+ "asus-expertcenter-p400-aio-p440vak-core-5-210h-23-8-fhd-all-in-one-pc": {
+  "brand": "ASUS",
+  "category": "all-in-one-pc",
+  "created": "2026-12-26",
+  "features": [
+   "Processor: Intel Core 5 210H (12MB Cache, up to 4.8 GHz)",
+   "RAM: 16GB DDR5 SO-DIMM, Storage: 512GB NVMe PCIe 4.0 SSD",
+   "Display: 23.8\" IPS FHD (1920 x 1080) 16:9, 250nits, Non Touch",
+   "Features: 1080p FHD camera with Privacy Shutter, WI-FI-7, Bluetooth 5.4"
+  ],
+  "key": "all-in-one-pc|210h 23.8 5 aio all asus core expertcenter fhd one p400 p440vak",
+  "name": "ASUS ExpertCenter P400 AiO P440VAK Core 5 210H 23.8\" FHD All-in-One PC",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/all-in-one-pc/asus/expertcenter-p400-aio-p470vak/expertcenter-p400-aio-p470vak-01-228x228.webp"
+ },
  "asus-expertcenter-p400-aio-p440vak-core-7-240h-23-8-fhd-all-in-one-pc": {
   "brand": "ASUS",
   "category": "all-in-one-pc",
@@ -117552,6 +117642,36 @@
   "name": "ASUS ExpertCenter P440VAK Core i7 13th Gen 23.8 Inch FHD All-in-One PC",
   "specs": {},
   "store_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6AQMAAACyIsh+AAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB5JREFUaN7twQEBAAAAgiD/r25IQAEAAAAAAAAAvwYgOgAB6msFXwAAAABJRU5ErkJggg=="
+ },
+ "asus-expertcenter-p500-core-3-100u-mini-tower-brand-pc": {
+  "brand": "ASUS",
+  "category": "brand-pc",
+  "created": "2026-12-26",
+  "features": [
+   "Processor: Intel Core 3 100U (10MB Cache, up to 4.7 GHz)",
+   "RAM: 8GB DDR5 5600MT/s, Up to 64GB",
+   "Storage: 512GB M.2 2280 NVMe PCIe 4.0 SSD",
+   "ASUS USB Keyboard & Mouse"
+  ],
+  "key": "brand-pc|100u 3 asus brand core expertcenter mini p500 tower",
+  "name": "ASUS ExpertCenter P500 Core 3 100U Mini Tower Brand PC",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/brand-pc/asus/p500mv/expertcenter-p500-03-228x228.webp"
+ },
+ "asus-expertcenter-p500-core-5-210h-mini-tower-brand-pc": {
+  "brand": "ASUS",
+  "category": "brand-pc",
+  "created": "2026-12-26",
+  "features": [
+   "Processor: Intel Core 5 210H (12MB Cache, up to 4.8 GHz)",
+   "RAM: 8GB DDR5 5600MT/s, Up to 64GB",
+   "Storage: 512GB M.2 2280 NVMe PCIe 4.0 SSD",
+   "ASUS USB Keyboard & Mouse"
+  ],
+  "key": "brand-pc|210h 5 asus brand core expertcenter mini p500 tower",
+  "name": "ASUS ExpertCenter P500 Core 5 210H Mini Tower Brand PC",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/brand-pc/asus/p500mv/expertcenter-p500-03-228x228.webp"
  },
  "asus-expertcenter-p500-core-7-240h-32gb-mini-tower-brand-pc": {
   "brand": "ASUS",
@@ -134166,6 +134286,15 @@
   "name": "Asus ROG Strix XG27ACS-W 27\" 180Hz Fast IPS WQHD Gaming Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-strix-xg27acs-w/rog-strix-xg27acs-w-1-228x228.webp"
+ },
+ "asus-rog-strix-xg27acs-w-gen2-xg27acsr-w-27-inch-qhd-220hz-fast-ips-gaming": {
+  "brand": "ASUS",
+  "category": "monitor-all",
+  "created": "2026-12-26",
+  "key": "monitor-all|220hz 27 asus fast gen2 ips monitor qhd rog strix w xg27acs",
+  "name": "ASUS ROG Strix XG27ACS-W Gen2 (XG27ACSR-W) 27-Inch QHD 220Hz Fast IPS Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/Asus/asus-xg27acsr-w-500-x-500-Recovered-5-copy-250x250.jpg"
  },
  "asus-rog-strix-xg27acsr-27-2k-qhd-220hz-fast-ips-gaming-monitor": {
   "brand": "Asus",
@@ -342152,6 +342281,15 @@
   "specs": {},
   "store_image": "https://www.ultratech.com.bd/image/cache/2021/12/dw-003-01-500x500-1-1-250x250.jpg"
  },
+ "delux-dw-605-thermal-atx-casing": {
+  "brand": "DELUX",
+  "category": "casing",
+  "created": "2026-12-26",
+  "key": "casing|605 atx casing delux dw thermal",
+  "name": "DELUX DW-605 THERMAL ATX CASING",
+  "specs": {},
+  "store_image": null
+ },
  "delux-k03-mid-tower-atx-gaming-casing": {
   "brand": "DELUX",
   "category": "casing",
@@ -358190,6 +358328,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/earfun/air-2/air-2-01-228x228.webp"
  },
+ "earfun-air-life-bluetooth-true-wireless-earbuds-black": {
+  "brand": "EarFun",
+  "category": "earbuds",
+  "created": "2026-12-26",
+  "key": "earbuds|air black bluetooth earbuds earfun life true wireless",
+  "name": "EarFun Air Life Bluetooth True Wireless Earbuds Black",
+  "specs": {},
+  "store_image": "https://sheitech.com.bd/wp-content/uploads/2026/12/earfun-air-life-bluetooth-true-wireless-earbuds-img-1-4dcu.webp"
+ },
  "earfun-air-mini-2-true-wireless-earbuds": {
   "brand": "EarFun",
   "category": "earbuds",
@@ -368547,6 +368694,15 @@
   "name": "ENCHEN Spark 5 Body Shaver Electric (Wet and Dry) Smooth Zero Cutting",
   "specs": {},
   "store_image": "https://trimmershopbd.com.bd/wp-content/uploads/2026/02/H41c541d23bfa4cad98f080210ec6e9fdo.jpg"
+ },
+ "enchen-spark-8-body-shaver-beard-trimmer-ipx7-waterproof-7000-rpm-motor-men": {
+  "brand": "Enchen",
+  "category": "grooming",
+  "created": "2026-12-26",
+  "key": "grooming|7000 8 beard body enchen ipx7 men motor rpm shaver spark trimmer waterproof women",
+  "name": "Enchen Spark 8 Body Shaver & Beard Trimmer, IPX7 Waterproof, 7000 RPM motor, Men & Women",
+  "specs": {},
+  "store_image": "https://trimmershopbd.com.bd/wp-content/uploads/2026/12/hYp9I1796651494-light-1024x1024-1.jpg"
  },
  "enchen-squaredot-mini-hair-clipper-black": {
   "brand": "Enchen",
@@ -528318,6 +528474,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/hoco/eq100/eq100-01-228x228.webp"
  },
+ "hoco-eq101-brilliant-bluetooth-6-0-true-wireless-earbuds-black": {
+  "brand": "Hoco",
+  "category": "earbuds",
+  "created": "2026-12-26",
+  "key": "earbuds|6.0 black bluetooth brilliant earbuds eq101 hoco true wireless",
+  "name": "Hoco EQ101 Brilliant Bluetooth 6.0 True Wireless Earbuds Black",
+  "specs": {},
+  "store_image": "https://sheitech.com.bd/wp-content/uploads/2026/12/hoco-eq101-brilliant-bluetooth-6-0-true-wireless-earbuds-img-1-xikn.webp"
+ },
  "hoco-eq12-rima-bluetooth-wireless-earbuds": {
   "brand": "Hoco",
   "category": "earbuds",
@@ -588188,7 +588353,7 @@
    "Speaker Diameter: Φ28mm, MS Teams Ready",
    "Microphone: ENC Dual Mic Array Omni-Directional",
    "AI Noise Cancelling Technology, Adjustable Headband",
-   "Cable Length: 6.8 ft, Connector Type: USB Type-A"
+   "Cable Length: 6.8 ft, Connector Type: USB Type-A/ Type-C"
   ],
   "key": "headphone|ai cancelling headphone inbertec noise professional ub805dm usb wired",
   "name": "Inbertec UB805DM AI Noise Cancelling Professional USB Wired Headphone",
@@ -604040,6 +604205,15 @@
   "name": "iPhone MagSafe Charger",
   "specs": {},
   "store_image": "https://cdn.shopify.com/s/files/1/0471/6039/3896/products/MHXH3.jpg?v=1653204031"
+ },
+ "iqoo-neo-10-5g": {
+  "brand": "iQOO",
+  "category": "smartphone",
+  "created": "2026-12-26",
+  "key": "smartphone|10 5g iqoo neo",
+  "name": "iQOO Neo 10 5G",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2024/12/iQOO-Neo-10-5G-300x300.jpg"
  },
  "iqoo-neo-9-pro-5g": {
   "brand": "iQOO",
@@ -738061,6 +738235,19 @@
   },
   "store_image": "https://www.ultratech.com.bd/image/cache/catalog/Mercusys/ssd-500-x-500-Recovered-250x250.jpg"
  },
+ "mercury-256gb-2-5-sata-iii-ssd": {
+  "brand": "Mercury",
+  "category": "ssd",
+  "created": "2026-12-26",
+  "key": "ssd|2.5 256gb iii mercury sata",
+  "name": "Mercury 256GB 2.5\" SATA III SSD",
+  "specs": {
+   "capacity": "256GB",
+   "form": "2.5\"",
+   "interface": "SATA"
+  },
+  "store_image": "https://www.ultratech.com.bd/image/cache/catalog/Mercurys/ssd-500-x-500-Recovered-1-250x250.jpg"
+ },
  "mercusys-ac10-ac1200-1200mbps-4-antenna-dual-band-wifi-router": {
   "brand": "Mercusys",
   "category": "router",
@@ -765125,6 +765312,15 @@
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P4662506004/motorola-mobile-phone-moto-g31-cover.webp"
  },
+ "motorola-moto-g34-5g": {
+  "brand": "Motorola",
+  "category": "smartphone",
+  "created": "2026-12-26",
+  "key": "smartphone|5g g34 moto motorola",
+  "name": "Motorola Moto G34 5G",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2024/06/Motorola-Moto-G34-300x300.jpg"
+ },
  "motorola-moto-g40-fusion-6-5-inch-display-6-ram-128-rom-smartphone": {
   "brand": "MOTOROLA",
   "category": "smartphone",
@@ -765139,6 +765335,15 @@
   "name": "MOTOROLA MOTO G40 FUSION 6.5 INCH DISPLAY 6 RAM 128 ROM SMARTPHONE",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P4662506001/motorola-mobile-phone-g40-fusion-cover.webp"
+ },
+ "motorola-moto-g54-5g": {
+  "brand": "Motorola",
+  "category": "smartphone",
+  "created": "2026-12-26",
+  "key": "smartphone|5g g54 moto motorola",
+  "name": "Motorola Moto G54 5G",
+  "specs": {},
+  "store_image": "https://diamu.com.bd/wp-content/uploads/2024/07/Motorola-Moto-G54-300x300.jpg"
  },
  "motorola-sonic-boost-210-compact-bluetooth-speaker": {
   "brand": "Motorola",
@@ -807813,6 +808018,15 @@
   "name": "Noise Airwave Neckband Earphones",
   "specs": {},
   "store_image": "https://www.pchouse.com.bd/image/cache/catalog/Noise/Noise-Airwave-228x228.jpg"
+ },
+ "noise-buds-trance-tws-earbuds-black": {
+  "brand": "Noise",
+  "category": "earbuds",
+  "created": "2026-12-26",
+  "key": "earbuds|black buds earbuds noise trance tws",
+  "name": "Noise Buds Trance TWS Earbuds Black",
+  "specs": {},
+  "store_image": "https://sheitech.com.bd/wp-content/uploads/2026/12/noise-buds-trance-tws-earbuds-img-1-jpgl.webp"
  },
  "noise-colorfit-icon-buzz-bluetooth-calling-smartwatch": {
   "brand": "Noise",
@@ -892988,6 +893202,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/power-guard-eco-8100-24000mah-mini-dc-11761807503.webp"
  },
+ "power-guard-eco-8100-24000mah-mini-dc-ups-for-router": {
+  "brand": "Power",
+  "category": "mini-ups",
+  "created": "2026-12-26",
+  "features": [
+   "Battery Capacity: 6000mAh*4 LiFePO4",
+   "AC Voltage Range: 100~240Vac",
+   "Output Power: Max 100W",
+   "Voltage Selector: (48V / 52V),(12Vdc X10),(24Vdc / 48Vdc)"
+  ],
+  "key": "mini-ups|24000mah 8100 dc eco guard mini power router ups",
+  "name": "Power Guard ECO-8100 24000mAh Mini DC UPS for Router",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/mini-ups/power-guard/eco-8100/eco-8100-01-228x228.webp"
+ },
  "power-guard-eco-860-12000mah-mini-dc-ups": {
   "brand": "Power",
   "category": "mini-ups",
@@ -893002,6 +893231,21 @@
   "name": "Power Guard ECO-860 12000mAh Mini DC UPS",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/power-guard-eco-860-12000mah-mini-dc-11761807691.webp"
+ },
+ "power-guard-eco-860-12000mah-mini-dc-ups-for-router": {
+  "brand": "Power",
+  "category": "mini-ups",
+  "created": "2026-12-26",
+  "features": [
+   "Battery Capacity: 12000mAh (38.4Wh)",
+   "AC Voltage Range: 100~240Vac",
+   "Output Power: Max 60W",
+   "DC output Voltage: Optional 5V USB 12V"
+  ],
+  "key": "mini-ups|12000mah 860 dc eco guard mini power router ups",
+  "name": "Power Guard ECO-860 12000mAh Mini DC UPS for Router",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/mini-ups/power-guard/eco-860/eco-860-01-228x228.webp"
  },
  "power-guard-pg-1200va-cs-offline-ups-plastic-body": {
   "brand": "Power",
@@ -897632,6 +897876,21 @@
   "name": "Prolink 3000VA Offline UPS",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/ups/prolink/3000va-01-228x228.webp"
+ },
+ "prolink-3300va-offline-ups": {
+  "brand": "Prolink",
+  "category": "ups",
+  "created": "2026-12-26",
+  "features": [
+   "Capacity: 3300VA/1800W",
+   "Input Voltage: 140~300VAC ±5%",
+   "Output Voltage: 230VAC +10% -15%",
+   "Battery Type: 12V/8.2AH x 4pcs"
+  ],
+  "key": "ups|3300va offline prolink ups",
+  "name": "Prolink 3300VA Offline UPS",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/ups/prolink/prolink-3300va/3300va-01-228x228.webp"
  },
  "prolink-3m-utp-cat6-patch-cord-blue": {
   "brand": "PROLiNK",
@@ -917733,6 +917992,15 @@
    "capacity": "6GB"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P2052508004/realme-mobile-phone-c75x-cover.webp"
+ },
+ "realme-c83-5g": {
+  "brand": "Realme",
+  "category": "smartphone",
+  "created": "2026-12-26",
+  "key": "smartphone|5g cl83 realme",
+  "name": "Realme C83 5G",
+  "specs": {},
+  "store_image": null
  },
  "realme-c85": {
   "brand": "Realme",
@@ -1223932,6 +1224200,15 @@
   "name": "Xiaomi Redmi X27GQ 27-Inch QHD Gaming Monitor",
   "specs": {},
   "store_image": "https://diamu.com.bd/wp-content/uploads/2023/10/Xiaomi-Redmi-X27GQ-27-Inch-QHD-Gaming-Monitor-300x300.jpg"
+ },
+ "xiaomi-riwa-re-6305-washable-rechargeable-hair-clipper-beard-trimmer-grey": {
+  "brand": "Xiaomi",
+  "category": "grooming",
+  "created": "2026-12-26",
+  "key": "grooming|6305 beard clipper grey hair re rechargeable riwa trimmer washable xiaomi",
+  "name": "Xiaomi RIWA RE-6305 Washable Rechargeable Hair Clipper & Beard Trimmer Grey",
+  "specs": {},
+  "store_image": "https://sheitech.com.bd/wp-content/uploads/2026/12/xiaomi-riwa-re-6305-washable-rechargeable-hair-clipper-beard-trimmer-img-1-soaw.webp"
  },
  "xiaomi-rmmnt27nu-27-4k-professional-monitor": {
   "brand": "Xiaomi",
