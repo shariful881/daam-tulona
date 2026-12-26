@@ -1,47 +1,92 @@
 {
- "date": "2026-12-26",
- "scraped_at": "2026-12-26T02:00+06:00",
+ "date": "2026-12-27",
+ "scraped_at": "2026-12-27T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32356,
+   "items": 32404,
    "errors": [],
-   "seconds": 1854,
+   "seconds": 1839,
    "failed_cats": []
   },
   "ultratech": {
    "enabled": true,
-   "items": 1118,
-   "errors": [],
-   "seconds": 1439,
-   "failed_cats": []
+   "items": 0,
+   "errors": [
+    "laptop: স্টোর ব্লক করেছে (403 https://www.ultratech.com.bd/laptop); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
+   ],
+   "seconds": 0,
+   "failed_cats": [
+    "laptop",
+    "gaming-pc",
+    "all-in-one-pc",
+    "desktop-pc",
+    "processor",
+    "motherboard",
+    "graphics-card",
+    "desktop-ram",
+    "laptop-ram",
+    "portable-ssd",
+    "ssd",
+    "portable-hdd",
+    "hdd",
+    "power-supply",
+    "casing",
+    "cpu-cooler",
+    "casing-fan",
+    "laptop-accessories",
+    "monitor-arm",
+    "monitor-all",
+    "keyboard",
+    "mouse",
+    "mouse-pad",
+    "headphone",
+    "webcam",
+    "microphone",
+    "speaker",
+    "pen-drive",
+    "memory-card",
+    "capture-card",
+    "thermal-paste",
+    "smart-watch",
+    "earbuds",
+    "earphone",
+    "power-bank",
+    "gamepad",
+    "gaming-chair",
+    "router",
+    "network-switch",
+    "lan-card",
+    "online-ups",
+    "ups"
+   ]
   },
   "pchouse": {
    "enabled": true,
    "items": 0,
    "errors": [],
-   "seconds": 290,
+   "seconds": 295,
    "failed_cats": []
   },
   "creatus": {
    "enabled": true,
    "items": 4030,
    "errors": [],
-   "seconds": 1339,
+   "seconds": 1323,
    "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1543,
    "errors": [],
-   "seconds": 684,
+   "seconds": 690,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 486,
+   "seconds": 500,
    "failed_cats": []
   },
   "walton": {
@@ -59,7 +104,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 709,
+   "seconds": 712,
    "failed_cats": []
   },
   "ryans": {
@@ -68,7 +113,7 @@
    "errors": [
     "feature-phone: স্টোর ব্লক করেছে (403 https://www.ryans.com/category/mobile-phone-feature-phone); আজ এই স্টোরের বাকি ক্যাটাগরি বাদ"
    ],
-   "seconds": 0,
+   "seconds": 1,
    "failed_cats": [
     "feature-phone",
     "smartphone",
@@ -334,16 +379,16 @@
   },
   "diamu": {
    "enabled": true,
-   "items": 1864,
+   "items": 1853,
    "errors": [],
-   "seconds": 570,
+   "seconds": 530,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 399,
    "errors": [],
-   "seconds": 141,
+   "seconds": 137,
    "failed_cats": []
   },
   "computervision": {
@@ -352,43 +397,43 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3222,
+   "seconds": 3226,
    "failed_cats": [],
    "matched": 6933,
    "scraped": 9737
   },
   "eerna": {
    "enabled": true,
-   "items": 4594,
+   "items": 5581,
    "errors": [],
-   "seconds": 1882,
+   "seconds": 2493,
    "failed_cats": [],
-   "matched": 3012,
-   "scraped": 4526
+   "matched": 4161,
+   "scraped": 5485
   },
   "pqs": {
    "enabled": true,
-   "items": 11599,
+   "items": 11601,
    "errors": [],
-   "seconds": 1402,
+   "seconds": 1399,
    "failed_cats": [],
-   "matched": 7568,
-   "scraped": 11509
+   "matched": 7571,
+   "scraped": 11511
   },
   "bme": {
    "enabled": true,
-   "items": 9510,
+   "items": 9517,
    "errors": [],
-   "seconds": 2392,
+   "seconds": 2422,
    "failed_cats": [],
-   "matched": 4180,
-   "scraped": 9510
+   "matched": 4185,
+   "scraped": 9517
   },
   "selltech": {
    "enabled": true,
    "items": 1215,
    "errors": [],
-   "seconds": 444,
+   "seconds": 431,
    "failed_cats": [],
    "matched": 798,
    "scraped": 1213
@@ -406,11 +451,11 @@
    "enabled": true,
    "items": 5885,
    "errors": [],
-   "seconds": 906,
+   "seconds": 776,
    "failed_cats": [],
-   "matched": 1380,
+   "matched": 1383,
    "scraped": 5872,
-   "price_mismatch": 29,
+   "price_mismatch": 30,
    "own_products": 4
   },
   "gadgetbd": {
@@ -424,22 +469,24 @@
   },
   "custommacbd": {
    "enabled": true,
-   "items": 4244,
+   "items": 4250,
    "errors": [],
-   "seconds": 16,
+   "seconds": 20,
    "failed_cats": [],
    "matched": 926,
-   "scraped": 4244,
-   "price_mismatch": 34
+   "scraped": 4250,
+   "price_mismatch": 34,
+   "own_products": 3
   },
   "istockbd": {
    "enabled": true,
-   "items": 2834,
+   "items": 2875,
    "errors": [],
-   "seconds": 1,
+   "seconds": 8,
    "failed_cats": [],
-   "matched": 600,
-   "scraped": 2834
+   "matched": 610,
+   "scraped": 2875,
+   "own_products": 10
   },
   "nexttech": {
    "enabled": true,
@@ -447,104 +494,102 @@
    "errors": [],
    "seconds": 59,
    "failed_cats": [],
-   "matched": 243,
+   "matched": 247,
    "scraped": 844,
    "price_mismatch": 4
   },
   "trimmershop": {
    "enabled": true,
-   "items": 98,
-   "errors": [],
-   "seconds": 6,
-   "failed_cats": [],
-   "matched": 58,
-   "scraped": 98,
-   "own_products": 1
+   "items": 0,
+   "errors": [
+    "https://trimmershopbd.com.bd/wp-json/wc/store/v1/products: স্টোর ব্লক করেছে (503 https://trimmershopbd.com.bd/wp-json/wc/store/v1/products?per_page=100&page=1); আজ বাকি পাতা বাদ"
+   ],
+   "seconds": 67,
+   "failed_cats": []
   },
   "executivemachines": {
    "enabled": true,
    "items": 506,
    "errors": [],
-   "seconds": 32,
+   "seconds": 34,
    "failed_cats": [],
    "matched": 139,
    "scraped": 506
   },
   "bdamajan": {
    "enabled": true,
-   "items": 511,
+   "items": 510,
    "errors": [],
-   "seconds": 31,
+   "seconds": 32,
    "failed_cats": [],
    "matched": 19,
-   "scraped": 511
+   "scraped": 510
   },
   "techmarvels": {
    "enabled": true,
-   "items": 316,
+   "items": 318,
    "errors": [],
-   "seconds": 33,
+   "seconds": 39,
    "failed_cats": [],
    "matched": 37,
-   "scraped": 316
+   "scraped": 318
   },
   "onix": {
    "enabled": true,
    "items": 3455,
    "errors": [],
-   "seconds": 1183,
+   "seconds": 1146,
    "failed_cats": [],
-   "matched": 1939,
+   "matched": 1938,
    "scraped": 3354,
-   "price_mismatch": 39,
-   "own_products": 1
+   "price_mismatch": 41
   },
   "globalbrand": {
    "enabled": true,
-   "items": 4293,
+   "items": 4299,
    "errors": [],
-   "seconds": 1425,
+   "seconds": 1360,
    "failed_cats": [],
-   "matched": 2125,
-   "scraped": 4293,
-   "price_mismatch": 35
+   "matched": 2126,
+   "scraped": 4299,
+   "price_mismatch": 36
   },
   "pcbstore": {
    "enabled": true,
    "items": 3101,
    "errors": [],
-   "seconds": 1811,
+   "seconds": 1768,
    "failed_cats": [],
-   "matched": 1661,
+   "matched": 1657,
    "scraped": 3006,
-   "price_mismatch": 73
+   "price_mismatch": 76
   },
   "motionview": {
    "enabled": true,
-   "items": 912,
+   "items": 911,
    "errors": [],
-   "seconds": 444,
+   "seconds": 423,
    "failed_cats": [],
-   "matched": 225,
-   "scraped": 681,
-   "price_mismatch": 23
+   "matched": 222,
+   "scraped": 679,
+   "price_mismatch": 22
   },
   "rio": {
    "enabled": true,
-   "items": 1476,
+   "items": 1481,
    "errors": [],
-   "seconds": 696,
+   "seconds": 742,
    "failed_cats": [],
-   "matched": 475,
-   "scraped": 1247,
+   "matched": 478,
+   "scraped": 1252,
    "price_mismatch": 11,
-   "own_products": 2
+   "own_products": 5
   },
   "mcsolution": {
    "enabled": true,
    "items": 3605,
    "errors": [],
-   "seconds": 264,
+   "seconds": 282,
    "failed_cats": [],
    "matched": 875,
    "scraped": 3590,
