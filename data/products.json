@@ -23911,6 +23911,23 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/adata-32gb-ddr5-5600mhz-ecc-rdimm-registered-11791713894.webp"
  },
+ "adata-32gb-ddr5-5600mhz-rdimm-registered-ecc-server-ram": {
+  "brand": "Adata",
+  "category": "server-parts",
+  "created": "2026-12-28",
+  "features": [
+   "RAM Capacity: 32GB",
+   "RAM Type: DDR5 RDIMM",
+   "BUS Speed: 5600MHz",
+   "Feature: On-die ECC and Side-band ECC"
+  ],
+  "key": "server-parts|32gb 5600 adata ddr5 ecc rdimm registered server",
+  "name": "Adata 32GB DDR5 5600MHz RDIMM Registered ECC Server RAM",
+  "specs": {
+   "capacity": "32GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server-accessories/ram/adata/16gb-ddr4-2400mts/16gb-ddr4-2400mts-01-228x228.webp"
+ },
  "adata-32gb-ddr5l-4800mhz-laptop-ram-ad5s480032g-s": {
   "brand": "Adata",
   "category": "laptop-ram",
@@ -33814,7 +33831,7 @@
    "Motor Type: Brushless Motor",
    "Speed Levels: 3 Adjustable Levels",
    "Max RPM: 7000 RPM, Battery: 2000mah",
-   "Ultra-Mini Design, Magnetic Fit, Click-Lock Lanyard"
+   "Ultra-Mini Design, Click-Lock Lanyard"
   ],
   "key": "fan-cooler|01 aecooly click fan mini neck nk01 portable",
   "name": "Aecooly NK01 Click 01 Mini Portable Neck Fan",
@@ -36400,6 +36417,20 @@
   "specs": {},
   "store_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAALkAAAC5AQMAAABOYwwfAAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAABpJREFUWMPtwQEBAAAAgiD/r25IQAEAAABwZRIRAAEq9bnwAAAAAElFTkSuQmCC"
  },
+ "aitc-kingsman-ddr3-8gb-1600mhz-gaming-ram": {
+  "brand": "AiTC",
+  "category": "desktop-ram",
+  "created": "2026-12-28",
+  "key": "desktop-ram|1600 8gb aitc ddr3 kingsman",
+  "name": "AiTC Kingsman DDR3 8GB 1600mhz Gaming Ram",
+  "specs": {
+   "capacity": "8GB",
+   "form": "DIMM",
+   "speed": "1600MHz",
+   "type": "DDR3"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/Kingsman-DDR3-8GB-1600mhz-Gaming-Ram-250x250.webp"
+ },
  "aitc-kingsman-ddr4-8gb-3200mhz-laptop-ram": {
   "brand": "AITC",
   "category": "laptop-ram",
@@ -37507,6 +37538,48 @@
    "type": "DDR5"
   },
   "store_image": "https://www.pchouse.com.bd/image/cache/catalog/AITC MASTER DDR5 16GB/AITC MASTER DDR5 16GB 1-228x228.png"
+ },
+ "aitc-rapidez-8gb-ddr4-2666mhz-rgb-desktop-ram": {
+  "brand": "AiTC",
+  "category": "desktop-ram",
+  "created": "2026-12-28",
+  "key": "desktop-ram|2666 8gb aitc ddr4 rapidez rgb",
+  "name": "AiTC RAPiDEZ 8GB DDR4 2666Mhz RGB Desktop Ram",
+  "specs": {
+   "capacity": "8GB",
+   "form": "DIMM",
+   "speed": "2666MHz",
+   "type": "DDR4"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/RAPiDEZ-8gb-2666-1-500x500-3-250x250.webp"
+ },
+ "aitc-rapidez-8gb-ddr4-3200mhz-rgb-desktop-ram": {
+  "brand": "AiTC",
+  "category": "desktop-ram",
+  "created": "2026-12-28",
+  "key": "desktop-ram|3200 8gb aitc ddr4 rapidez rgb",
+  "name": "AiTC RAPiDEZ 8GB DDR4 3200Mhz RGB Desktop Ram",
+  "specs": {
+   "capacity": "8GB",
+   "form": "DIMM",
+   "speed": "3200MHz",
+   "type": "DDR4"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/RAPiDEZ-8gb-2666-1-500x500-2-250x250.webp"
+ },
+ "aitc-rapidez-8gb-ddr4-3600mhz-rgb-desktop-ram": {
+  "brand": "AiTC",
+  "category": "desktop-ram",
+  "created": "2026-12-28",
+  "key": "desktop-ram|3600 8gb aitc ddr4 rapidez rgb",
+  "name": "AiTC RAPiDEZ 8GB DDR4 3600Mhz RGB Desktop Ram",
+  "specs": {
+   "capacity": "8GB",
+   "form": "DIMM",
+   "speed": "3600MHz",
+   "type": "DDR4"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/RAPiDEZ-8gb-2666-1-500x500-1-1-250x250.webp"
  },
  "aitc-rapidiez-16gb-ddr4-3200mhz-rgb-desktop-ram": {
   "brand": "AITC",
@@ -115213,7 +115286,7 @@
   "created": "2026-12-08",
   "features": [
    "Processor: Intel Core 5 210H(12M Cache, Up to 4.80GHz)",
-   "RAM: 8GB DDR5 2666MT/S, Storage: 256GB M.2 NVMe PCIe 4.0 SSD",
+   "RAM: 8GB DDR4 2666MT/S, Storage: 256GB M.2 NVMe PCIe 4.0 SSD",
    "Display: 14\" FHD (1920 x 1080), IPS, Anti Glare, 300Nits",
    "Features: Privacy Shutter, Fingerprint, Type-C, WiFi-6, Military Grade"
   ],
@@ -184337,6 +184410,15 @@
   "name": "Bengal BG 106",
   "specs": {},
   "store_image": "https://arafatelecom.com/wp-content/uploads/2025/02/BG-106.jpg"
+ },
+ "benks-urban-magnetic-ipad-protective-case-for-ipad": {
+  "brand": "Benks",
+  "category": "tablet",
+  "created": "2026-12-28",
+  "key": "tablet|benks case ipad magnetic protective urban",
+  "name": "Benks Urban Magnetic iPad Protective Case for iPad",
+  "specs": {},
+  "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/benks-urban-magnetic-ipad-protective-case-for-ipad-6152.png"
  },
  "benq-ah500st-4000-lumens-1080p-short-throw-laser-golf-projector": {
   "brand": "BenQ",
@@ -337219,6 +337301,21 @@
   ],
   "key": "server|6353p dell intel poweredge server t360 tower xeon",
   "name": "Dell PowerEdge T360 Intel Xeon 6353P Tower Server",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-t360/poweredge-t360-01-228x228.webp"
+ },
+ "dell-poweredge-t360-tower-server": {
+  "brand": "Dell",
+  "category": "server",
+  "created": "2026-12-28",
+  "features": [
+   "Processor: Intel Xeon E-2468 2.6Ghz, 8C/16T, 24M Cache, Turbo, HT (65W)",
+   "Chassis Type: 3.5\" Chassis with up to 8 Hot Plug Hard Drives and AIC PERC, hot-plug PSU",
+   "Memory: 32GB UDIMM, 4800MT/s ECC, 4 DIMM Slot",
+   "RAID Controller: Software RAID S160"
+  ],
+  "key": "server|dell poweredge server t360 tower",
+  "name": "Dell PowerEdge T360 Tower Server",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/server/dell/poweredge-t360/poweredge-t360-01-228x228.webp"
  },
@@ -492024,6 +492121,15 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/speaker/havit/sk832bt/sk832bt-01-228x228.webp"
  },
+ "havit-sk834bt-bluetooth-speaker": {
+  "brand": "Havit",
+  "category": "bluetooth-speaker",
+  "created": "2026-12-28",
+  "key": "bluetooth-speaker|bluetooth havit sk834bt speaker",
+  "name": "Havit SK834BT Bluetooth Speaker",
+  "specs": {},
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/12/sk834bt-01-500x500-1-250x250.webp"
+ },
  "havit-sk835bt-fabric-portable-bluetooth-speaker": {
   "brand": "Havit",
   "category": "bluetooth-speaker",
@@ -572962,6 +573068,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/hpe-proliant-dl380-generation11-2x-intel-xeon-11731414826.webp"
  },
+ "hpe-proliant-dl385-gen-11-amd-epyc-9754-128-core-rack-server": {
+  "brand": "HPE",
+  "category": "server",
+  "created": "2026-12-28",
+  "features": [
+   "Processor: 2x AMD EPYC 9754 2.25GHz 128-core 360W Processor",
+   "Memory: HPE 1.5TB (16x96GB) Dual Rank DDR5-4800 Registered Smart Memory Kit",
+   "Storage: 3 x HPE 7.68TB NVMe SSD",
+   "Power Supply: 2 x HPE 1800W FS Platinum Hot Plugable Low Halogen Power Supply Kit"
+  ],
+  "key": "server|11 128 9754 amd core dl385 epyc hpe proliant rack server",
+  "name": "HPE ProLiant DL385 Gen 11 AMD EPYC 9754 128-Core Rack Server",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server/hpe/proliant-dl385/proliant-dl385-01-228x228.webp"
+ },
  "hpe-proliant-microserver-gen10-plus-v2-ultra-micro-tower-server": {
   "brand": "HPE",
   "category": "server",
@@ -621311,7 +621432,7 @@
   "created": "2026-11-10",
   "features": [
    "Battery Capacity: 10000mAh, (38.5Wh)",
-   "Input: 1x Type-C:, 1 x Lightning",
+   "Input: 2x Type-C",
    "Output: 1x Type-C",
    "Wireless Output: 5W/7.5W/10W/15W (Max)"
   ],
@@ -637154,6 +637275,36 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/earbuds/kieslect/notepods-10s/kieslect-ai-notepods-10s-03-228x228.webp"
  },
+ "kieslect-aurelia": {
+  "brand": "Kieslect",
+  "category": "smart-watch",
+  "created": "2026-12-28",
+  "features": [
+   "Display: 1.73\" AMOLED Display (402 × 402)",
+   "178 Sports Modes, 1ATM Water Resistance",
+   "Battery: 300mAh, Up to 9 Days Backup",
+   "Bluetooth v5.3, NFC Support"
+  ],
+  "key": "smart-watch|aurelia kieslect",
+  "name": "Kieslect Aurelia",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/smart-watch/kieslect/aurelia/aurelia-01-228x228.webp"
+ },
+ "kieslect-balance-3pro": {
+  "brand": "Kieslect",
+  "category": "smart-watch",
+  "created": "2026-12-28",
+  "features": [
+   "Display: 1.85\" AMOLED Display (390×450)",
+   "Built-in AI Assistant, Bluetooth v5.3 Calling",
+   "110+ Sports Modes, IP68 Water Resistance",
+   "Up to 7 Days Backup, NFC, SOS"
+  ],
+  "key": "smart-watch|3pro balance kieslect",
+  "name": "Kieslect Balance 3Pro",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/smart-watch/kieslect/balance-3pro/balance-3pro-02-228x228.webp"
+ },
  "kieslect-balancer": {
   "brand": "Kieslect",
   "category": "smart-watch",
@@ -637831,6 +637982,36 @@
   "name": "Kieslect Pura Reno",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/smart-watch/kieslect/pura-reno/pura-reno-03-228x228.webp"
+ },
+ "kieslect-pura3": {
+  "brand": "Kieslect",
+  "category": "smart-watch",
+  "created": "2026-12-28",
+  "features": [
+   "1.19\" AMOLED Display",
+   "Bluetooth Calling, Instant App Notifications",
+   "200+ Watch Faces, IP68 Waterproof",
+   "24/7 All-Day Health Monitoring"
+  ],
+  "key": "smart-watch|kieslect pura3",
+  "name": "Kieslect Pura3",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/smart-watch/kieslect/pura3/kieslect-pura3-02-228x228.webp"
+ },
+ "kieslect-s4": {
+  "brand": "Kieslect",
+  "category": "smart-watch",
+  "created": "2026-12-28",
+  "features": [
+   "Display: 1.46\" Semi-AMOLED Display (390×360)",
+   "Built-in AI Assistant, Bluetooth v5.3 Calling",
+   "107+ Sports Modes, 3ATM Water Resistance",
+   "Up to 10 Days Backup, NFC, SOS"
+  ],
+  "key": "smart-watch|kieslect s4",
+  "name": "Kieslect S4",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/smart-watch/kieslect/s4-/s4-05-228x228.webp"
  },
  "kimtigo-16gb-3200mhz-cl22-ddr4-destop-ram-with-heatsink": {
   "brand": "Kimtigo",
@@ -662244,6 +662425,15 @@
   "name": "LDNIO 2 Pin 5 Port White Power Strip #SC5309, (3 x USB)",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/ldnio-3-pin-5-port-white-power-strip-with-11663585834.webp"
+ },
+ "ldnio-240w-usb-4-0-thunderbolt-fast-charging-data-cable": {
+  "brand": "Ldnio",
+  "category": "cable",
+  "created": "2026-12-28",
+  "key": "cable|240w 4.0 cable charging data fast ldnio thunderbolt usb",
+  "name": "Ldnio 240w USB 4.0 Thunderbolt Fast Charging Data Cable",
+  "specs": {},
+  "store_image": null
  },
  "ldnio-3-pin-10-port-white-power-strip-sc10610-1x-type-c-5x-usb": {
   "brand": "LDNIO",
@@ -822355,6 +822545,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/one-by-wacom-small-ctl-472k1-fx-black-graphics-11601964148.webp"
  },
+ "one-step-hair-dryer-and-volumizer-3-in-1": {
+  "brand": "One",
+  "category": "grooming",
+  "created": "2026-12-28",
+  "key": "grooming|1 3 dryer hair one step volumizer",
+  "name": "One Step Hair Dryer and Volumizer 3 in 1",
+  "specs": {},
+  "store_image": "https://bdamajanshop.com/wp-content/uploads/2024/07/Gemini_Generated_Image_y3hwf7y3hwf7y3hw.png"
+ },
  "oneodio-a71-over-ear-headphone": {
   "brand": "OneOdio",
   "category": "headphone",
@@ -844919,6 +845118,15 @@
   "name": "Oraimo PowerJet 501 50000mAh 85W Ultra Fast Powerbank",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P7962607004/memory-ghost-ssd-powerjet-501-cover.webp"
+ },
+ "oraimo-powerjet-501-50000mah-power-bank-opb-750sq": {
+  "brand": "Oraimo",
+  "category": "power-bank",
+  "created": "2026-12-28",
+  "key": "power-bank|50000mah 501 750sq bank opb oraimo power powerjet",
+  "name": "Oraimo PowerJet 501 50000mAh Power Bank OPB-750SQ",
+  "specs": {},
+  "store_image": null
  },
  "oraimo-powerjet-801-80000mah-230w-fast-charging-power-bank": {
   "brand": "Oraimo",
@@ -927706,6 +927914,15 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/remax-coozy-series-rpp-70-cz-013-10000mah-power-11559382343.webp"
  },
+ "remax-cp-2-20000mah-22-5w-fast-charging-power-bank-with-ac-plug-15w-magnetic": {
+  "brand": "REMAX",
+  "category": "power-bank",
+  "created": "2026-12-28",
+  "key": "power-bank|15w 2 20000mah 22.5w ac bank charging cp fast magnetic plug power remax wireless",
+  "name": "REMAX CP-2 20000mAh 22.5W Fast Charging Power Bank with AC Plug & 15W Magnetic Wireless Charging",
+  "specs": {},
+  "store_image": null
+ },
  "remax-f21-water-cooling-oscillating-fan-with-display": {
   "brand": "Remax",
   "category": "fan-cooler",
@@ -940436,6 +940653,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/ruijie-rg-eg710xs-quad-core-180ghz-cpu-2gb-ram-11785647193.webp"
  },
+ "ruijie-rg-eg710xs-reyee-10-port-gigabit-cloud-managed-router": {
+  "brand": "Ruijie",
+  "category": "router",
+  "created": "2026-12-28",
+  "features": [
+   "700 Concurrent Clients, 3 Gbps Throughput",
+   "Ports: 4 × 1Gbps, 4 × 2.5Gbps, 2 × 10GE SFP+",
+   "300 VPN Tunnels, 4 Gbps Turbo Mode",
+   "Multi-WAN, Intelligent  Load Balancing"
+  ],
+  "key": "router|10 cloud eg710xs gigabit managed port reyee rg router ruijie",
+  "name": "Ruijie RG-EG710XS Reyee 10-Port Gigabit Cloud Managed Router",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/router/ruijie/rg-eg710xs/rg-eg710xs-02-228x228.webp"
+ },
  "ruijie-rg-es05-5-port-10-100-mbps-unmanaged-desktop-switch": {
   "brand": "Ruijie",
   "category": "network-switch",
@@ -948804,6 +949036,40 @@
    "capacity": "32GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/samsung-32gb-ddr4-3200mts-udimm-ecc-server-ram-11725274378.webp"
+ },
+ "samsung-32gb-ddr4-5600mhz-rdimm-ecc-server-ram": {
+  "brand": "Samsung",
+  "category": "server-parts",
+  "created": "2026-12-28",
+  "features": [
+   "RAM Capacity: 32GB",
+   "RAM Type: DDR4 RDIMM",
+   "BUS Speed: 5600MHz",
+   "Feature: ECC Memory"
+  ],
+  "key": "server-parts|32gb 5600 ddr4 ecc rdimm samsung server",
+  "name": "Samsung 32GB DDR4 5600MHz RDIMM ECC Server RAM",
+  "specs": {
+   "capacity": "32GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server-accessories/ram/samsung/32gb-ddr4-5600mhz/32gb-ddr4-5600mhz-01-228x228.webp"
+ },
+ "samsung-32gb-ddr4-5600mhz-udimm-ecc-server-ram": {
+  "brand": "Samsung",
+  "category": "server-parts",
+  "created": "2026-12-28",
+  "features": [
+   "RAM Capacity: 32GB",
+   "RAM Type: DDR4 UDIMM",
+   "BUS Speed: 5600MHz",
+   "Feature: ECC Memory"
+  ],
+  "key": "server-parts|32gb 5600 ddr4 ecc samsung server",
+  "name": "Samsung 32GB DDR4 5600MHz UDIMM ECC Server RAM",
+  "specs": {
+   "capacity": "32GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server-accessories/ram/samsung/32gb-ddr4-5600mhz/32gb-ddr4-5600mhz-0-01-228x228.webp"
  },
  "samsung-32gb-ddr5-5600mhz-rdimm-ecc-server-ram": {
   "brand": "Samsung",
@@ -1024391,6 +1024657,23 @@
    "capacity": "16GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/synology-16gb-ddr4-2666mhz-so-dimm-ecc-unbuffered-11704458489.webp"
+ },
+ "synology-16gb-ddr4l-so-dimm-ecc-unbuffered-server-ram": {
+  "brand": "Synology",
+  "category": "server-parts",
+  "created": "2026-12-28",
+  "features": [
+   "RAM Capacity: 16GB",
+   "RAM Type: DDR4 DIMM",
+   "Unbuffered ECC Memory",
+   "No. of Pins: 288"
+  ],
+  "key": "server-parts|16gb ddr4 ecc server synology unbuffered",
+  "name": "Synology 16GB DDR4L SO-DIMM ECC Unbuffered Server RAM",
+  "specs": {
+   "capacity": "16GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server-accessories/ram/synology/16gb-ddr4l-so-dimm/16gb-ddr4l-so-dimm-01-228x228.webp"
  },
  "synology-16gb-ddr4l-so-dimm-ecc-unbuffered-server-ram-d4es03-16g": {
   "brand": "Synology",
@@ -1115401,6 +1115684,15 @@
   },
   "store_image": "https://www.ultratech.com.bd/image/cache/catalog/ssd/trm/n100-pro-256gb/trm-n100-pro-256gb-m2-nvme-ssd-250x250.jpg"
  },
+ "trn-cs4-10mm-dual-magnetic-circuit-dynamic-drive-earphones-3-5mm": {
+  "brand": "TRN",
+  "category": "earphone",
+  "created": "2026-12-28",
+  "key": "earphone|10mm 3.5mm circuit cs4 dual dynamic earphones magnetic trn",
+  "name": "TRN CS4 10MM Dual Magnetic Circuit Dynamic Drive Earphones 3.5mm",
+  "specs": {},
+  "store_image": "https://sheitech.com.bd/wp-content/uploads/2025/07/TRN-CS4-10MM-Dual-Magnetic-Circuit-Dynamic-Drive-In-Ear-Earphones-3.5mm.avif"
+ },
  "trn-mt1-hifi-in-ear-earphone": {
   "brand": "TRN",
   "category": "earphone",
@@ -1185101,6 +1185393,24 @@
   },
   "store_image": "https://arafatelecom.com/wp-content/uploads/2025/02/vivo-t3-lite.jpg"
  },
+ "vivo-t3-pro-5g": {
+  "brand": "VIVO",
+  "category": "smartphone",
+  "created": "2026-12-28",
+  "key": "smartphone|5g pro t3 vivo",
+  "name": "VIVO T3 PRO 5G",
+  "specs": {},
+  "store_image": null
+ },
+ "vivo-t3-ultra-5g": {
+  "brand": "VIVO",
+  "category": "smartphone",
+  "created": "2026-12-28",
+  "key": "smartphone|5g t3 ultra vivo",
+  "name": "VIVO T3 ULTRA 5G",
+  "specs": {},
+  "store_image": null
+ },
  "vivo-t4-5g": {
   "brand": "Vivo",
   "category": "smartphone",
@@ -1185287,6 +1185597,15 @@
    "capacity": "8GB"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P6822506006/vivo-mobile-phone-v40-lite-cover.webp"
+ },
+ "vivo-v40-pro-5g": {
+  "brand": "Vivo",
+  "category": "smartphone",
+  "created": "2026-12-28",
+  "key": "smartphone|5g pro v40 vivo",
+  "name": "Vivo V40 Pro 5G",
+  "specs": {},
+  "store_image": null
  },
  "vivo-v50-5g-12gb-ram-256gb-rom-satin-black-smartphone-dual-physical-sim": {
   "brand": "Vivo",
@@ -1186918,6 +1187237,15 @@
    "capacity": "6GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/vivo-y32-6gb-ram-128gb-rom-twilight-red-11791373903.webp"
+ },
+ "vivo-y400-pro-5g": {
+  "brand": "Vivo",
+  "category": "smartphone",
+  "created": "2026-12-28",
+  "key": "smartphone|5g pro vivo y400",
+  "name": "Vivo Y400 Pro 5G",
+  "specs": {},
+  "store_image": null
  },
  "vivo-y500": {
   "brand": "Vivo",
@@ -1190098,6 +1190426,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/air-conditioner/walton/wsi-inverna-supersaver-12j-smart-plasma/wsi-inverna-supersaver-12j-smart-plasma-01-228x228.webp"
  },
+ "walton-1-ton-voice-control-inverter-ac": {
+  "brand": "Walton",
+  "category": "ac",
+  "created": "2026-12-28",
+  "features": [
+   "Technology: Inverter, Smart Control",
+   "Cooling Capacity: 12000 BTU/Hr",
+   "Compressor: Rotary, Copper Tube",
+   "Features: Voice Control, UV-Care Technology"
+  ],
+  "key": "ac|1 ac control inverter ton voice walton",
+  "name": "Walton 1 Ton Voice Control Inverter AC",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/air-conditioner/walton/wsi-oceanus-voice-control-12j-uv-care/wsi-oceanus-voice-control-12j-uv-care-01-228x228.webp"
+ },
  "walton-1-ton-wifi-inverter-ac": {
   "brand": "Walton",
   "category": "ac",
@@ -1190159,6 +1190502,21 @@
   "name": "Walton 2 Ton Inverter AC",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/air-conditioner/walton/wsi-inverna-supersaver-24h-plasma/wsi-inverna-supersaver-24h-plasma-official-228x228.webp"
+ },
+ "walton-2-ton-smart-plasma-inverter-ac": {
+  "brand": "Walton",
+  "category": "ac",
+  "created": "2026-12-28",
+  "features": [
+   "Technology: Inverter, Smart Control",
+   "Cooling Capacity: 24000 BTU/Hr",
+   "Compressor: Rotary, Microchannel",
+   "Features: Air Plasma, WiFi, AI Doctor, ECO-Friendly"
+  ],
+  "key": "ac|2 ac inverter plasma smart ton walton",
+  "name": "Walton 2 Ton Smart Plasma Inverter AC",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/air-conditioner/walton/wsi-inverna-supersaver-24h-smart-plasma/wsi-inverna-supersaver-24h-smart-plasma-01-228x228.webp"
  },
  "walton-3-in-1-multiple-charging-usb-cable-wuaw001sn": {
   "brand": "Walton",
