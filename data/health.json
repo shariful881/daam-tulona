@@ -1,12 +1,12 @@
 {
- "date": "2026-12-30",
- "scraped_at": "2026-12-30T02:01+06:00",
+ "date": "2026-12-31",
+ "scraped_at": "2026-12-31T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32443,
+   "items": 32470,
    "errors": [],
-   "seconds": 1860,
+   "seconds": 1857,
    "failed_cats": []
   },
   "ultratech": {
@@ -128,21 +128,21 @@
    "enabled": true,
    "items": 4030,
    "errors": [],
-   "seconds": 1325,
+   "seconds": 1328,
    "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1543,
    "errors": [],
-   "seconds": 666,
+   "seconds": 677,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 499,
+   "seconds": 492,
    "failed_cats": []
   },
   "walton": {
@@ -160,7 +160,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 696,
+   "seconds": 694,
    "failed_cats": []
   },
   "ryans": {
@@ -437,14 +437,14 @@
    "enabled": true,
    "items": 1853,
    "errors": [],
-   "seconds": 484,
+   "seconds": 485,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 399,
    "errors": [],
-   "seconds": 137,
+   "seconds": 138,
    "failed_cats": []
   },
   "computervision": {
@@ -453,45 +453,47 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3222,
+   "seconds": 3227,
    "failed_cats": [],
-   "matched": 6926,
-   "scraped": 9737
+   "matched": 6927,
+   "scraped": 9740
   },
   "eerna": {
    "enabled": true,
-   "items": 4614,
+   "items": 5639,
    "errors": [],
-   "seconds": 1833,
+   "seconds": 2471,
    "failed_cats": [],
-   "matched": 3072,
-   "scraped": 4593
+   "matched": 3869,
+   "scraped": 5577
   },
   "pqs": {
    "enabled": true,
-   "items": 11603,
-   "errors": [],
-   "seconds": 1389,
+   "items": 10985,
+   "errors": [
+    "https://www.pqs.com.bd/pc-component: HTTPError: 525 Server Error: <none> for url: https://www.pqs.com.bd/pc-component?page=48"
+   ],
+   "seconds": 1345,
    "failed_cats": [],
-   "matched": 7570,
-   "scraped": 11513
+   "matched": 7271,
+   "scraped": 10895
   },
   "bme": {
    "enabled": true,
-   "items": 9566,
+   "items": 9578,
    "errors": [],
-   "seconds": 2429,
+   "seconds": 2466,
    "failed_cats": [],
-   "matched": 4218,
-   "scraped": 9566
+   "matched": 4224,
+   "scraped": 9578
   },
   "selltech": {
    "enabled": true,
    "items": 1215,
    "errors": [],
-   "seconds": 425,
+   "seconds": 433,
    "failed_cats": [],
-   "matched": 801,
+   "matched": 800,
    "scraped": 1214
   },
   "arafatelecom": {
@@ -505,14 +507,13 @@
   },
   "sheitech": {
    "enabled": true,
-   "items": 5942,
+   "items": 5943,
    "errors": [],
-   "seconds": 1059,
+   "seconds": 1192,
    "failed_cats": [],
-   "matched": 1398,
-   "scraped": 5929,
-   "price_mismatch": 29,
-   "own_products": 7
+   "matched": 1399,
+   "scraped": 5930,
+   "price_mismatch": 30
   },
   "gadgetbd": {
    "enabled": true,
@@ -520,14 +521,14 @@
    "errors": [
     "https://gadgetbd.com/wp-json/wc/store/v1/products: HTTPError: 404 Client Error: Not Found for url: https://gadgetbd.com/wp-json/wc/store/v1/products/?per_page=100&page=1"
    ],
-   "seconds": 3,
+   "seconds": 2,
    "failed_cats": []
   },
   "custommacbd": {
    "enabled": true,
    "items": 4250,
    "errors": [],
-   "seconds": 18,
+   "seconds": 17,
    "failed_cats": [],
    "matched": 929,
    "scraped": 4250,
@@ -535,18 +536,19 @@
   },
   "istockbd": {
    "enabled": true,
-   "items": 2875,
+   "items": 2883,
    "errors": [],
-   "seconds": 8,
+   "seconds": 5,
    "failed_cats": [],
-   "matched": 622,
-   "scraped": 2875
+   "matched": 626,
+   "scraped": 2883,
+   "own_products": 1
   },
   "nexttech": {
    "enabled": true,
    "items": 844,
    "errors": [],
-   "seconds": 59,
+   "seconds": 61,
    "failed_cats": [],
    "matched": 247,
    "scraped": 844,
@@ -565,7 +567,7 @@
    "enabled": true,
    "items": 506,
    "errors": [],
-   "seconds": 32,
+   "seconds": 34,
    "failed_cats": [],
    "matched": 139,
    "scraped": 506
@@ -583,73 +585,72 @@
    "enabled": true,
    "items": 318,
    "errors": [],
-   "seconds": 33,
+   "seconds": 29,
    "failed_cats": [],
    "matched": 37,
    "scraped": 318
   },
   "onix": {
    "enabled": true,
-   "items": 3455,
+   "items": 3305,
    "errors": [],
-   "seconds": 1155,
+   "seconds": 1114,
    "failed_cats": [],
-   "matched": 1939,
-   "scraped": 3354,
-   "price_mismatch": 40
+   "matched": 1875,
+   "scraped": 3207,
+   "price_mismatch": 39
   },
   "globalbrand": {
    "enabled": true,
-   "items": 4299,
+   "items": 4290,
    "errors": [],
-   "seconds": 1363,
+   "seconds": 1399,
    "failed_cats": [],
-   "matched": 2126,
-   "scraped": 4299,
-   "price_mismatch": 36,
-   "own_products": 1
+   "matched": 2120,
+   "scraped": 4290,
+   "price_mismatch": 35
   },
   "pcbstore": {
    "enabled": true,
-   "items": 3101,
+   "items": 3104,
    "errors": [],
-   "seconds": 1764,
+   "seconds": 1797,
    "failed_cats": [],
-   "matched": 1658,
-   "scraped": 3006,
-   "price_mismatch": 75
+   "matched": 1665,
+   "scraped": 3009,
+   "price_mismatch": 78,
+   "own_products": 1
   },
   "motionview": {
    "enabled": true,
-   "items": 913,
+   "items": 915,
    "errors": [],
-   "seconds": 419,
+   "seconds": 434,
    "failed_cats": [],
    "matched": 225,
-   "scraped": 680,
-   "price_mismatch": 21,
-   "own_products": 1
+   "scraped": 682,
+   "price_mismatch": 23
   },
   "rio": {
    "enabled": true,
-   "items": 1493,
+   "items": 1496,
    "errors": [],
-   "seconds": 703,
+   "seconds": 724,
    "failed_cats": [],
    "matched": 491,
-   "scraped": 1260,
-   "price_mismatch": 12,
-   "own_products": 1
+   "scraped": 1263,
+   "price_mismatch": 13,
+   "own_products": 2
   },
   "mcsolution": {
    "enabled": true,
    "items": 3605,
    "errors": [],
-   "seconds": 260,
+   "seconds": 294,
    "failed_cats": [],
-   "matched": 880,
+   "matched": 881,
    "scraped": 3590,
-   "price_mismatch": 11
+   "price_mismatch": 10
   }
  }
 }

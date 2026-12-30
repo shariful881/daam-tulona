@@ -18392,7 +18392,7 @@
    "Processor: Intel Core Ultra 5 125H (18 MB Cache, Up to 4.5GHz)",
    "RAM: 16GB LPDDR5, Storage: 512GB PCIe Gen4 NVMe SSD",
    "Display: 14\" FHD (1920 × 1080) IPS",
-   "Features: Backlit Keyboard, Type-C, Copilot+ PC"
+   "Features: Backlit Keyboard, Type-C, WiFi 6"
   ],
   "key": "laptop|125h 14 16g 5 55 acer ap14 aspire core fhd pro ultra",
   "name": "Acer Aspire Pro AP14-55 Core Ultra 5 125H 14\" 16G RAM FHD Laptop",
@@ -18407,7 +18407,7 @@
    "Processor: Intel Core Ultra 5 125H (18 MB Cache, Up to 4.5GHz)",
    "RAM: 8GB LPDDR5, Storage: 512GB PCIe Gen4 NVMe SSD",
    "Display: 14\" FHD (1920 × 1080) IPS",
-   "Features: Backlit Keyboard, Type-C, Copilot+ PC"
+   "Features: Backlit Keyboard, Type-C, WiFi 6"
   ],
   "key": "laptop|125h 14 5 55 acer ap14 aspire core fhd pro ultra",
   "name": "Acer Aspire Pro AP14-55 Core Ultra 5 125H 14\" FHD Laptop",
@@ -22378,7 +22378,7 @@
    "Processor: Intel Core Ultra 5 125H (18 MB Cache, Up to 4.5GHz)",
    "RAM: 16GB LPDDR5, Storage: 512GB PCIe Gen4 NVMe SSD",
    "Display: 14\" FHD (1920 × 1080) IPS",
-   "Features: Backlit Keyboard, Type-C, Copilot+ PC"
+   "Features: Backlit Keyboard, Type-C, WiFi 6"
   ],
   "key": "laptop|125h 14 5 55 acer core fhd pro sfp14 swift ultra",
   "name": "Acer Swift Pro SFP14-55 Core Ultra 5 125H 14\" FHD Laptop",
@@ -60561,6 +60561,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/anker-soundcore-space-2-anc-seafoam-green-11783164705.webp"
  },
+ "anker-soundcore-space-2-anc-wireless-headphone": {
+  "brand": "Anker",
+  "category": "headphone",
+  "created": "2026-12-31",
+  "features": [
+   "Driver: 40mm Double-Layer Diaphragm Drivers",
+   "4-Stage Active Noise Canceling System",
+   "Connectivity: Bluetooth v6.1, LDAC Supported",
+   "Up to 50-Hour Playtime with ANC On"
+  ],
+  "key": "headphone|2 anc anker headphone soundcore space wireless",
+  "name": "Anker Soundcore Space 2 ANC Wireless Headphone",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/headphone/anker/space-2/space-2-03-228x228.webp"
+ },
  "anker-soundcore-space-2-nc-headphones": {
   "brand": "Anker",
   "category": "headphone",
@@ -75560,6 +75575,19 @@
    "interface": "NVMe PCIe"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P1062506119/apacer-ssd-as2280q4l-2tb-cover.webp"
+ },
+ "apacer-as2280q4l-2tb-pcie-gen-4x4-m-2-nvme-ssd": {
+  "brand": "Apacer",
+  "category": "ssd",
+  "created": "2026-12-31",
+  "key": "ssd|2tb 4x4 apacer as2280q4l m.2 pcie",
+  "name": "Apacer AS2280Q4L 2TB PCIe Gen 4x4 M.2 NVMe SSD",
+  "specs": {
+   "capacity": "2TB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/APACHER/acer-as2280q4l-2tb-m2-nvme-ssd-250x250.webp"
  },
  "apacer-as2280q4l-512gb-m-2-2280-internal-ssd-ap512gas2280q4l-1": {
   "brand": "Apacer",
@@ -112826,6 +112854,17 @@
    "capacity": "8GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/asus-dual-geforce-rtx-3050-v2-oc-edition-8gb-11685453421.webp"
+ },
+ "asus-dual-geforce-rtx-3060-ti-mini-v2-oc-edition-8gb-gddr6-lhr-graphics-card": {
+  "brand": "ASUS",
+  "category": "graphics-card",
+  "created": "2026-12-31",
+  "key": "graphics-card|3060 8gb asus card dual gddr6 geforce lhr mini oc rtx ti v2",
+  "name": "ASUS DUAL GeForce RTX 3060 Ti MINI V2 OC Edition 8GB GDDR6 LHR Graphics Card",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/asus-dual-geforce-rtx-3060-ti-mini-v2-oc-lhr-01-500x500-1-250x250.webp"
  },
  "asus-dual-geforce-rtx-3060-ti-oc-edition-8gb-gddr6x-graphics-card-dual-rtx3060ti": {
   "brand": "ASUS",
@@ -404170,6 +404209,20 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P3352506038/fanvil-ip-phone-y501-y-cover.webp"
  },
+ "fanxiang-8gb-ddr4-3200mhz-with-heatsink-desktop-ram-black": {
+  "brand": "FanXiang",
+  "category": "desktop-ram",
+  "created": "2026-12-31",
+  "key": "desktop-ram|3200 8gb black ddr4 fanxiang heatsink",
+  "name": "FanXiang 8GB DDR4 3200MHz With Heatsink Desktop RAM Black",
+  "specs": {
+   "capacity": "8GB",
+   "form": "DIMM",
+   "speed": "3200MHz",
+   "type": "DDR4"
+  },
+  "store_image": null
+ },
  "fanz-fs563n-matte-white-56-inch-ceiling-fan-inverter-dc-motor-led-light-smart-co": {
   "brand": "Fanz",
   "category": "fan-cooler",
@@ -453644,6 +453697,66 @@
   "name": "GMS-WT-5 RGB Colorful LED Light Soft Large Gaming Mouse Pad",
   "specs": {},
   "store_image": "https://www.ultratech.com.bd/image/cache/2022/10/GMS-WT-5-RGB-Colorful-LED-Light-Soft-Large-Gaming-Mouse-Pad-250x250.jpg"
+ },
+ "gobox-gv-200bi-bi-color-led-video-light": {
+  "brand": "Gobox",
+  "category": "camera-accessories",
+  "created": "2026-12-31",
+  "features": [
+   "200W Bi-Color LED Light, 0-100% Brightness",
+   "Color Temperature: 2700K–6500K",
+   "8 Lighting Effects, 120° Beam Angle",
+   "Control: Remote, Knob, App"
+  ],
+  "key": "camera-accessories|200bi bi color gobox gv led light video",
+  "name": "Gobox GV-200Bi Bi-Color LED Video Light",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/camera-accessories/flash/gv-200bi/gv-200bi-03-228x228.webp"
+ },
+ "gobox-gv-300bi-bi-color-led-video-light": {
+  "brand": "Gobox",
+  "category": "camera-accessories",
+  "created": "2026-12-31",
+  "features": [
+   "300W Bi-Color LED Light, 0-100% Brightness",
+   "Color Temperature: 2700K–6500K",
+   "8 Lighting Effects, 120° Beam Angle",
+   "Control: Remote, Knob, App"
+  ],
+  "key": "camera-accessories|300bi bi color gobox gv led light video",
+  "name": "Gobox GV-300Bi Bi-Color LED Video Light",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/camera-accessories/flash/gv-300bi/gv-300bi-00-02-228x228.webp"
+ },
+ "gobox-gv-500bi-bi-color-led-video-light": {
+  "brand": "Gobox",
+  "category": "camera-accessories",
+  "created": "2026-12-31",
+  "features": [
+   "500W Bi-Color LED Light, 30,000 Lumens",
+   "Color Temperature: 2700K–6500K",
+   "8 Lighting Effects, 120° Beam Angle",
+   "Standard Bowens Mount, Control: Remote, Knob, App"
+  ],
+  "key": "camera-accessories|500bi bi color gobox gv led light video",
+  "name": "Gobox GV-500Bi Bi-Color LED Video Light",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/camera-accessories/flash/gv-500bi/gv-500bi-01-228x228.webp"
+ },
+ "gobox-x100-cob-video-light": {
+  "brand": "Gobox",
+  "category": "camera-accessories",
+  "created": "2026-12-31",
+  "features": [
+   "100W Output Power, Built-in 20000mAh Battery",
+   "Output: 2900 Lux at 1m (5600K), CRI ≥96",
+   "2700K–6500K Color Temperature, RGB Modes",
+   "Knob and App Control, Cooling Fan and Heat Dissipation Fins"
+  ],
+  "key": "camera-accessories|cob gobox light video x100",
+  "name": "Gobox X100 COB Video Light",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/camera-accessories/flash/x100/x100-02-228x228.webp"
  },
  "god-of-war-for-ps4-and-ps5": {
   "brand": "God",
@@ -536655,6 +536768,15 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P2092506048/hoco-cable-x89-wind-cover.webp"
  },
+ "hoco-x910-usb-a-to-usb-c-3-0a-fast-charging-nylon-braided-data-cable-25cm": {
+  "brand": "Hoco",
+  "category": "cable",
+  "created": "2026-12-31",
+  "key": "cable|25cm 3.0a a braided c cable charging data fast hoco nylon to usb x910",
+  "name": "Hoco X910 USB-A to USB-C 3.0A Fast Charging Nylon Braided Data Cable 25CM",
+  "specs": {},
+  "store_image": null
+ },
  "hoco-x96-cable-type-c": {
   "brand": "Hoco",
   "category": "cable",
@@ -565125,7 +565247,7 @@
   "created": "2026-11-11",
   "features": [
    "Processor: Intel Core i3-14100 (12M Cache, up to 4.70 GHz)",
-   "Memory: 8GB DDR5, Storage: 512GB NVMe PCIe SSD",
+   "Memory: 8GB DDR4 3200Mhz, Storage: 512GB NVMe PCIe SSD",
    "Graphics: Integrated, Intel UHD Graphics 770",
    "HP USB Keyboard & Mouse"
   ],
@@ -608252,15 +608374,30 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P2562609003/apc-power-station-explorer-300d-cover.webp"
  },
+ "jackery-explorer-300d-300w-portable-power-station": {
+  "brand": "Jackery",
+  "category": "power-station",
+  "created": "2026-12-31",
+  "features": [
+   "DC Output: Up to 300W",
+   "DC Output Voltage: 12V, 10A Max",
+   "Battery Capacity: 288Wh (19.2V/15Ah) LiFePO4",
+   "Charging By AC, Solar, and Car Charger"
+  ],
+  "key": "power-station|300d 300w explorer jackery portable power station",
+  "name": "Jackery Explorer 300D 300W Portable Power Station",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/portable-power-station/jackery/explorer-300d/explorer-300d-02-228x228.webp"
+ },
  "jackery-explorer-500-v2-500w-portable-power-station": {
   "brand": "Jackery",
   "category": "power-station",
   "created": "2026-11-11",
   "features": [
-   "Capacity: 512Wh LiFePO4 (6k Cycles to 70%)",
-   "Output: 500W Pure Sine Wave",
-   "Safety: Integrated BMS Protection",
-   "Design: Portable Power Station"
+   "AC Output: Up to 500W (1000W Surge Peak)",
+   "AC Output Voltage: 220-240V 50Hz, 10A Max",
+   "Battery Capacity: 512Wh (25.6V/20Ah) LiFePO4",
+   "Charging By AC, Solar, and Car Charger"
   ],
   "key": "power-station|500 500w explorer jackery portable power station v2",
   "name": "Jackery Explorer 500 v2 500W Portable Power Station",
@@ -684570,14 +684707,10 @@
   "category": "laptop",
   "created": "2026-11-11",
   "features": [
-   "Processor Type.: Core Ultra 7",
-   "Generation: Ultra",
-   "RAM: 16GB",
-   "Storage: 512GB SSD",
-   "Graphics Memory: Shared",
-   "Graphics Chipset: Intel Arc 140V Graphics",
-   "Display Size (Inch): 14",
-   "Color: Luna Gray"
+   "Processor: Intel Core Ultra 7 256V (12MB Cache, Max Turbo up to 4.8GHz)",
+   "RAM: 16GB LPDDR5x-8533MHz, Storage: 512GB M.2 PCIe 4.0x4 NVMe SSD",
+   "Display: 14\" WUXGA (1920x1200) OLED, 60Hz, 600nits (peak)",
+   "Features: Backlit Keyboard, Windows 11, Type-C, Wi-Fi 7, Bluetooth 5.4"
   ],
   "key": "laptop|14 14ill10 16gb 256v 512gb 7 7i aura copilot core lenovo oled slim ultra yoga",
   "name": "Lenovo Yoga Slim 7i Aura Edition 14ILL10 Core Ultra 7 256V 16GB RAM 512GB SSD 14 inch OLED Laptop Copilot+ PC",
@@ -713040,6 +713173,17 @@
   },
   "store_image": "https://www.startech.com.bd/image/cache/catalog/laptop/apple/macbook-neo/macbook-neo-citrus-228x228.webp"
  },
+ "macbook-neo-citrus-256gb-international-cn": {
+  "brand": "Apple",
+  "category": "laptop",
+  "created": "2026-12-31",
+  "key": "laptop|256gb citrus international macbook neo",
+  "name": "MacBook Neo Citrus 256GB International (CN)",
+  "specs": {
+   "capacity": "256GB"
+  },
+  "store_image": "https://cdn.shopify.com/s/files/1/0471/6039/3896/files/MacBook-Neo-Price-in-Bangladesh.webp?v=1797885970"
+ },
  "macbook-pro-14-2023-14-inch-liquid-retina-xdr-display-apple-m3-pro-11-core-cpu": {
   "brand": "MacBook",
   "category": "laptop",
@@ -721780,6 +721924,21 @@
   "name": "Marsriva MR-LBP12-200-LAR 12.8V 200Ah LiFePO4 Solar Battery",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/ups-battery/marsriva/mr-lbp12-200-lar/mr-lbp12-200-lar-01-228x228.webp"
+ },
+ "marsriva-mr-lfp12-100-lar-12-8v-100ah-lifepo4-solar-battery": {
+  "brand": "Marsriva",
+  "category": "battery",
+  "created": "2026-12-31",
+  "features": [
+   "Nominal Voltage: 12.8V (4S4P), Nominal Capacity: 100Ah",
+   "Battery Type: LiFePO4 Battery, Self Discharging: <3% per month",
+   "6000 Cycle Life, Support Wide Temperature Range",
+   "Built-in BMS, Support Connected in Parallel Mode"
+  ],
+  "key": "battery|100 100ah 12.8v battery lar lfp12 lifepo4 marsriva mr solar",
+  "name": "Marsriva MR-LFP12-100-LAR 12.8V 100Ah LiFePO4 Solar Battery",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/ups-battery/marsriva/mr-lbp12-100-lar/mr-lbp12-100-lar-01-228x228.webp"
  },
  "marsriva-mr-lfp12-200-lar-12-8v-200ah-lifepo4-solar-battery": {
   "brand": "Marsriva",
@@ -788753,6 +788912,25 @@
    "interface": "NVMe PCIe"
   },
   "store_image": "https://adminapi.applegadgetsbd.com/storage/media/medium/MSI-SPATIUM-M371-500GB-NVME-M.2-SSD-4526.png"
+ },
+ "msi-spatium-m450-500gb-pcie-4-0-nvme-m-2-ssd": {
+  "brand": "MSI",
+  "category": "ssd",
+  "created": "2026-12-31",
+  "features": [
+   "Interface: PCIe Gen4x4, NVMe 1.4",
+   "Sequential Read/Write: 3000/2000 MB/s",
+   "Form Factor: M.2 2280",
+   "Controller: PHISON E19T"
+  ],
+  "key": "ssd|4.0 500gb m.2 m450 msi pcie spatium",
+  "name": "MSI SPATIUM M450 500GB PCIe 4.0 NVMe M.2 SSD",
+  "specs": {
+   "capacity": "500GB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/ssd/msi/m450-500gb/m450-500gb-02-228x228.webp"
  },
  "msi-spatium-m450-nvme-1tb-m-2-2280-pcie-gen-4-0x4-internal-ssd": {
   "brand": "MSI",
@@ -948227,6 +948405,21 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P7912606002/sako-power-station-e-sun-2kva-cover.webp"
  },
+ "sako-2kva-off-grid-hybrid-solar-package": {
+  "brand": "Sako",
+  "category": "solar",
+  "created": "2026-12-31",
+  "features": [
+   "Inverter: SAKO E-Sun 2kVA Single Phase Off Grid Hybrid Solar Inverter",
+   "Battery: SAKO Li-Max12100 1.28kWH 100Ah Lithium Solar Battery",
+   "JinKo 66HL4M-BDV 620W N-Type Bifacial Module Dual Glass Solar Panel",
+   "Backup Time: 1Hour to 2Hour (Depand on load)"
+  ],
+  "key": "solar|2kva grid hybrid off package sako solar",
+  "name": "Sako 2kVA Off Grid Hybrid Solar Package",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/solar-package/2kva-solar-package/2kva-off-grid-hybrid-solar-package-01-228x228.webp"
+ },
  "sako-3kva-pure-sine-wave-hybrid-solar-inverter": {
   "brand": "SAKO",
   "category": "power-station",
@@ -959109,7 +959302,7 @@
   "features": [
    "Display: 11\" WQXGA Dynamic AMOLED 2X, 120Hz, HDR10+",
    "Processor: Mediatek Dimensity 9400+ (3 nm)",
-   "RAM: 12GB, Storage: 128GB/256GB",
+   "RAM: 12GB, Storage: 256GB",
    "Features: Display Fingerprint, IP68, Li-Po 8400 mAh"
   ],
   "key": "tablet|galaxy keyboard s11 samsung tab",
@@ -961273,6 +961466,21 @@
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0152506276/samsung-speakers-hw-b450-cover.webp"
  },
+ "samsung-hw-b450f-b-series-2-1ch-soundbar-with-subwoofer": {
+  "brand": "Samsung",
+  "category": "speaker",
+  "created": "2026-12-31",
+  "features": [
+   "Channels: 2.1ch Sound System with Wireless Subwoofer",
+   "Audio: Dolby Audio, DTS Virtual:X",
+   "Sound Modes: Bass Boost, Adaptive Sound Lite, Voice Enhance",
+   "Connectivity: HDMI ARC, Optical In, Bluetooth v4.2, USB Music Playback"
+  ],
+  "key": "speaker|2.1ch b b450f hw samsung soundbar subwoofer",
+  "name": "Samsung HW-B450F B-Series 2.1ch Soundbar with Subwoofer",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/speaker/samsung/hw-b650f/hw-b650f-b-series-02-228x228.webp"
+ },
  "samsung-hw-b550-410w-2-1-channel-soundbar-system": {
   "brand": "Samsung",
   "category": "speaker",
@@ -961392,6 +961600,21 @@
   "name": "Samsung HW-Q600C Q Series 360W 3.1.2-Channel Dolby Atmos Soundbar",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0152506340/samsung-speakers-hw-q600c-cover.webp"
+ },
+ "samsung-hw-q600h-q-series-3-1-2ch-soundbar-with-subwoofer": {
+  "brand": "Samsung",
+  "category": "speaker",
+  "created": "2026-12-31",
+  "features": [
+   "True 3.1.2ch Sound, 9 Speakers Audio Effects",
+   "Wireless Dolby Atmos, 3D Aurround Sound",
+   "AI Adaptive Sound, Auto Optimizes Audio Clarity",
+   "Connectivity: Bluetooth v5.3, HDMI"
+  ],
+  "key": "speaker|3.1.2ch hw q q600h samsung soundbar subwoofer",
+  "name": "Samsung HW-Q600H Q-Series 3.1.2ch Soundbar With Subwoofer",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/speaker/samsung/hw-q600c/hw-q600c-01-228x228.webp"
  },
  "samsung-hw-q60t-5-1ch-wireless-soundbar": {
   "brand": "SAMSUNG",
@@ -983541,6 +983764,24 @@
   "name": "SEGOTEP FZ4 Intel/AMD Single Tower 4Heatpipe ARGB Air CPU Cooler Black",
   "specs": {},
   "store_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6AQMAAACyIsh+AAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB5JREFUaN7twQEBAAAAgiD/r25IQAEAAAAAAAAAvwYgOgAB6msFXwAAAABJRU5ErkJggg=="
+ },
+ "segotep-gm650w-80-plus-gold-fully-modular-power-supply-black": {
+  "brand": "Segotep",
+  "category": "power-supply",
+  "created": "2026-12-31",
+  "key": "power-supply|80 black fully gm650w gold modular plus power segotep supply",
+  "name": "Segotep GM650W 80 Plus Gold Fully Modular Power Supply Black",
+  "specs": {},
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/Segotep/image-(39)-250x250h.webp"
+ },
+ "segotep-gm750-750w-80-plus-gold-full-modular-pcie-5-0-atx-3-0-power-supply": {
+  "brand": "SEGOTEP",
+  "category": "power-supply",
+  "created": "2026-12-31",
+  "key": "power-supply|3.0 5.0 750w 80 atx full gm750 gold modular pcie plus power segotep supply",
+  "name": "SEGOTEP GM750 750W 80 Plus Gold Full Modular PCIe 5.0 ATX 3.0 Power Supply",
+  "specs": {},
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/Segotep/image-(41)-250x250.webp"
  },
  "segotep-gn-550w-80-plus-gold-non-modular-power-supply-black": {
   "brand": "Segotep",
@@ -1089886,6 +1090127,15 @@
   "name": "TP-Link Deco M5 AC1300 Mbps Gigabit Dual-Band Wi-Fi System (3-Pack)",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/tp-link-deco-m5-ac1300-whole-home-wi-fi-router-11544870929.webp"
+ },
+ "tp-link-deco-m5-ac1300-secure-whole-home-wi-fi-router-with-access-point-3-pack": {
+  "brand": "TP-Link",
+  "category": "router",
+  "created": "2026-12-31",
+  "key": "router|3 ac1300 access deco fi home link m5 pack point router secure tp whole wi",
+  "name": "TP-Link Deco M5 AC1300 Secure Whole-Home Wi-Fi Router with Access point [3 Pack]",
+  "specs": {},
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/tp-linkdeco-ac1300-500x500-1-1-250x250.webp"
  },
  "tp-link-deco-m5-ac1300-secure-whole-home-wi-fi-router-with-access-point-single": {
   "brand": "TP-Link",
