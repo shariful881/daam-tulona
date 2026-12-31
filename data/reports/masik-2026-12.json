@@ -1,0 +1,340 @@
+{
+ "id": "masik-2026-12",
+ "kind": "month",
+ "path": "bazar/masik/2026-12",
+ "title": "ডিসেম্বর ২০২৬: ইলেকট্রনিক্স বাজারে কী সস্তা হলো, কী দামি (১–৩১ ডিসেম্বর ২০২৬)",
+ "h1": "ডিসেম্বর ২০২৬: ইলেকট্রনিক্স বাজারে কী সস্তা হলো, কী দামি (১–৩১ ডিসেম্বর ২০২৬)",
+ "date": "2026-12-31",
+ "span": "১–৩১ ডিসেম্বর ২০২৬",
+ "desc": "১–৩১ ডিসেম্বর ২০২৬ সময়ে ৩,৭৯৯টি প্রোডাক্টের দাম কমেছে, ২,২২২টির বেড়েছে। সবচেয়ে বেশি দাম কমেছে মনিটর-এ (গড়ে ০.৪%)।",
+ "key": [
+  "১–৩১ ডিসেম্বর ২০২৬ সময়ে ৩,৭৯৯টি প্রোডাক্টের দাম কমেছে, ২,২২২টির বেড়েছে।",
+  "সবচেয়ে বেশি দাম কমেছে মনিটর-এ (গড়ে ০.৪%)।",
+  "সবচেয়ে বেশি দাম বেড়েছে গ্রাফিক্স কার্ড-এ (গড়ে ০.৯%)।"
+ ],
+ "cats": [
+  {
+   "key": "monitor",
+   "name": "মনিটর",
+   "idx": -0.40455396645820585,
+   "n": 1154
+  },
+  {
+   "key": "laptop",
+   "name": "ল্যাপটপ",
+   "idx": -0.2871785347711592,
+   "n": 900
+  },
+  {
+   "key": "ssd",
+   "name": "এসএসডি",
+   "idx": -0.17548069478528172,
+   "n": 799
+  },
+  {
+   "key": "processor",
+   "name": "প্রসেসর",
+   "idx": -0.1261883353770629,
+   "n": 227
+  },
+  {
+   "key": "ram",
+   "name": "র‍্যাম",
+   "idx": 0.01597636156554829,
+   "n": 609
+  },
+  {
+   "key": "graphics-card",
+   "name": "গ্রাফিক্স কার্ড",
+   "idx": 0.8613787531917796,
+   "n": 379
+  }
+ ],
+ "tabs": [
+  {
+   "key": "all",
+   "name": "সব",
+   "dn": [
+    {
+     "id": "epson-surecolor-sc-s40670-64-inch-large-format-printer",
+     "name": "Epson SureColor SC-S40670 64 Inch Large Format Printer",
+     "category": "printer",
+     "cat_name": "প্রিন্টার",
+     "store": "ryans",
+     "old": 1580000,
+     "new": 1350000,
+     "diff": -230000,
+     "pct": -14.556962025316455
+    },
+    {
+     "id": "samsung-crystal-uhd-u9000h-2026-98-inch-4k-uhd-vision-ai-smart-tv",
+     "name": "Samsung Crystal UHD U9000H 2026 98 Inch 4K UHD Vision AI Smart TV",
+     "category": "tv",
+     "cat_name": "টিভি",
+     "store": "ryans",
+     "old": 490000,
+     "new": 356000,
+     "diff": -134000,
+     "pct": -27.346938775510203
+    },
+    {
+     "id": "smart-sel-100g25f-100-inch-4k-android-google-tv",
+     "name": "Smart SEL-100G25F 100-inch 4K Android Google TV",
+     "category": "tv",
+     "cat_name": "টিভি",
+     "store": "startech",
+     "old": 487000,
+     "new": 402222,
+     "diff": -84778,
+     "pct": -17.408213552361396
+    },
+    {
+     "id": "apple-macbook-pro-m5-pro-14-inch-15-core-cpu-16-core-gpu",
+     "name": "Apple MacBook Pro M5 Pro 14-inch 15-Core CPU 16-Core GPU",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "diamu",
+     "old": 320990,
+     "new": 239990,
+     "diff": -81000,
+     "pct": -25.23443097915823
+    },
+    {
+     "id": "metz-75hd1-75-h-series-interactive-flat-panel-display",
+     "name": "METZ 75HD1 75\" H Series Interactive Flat Panel Display",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "computervision",
+     "old": 320000,
+     "new": 240000,
+     "diff": -80000,
+     "pct": -25.0
+    },
+    {
+     "id": "iphone-duo",
+     "name": "iPhone Duo",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "diamu",
+     "old": 369990,
+     "new": 295990,
+     "diff": -74000,
+     "pct": -20.00054055515014
+    },
+    {
+     "id": "solis-s6-gc3p150k07-150kw-three-phase-on-grid-solar-inverter",
+     "name": "Solis S6-GC3P150K07 150kW Three Phase ON-Grid Solar Inverter",
+     "category": "solar",
+     "cat_name": "সোলার প্যানেল, ইনভার্টার ও প্যাকেজ",
+     "store": "startech",
+     "old": 730000,
+     "new": 660999,
+     "diff": -69001,
+     "pct": -9.452191780821918
+    },
+    {
+     "id": "iphone-18-pro",
+     "name": "iPhone 18 Pro",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "startech",
+     "old": 274999,
+     "new": 220000,
+     "diff": -54999,
+     "pct": -19.999709089851237
+    },
+    {
+     "id": "iphone-18-pro-max",
+     "name": "iPhone 18 Pro Max",
+     "category": "smartphone",
+     "cat_name": "স্মার্টফোন",
+     "store": "startech",
+     "old": 299999,
+     "new": 245000,
+     "diff": -54999,
+     "pct": -18.3330611102037
+    },
+    {
+     "id": "sony-bravia-8-k-55xr80m2-55-qd-oled-4k-smart-google-tv",
+     "name": "Sony Bravia 8 K-55XR80M2 55\" QD OLED 4K Smart Google TV",
+     "category": "tv",
+     "cat_name": "টিভি",
+     "store": "startech",
+     "old": 428000,
+     "new": 374000,
+     "diff": -54000,
+     "pct": -12.616822429906541
+    },
+    {
+     "id": "rahimafrooz-rzs-10kva-smart-solar-ips-with-battery",
+     "name": "Rahimafrooz RZS-10KVA Smart Solar IPS with Battery",
+     "category": "ips",
+     "cat_name": "আইপিএস",
+     "store": "startech",
+     "old": 781900,
+     "new": 729990,
+     "diff": -51910,
+     "pct": -6.638956388284948
+    },
+    {
+     "id": "acer-predator-helios-neo-16-ai-ph16-73-core-ultra-9-275hx-rtx-5090-24gb-graphics",
+     "name": "Acer Predator Helios Neo 16 AI-PH16-73 Core Ultra 9 275HX RTX 5090 24GB Graphics 32GB DDR5 RAM 16 Inch OLED Gaming Laptop",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "startech",
+     "old": 660000,
+     "new": 610000,
+     "diff": -50000,
+     "pct": -7.575757575757576
+    }
+   ],
+   "up": [
+    {
+     "id": "msi-edgexpert-ms-c931-personal-ai-supercomputer-on-nvidia-dgx-spark-platform",
+     "name": "MSI EdgeXpert MS-C931 Personal AI Supercomputer On NVIDIA DGX Spark Platform",
+     "category": "ai-pc",
+     "cat_name": "এআই পিসি",
+     "store": "pqs",
+     "old": 850000,
+     "new": 1095000,
+     "diff": 245000,
+     "pct": 28.823529411764703
+    },
+    {
+     "id": "powercolor-radeon-ai-pro-r9700-32gb-gddr6-graphics-card",
+     "name": "PowerColor Radeon AI PRO R9700 32GB GDDR6 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "startech",
+     "old": 370000,
+     "new": 499799,
+     "diff": 129799,
+     "pct": 35.08081081081081
+    },
+    {
+     "id": "boxlight-procolor-p598uc-98-4k-interactive-flat-panel-display",
+     "name": "Boxlight ProColor P598UC 98\" 4K Interactive Flat Panel Display",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "startech",
+     "old": 830000,
+     "new": 950000,
+     "diff": 120000,
+     "pct": 14.457831325301203
+    },
+    {
+     "id": "acer-predator-helios-16-ph16-73-core-ultra-9-275hx-rtx-5090-24gb-gddr7-16-inch-o",
+     "name": "Acer Predator Helios 16 PH16-73 Core Ultra 9 275HX RTX 5090 24GB GDDR7 16 Inch OLED Display Gaming Laptop",
+     "category": "laptop",
+     "cat_name": "ল্যাপটপ",
+     "store": "pqs",
+     "old": 610000,
+     "new": 700000,
+     "diff": 90000,
+     "pct": 14.754098360655737
+    },
+    {
+     "id": "msi-prestige-13-ai-ukiyoe-edition-a2vmg-core-ultra-9-288v-32gb-ram-2tb-ssd-13-3-inch",
+     "name": "MSI Prestige 13 AI+ Ukiyoe Edition A2VMG Core Ultra 9 288V 32GB RAM 2TB SSD 13.3 Inch 2.8K OLED Laptop with Copilot+ PC",
+     "category": "gaming-laptop",
+     "cat_name": "গেমিং ল্যাপটপ",
+     "store": "pqs",
+     "old": 270000,
+     "new": 360000,
+     "diff": 90000,
+     "pct": 33.33333333333333
+    },
+    {
+     "id": "hp-laserjet-enterprise-m806dn-single-function-laser-printer",
+     "name": "HP LaserJet Enterprise M806dn Single Function Laser Printer",
+     "category": "laser-printer",
+     "cat_name": "লেজার প্রিন্টার",
+     "store": "eerna",
+     "old": 590000,
+     "new": 650000,
+     "diff": 60000,
+     "pct": 10.16949152542373
+    },
+    {
+     "id": "hikvision-ds-d5a65rb-b3-65-4k-uhd-interactive-flat-panel-with-camera",
+     "name": "Hikvision DS-D5A65RB/B3 65\" 4K UHD Interactive Flat Panel With Camera",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "startech",
+     "old": 230000,
+     "new": 285000,
+     "diff": 55000,
+     "pct": 23.91304347826087
+    },
+    {
+     "id": "hikvision-ds-d5a65rb-b3-65-inch-16gb-8gb-8gb-virtual-128gb-rom-4k-uhd-touch-inte",
+     "name": "Hikvision DS-D5A65RB/B3 65 Inch 16GB (8GB+8GB Virtual) 128GB ROM 4K UHD Touch Interactive Flat Panel",
+     "category": "display-solution",
+     "cat_name": "ইন্টারঅ্যাক্টিভ প্যানেল ও সাইনেজ",
+     "store": "ryans",
+     "old": 230000,
+     "new": 285000,
+     "diff": 55000,
+     "pct": 23.91304347826087
+    },
+    {
+     "id": "manli-nebula-geforce-rtx-5080-16gb-gddr7-graphics-card",
+     "name": "Manli Nebula GeForce RTX 5080 16GB GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "pqs",
+     "old": 210000,
+     "new": 260000,
+     "diff": 50000,
+     "pct": 23.809523809523807
+    },
+    {
+     "id": "solis-s6-eh1p16k03-nv-yd-l-16kw-single-phase-hybrid-solar-inverter",
+     "name": "Solis S6-EH1P16K03-NV-YD-L 16kW Single Phase Hybrid Solar Inverter",
+     "category": "solar",
+     "cat_name": "সোলার প্যানেল, ইনভার্টার ও প্যাকেজ",
+     "store": "startech",
+     "old": 245000,
+     "new": 292999,
+     "diff": 47999,
+     "pct": 19.591428571428573
+    },
+    {
+     "id": "manli-polar-fox-v2-geforce-rtx-5080-oc-16gb-gddr7-graphics-card",
+     "name": "Manli Polar Fox V2 GeForce RTX 5080 OC 16GB GDDR7 Graphics Card",
+     "category": "graphics-card",
+     "cat_name": "গ্রাফিক্স কার্ড",
+     "store": "startech",
+     "old": 234500,
+     "new": 280000,
+     "diff": 45500,
+     "pct": 19.402985074626866
+    },
+    {
+     "id": "sony-playstation-5-pro-us-edition",
+     "name": "Sony PlayStation 5 Pro (US Edition)",
+     "category": "gaming-console",
+     "cat_name": "গেমিং কনসোল",
+     "store": "startech",
+     "old": 189900,
+     "new": 230000,
+     "diff": 40100,
+     "pct": 21.116377040547658
+    }
+   ],
+   "n_dn": 3799,
+   "n_up": 2222,
+   "new": [],
+   "n_new": 0,
+   "gaps": []
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1158\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"ডিসেম্বর ২০২৬ · মাসিক বাজার রিপোর্ট\"><rect width=\"1080\" height=\"1158\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">ডিসেম্বর ২০২৬ · মাসিক বাজার রিপোর্ট</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">১–৩১ ডিসেম্বর ২০২৬</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"460\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"300\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"3799\">৩,৭৯৯</text><text x=\"300\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"300\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"550\" y=\"200\" width=\"460\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"780\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"2222\">২,২২২</text><text x=\"780\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"780\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><text x=\"70\" y=\"460\" class=\"sec\">ক্যাটাগরি অনুযায়ী গড় দাম</text><g class=\"row\" style=\"--d:0.37s\"><text x=\"70\" y=\"510\" class=\"nm\">মনিটর</text><text x=\"70\" y=\"536\" class=\"sm\">১,১৫৪টি প্রোডাক্টের হিসাব</text><rect x=\"70\" y=\"548\" width=\"263\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"347\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−০.৪%</text></g><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"598\" class=\"nm\">ল্যাপটপ</text><text x=\"70\" y=\"624\" class=\"sm\">৯০০টি প্রোডাক্টের হিসাব</text><rect x=\"70\" y=\"636\" width=\"187\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"271\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−০.৩%</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"686\" class=\"nm\">এসএসডি</text><text x=\"70\" y=\"712\" class=\"sm\">৭৯৯টি প্রোডাক্টের হিসাব</text><rect x=\"70\" y=\"724\" width=\"114\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"198\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−০.২%</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"774\" class=\"nm\">প্রসেসর</text><text x=\"70\" y=\"800\" class=\"sm\">২২৭টি প্রোডাক্টের হিসাব</text><rect x=\"70\" y=\"812\" width=\"82\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"166\" y=\"829\" class=\"val\" fill=\"#1d7a52\">−০.১%</text></g><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"862\" class=\"nm\">র‍্যাম</text><text x=\"70\" y=\"888\" class=\"sm\">৬০৯টি প্রোডাক্টের হিসাব</text><rect x=\"70\" y=\"900\" width=\"36\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"120\" y=\"917\" class=\"val\" fill=\"#b4472f\">+০%</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"950\" class=\"nm\">গ্রাফিক্স কার্ড</text><text x=\"70\" y=\"976\" class=\"sm\">৩৭৯টি প্রোডাক্টের হিসাব</text><rect x=\"70\" y=\"988\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"1005\" class=\"val\" fill=\"#b4472f\">+০.৯%</text></g><line x1=\"70\" y1=\"1078\" x2=\"1010\" y2=\"1078\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1121\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ১–৩১ ডিসেম্বর ২০২৬</text><text x=\"1010\" y=\"1121\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">মাসিক বাজার রিপোর্ট · ডিসেম্বর ২০২৬</text><text x=\"70\" y=\"180\" font-size=\"46\" font-weight=\"700\" fill=\"#fff\">সবচেয়ে সস্তা হয়েছে মনিটর (−০.৪%)</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">সবচেয়ে দামি হয়েছে গ্রাফিক্স কার্ড (+০.৯%)</text><rect x=\"70\" y=\"300\" width=\"512\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"326\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৩,৭৯৯</text><text x=\"326\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"618\" y=\"300\" width=\"512\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"874\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">২,২২২</text><text x=\"874\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "প্রতিটা ক্যাটাগরির বিস্তারিত সাপ্তাহিক রিপোর্টে দেখুন।",
+  "কেনার আগে প্রোডাক্ট পাতায় আজকের দাম মিলিয়ে নিন।"
+ ],
+ "label": "মাসিক রিপোর্ট",
+ "created": "2027-01-01"
+}

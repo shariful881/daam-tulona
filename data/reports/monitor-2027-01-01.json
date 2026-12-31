@@ -1,0 +1,406 @@
+{
+ "id": "monitor-2027-01-01",
+ "kind": "week",
+ "cat": "monitor",
+ "cat_name": "মনিটর",
+ "path": "bazar/monitor/2027-01-01",
+ "title": "এই সপ্তাহে মনিটরের দাম: ৫১টির কমেছে, ২৩টির বেড়েছে (২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭)",
+ "h1": "এই সপ্তাহে মনিটরের দাম: ৫১টির কমেছে, ২৩টির বেড়েছে (২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭)",
+ "date": "2027-01-01",
+ "start": "2026-12-25",
+ "span": "২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭",
+ "desc": "২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭ সপ্তাহে ৭৪টি মনিটরের দাম বদলেছে: ৫১টির কমেছে, ২৩টির বেড়েছে। দুই সপ্তাহেই স্টকে থাকা ১,২২৬টি মনিটরের গড় দাম প্রায় একই আছে।",
+ "key": [
+  "২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭ সপ্তাহে ৭৪টি মনিটরের দাম বদলেছে: ৫১টির কমেছে, ২৩টির বেড়েছে।",
+  "দুই সপ্তাহেই স্টকে থাকা ১,২২৬টি মনিটরের গড় দাম প্রায় একই আছে।",
+  "সবচেয়ে বেশি কমেছে ASUS TUF Gaming VG279QM5A 27\" FHD 240Hz Fast IPS Gaming Mon…: ৳৮,৫০০ (২৮%)।",
+  "সবচেয়ে বেশি বেড়েছে ASUS ROG Strix OLED XG27AQWMG 27-inch 280 Hz Gaming Monitor: ৳৫,৫০১ (৬.৫%)।",
+  "সপ্তাহে ৫টি নতুন মনিটর দোকানে এসেছে।"
+ ],
+ "idx": -0.005427768390811541,
+ "n_cmp": 1226,
+ "tabs": [
+  {
+   "key": "monitor",
+   "name": "মনিটর",
+   "dn": [
+    {
+     "id": "asus-tuf-gaming-vg279qm5a-27-fhd-240hz-fast-ips-gaming-monitor",
+     "name": "ASUS TUF Gaming VG279QM5A 27\" FHD 240Hz Fast IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 30500,
+     "new": 22000,
+     "diff": -8500,
+     "pct": -27.86885245901639
+    },
+    {
+     "id": "samsung-odyssey-oled-g6-g60sf-27-2k-qhd-500hz-gaming-monitor",
+     "name": "Samsung Odyssey OLED G6 G60SF 27\" 2K QHD 500Hz Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "pqs",
+     "old": 152000,
+     "new": 146000,
+     "diff": -6000,
+     "pct": -3.9473684210526314
+    },
+    {
+     "id": "asus-tuf-gaming-vg27aql5f-27-220hz-qhd-ips-gaming-monitor",
+     "name": "ASUS TUF Gaming VG27AQL5F 27\" 220Hz QHD IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 33000,
+     "new": 29000,
+     "diff": -4000,
+     "pct": -12.121212121212121
+    },
+    {
+     "id": "hp-series-3-pro-322pe-21-45-100hz-fhd-ips-monitor",
+     "name": "HP Series 3 Pro 322pe 21.45\" 100Hz FHD IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "creatus",
+     "old": 13800,
+     "new": 10900,
+     "diff": -2900,
+     "pct": -21.014492753623188
+    },
+    {
+     "id": "hp-series-5-524da-23-8-100hz-ips-fhd-monitor",
+     "name": "HP Series 5 524da 23.8\" 100Hz IPS FHD Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 19500,
+     "new": 16999,
+     "diff": -2501,
+     "pct": -12.825641025641026
+    },
+    {
+     "id": "arzopa-z3fc-16-1-inch-2-5k-180hz-portable-monitor",
+     "name": "ARZOPA Z3FC 16.1 Inch 2.5K 180Hz Portable Monitor",
+     "category": "portable-monitor",
+     "cat_name": "পোর্টেবল মনিটর",
+     "store": "startech",
+     "old": 28949,
+     "new": 26500,
+     "diff": -2449,
+     "pct": -8.459704998445543
+    },
+    {
+     "id": "hp-series-5-527da-27-100hz-ips-fhd-monitor",
+     "name": "HP Series 5 527da 27\" 100Hz IPS FHD Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 23500,
+     "new": 21400,
+     "diff": -2100,
+     "pct": -8.936170212765958
+    },
+    {
+     "id": "arzopa-a1m-17-3-fhd-ips-portable-monitor",
+     "name": "Arzopa A1M 17.3\" FHD IPS Portable Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 24000,
+     "new": 22000,
+     "diff": -2000,
+     "pct": -8.333333333333332
+    },
+    {
+     "id": "arzopa-z7rc-15-6-4k-uhd-ips-portable-monitor",
+     "name": "Arzopa Z7RC 15.6\" 4K UHD IPS Portable Monitor",
+     "category": "portable-monitor",
+     "cat_name": "পোর্টেবল মনিটর",
+     "store": "startech",
+     "old": 36500,
+     "new": 35000,
+     "diff": -1500,
+     "pct": -4.10958904109589
+    },
+    {
+     "id": "asus-rog-strix-xg27acsr-27-2k-qhd-220hz-fast-ips-gaming-monitor",
+     "name": "Asus ROG Strix XG27ACSR 27\" 2K QHD 220Hz Fast IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "globalbrand",
+     "old": 34000,
+     "new": 32500,
+     "diff": -1500,
+     "pct": -4.411764705882353
+    },
+    {
+     "id": "geesuu-cloudwing-m238l1f-23-8-100hz-fhd-va-monitor",
+     "name": "GEESUU CloudWing M238L1F 23.8\" 100Hz FHD VA Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pcbstore",
+     "old": 13200,
+     "new": 12000,
+     "diff": -1200,
+     "pct": -9.090909090909092
+    },
+    {
+     "id": "koorui-34e6uc-34-180hz-wqhd-va-curved-gaming-monitor",
+     "name": "KOORUI 34E6UC 34\" 180Hz WQHD VA Curved Gaming Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 43200,
+     "new": 42200,
+     "diff": -1000,
+     "pct": -2.314814814814815
+    }
+   ],
+   "up": [
+    {
+     "id": "asus-rog-strix-oled-xg27aqwmg-27-inch-280-hz-gaming-monitor",
+     "name": "ASUS ROG Strix OLED XG27AQWMG 27-inch 280 Hz Gaming Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 84499,
+     "new": 90000,
+     "diff": 5501,
+     "pct": 6.510136214629759
+    },
+    {
+     "id": "titan-army-p276mv-27-4k-qhd-160hz-dual-mode-qd-mini-led-gaming-monitor",
+     "name": "Titan Army P276MV 27\" 4K QHD 160Hz Dual Mode QD Mini LED Gaming Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 49000,
+     "new": 53000,
+     "diff": 4000,
+     "pct": 8.16326530612245
+    },
+    {
+     "id": "titan-army-p2721v-ultra-27-4k-200hz-dual-mode-ips-gaming-monitor",
+     "name": "Titan Army P2721V ULTRA 27\" 4K 200Hz Dual Mode IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 55000,
+     "new": 57999,
+     "diff": 2999,
+     "pct": 5.452727272727273
+    },
+    {
+     "id": "lg-22mk600m-b-21-5-inch-ips-full-hd-led-monitor",
+     "name": "LG 22MK600M-B 21.5 inch IPS Full HD LED Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "pqs",
+     "old": 12499,
+     "new": 14800,
+     "diff": 2301,
+     "pct": 18.409472757820623
+    },
+    {
+     "id": "asus-proart-display-pa278qgv-27-2k-qhd-120hz-ips-monitor",
+     "name": "ASUS ProArt Display PA278QGV 27\" 2K QHD 120Hz IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 43699,
+     "new": 45800,
+     "diff": 2101,
+     "pct": 4.807890340740062
+    },
+    {
+     "id": "asus-proart-display-pa329crv-32-inch-4k-uhd-professional-monitor",
+     "name": "ASUS ProArt Display PA329CRV 32-inch 4K UHD Professional Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 109999,
+     "new": 112000,
+     "diff": 2001,
+     "pct": 1.8191074464313313
+    },
+    {
+     "id": "titan-army-p34ug-plus-34-2k-uwqhd-180hz-ultrawide-ips-gaming-monitor",
+     "name": "Titan Army P34UG PLUS 34\" 2K UWQHD 180Hz Ultrawide IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 40999,
+     "new": 42999,
+     "diff": 2000,
+     "pct": 4.878167760189274
+    },
+    {
+     "id": "titan-army-p275mv-plus-27-4k-uhd-160hz-dual-mode-ips-gaming-monitor",
+     "name": "Titan Army P275MV PLUS 27\" 4K UHD 160Hz Dual Mode IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 53000,
+     "new": 54999,
+     "diff": 1999,
+     "pct": 3.771698113207547
+    },
+    {
+     "id": "msi-mpg-272urx-qd-oled-27-240hz-uhd-4k-gaming-monitor",
+     "name": "MSI MPG 272URX QD-OLED 27\" 240Hz UHD 4K Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 155500,
+     "new": 157000,
+     "diff": 1500,
+     "pct": 0.964630225080386
+    },
+    {
+     "id": "titan-army-kg277r-27-245hz-2k-qhd-ips-gaming-monitor",
+     "name": "Titan Army KG277R 27\" 245Hz 2K QHD IPS Gaming Monitor",
+     "category": "gaming-monitor",
+     "cat_name": "গেমিং মনিটর",
+     "store": "startech",
+     "old": 23000,
+     "new": 24499,
+     "diff": 1499,
+     "pct": 6.517391304347826
+    },
+    {
+     "id": "msi-pro-max-271qphw-e14-27-2k-wqhd-144hz-ips-monitor",
+     "name": "MSI PRO MAX 271QPHW E14 27\" 2K WQHD 144Hz IPS Monitor",
+     "category": "monitor-all",
+     "cat_name": "মনিটর",
+     "store": "startech",
+     "old": 34599,
+     "new": 35990,
+     "diff": 1391,
+     "pct": 4.02034740888465
+    },
+    {
+     "id": "asus-zenscreen-mb16ahve-15-6-fhd-ips-portable-monitor",
+     "name": "ASUS ZenScreen MB16AHVE 15.6\" FHD IPS Portable Monitor",
+     "category": "portable-monitor",
+     "cat_name": "পোর্টেবল মনিটর",
+     "store": "startech",
+     "old": 18000,
+     "new": 19000,
+     "diff": 1000,
+     "pct": 5.555555555555555
+    }
+   ],
+   "n_dn": 51,
+   "n_up": 23,
+   "new": [
+    {
+     "id": "lg-27u421a-b-27-fhd-100hz-va-curved-monitor",
+     "name": "LG 27U421A-B 27\" FHD 100Hz VA Curved Monitor",
+     "cat_name": "মনিটর",
+     "price": 22800,
+     "store": "pqs",
+     "n": 3
+    },
+    {
+     "id": "lg-24u421a-b-24-fhd-100hz-va-curved-monitor",
+     "name": "LG 24U421A-B 24\" FHD 100Hz VA Curved Monitor",
+     "cat_name": "মনিটর",
+     "price": 18200,
+     "store": "pqs",
+     "n": 3
+    },
+    {
+     "id": "asus-rog-strix-xg27ucgr-g-phantom-blade-zero-edition-27-inch-4k-dual-mode-220hz",
+     "name": "ASUS ROG Strix XG27UCGR-G Phantom Blade Zero Edition 27-inch 4K Dual-Mode 220Hz Fast IPS Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "price": 72000,
+     "store": "globalbrand",
+     "n": 1
+    },
+    {
+     "id": "asus-rog-strix-xg27acs-w-gen2-xg27acsr-w-27-inch-qhd-220hz-fast-ips-gaming",
+     "name": "ASUS ROG Strix XG27ACS-W Gen2 (XG27ACSR-W) 27-Inch QHD 220Hz Fast IPS Gaming Monitor",
+     "cat_name": "মনিটর",
+     "price": 34500,
+     "store": "globalbrand",
+     "n": 1
+    },
+    {
+     "id": "arzopa-z2fc-15-6-2-5k-120hz-portable-monitor",
+     "name": "Arzopa Z2FC 15.6\" 2.5K 120Hz Portable Monitor",
+     "cat_name": "পোর্টেবল মনিটর",
+     "price": 17500,
+     "store": "startech",
+     "n": 1
+    }
+   ],
+   "n_new": 5,
+   "gaps": [
+    {
+     "id": "gigabyte-mo34wqc2-34-wqhd-240hz-oled-curved-gaming-monitor",
+     "name": "Gigabyte MO34WQC2 34\" WQHD 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 129800,
+     "los": "computervision",
+     "hi": 160000,
+     "his": "smartbd",
+     "diff": 30200,
+     "n": 8
+    },
+    {
+     "id": "viewsonic-xg272-2k-oled-27-inch-qhd-240hz-0-01ms-type-c-rgb-gaming-monitor",
+     "name": "ViewSonic XG272-2K-OLED 27-Inch QHD 240Hz 0.01ms Type-C RGB Gaming Monitor",
+     "cat_name": "মনিটর",
+     "lo": 81000,
+     "los": "onix",
+     "hi": 104500,
+     "his": "globalbrand",
+     "diff": 23500,
+     "n": 4
+    },
+    {
+     "id": "lg-ultragear-34gs95qe-b-34-240hz-oled-curved-gaming-monitor",
+     "name": "LG UltraGear 34GS95QE-B 34\" 240Hz OLED Curved Gaming Monitor",
+     "cat_name": "গেমিং মনিটর",
+     "lo": 251999,
+     "los": "startech",
+     "hi": 272000,
+     "his": "globalbrand",
+     "diff": 20001,
+     "n": 8
+    },
+    {
+     "id": "benq-ma320u-32-4k-uhd-ips-monitor-for-macbook",
+     "name": "BenQ MA320U 32\" 4K UHD IPS Monitor for MacBook",
+     "cat_name": "মনিটর",
+     "lo": 85989,
+     "los": "pqs",
+     "hi": 102000,
+     "his": "smartbd",
+     "diff": 16011,
+     "n": 7
+    },
+    {
+     "id": "lg-38wr85qc-w-38-wqhd-ultrawide-144hz-curved-monitor",
+     "name": "LG 38WR85QC-W 38\" WQHD+ UltraWide 144Hz Curved Monitor",
+     "cat_name": "মনিটর",
+     "lo": 189990,
+     "los": "startech",
+     "hi": 206000,
+     "his": "globalbrand",
+     "diff": 16010,
+     "n": 9
+    }
+   ]
+  }
+ ],
+ "svg": "<svg viewBox=\"0 0 1080 1378\" xmlns=\"http://www.w3.org/2000/svg\" class=\"ig\" role=\"img\" aria-label=\"এই সপ্তাহে মনিটর · ২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭\"><rect width=\"1080\" height=\"1378\" fill=\"#f7faf9\"/><rect width=\"1080\" height=\"150\" fill=\"#12302c\"/><text x=\"70\" y=\"78\" class=\"brand\">দামতুলনা</text><text x=\"70\" y=\"118\" class=\"hsub\">এই সপ্তাহে মনিটর · ২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭</text><text x=\"1010\" y=\"98\" text-anchor=\"end\" class=\"hsub2\">১,২২৬টি মনিটরের হিসাব</text><g class=\"tile\" style=\"--d:0.19s\"><rect x=\"70\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#c97a12\" opacity=\".13\"/><text x=\"220\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#c97a12\">−০%</text><text x=\"220\" y=\"345\" text-anchor=\"middle\" class=\"lab\">গড় দাম</text><text x=\"220\" y=\"373\" text-anchor=\"middle\" class=\"sm\">আগের সপ্তাহের তুলনায়</text></g><g class=\"tile\" style=\"--d:0.28s\"><rect x=\"390\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#1d7a52\" opacity=\".13\"/><text x=\"540\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#1d7a52\" data-n=\"51\">৫১</text><text x=\"540\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম কমেছে ▼</text><text x=\"540\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><g class=\"tile\" style=\"--d:0.37s\"><rect x=\"710\" y=\"200\" width=\"300\" height=\"190\" rx=\"22\" fill=\"#b4472f\" opacity=\".13\"/><text x=\"860\" y=\"300\" text-anchor=\"middle\" class=\"big\" fill=\"#b4472f\" data-n=\"23\">২৩</text><text x=\"860\" y=\"345\" text-anchor=\"middle\" class=\"lab\">দাম বেড়েছে ▲</text><text x=\"860\" y=\"373\" text-anchor=\"middle\" class=\"sm\">প্রোডাক্ট</text></g><text x=\"70\" y=\"460\" class=\"sec\">সবচেয়ে বেশি কমেছে</text><g class=\"row\" style=\"--d:0.46s\"><text x=\"70\" y=\"510\" class=\"nm\">ASUS TUF Gaming VG279QM5A 27&quot; FHD 240Hz Fas…</text><text x=\"70\" y=\"536\" class=\"sm\">গেমিং মনিটর · Star Tech · ৳৩০,৫০০ → ৳২২,০০০</text><rect x=\"70\" y=\"548\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"644\" y=\"565\" class=\"val\" fill=\"#1d7a52\">−৳৮,৫০০ (২৮%)</text></g><g class=\"row\" style=\"--d:0.55s\"><text x=\"70\" y=\"598\" class=\"nm\">Samsung Odyssey OLED G6 G60SF 27&quot; 2K QHD 50…</text><text x=\"70\" y=\"624\" class=\"sm\">গেমিং মনিটর · PQS · ৳১৫২,০০০ → ৳১৪৬,০০০</text><rect x=\"70\" y=\"636\" width=\"395\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"479\" y=\"653\" class=\"val\" fill=\"#1d7a52\">−৳৬,০০০ (৩.৯%)</text></g><g class=\"row\" style=\"--d:0.64s\"><text x=\"70\" y=\"686\" class=\"nm\">ASUS TUF Gaming VG27AQL5F 27&quot; 220Hz QHD IPS…</text><text x=\"70\" y=\"712\" class=\"sm\">গেমিং মনিটর · Star Tech · ৳৩৩,০০০ → ৳২৯,০০০</text><rect x=\"70\" y=\"724\" width=\"264\" height=\"20\" rx=\"10\" fill=\"#1d7a52\" class=\"bar\"/><text x=\"348\" y=\"741\" class=\"val\" fill=\"#1d7a52\">−৳৪,০০০ (১২%)</text></g><text x=\"70\" y=\"804\" class=\"sec\">সবচেয়ে বেশি বেড়েছে</text><g class=\"row\" style=\"--d:0.73s\"><text x=\"70\" y=\"854\" class=\"nm\">ASUS ROG Strix OLED XG27AQWMG 27-inch 280 H…</text><text x=\"70\" y=\"880\" class=\"sm\">মনিটর · Star Tech · ৳৮৪,৪৯৯ → ৳৯০,০০০</text><rect x=\"70\" y=\"892\" width=\"560\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"644\" y=\"909\" class=\"val\" fill=\"#b4472f\">+৳৫,৫০১ (৬.৫%)</text></g><g class=\"row\" style=\"--d:0.82s\"><text x=\"70\" y=\"942\" class=\"nm\">Titan Army P276MV 27&quot; 4K QHD 160Hz Dual Mod…</text><text x=\"70\" y=\"968\" class=\"sm\">মনিটর · Star Tech · ৳৪৯,০০০ → ৳৫৩,০০০</text><rect x=\"70\" y=\"980\" width=\"407\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"491\" y=\"997\" class=\"val\" fill=\"#b4472f\">+৳৪,০০০ (৮.২%)</text></g><g class=\"row\" style=\"--d:0.91s\"><text x=\"70\" y=\"1030\" class=\"nm\">Titan Army P2721V ULTRA 27&quot; 4K 200Hz Dual M…</text><text x=\"70\" y=\"1056\" class=\"sm\">গেমিং মনিটর · Star Tech · ৳৫৫,০০০ → ৳৫৭,৯৯৯</text><rect x=\"70\" y=\"1068\" width=\"305\" height=\"20\" rx=\"10\" fill=\"#b4472f\" class=\"bar\"/><text x=\"389\" y=\"1085\" class=\"val\" fill=\"#b4472f\">+৳২,৯৯৯ (৫.৫%)</text></g><g class=\"tile\" style=\"--d:1.00s\"><rect x=\"70\" y=\"1138\" width=\"940\" height=\"110\" rx=\"22\" fill=\"#fbefdc\"/><text x=\"110\" y=\"1185\" class=\"trend\">নতুন এসেছে ৫টি মনিটর</text><text x=\"110\" y=\"1220\" class=\"sm\">সবচেয়ে দামি নতুন মডেল: LG 27U421A-B 27&quot; FHD 100Hz VA Curved Monitor</text></g><line x1=\"70\" y1=\"1298\" x2=\"1010\" y2=\"1298\" stroke=\"#d6e0dd\" stroke-width=\"2\"/><text x=\"70\" y=\"1341\" class=\"foot\">উৎস: দামতুলনা বিশ্লেষণ · ২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭</text><text x=\"1010\" y=\"1341\" text-anchor=\"end\" class=\"foot b\">damtulona.com</text></svg>",
+ "card": "<svg viewBox=\"0 0 1200 630\" width=\"1200\" height=\"630\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"Hind Siliguri\"><rect width=\"1200\" height=\"630\" fill=\"#12302c\"/><rect y=\"560\" width=\"1200\" height=\"70\" fill=\"#0c2421\"/><text x=\"70\" y=\"100\" font-size=\"32\" font-weight=\"600\" fill=\"#f3c98a\">মনিটর · সাপ্তাহিক রিপোর্ট · ২৬ ডিসেম্বর ২০২৬ – ১ জানুয়ারি ২০২৭</text><text x=\"70\" y=\"180\" font-size=\"56\" font-weight=\"700\" fill=\"#fff\">এই সপ্তাহে মনিটরের গড় দাম −০%</text><text x=\"70\" y=\"245\" font-size=\"34\" font-weight=\"500\" fill=\"#cfe0dc\">৫১টির দাম কমেছে, ২৩টির বেড়েছে</text><rect x=\"70\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#c97a12\"/><text x=\"235\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">−০%</text><text x=\"235\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">গড় দাম</text><rect x=\"435\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#1d7a52\"/><text x=\"600\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">৫১</text><text x=\"600\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম কমেছে ▼</text><rect x=\"800\" y=\"300\" width=\"330\" height=\"200\" rx=\"22\" fill=\"#b4472f\"/><text x=\"965\" y=\"410\" font-size=\"84\" font-weight=\"700\" fill=\"#fff\" text-anchor=\"middle\">২৩</text><text x=\"965\" y=\"465\" font-size=\"30\" font-weight=\"600\" fill=\"#fff\" text-anchor=\"middle\" opacity=\".9\">দাম বেড়েছে ▲</text><text x=\"70\" y=\"604\" font-size=\"26\" fill=\"#cfe0dc\">দামতুলনা বিশ্লেষণ</text><text x=\"1130\" y=\"604\" font-size=\"30\" font-weight=\"700\" fill=\"#f3c98a\" text-anchor=\"end\">damtulona.com</text></svg>",
+ "advice": [
+  "মনিটর কেনার পরিকল্পনা থাকলে সময়টা ভালো: দাম কমার দিকে। তবু কেনার আগে প্রোডাক্ট পাতায় সব দোকানের দাম মিলিয়ে নিন।",
+  "যে মডেল চান তার দাম আরও কমবে কিনা দেখতে প্রোডাক্ট পাতায় \"দাম কমলে জানান\" চালু রাখুন।"
+ ],
+ "label": "মনিটর · সাপ্তাহিক",
+ "created": "2027-01-01"
+}
