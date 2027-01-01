@@ -1,0 +1,64 @@
+{
+ "specs": {
+  "Basic Information": {
+   "Supported CPU": "Supports AMD Socket AM5 Ryzen 9000, 8000 and 7000 Series Processors",
+   "Chipset": "AMD B850",
+   "BIOS": "256Mb AMI UEFI Legal BIOS with GUI support",
+   "Form Factor": "ATX Form Factor: 12.0-in x 9.6-in, 30.5 cm x 24.4 cm\n8 Layer PCB",
+   "Audio": "7.1 CH HD Audio (Realtek ALC897 Audio Codec)"
+  },
+  "Expansion Slots": {
+   "PCI": "CPU:\n- 1 x PCIe 5.0 x16 Slot (PCIE1), supports x16 mode\nChipset:\n- 1 x PCIe 4.0 x16 Slot (PCIE2), supports x4 mode\n- 1 x M.2 Socket (Key E), supports type 2230 WiFi/BT PCIe WiFi module\n- 15μ Gold Contact in VGA PCIe Slot (PCIE1)\nPCIE1 will run at Gen5x16 with 9000 and 7000 series processors, Gen4x8 with 8000 (Phoenix 1) series processors and Gen4x4 with 8000 (Phoenix 2) series processors.\nIf M2_3 is occupied, PCIE2 will be disabled.\nSupports NVMe SSD as boot disks",
+   "M.2 Socket": "CPU:\n- 1 x Blazing M.2 Socket (M2_1, Key M), supports type 2280 PCIe Gen5x4 (128 Gb/s) mode\n- 1 x Hyper M.2 Socket (M2_2, Key M), supports type 2280 PCIe Gen4x4 (64 Gb/s) mode\nChipset:\n- 1 x Hyper M.2 Socket (M2_3, Key M), supports type 2230/2242/2260/2280 PCIe Gen4x4 (64 Gb/s) mode\n- 1 x Ultra M.2 Socket (M2_4, Key M), supports type 2280 PCIe Gen3x4 (32 Gb/s) mode\n- 2 x SATA3 6.0 Gb/s Connectors\nASMedia ASM1061:\n- 2 x SATA3 6.0 Gb/s Connectors"
+  },
+  "Memory": {
+   "Type": "Dual Channel DDR5 Memory Technology",
+   "Slots": "4 x DDR5 DIMM Slots",
+   "Supported Memory": "Supports DDR5 ECC/non-ECC, un-buffered memory up to 8000+(OC)\nSupports Extreme Memory Profile (XMP) and EXTended Profiles for Overclocking (EXPO) memory modules",
+   "Maximum Memory": "256GB"
+  },
+  "Graphics": {
+   "Graphics": "Integrated AMD RDNA graphics (Actual support may vary by CPU)\n- 1 x HDMI 2.1 TMDS/FRL 8G Compatible, supports HDR, HDCP 2.3 and max. resolution up to 4K 120Hz\n- 1 x USB 3.2 Gen1 Type-C, supports DP 1.4 HBR3 and max. resolution up to 4K 60Hz (DP-alt mode supports DP1.4a)"
+  },
+  "Connector & Ports": {
+   "HDMI": "1 x HDMI 2.1\nTMDS/FRL 8G Compatible, supports HDR, HDCP 2.3 and max. resolution up to 4K 120Hz",
+   "USB (s)": "CPU:\n1 x USB 3.2 Gen2 Type-C (Rear)\n1 x USB 3.2 Gen1 Type-C (Rear)\n2 x USB 3.2 Gen1 Type-A (Rear (USB32_1 and USB32_2))\nChipset:\n1 x USB 3.2 Gen2x2 Type-C (Front)\n4 x USB 3.2 Gen1 Type-A (2 Rear (USB32_3 and USB32_4), 2 Front)\n9 x USB 2.0 (6 Rear, 3 Front)\nAll USB ports support ESD Protection",
+   "LAN Port (s)": "2.5 Gigabit LAN 10/100/1000/2500 Mb/s\nDragon RTL8125BG\nSupports Dragon 2.5G LAN Software\nSmart Auto Adjust Bandwidth Control\nVisual User Friendly UI\nVisual Network Usage Statistics\nOptimized Default Setting for Game, Browser, and Streaming Modes\nUser Customized Priority Control",
+   "Wireless Communication module": "- 802.11axe Wi-Fi 6E Module\n- Supports IEEE 802.11a/b/g/n/ac/ax/axe\n- Supports Dual-Band 2x2 with extended 6GHz band* support\n- 2 antennas to support 2 (Transmit) x 2 (Receive) diversity technology\n- Supports Bluetooth 5.2\n- Supports MU-MIMO\nThe Wi-Fi 6E module is supported by Microsoft Windows 11 only. There is no driver available for Windows 10. The availability of the 6GHz band will depend on the different regulatory status of each country and region. It will be activated (for supported countries) through Windows® Update and software updates once available.\nA 6GHz compatible router is required for 6E functionality.",
+   "Supported Storage": "CPU:\n- 1 x Blazing M.2 Socket (M2_1, Key M), supports type 2280 PCIe Gen5x4 (128 Gb/s) mode\n- 1 x Hyper M.2 Socket (M2_2, Key M), supports type 2280 PCIe Gen4x4 (64 Gb/s) mode\nChipset:\n- 1 x Hyper M.2 Socket (M2_3, Key M), supports type 2230/2242/2260/2280 PCIe Gen4x4 (64 Gb/s) mode\n- 1 x Ultra M.2 Socket (M2_4, Key M), supports type 2280 PCIe Gen3x4 (32 Gb/s) mode\n- 2 x SATA3 6.0 Gb/s Connectors\nASMedia ASM1061:\n- 2 x SATA3 6.0 Gb/s Connectors\nSupports NVMe SSD as boot disks\nM2_1 is the first priority for M.2 installation.\nM2_1 will run at Gen5x4 with 9000 and 7000 series processors and Gen4x4 with 8000 (Phoenix 1 and Phoenix 2) series processors.\nM2_2 will run at Gen4x4 with 9000 and 7000 series processors, Gen4x4 with 8000 (Phoenix 1) series processors and Gen4x2 with 8000 (Phoenix 2) series processors.\nIf M2_3 is occupied, PCIE2 will be disabled.\nIf SATA3_1 or SATA3_2 is occupied, M2_4 will downgrade to Gen3x2 mode.",
+   "RAID": "Supports RAID 0 and RAID 1 for SATA storage devices\nSupports RAID 0, RAID 1 and RAID 10 for M.2 NVMe storage devices",
+   "Audio": "1 x Front Panel Audio Connector",
+   "Internal I/O Ports": "Rear Panel I/O:\n- 2 x Antenna Ports\n- 1 x HDMI Port\n- 1 x USB 3.2 Gen2 Type-C Port (10 Gb/s)\n- 1 x USB 3.2 Gen1 Type-C Port (DP-alt mode supports DP1.4a)\n- 4 x USB 3.2 Gen1 Type-A Ports\n- 6 x USB 2.0 Ports\n- 1 x RJ-45 LAN Port\n- 1 x BIOS Flashback Button\n- HD Audio Jacks: Line in / Front Speaker / Microphone"
+  },
+  "Others": {
+   "Special Features": "Superb Productivity\n- PCIe Gen5 (Graphics, M.2)\n- Dual Channel DDR5\nRock-Solid Durability\n- 14+2+1 Power Phase, 80A Dr.MOS for VCore+SOC+MISC\nUltrafast Connectivity\n- 2.5G LAN, 802.11axe Wi-Fi 6E Module\nEZ Update\n- BIOS Flashback Button\n- ASRock Auto Driver Installer\nEZ Troubleshooter\n- ASRock Post Status Checker",
+   "Bundled Software": "Software\n- ASRock Motherboard Utility (A-Tuning)\n- ASRock Dragon 2.5G LAN Software\n- ASRock Polychrome SYNC\nUEFI\n- ASRock EZ Mode\n- ASRock Full HD UEFI\n- ASRock Auto Driver Installer\n- ASRock Instant Flash"
+  },
+  "Warranty Information": {
+   "Manufacturing Warranty": "3 Years"
+  }
+ },
+ "key_features": [
+  "Supported CPU: Ryzen 9000, 8000, & 7000 Series Processors for Socket AM5",
+  "Supported RAM: 4x DDR5, Up to 8000+(OC), Max 256GB",
+  "Graphics Output: 1x HDMI 2.1, 1x USB 3.2, Support DP 1.4 HBR3 and max",
+  "Features: 2.5G LAN, 802.11axe Wi-Fi 6E Module, Bluetooth 5.2"
+ ],
+ "price": 27500,
+ "regular": 30250,
+ "status": "In Stock",
+ "code": "43851",
+ "brand": "ASRock",
+ "model": "B850 Pro-A WiFi",
+ "warranty": "3 Years",
+ "name": "ASRock B850 Pro-A WiFi AM5 DDR5 ATX Motherboard",
+ "breadcrumb": [
+  "Component",
+  "Motherboard",
+  "ASRock (AMD)",
+  "ASRock B850 Pro-A WiFi AM5 DDR5 ATX Motherboard"
+ ],
+ "fetched": "2027-01-01T17:51+06:00",
+ "source": "https://www.startech.com.bd/asrock-b850-pro-a-wifi-am5-ddr5-motherboard",
+ "store": "startech"
+}
