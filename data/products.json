@@ -50991,7 +50991,7 @@
   "features": [
    "AMD Ryzen 5 8600G Processor with Radeon Graphics",
    "Asus PRIME A620M-K AM5 mATX Motherboard",
-   "Kingston FURY Beast RGB 16GB 6000Mhz DDR5 EXPO Desktop RAM",
+   "Corsair VENGEANCE RGB 16GB DDR5 6000MHz CL38 Desktop RAM",
    "Colorful CN600 PRO 256GB M.2 NVMe SSD"
   ],
   "key": "gaming-pc|5 8600g amd ryzen",
@@ -112991,6 +112991,17 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/asus-dual-geforce-rtx-3060-white-oc-edition-12gb-11685452483.webp"
  },
+ "asus-dual-geforce-rtx-3070-8gb-gddr6-graphics-card": {
+  "brand": "ASUS",
+  "category": "graphics-card",
+  "created": "2027-01-02",
+  "key": "graphics-card|3070 8gb asus card dual gddr6 geforce rtx",
+  "name": "ASUS Dual GeForce RTX 3070 8GB GDDR6 Graphics Card",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/dual-rtx-3070-8gb-500x500-1-250x250.webp"
+ },
  "asus-dual-geforce-rtx-3070-v2-oc-edition-8gb-gddr6-graphics-card-dual-rtx3070-o8": {
   "brand": "ASUS",
   "category": "graphics-card",
@@ -113049,6 +113060,17 @@
    "capacity": "8GB"
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0122506665/asus-graphics-card-dual-geforce-rtx-4060-evo-oc-cover.webp"
+ },
+ "asus-dual-geforce-rtx-4060-oc-edition-8gb-gddr6-graphics-card": {
+  "brand": "ASUS",
+  "category": "graphics-card",
+  "created": "2027-01-02",
+  "key": "graphics-card|4060 8gb asus card dual gddr6 geforce oc rtx",
+  "name": "ASUS Dual GeForce RTX 4060 OC Edition 8GB GDDR6 Graphics Card",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gp/ASUS/asus-dual-geforce-rtx-4060-evo-8gb-gddr6x-oc-gpu1-250x250.webp"
  },
  "asus-dual-geforce-rtx-4060-oc-edition-8gb-gddr6-graphics-card-dual-rtx4060-o8g": {
   "brand": "ASUS",
@@ -113404,6 +113426,17 @@
   },
   "store_image": "https://www.startech.com.bd/image/cache/catalog/graphics-card/asus/dual-geforce-rtx-5070-12gb-oc-edition/dual-geforce-rtx-5070-12gb-oc-edition-01-228x228.webp"
  },
+ "asus-dual-radeon-rx-5500-xt-evo-8gb-gddr6-graphics-card": {
+  "brand": "Asus",
+  "category": "graphics-card",
+  "created": "2027-01-02",
+  "key": "graphics-card|5500 8gb asus card dual evo gddr6 rx xt",
+  "name": "Asus Dual Radeon RX 5500 XT EVO 8GB GDDR6 Graphics Card",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/dual-rx-5500-xt-evo-8g-500x500-1-250x250.webp"
+ },
  "asus-dual-radeon-rx-560-4gb-gddr5-graphics-card-dual-rx560-4g": {
   "brand": "ASUS",
   "category": "graphics-card",
@@ -113699,6 +113732,17 @@
    "capacity": "16GB"
   },
   "store_image": "https://www.ryans.com/storage/products/small/asus-dual-radeon-rx-9060-xt-white-edition-16gb-11768294761.webp"
+ },
+ "asus-dual-rtx-2060-super-oc-evo-edition-8gb-gddr6-graphics-card": {
+  "brand": "ASUS",
+  "category": "graphics-card",
+  "created": "2027-01-02",
+  "key": "graphics-card|2060 8gb asus card dual evo gddr6 oc rtx super",
+  "name": "ASUS Dual RTX 2060 Super OC Evo Edition 8GB GDDR6 Graphics Card",
+  "specs": {
+   "capacity": "8GB"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/dual-rtx-2060-super-oc-evo-500x500-1-250x250.webp"
  },
  "asus-dual-rtx4070s-o12g-evo-nvidia-geforce-rtx-4070-super-12-gb-graphics-card": {
   "brand": "Asus",
@@ -134570,6 +134614,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/asus-rog-strix-xg27acms-27-inch-2k-wqhd-display-71793959842.webp"
  },
+ "asus-rog-strix-xg27acns-27-475hz-qhd-fast-ips-gaming-monitor": {
+  "brand": "Asus",
+  "category": "gaming-monitor",
+  "created": "2027-01-02",
+  "features": [
+   "Resolution: 2K QHD (2560x1440)",
+   "Display: Fast IPS, 475Hz, 1ms(GTG), 0.3ms(min.)",
+   "Ports: 1x DP 1.4, 1x HDMI 2.1, 1x Audio Jack, 1x Type-C",
+   "Features: Adaptive Sync, HDR10, Low Motion Blur Sync"
+  ],
+  "key": "gaming-monitor|27 475hz asus fast ips monitor qhd rog strix xg27acns",
+  "name": "Asus ROG Strix XG27ACNS 27\" 475Hz QHD Fast IPS Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/xg27acns/xg27acns-06-228x228.webp"
+ },
  "asus-rog-strix-xg27acs-27-ips-180hz-wqhd-gaming-monitor": {
   "brand": "Asus",
   "category": "gaming-monitor",
@@ -134642,6 +134701,21 @@
   "name": "Asus ROG Strix XG27ACSR 27\" 2K QHD 220Hz Fast IPS Gaming Monitor",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/rog-strix-xg27acs-gen2/rog-strix-xg27acs-gen2-01-228x228.webp"
+ },
+ "asus-rog-strix-xg27acsr-w-27-220hz-qhd-fast-ips-gaming-monitor": {
+  "brand": "Asus",
+  "category": "gaming-monitor",
+  "created": "2027-01-02",
+  "features": [
+   "Resolution: 2K QHD (2560x1440)",
+   "Display: Fast IPS, 220Hz, 1ms(GTG), 0.3ms(min.)",
+   "Ports: 1x DP 1.4, 1x HDMI 2.1, 1x Audio Jack, 1x Type-C",
+   "Features: AMD FreeSync Premium, DisplayHDR 400, Low Motion Blur"
+  ],
+  "key": "gaming-monitor|220hz 27 asus fast ips monitor qhd rog strix w xg27acsr",
+  "name": "Asus ROG Strix XG27ACSR-W 27\" 220Hz QHD Fast IPS Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/xg27acsr-w/xg27acsr-w-01-228x228.webp"
  },
  "asus-rog-strix-xg27aqm-27-inch-wqhd-hdmi-displayport-usb-headphone-ips-flat-gami": {
   "brand": "ASUS",
@@ -134723,6 +134797,21 @@
   "name": "ASUS ROG Strix XG27UCG-W 27 Inch 4K UHD Display HDMI, DP, USB-C White Gaming Monitor",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/asus-rog-strix-xg27ucg-w-27-inch-4k-uhd-display-11734006890.webp"
+ },
+ "asus-rog-strix-xg27ucgr-g-27-4k-uhd-dual-mode-ips-gaming-monitor": {
+  "brand": "Asus",
+  "category": "gaming-monitor",
+  "created": "2027-01-02",
+  "features": [
+   "Resolution: 4K UHD (3840x2160)",
+   "Display: Fast IPS, 162Hz and 485Hz, 1ms GTG",
+   "Ports: 1x DisplayPort, 1x HDMI, 1 x Type-C, 1 x Audio Jack",
+   "Features: Dual Mode Frame Rate Boost, ELMB Sync, Adaptive-Sync"
+  ],
+  "key": "gaming-monitor|27 4k asus dual g ips mode monitor rog strix uhd xg27ucgr",
+  "name": "Asus ROG Strix XG27UCGR-G 27\" 4K UHD Dual Mode IPS Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/xg27ucgr-g/xg27ucgr-g-01-228x228.webp"
  },
  "asus-rog-strix-xg27ucgr-g-phantom-blade-zero-edition-27-inch-4k-dual-mode-220hz": {
   "brand": "ASUS",
@@ -144786,6 +144875,21 @@
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/tuf-gaming-vg27aq5a/tuf-gaming-vg27aq5a-01-228x228.webp"
  },
+ "asus-tuf-gaming-vg27aq5f-27-220hz-qhd-ips-gaming-monitor": {
+  "brand": "ASUS",
+  "category": "gaming-monitor",
+  "created": "2027-01-02",
+  "features": [
+   "Resolution: QHD (2560x1440)",
+   "Display: Fast IPS, 220Hz, 1ms(GTG)",
+   "Ports: HDMI 2.1 x 2, DP 1.4 x 1",
+   "Features: AMD FreeSync Premium, Flicker-free, Low Blue Light"
+  ],
+  "key": "gaming-monitor|220hz 27 asus ips monitor qhd tuf vg27aq5f",
+  "name": "ASUS TUF Gaming VG27AQ5F 27\" 220Hz QHD IPS Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vg27aq5f/vg27aq5f-06-228x228.webp"
+ },
  "asus-tuf-gaming-vg27aq5f-27-inch-qhd-220hz-fast-ips-gaming-monitor": {
   "brand": "ASUS",
   "category": "monitor-all",
@@ -144932,6 +145036,21 @@
   "name": "ASUS TUF Gaming VG27AQME5F 27 Inch QHD 255Hz Gaming Monitor",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0082608012/asus-monitor-tuf-gaming-series-5-vg27aqme5f-cover.webp"
+ },
+ "asus-tuf-gaming-vg27aqml5f-27-320hz-qhd-ips-gaming-monitor": {
+  "brand": "ASUS",
+  "category": "gaming-monitor",
+  "created": "2027-01-02",
+  "features": [
+   "Resolution: QHD (2560x1440)",
+   "Display: Fast IPS, 320Hz, 1ms(GTG)",
+   "Ports: HDMI 2.1 x 2, DP 1.4 x 1",
+   "Features: AMD FreeSync Premium, Flicker-free, Low Blue Light"
+  ],
+  "key": "gaming-monitor|27 320hz asus ips monitor qhd tuf vg27aqml5f",
+  "name": "ASUS TUF Gaming VG27AQML5F 27\" 320Hz QHD IPS Gaming Monitor",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/monitor/asus/vg27aqml5f/vg27aqml5f-01-228x228.webp"
  },
  "asus-tuf-gaming-vg27aqml5f-27-inch-qhd-320hz-0-3ms-fast-ips-gaming-monitor": {
   "brand": "ASUS",
@@ -145331,6 +145450,12 @@
   "brand": "ASUS",
   "category": "gaming-monitor",
   "created": "2026-12-24",
+  "features": [
+   "Resolution: 2K WQHD (3440 x 1440), 1500R Curved",
+   "Display: VA panel, 260Hz, 1ms (GTG)",
+   "Ports: 2x HDMI 2.1, 2x DisplayPort 1.4, 3x USB 3.2 Gen 1, 1 x USB 3.2 (Signal)",
+   "Features: Speaker, FreeSync Premium, DisplayHDR 400, HDR 10"
+  ],
   "key": "gaming-monitor|260hz 34 asus curved monitor tuf vg34wqml5f wqhd",
   "name": "ASUS TUF Gaming VG34WQML5F 34\" WQHD 260Hz Curved Gaming Monitor",
   "specs": {},
@@ -342066,6 +342191,21 @@
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/delonghi-de60-25l-stainless-steel-microwave-11763527884.webp"
  },
+ "delonghi-dexd214rf-tasciugo-ariadry-multi-dehumidifier": {
+  "brand": "DeLonghi",
+  "category": "water-air-purifier",
+  "created": "2027-01-02",
+  "features": [
+   "Up to 14L Moisture Removal in 24Hour",
+   "Filtration: Anti-Dust, Anti-Allergy, Active Carbon",
+   "2.1L Removable Tank, Continuous Drainage",
+   "Laundry Mode: Fast Indoor Clothes Drying"
+  ],
+  "key": "water-air-purifier|ariadry dehumidifier delonghi dexd214rf multi tasciugo",
+  "name": "DeLonghi DEXD214RF Tasciugo AriaDry Multi Dehumidifier",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/appliance/dehumidifier/deLonghi/dexd214rf/dexd214rf-04-228x228.webp"
+ },
  "delonghi-dinamica-ecam350-15-b-semi-automatic-coffee-machine": {
   "brand": "DeLonghi",
   "category": "blender",
@@ -404280,6 +404420,20 @@
    "form": "DIMM",
    "speed": "3200MHz",
    "type": "DDR4"
+  },
+  "store_image": null
+ },
+ "fanxiang-boss-16gb-ddr5-6400mhz-black-white-rgb-desktop-ram": {
+  "brand": "FanXiang",
+  "category": "desktop-ram",
+  "created": "2027-01-02",
+  "key": "desktop-ram|16gb 6400 black boss ddr5 fanxiang rgb white",
+  "name": "FanXiang Boss 16GB DDR5 6400MHz Black & White RGB Desktop RAM",
+  "specs": {
+   "capacity": "16GB",
+   "form": "DIMM",
+   "speed": "6400MHz",
+   "type": "DDR5"
   },
   "store_image": null
  },
@@ -501583,6 +501737,21 @@
   "specs": {},
   "store_image": "https://smartbd.com/wp-content/uploads/2026/08/Pocket-S-Grey.jpg"
  },
+ "hifuture-ripple-portable-waterproof-wireless-speaker": {
+  "brand": "HiFuture",
+  "category": "bluetooth-speaker",
+  "created": "2027-01-02",
+  "features": [
+   "Rated power: 20W*1, 10W*1",
+   "Battery Life: Up to 12 Hours",
+   "Waterproof: IPX7",
+   "Type-C 10W Fast Charging"
+  ],
+  "key": "bluetooth-speaker|hifuture portable ripple speaker waterproof wireless",
+  "name": "HiFuture Ripple Portable Waterproof Wireless Speaker",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/speaker/hifuture/ripple/ripple-3-228x228.webp"
+ },
  "hifuture-ripple-portable-wireless-speaker": {
   "brand": "HiFuture",
   "category": "bluetooth-speaker",
@@ -583446,6 +583615,36 @@
   "name": "iBoard TE-QS-65 65-inch 4K Interactive Flat Panel Display",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/interactive-display/iboard/te-qs-228x228.webp"
+ },
+ "iboard-te-qs-75pro-series-edla-75-inch-interactive-flat-panel-display": {
+  "brand": "iBoard",
+  "category": "display-solution",
+  "created": "2027-01-02",
+  "features": [
+   "Resolution: 4K UHD (3840 x 2160)",
+   "RAM: 8GB, Internal Storage: 128GB",
+   "Processor: A72×4+A53×4 octa-core, 2.2GHz, GPU: Mali G52 MC3",
+   "40-Point Multi-Touch, Operating System: Android 16"
+  ],
+  "key": "display-solution|75 75pro display edla flat iboard interactive panel qs te",
+  "name": "iBoard TE-QS-75PRO SERIES-EDLA 75-inch Interactive Flat Panel Display",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/interactive-display/iboard/te-qs-75pro/te-qs-75pro-01-228x228.webp"
+ },
+ "iboard-te-qs-85pro-series-edla-85-inch-interactive-flat-panel-display": {
+  "brand": "iBoard",
+  "category": "display-solution",
+  "created": "2027-01-02",
+  "features": [
+   "Resolution: 4K UHD (3840 x 2160)",
+   "RAM: 8GB, Internal Storage: 128GB",
+   "Processor: A72×4+A53×4 octa-core, 2.2GHz, GPU: Mali G52 MC3",
+   "40-Point Multi-Touch, Operating System: Android 16"
+  ],
+  "key": "display-solution|85 85pro display edla flat iboard interactive panel qs te",
+  "name": "iBoard TE-QS-85PRO SERIES-EDLA 85-inch Interactive Flat Panel Display",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/interactive-display/iboard/te-qs-75pro/te-qs-75pro-01-228x228.webp"
  },
  "icarer-premium-real-leather-case-for-iphone-black-iphone-11-pro": {
   "brand": "iCarer",
@@ -716477,6 +716676,15 @@
   "specs": {},
   "store_image": "https://www.pchouse.com.bd/image/cache/catalog/MageGee/MageGee-LIGHT100-3-228x228.png"
  },
+ "magegee-light75-rgb-tri-mode-wireless-mechanical-keyboard-royal-blue-pink-bear": {
+  "brand": "MageGee",
+  "category": "keyboard",
+  "created": "2027-01-02",
+  "key": "keyboard|bear blue keyboard light75 magegee mechanical mode pink rgb royal switches tri wireless",
+  "name": "MageGee Light75 RGB Tri-Mode Wireless Mechanical Keyboard - Royal Blue, Pink Bear Switches",
+  "specs": {},
+  "store_image": null
+ },
  "magegee-light84-rgb-tri-mode-wireless-mechanical-keyboard": {
   "brand": "Magegee",
   "category": "keyboard",
@@ -716584,6 +716792,15 @@
   "name": "MageGee MK-BOX Wired RGB lighting Mechanical keyboard (Magnetic Switch)",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P5432512022/magegee-keyboard-mk-box-cover.webp"
+ },
+ "magegee-scout-tri-mode-wireless-gaming-mouse-white": {
+  "brand": "MageGee",
+  "category": "keyboard",
+  "created": "2027-01-02",
+  "key": "keyboard|magegee mode mouse scout tri white wireless",
+  "name": "MageGee Scout Tri-mode Wireless Gaming Mouse White",
+  "specs": {},
+  "store_image": null
  },
  "magegee-sky81-tri-mode-mechanical-keyboard": {
   "brand": "MageGee",
@@ -828169,7 +828386,7 @@
   "category": "speaker",
   "created": "2026-11-10",
   "features": [
-   "Output Power: 5W x 2",
+   "Output Power: 3W x 2",
    "Connectivity: Bluetooth & Wired",
    "Audio Crossover: TWO-WAY",
    "RGB Lighting, Physical knob switch"
@@ -862197,6 +862414,21 @@
   "name": "Panasonic F-PXJ30 Air Purifier",
   "specs": {},
   "store_image": "https://www.startech.com.bd/image/cache/catalog/appliance/air-purifier/panasonic/f-pxj30m-228x228.webp"
+ },
+ "panasonic-f-pxm55a-air-purifier": {
+  "brand": "Panasonic",
+  "category": "water-air-purifier",
+  "created": "2027-01-02",
+  "features": [
+   "Coverage: 41 m² (Up to 441 sq ft)",
+   "Filter: Electrostatic HEPA Filter, Deodorizing Filter, Noise: 18-52 dB(A)",
+   "Purification: Nanoe Technology, 3D Circulation Airflow",
+   "Features: ECONAVI Mode, Dirt / Odor Sensor, 8Hour Sleep Mode"
+  ],
+  "key": "water-air-purifier|air f panasonic purifier pxm55a",
+  "name": "Panasonic F-PXM55A Air Purifier",
+  "specs": {},
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/appliance/air-purifier/panasonic/f-pxm55a/f-pxm55a-02-228x228.webp"
  },
  "panasonic-f-vxk70a-humidifying-air-purifier": {
   "brand": "Panasonic",
@@ -952748,6 +952980,19 @@
   },
   "store_image": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAPoAAAD6AQMAAACyIsh+AAAABlBMVEUAAAAEAgSXNbeIAAAAAXRSTlMAQObYZgAAAAlwSFlzAAAOxAAADsQBlSsOGwAAAB5JREFUaN7twQEBAAAAgiD/r25IQAEAAAAAAAAAvwYgOgAB6msFXwAAAABJRU5ErkJggg=="
  },
+ "samsung-870-qvo-2tb-2-5-inch-sata-iii-ssd": {
+  "brand": "Samsung",
+  "category": "ssd",
+  "created": "2027-01-02",
+  "key": "ssd|2.5 2tb 870 iii qvo samsung sata",
+  "name": "Samsung 870 QVO 2TB 2.5 inch SATA III SSD",
+  "specs": {
+   "capacity": "2TB",
+   "form": "2.5\"",
+   "interface": "SATA"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/SAMSUNG/samsung-870-qvo-2tb-25-inch-sata-iii-ssd-1-250x250.webp"
+ },
  "samsung-870-qvo-2tb-sataiii-ssd": {
   "brand": "Samsung",
   "category": "ssd",
@@ -953338,6 +953583,19 @@
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P0152506121/samsung-ssd-980-pro-cover.webp"
  },
+ "samsung-980-pro-500gb-pcie-4-0-m-2-nvme-ssd": {
+  "brand": "Samsung",
+  "category": "ssd",
+  "created": "2027-01-02",
+  "key": "ssd|4.0 500gb 980 m.2 pcie pro samsung",
+  "name": "Samsung 980 Pro 500GB PCIe 4.0 M.2 NVMe SSD",
+  "specs": {
+   "capacity": "500GB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/980-pro-01-500x500-1-250x250.webp"
+ },
  "samsung-98du9000-98-4k-smart-led-tv-unofficial": {
   "brand": "Samsung",
   "category": "tv",
@@ -953404,6 +953662,19 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/samsung-990-evo-1tb-m2-2280-internal-ssd-11723724593.webp"
  },
+ "samsung-990-evo-1tb-pcie-4-0-m-2-nvme-ssd": {
+  "brand": "Samsung",
+  "category": "ssd",
+  "created": "2027-01-02",
+  "key": "ssd|1tb 4.0 990 evo m.2 pcie samsung",
+  "name": "Samsung 990 EVO 1TB PCIe 4.0 M.2 NVMe SSD",
+  "specs": {
+   "capacity": "1TB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/SAMSUNG/samsung-990-evo-1tb-pcie-nvme-ssd-250x250.webp"
+ },
  "samsung-990-evo-1tb-pcie-5-0-nvme-ssd": {
   "brand": "Samsung",
   "category": "ssd",
@@ -953438,6 +953709,19 @@
   },
   "store_image": "https://www.ryans.com/storage/products/small/samsung-990-evo-2tb-m2-2280-pcie-gen4x4-nvme-ssd-11723724095.webp"
  },
+ "samsung-990-evo-2tb-pcie-4-0-m-2-nvme-ssd": {
+  "brand": "Samsung",
+  "category": "ssd",
+  "created": "2027-01-02",
+  "key": "ssd|2tb 4.0 990 evo m.2 pcie samsung",
+  "name": "Samsung 990 EVO 2TB PCIe 4.0 M.2 NVMe SSD",
+  "specs": {
+   "capacity": "2TB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/SAMSUNG/samsung-990-evo-2tb-ssd-250x250.webp"
+ },
  "samsung-990-evo-plus-1tb-gen4-nvme-ssd": {
   "brand": "Samsung",
   "category": "ssd",
@@ -953461,6 +953745,19 @@
    "interface": "NVMe PCIe"
   },
   "store_image": "https://www.pchouse.com.bd/image/cache/catalog/Samsung/Samsung-990-EVO-Plus-2TB-Gen4-NVMe-SSD-1-228x228.jpg"
+ },
+ "samsung-990-evo-plus-2tb-pcie-gen-4-0-m-2-nvme-ssd": {
+  "brand": "Samsung",
+  "category": "ssd",
+  "created": "2027-01-02",
+  "key": "ssd|2tb 4.0 990 evo m.2 pcie plus samsung",
+  "name": "Samsung 990 EVO PLUS 2TB PCIe Gen 4.0 M.2 NVMe SSD",
+  "specs": {
+   "capacity": "2TB",
+   "form": "M.2",
+   "interface": "NVMe PCIe"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/SAMSUNG/samsung-990-evo-plus-2tb-ssd-250x250.webp"
  },
  "samsung-990-pro-1tb-m-2-2280-internal-ssd-mz-v9p1t0bw-5-year": {
   "brand": "Samsung",
@@ -1027429,6 +1027726,23 @@
   },
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P6552506020/synology-hard-disk-hat5310-cover.webp"
  },
+ "synology-hat5320-24t-24tb-sata-7200rpm-enterprise-hdd": {
+  "brand": "Synology",
+  "category": "server-parts",
+  "created": "2027-01-02",
+  "features": [
+   "Capacity: 24TB",
+   "Interface: SATA 6 Gb/s",
+   "Rotational Speed: 7,200 rpm",
+   "Read: 309 MB/s, Write: 309 MB/s"
+  ],
+  "key": "server-parts|24t 24tb 7200rpm enterprise hat5320 hdd sata synology",
+  "name": "Synology HAT5320-24T 24TB SATA 7200RPM Enterprise HDD",
+  "specs": {
+   "capacity": "24TB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server-accessories/hdd/synology/hat5320-24t/hat5320-24t-01-228x228.webp"
+ },
  "synology-hat5320-8tb-sata-iii-3-5-enterprise-hdd": {
   "brand": "Synology",
   "category": "server-parts",
@@ -1027799,6 +1028113,23 @@
   "name": "Synology RT6600ax AX6600 2.5G Tri-band Wi-Fi 6 Router",
   "specs": {},
   "store_image": "https://www.ryans.com/storage/products/small/synology-rt6600ax-ax6600-ethernet-tri-band-wi-fi-11704689535.webp"
+ },
+ "synology-sat5210-1-92tb-2-5-enterprise-sata-ssd": {
+  "brand": "Synology",
+  "category": "server-parts",
+  "created": "2027-01-02",
+  "features": [
+   "Capacity: 1.92TB",
+   "Interface: SATA 6Gb/s",
+   "Form Factor: 2.5\"",
+   "Read: 530 MB/s, Write: 500 MB/s"
+  ],
+  "key": "server-parts|1 2.5 92tb enterprise sat5210 sata synology",
+  "name": "Synology SAT5210 1.92TB 2.5” Enterprise SATA SSD",
+  "specs": {
+   "capacity": "92TB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server-accessories/ssd/synology/sat5210/sat5210-0-01-228x228.webp"
  },
  "synology-sat5210-1920gb-sata-iii-2-5-inch-internal-server-ssd": {
   "brand": "Synology",
@@ -1028187,6 +1028518,23 @@
   "name": "Synology SNV3510-800G Series M.2 NVMe Server SSD",
   "specs": {},
   "store_image": "https://www.techlandbd.com/cache/images/uploads/products/P6552506043/synology-ssd-snv3510-800g-cover.webp"
+ },
+ "synology-snv5400-series-400gb-m-2-nvme-2280-internal-enterprise-grade-ssd": {
+  "brand": "Synology",
+  "category": "server-parts",
+  "created": "2027-01-02",
+  "features": [
+   "Capacity: 400GB",
+   "Interface: NVMe",
+   "Form Factor: M.2 2280",
+   "Read: 3000 MB/s, Write: 650 MB/s"
+  ],
+  "key": "server-parts|400gb enterprise grade m.2 snv5400 synology",
+  "name": "Synology SNV5400 Series 400GB M.2 NVMe 2280 Internal Enterprise Grade SSD",
+  "specs": {
+   "capacity": "400GB"
+  },
+  "store_image": "https://www.startech.com.bd/image/cache/catalog/server-accessories/ssd/synology/snv5400-series/snv5400-series-01-228x228.webp"
  },
  "synology-snv5400-series-400gb-m-2-nvme-2280-internal-enterprise-grade-ssd-snv542": {
   "brand": "Synology",
@@ -1119776,6 +1120124,18 @@
    "interface": "SATA"
   },
   "store_image": "https://www.ryans.com/storage/products/small/twinmos-hyper-h2-ultra-128gb-25-inch-sataiii-11692620023.webp"
+ },
+ "twinmos-h2-ultra-128gb-sata-iii-ssd": {
+  "brand": "TwinMOS",
+  "category": "ssd",
+  "created": "2027-01-02",
+  "key": "ssd|128gb h2 iii sata twinmos ultra",
+  "name": "TwinMOS H2 Ultra 128GB SATA III SSD",
+  "specs": {
+   "capacity": "128GB",
+   "interface": "SATA"
+  },
+  "store_image": "https://www.creatus.com.bd/image/cache/wp/gj/2022/03/TwinMOS-H2-Ultra-128GB-SATA-III-SSD-e1642937623146-250x250.webp"
  },
  "twinmos-h2-ultra-256gb-sata-iii-ssd": {
   "brand": "TwinMOS",

@@ -1,12 +1,12 @@
 {
- "date": "2027-01-01",
- "scraped_at": "2027-01-01T02:00+06:00",
+ "date": "2027-01-02",
+ "scraped_at": "2027-01-02T02:00+06:00",
  "stores": {
   "startech": {
    "enabled": true,
-   "items": 32479,
+   "items": 32505,
    "errors": [],
-   "seconds": 1843,
+   "seconds": 1818,
    "failed_cats": []
   },
   "ultratech": {
@@ -128,21 +128,21 @@
    "enabled": true,
    "items": 4030,
    "errors": [],
-   "seconds": 1339,
+   "seconds": 1299,
    "failed_cats": []
   },
   "smartbd": {
    "enabled": true,
    "items": 1543,
    "errors": [],
-   "seconds": 668,
+   "seconds": 678,
    "failed_cats": []
   },
   "fourstar": {
    "enabled": true,
    "items": 436,
    "errors": [],
-   "seconds": 487,
+   "seconds": 492,
    "failed_cats": []
   },
   "walton": {
@@ -160,7 +160,7 @@
    "enabled": true,
    "items": 118,
    "errors": [],
-   "seconds": 710,
+   "seconds": 688,
    "failed_cats": []
   },
   "ryans": {
@@ -437,14 +437,14 @@
    "enabled": true,
    "items": 1853,
    "errors": [],
-   "seconds": 550,
+   "seconds": 470,
    "failed_cats": []
   },
   "applegadgets": {
    "enabled": true,
    "items": 399,
    "errors": [],
-   "seconds": 137,
+   "seconds": 132,
    "failed_cats": []
   },
   "computervision": {
@@ -453,46 +453,48 @@
    "errors": [
     "https://computervision.com.bd/tablets-mobiles: HTTPError: 404 Client Error: Not Found for url: https://computervision.com.bd/tablets-mobiles"
    ],
-   "seconds": 3200,
+   "seconds": 3218,
    "failed_cats": [],
-   "matched": 6926,
+   "matched": 6924,
    "scraped": 9742
   },
   "eerna": {
    "enabled": true,
-   "items": 4814,
+   "items": 4365,
    "errors": [],
-   "seconds": 2031,
+   "seconds": 1936,
    "failed_cats": [],
-   "matched": 3217,
-   "scraped": 4699
+   "matched": 3035,
+   "scraped": 4299
   },
   "pqs": {
    "enabled": true,
-   "items": 11612,
-   "errors": [],
-   "seconds": 1420,
+   "items": 11155,
+   "errors": [
+    "https://www.pqs.com.bd/gadget: HTTPError: 525 Server Error: <none> for url: https://www.pqs.com.bd/gadget"
+   ],
+   "seconds": 1373,
    "failed_cats": [],
-   "matched": 7575,
-   "scraped": 11524
+   "matched": 7306,
+   "scraped": 11075
   },
   "bme": {
    "enabled": true,
    "items": 9589,
    "errors": [],
-   "seconds": 2450,
+   "seconds": 2400,
    "failed_cats": [],
    "matched": 4230,
    "scraped": 9589
   },
   "selltech": {
    "enabled": true,
-   "items": 1217,
+   "items": 1219,
    "errors": [],
-   "seconds": 441,
+   "seconds": 422,
    "failed_cats": [],
    "matched": 802,
-   "scraped": 1216
+   "scraped": 1217
   },
   "arafatelecom": {
    "enabled": true,
@@ -507,7 +509,7 @@
    "enabled": true,
    "items": 5943,
    "errors": [],
-   "seconds": 815,
+   "seconds": 831,
    "failed_cats": [],
    "matched": 1400,
    "scraped": 5930,
@@ -519,14 +521,14 @@
    "errors": [
     "https://gadgetbd.com/wp-json/wc/store/v1/products: HTTPError: 404 Client Error: Not Found for url: https://gadgetbd.com/wp-json/wc/store/v1/products/?per_page=100&page=1"
    ],
-   "seconds": 1,
+   "seconds": 2,
    "failed_cats": []
   },
   "custommacbd": {
    "enabled": true,
    "items": 4250,
    "errors": [],
-   "seconds": 17,
+   "seconds": 16,
    "failed_cats": [],
    "matched": 929,
    "scraped": 4250,
@@ -536,7 +538,7 @@
    "enabled": true,
    "items": 2883,
    "errors": [],
-   "seconds": 9,
+   "seconds": 8,
    "failed_cats": [],
    "matched": 627,
    "scraped": 2883
@@ -545,7 +547,7 @@
    "enabled": true,
    "items": 844,
    "errors": [],
-   "seconds": 60,
+   "seconds": 452,
    "failed_cats": [],
    "matched": 247,
    "scraped": 844,
@@ -555,7 +557,7 @@
    "enabled": true,
    "items": 97,
    "errors": [],
-   "seconds": 5,
+   "seconds": 4,
    "failed_cats": [],
    "matched": 59,
    "scraped": 97
@@ -564,7 +566,7 @@
    "enabled": true,
    "items": 506,
    "errors": [],
-   "seconds": 31,
+   "seconds": 32,
    "failed_cats": [],
    "matched": 139,
    "scraped": 506
@@ -573,7 +575,7 @@
    "enabled": true,
    "items": 513,
    "errors": [],
-   "seconds": 31,
+   "seconds": 30,
    "failed_cats": [],
    "matched": 20,
    "scraped": 513
@@ -582,7 +584,7 @@
    "enabled": true,
    "items": 318,
    "errors": [],
-   "seconds": 41,
+   "seconds": 32,
    "failed_cats": [],
    "matched": 37,
    "scraped": 318
@@ -591,17 +593,17 @@
    "enabled": true,
    "items": 3305,
    "errors": [],
-   "seconds": 1114,
+   "seconds": 1072,
    "failed_cats": [],
-   "matched": 1876,
+   "matched": 1872,
    "scraped": 3207,
-   "price_mismatch": 38
+   "price_mismatch": 42
   },
   "globalbrand": {
    "enabled": true,
    "items": 4290,
    "errors": [],
-   "seconds": 1473,
+   "seconds": 1372,
    "failed_cats": [],
    "matched": 2122,
    "scraped": 4290,
@@ -611,42 +613,43 @@
    "enabled": true,
    "items": 3105,
    "errors": [],
-   "seconds": 1957,
+   "seconds": 1783,
    "failed_cats": [],
-   "matched": 1670,
+   "matched": 1668,
    "scraped": 3010,
-   "price_mismatch": 74
+   "price_mismatch": 73,
+   "own_products": 3
   },
   "motionview": {
    "enabled": true,
    "items": 915,
    "errors": [],
-   "seconds": 433,
+   "seconds": 425,
    "failed_cats": [],
-   "matched": 226,
+   "matched": 225,
    "scraped": 682,
-   "price_mismatch": 21
+   "price_mismatch": 22
   },
   "rio": {
    "enabled": true,
    "items": 1510,
    "errors": [],
-   "seconds": 692,
+   "seconds": 665,
    "failed_cats": [],
-   "matched": 502,
+   "matched": 503,
    "scraped": 1273,
    "price_mismatch": 13,
-   "own_products": 2
+   "own_products": 1
   },
   "mcsolution": {
    "enabled": true,
    "items": 3605,
    "errors": [],
-   "seconds": 292,
+   "seconds": 272,
    "failed_cats": [],
-   "matched": 880,
+   "matched": 881,
    "scraped": 3590,
-   "price_mismatch": 11
+   "price_mismatch": 10
   }
  }
 }
